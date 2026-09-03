@@ -25,9 +25,9 @@ or develop it.
   the single-user desktop build on Windows, macOS, or Linux.
 - **[Deploying](Deploying)** — run the real multi-user, server-hosted
   version for a family to share.
-- **[GOQL: the search query language](GOQL)** — the small language behind
-  every list view's search box, for filtering the tree with more than plain
-  text.
+- **[GOQL: the search query language](GOQL)** — the optional, more powerful
+  mode (a checkbox away) for every list view's search box, for filtering
+  the tree with joins and backlinks a plain-text search can't express.
 - **[Gramplets and the Add-on Store](Gramplets)** — small, editable Python
   programs that run in your browser and extend the app.
 - **[Data Model and Editing](Data-Model-and-Editing)** — the ten record

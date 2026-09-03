@@ -1,8 +1,9 @@
 # Data Model and Editing
 
 Gramps Connect works with the same object model as Gramps itself. There
-are ten record types, each with its own list view, its own [GOQL](GOQL)
-search box, and its own REST endpoint on `gramps-web-api`:
+are ten record types, each with its own list view, its own searchable
+(plain-text by default, or [GOQL](GOQL) via a checkbox) search box, and its
+own REST endpoint on `gramps-web-api`:
 
 | Type | List view | Query endpoint |
 |---|---|---|

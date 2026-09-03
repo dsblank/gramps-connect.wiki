@@ -56,11 +56,12 @@ only difference is whether anyone else is in the tree with you.
   every kind of record — people, families, events, places, sources —
   together, laid out like a search-engine results page, ranked by how well
   each result matches, with a snippet of context. Each list also has its own
-  search box for narrower questions specific to that kind of record,
-  including quite specific ones — everyone with a given surname born in a
-  certain place before a certain year, say, or every family where the mother
-  died before the father. That per-list search box is powered by
-  [GOQL](GOQL), a small query language built for exactly this.
+  search box, which by default does a fast plain-text match against that
+  record type's common fields; a checkbox next to it switches the same box
+  into [GOQL](GOQL), a small query language for much more specific
+  questions — everyone with a given surname born in a certain place before
+  a certain year, say, or every family where the mother died before the
+  father.
 - **Family tree charts.** Ancestor and descendant charts, including a
   circular "fan" style with an option to shade each person's slice by how
   long they actually lived, so long and short lives are visible at a

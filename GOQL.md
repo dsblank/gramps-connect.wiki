@@ -1,18 +1,26 @@
 # GOQL
 
 Every list view in Gramps Connect — People, Families, Events, and so on —
-has a search box that understands more than plain text. Type a condition
-into it and the list narrows to only the records that match: everyone
-named Smith, every family whose mother died before the father, every
-person with no recorded source. That condition is written in GOQL
-(gramps-object-query-language), a small language built specifically for
-querying Gramps records. This page is for anyone who wants to write one of
-those conditions — no programming experience needed.
+has a search box. By default, typing into it does a fast plain-text match
+against that view's handful of common fields (for People: Gramps ID and
+name; for Place: ID, title, and place name; and so on) — enough for most
+everyday searches, and the default because it's simpler than a query
+language.
+
+Next to the box is a checkbox: **"Use Gramps Object Query Language."**
+Turn it on and the same box instead takes a full GOQL
+(gramps-object-query-language) condition — a small language built
+specifically for querying Gramps records, capable of things plain-text
+matching can't touch at all: reaching across relationships (a join, in
+database terms — "every family whose mother and father share a surname"),
+and even reaching backward across them ("every note nothing points to
+any more"). This page is for anyone who wants to write one of those
+conditions — no programming experience needed.
 
 GOQL is also what powers [Gramplets](Gramplets)' `filter()`/`count()`
 calls and the `where=` argument to `people()`/`families()`/etc. — the same
-syntax you'd type into a search box also works from inside an add-on's
-Python code.
+syntax you'd type into the search box with the checkbox on also works from
+inside an add-on's Python code.
 
 ## The basic idea
 
@@ -126,6 +134,39 @@ as a child of more than one family, that link is a collection too, one
 step further than a query can currently follow. So "every family whose
 father and grandfather were born in the same county" isn't something
 GOQL can express yet.
+
+## Reverse references: `backlinks`
+
+Every collection above reaches *outward* — a family's own children, a
+person's own notes. `backlinks` is the one collection that reaches the
+other way: does anything else in the tree point *to* this record?
+It's available from every one of the ten record types, even ones with no
+outward collections of their own (a Tag has no children or notes of its
+own, but plenty of records can be tagged, so `Tag`'s own `backlinks`
+condition finds tags nothing uses):
+
+```python
+not exists(backlinks)                          # nothing references this record at all
+exists(backlinks, _class == 'Person')           # at least one Person references it
+exists(backlinks) and count(backlinks) > 1      # referenced by more than one thing
+```
+
+This is what makes a query like "every source nobody cites any more" or
+"every place with no events recorded at it" possible — `not
+exists(backlinks)`, run in the Source or Place view.
+
+`_class` is the one field a `backlinks` condition can test — the
+referrer's own record type (`'Person'`, `'Family'`, ...). Since a
+backlink's referrer can be any of the ten record types at once, `_class`
+can't be followed any deeper the way a normal relationship can — there's
+no `_class.primary_name` — but it does accept `in`/`not in` against a list:
+
+```python
+exists(backlinks, _class in ['Person', 'Family'])
+exists(backlinks, _class != 'Media')
+```
+
+`count(backlinks)` works exactly like `count(...)` above.
 
 ## Dates
 
