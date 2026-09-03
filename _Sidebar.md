@@ -1,0 +1,18 @@
+**[Home](Home)**
+
+**Using the app**
+- [Overview](Overview)
+- [Installing](Installing)
+- [Deploying](Deploying)
+- [GOQL (search)](GOQL)
+- [Gramplets & Add-on Store](Gramplets)
+- [Data Model & Editing](Data-Model-and-Editing)
+- [FAQ](FAQ)
+
+**Building & contributing**
+- [Architecture](Architecture)
+- [Development](Development)
+- [Roadmap & Limitations](Roadmap)
+
+---
+[GitHub repo](https://github.com/dsblank/gramps-connect)

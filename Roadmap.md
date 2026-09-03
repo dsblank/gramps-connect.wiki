@@ -1,0 +1,77 @@
+# Roadmap and Known Limitations
+
+Gramps Connect is under active development. This page is an honest account
+of what's not there yet, drawn from the project's own open-items list —
+useful for deciding whether it already covers what you need, or for
+picking somewhere to contribute.
+
+## Biggest gaps today
+
+- **No merge tooling.** There's no way to find and merge duplicate
+  records. See [Data Model and Editing](Data-Model-and-Editing#cross-cutting-gaps).
+- **No user-facing edit history.** Live sync ([Architecture](Architecture#live-sync))
+  means everyone sees changes arrive in real time, but there's no browsable
+  "who changed what, when" after the fact, even though the underlying data
+  (`gramps-web-api`'s transaction log) already exists.
+- **Editing coverage isn't complete.** Media records can't be edited at
+  all yet; Place, Source, and Note are each missing specific fields. See
+  [Data Model and Editing](Data-Model-and-Editing) for the full,
+  type-by-type breakdown.
+
+## Architecture and product direction
+
+- **A presence layer** (who's currently viewing or editing what) is
+  planned as a deliberately ephemeral, in-memory/Redis mechanism, kept
+  separate from the durable transaction-history sync path described in
+  [Architecture](Architecture#live-sync).
+- **Auth/permissions.** `app/` has a minimal login form using real
+  credentials (nothing hardcoded outside the [desktop build](Installing)),
+  but no refresh-token rotation or expiry handling yet. gramps-web's own
+  `Auth` class is the reference being built against.
+- **Merge/conflict UX** for genuinely concurrent edits to the same
+  object is an open design question, not yet resolved — the
+  `dev-fixtures/layer3-sync/` fixture (see [Development](Development#dev-fixtures))
+  exists specifically to exercise this scenario.
+- **A `gramps-web-api` filter-pushdown gap**: the older
+  `GrampsObjectsResource.get()` endpoint still unconditionally loads every
+  object before applying `filter`/`rules`/`gql`/`oql` — a known
+  performance issue on very large trees. A newer `ObjectQueryResource`
+  endpoint (the one Gramps Connect's own `/query/` endpoints and
+  [GOQL](GOQL) depend on) already does real SQL pushdown via a different
+  code path; whether that supersedes fixing the older endpoint is still an
+  open question.
+- A full object-model UI redesign, a proper design system, and
+  search-as-navigation are all directions being considered, not yet
+  scoped.
+
+## Feature ideas and backlog
+
+- A `st.columns()`-style layout helper for [Gramplets](Gramplets), to
+  arrange multiple outputs side by side.
+- Letting Gramplets edit or create objects, not just read them (currently
+  read-only via `filter()`/`get_object()`).
+- Supporting more Gramps add-on types beyond Gramplets — tools, reports.
+- Generating PDF forms (would need a PDF importer).
+- Moving the project under the `gramps-project` GitHub organization —
+  among other things, this could open the door to translations through
+  Gramps' existing Weblate infrastructure.
+- Recently-visited items.
+- Per-object change history in the UI, once the underlying data is
+  exposed for it (see "No user-facing edit history" above).
+
+## CI and build gating
+
+The project's CI workflows (`build-docker.yml`, `build-standalone.yml`)
+are currently manual-trigger only — nothing runs automatically on every
+push or pull request yet, and there's no linter (ESLint/Prettier)
+configured anywhere in the repo. Adding push/PR-triggered tests, type
+checking, and a build step — and deciding on a linting story — is tracked
+as open work. See [Development](Development#testing) for the test and
+typecheck commands that would run in such a workflow.
+
+## Where this list lives
+
+This page is a snapshot. The authoritative, continuously-updated version
+is `TODO.md` in the [gramps-connect repo](https://github.com/dsblank/gramps-connect) —
+check there (and the repo's issue tracker) for the current state before
+assuming something listed here is still outstanding.
