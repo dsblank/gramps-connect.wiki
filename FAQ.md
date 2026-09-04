@@ -31,7 +31,10 @@ day-to-day use.
 ## Will my data or anything I do in gramps-connect-desktop get sent anywhere?
 
 No. It only listens on `127.0.0.1`, telemetry is disabled, and everything
-it stores lives in `~/.gramps-connect-desktop` on your own machine.
+it stores lives in `~/.gramps-connect-desktop` on your own machine. The one
+opt-in exception is outbound e-mail (password reset, etc.) — see
+[Installing#configuration](Installing#configuration) — which is off unless
+you deliberately set it up.
 
 ## Can I import my real family tree into gramps-connect-desktop?
 
