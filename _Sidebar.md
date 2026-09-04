@@ -11,6 +11,7 @@
 
 **Building & contributing**
 - [Architecture](Architecture)
+- [Under the Hood](Under-the-Hood)
 - [Development](Development)
 - [Roadmap & Limitations](Roadmap)
 

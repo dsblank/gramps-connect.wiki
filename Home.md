@@ -40,6 +40,8 @@ or develop it.
 
 - **[Architecture](Architecture)** — how the local-first cache and live
   sync actually work, and how the repo is laid out.
+- **[Under the Hood](Under-the-Hood)** — smaller implementation notes and
+  gotchas, like what's stored in the browser and how it's scoped.
 - **[Development](Development)** — getting a dev environment running,
   testing, and translations.
 - **[Roadmap and Known Limitations](Roadmap)** — what's still missing and
