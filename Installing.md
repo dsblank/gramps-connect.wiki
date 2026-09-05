@@ -124,6 +124,17 @@ GRAMPSWEB_DEFAULT_FROM_EMAIL=you@gmail.com \
 ./gramps-connect-desktop
 ```
 
+The other optional knob is `GRAMPS_CONNECT_DESKTOP_BROWSER` (`true`/`1`/`yes`/`on`),
+which skips the native window on macOS/Windows and always opens in your
+default browser instead — the same fallback Linux always uses (see
+[Architecture](Architecture#repo-layout)), just opted into rather than
+automatic. Handy if you'd rather use your own browser's devtools/extensions,
+or want to rule out the native webview when something looks wrong:
+
+```bash
+GRAMPS_CONNECT_DESKTOP_BROWSER=true ./gramps-connect-desktop
+```
+
 ## Troubleshooting
 
 - **Windows SmartScreen ("Windows protected your PC")** — expected, since
