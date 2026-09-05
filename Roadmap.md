@@ -58,6 +58,10 @@ picking somewhere to contribute.
 - Recently-visited items.
 - Per-object change history in the UI, once the underlying data is
   exposed for it (see "No user-facing edit history" above).
+- Real `<a href>` links for in-app navigation (a record's title, "Open in
+  its list page", ...) instead of today's button-styled clicks, so a
+  browser's native right-click "Open in new tab" / middle-click work on
+  them — handy for comparing two records side by side.
 
 ## CI and build gating
 
