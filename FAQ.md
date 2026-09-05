@@ -62,6 +62,45 @@ for how to wire that up.
 Gramps XML (`.gramps`) and GEDCOM (`.ged`) — the same formats Gramps
 Desktop and gramps-web use, so a tree can move freely between all three.
 
+## Can I have Gramps Connect open in more than one browser tab at once?
+
+Yes — every tab is an independent client of the same `gramps-web-api`
+backend (see [Architecture](Architecture)); tabs never talk to each other
+or store your tree data themselves. Working on different people, places,
+or events in different tabs is completely safe and adds negligible load —
+each tab's only background activity is live sync's small poll every few
+seconds (see [Architecture#live-sync](Architecture#live-sync)).
+
+Two things make this safe rather than just "usually fine":
+
+- **Storage is scoped so tabs can't interfere.** Your login lives in
+  per-tab `sessionStorage`, so each tab starts its own session (see
+  [Under-the-Hood](Under-the-Hood#browser-storage-sessionstorage-vs-localstorage)).
+  The only thing tabs *do* share is small `localStorage` UI preferences
+  (column widths, last-expanded tree node, ...) — never genealogy data.
+- **The one real risk — editing the same record in two tabs — is caught
+  before it can do damage.** Saving a Person/Event/Place/etc. is a
+  full-object write; before it goes out, the app re-fetches that record
+  and compares it to what was there when you opened it for editing
+  (`app/src/store/draftStack.ts`'s `saveAll()`). If it changed elsewhere
+  in the meantime — another tab, or another user on a shared server — the
+  save is blocked with an error telling you to reopen it, instead of
+  silently overwriting whoever saved first.
+
+## Is the desktop build's SQLite database safe to use from multiple tabs?
+
+Yes. Even though gramps-connect-desktop stores your tree in a single
+SQLite file, every browser tab talks to the same one local copy of
+`gramps-web-api`, and that server is deliberately configured to handle one
+request at a time (`threaded=False` in `standalone/launcher.py`) rather
+than several at once. That's not an accidental bottleneck — it's there
+because Gramps' SQLite backend can permanently lock the database if two
+requests hit `close()` concurrently (confirmed live: a real ~10k-object
+import followed immediately by a page reload reproduced it, and the tree
+never recovered without killing the process). Serializing every request
+through one thread sidesteps that race entirely, so the file is never
+touched by two requests at once no matter how many tabs you have open.
+
 ## Where do I ask questions or report a problem?
 
 Discussion happens on the
