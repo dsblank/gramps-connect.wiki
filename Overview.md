@@ -26,7 +26,9 @@ only difference is whether anyone else is in the tree with you.
   the hood.
 - **A running conversation attached to the tree.** A message board built
   into the tree itself, so you can leave notes for other researchers —
-  including whoever joins the project next year.
+  including whoever joins the project next year — either about a specific
+  record or as a general note or to-do. See [Messaging](Messaging) for
+  details.
 - **Shared results.** When someone runs a report or exports the tree, the
   finished file shows up where everyone can find and download it, not just
   in that person's own folder.

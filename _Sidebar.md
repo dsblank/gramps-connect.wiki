@@ -4,6 +4,7 @@
 - [Overview](Overview)
 - [Installing](Installing)
 - [Deploying](Deploying)
+- [Messaging](Messaging)
 - [GOQL (advanced search)](GOQL)
 - [Gramplets & Add-on Store](Gramplets)
 - [Data Model & Editing](Data-Model-and-Editing)
