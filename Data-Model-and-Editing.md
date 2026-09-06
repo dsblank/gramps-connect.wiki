@@ -50,8 +50,13 @@ exception: LDS ordinances are fully read-only — no edit, add, or detach.
 
 ## What's partially editable, by type
 
-- **Place** — missing: enclosing/parent place hierarchy, alternate names,
-  historical locations, code, and a name's own language/date.
+- **Place** — a place's enclosing/parent hierarchy can now be filled in via
+  a Wikidata lookup right in the Place editor (search by name, confirm a
+  match, and it creates or links the city/county/state/country chain with
+  each level's own coordinates); there's still no way to add, remove, or
+  reorder an enclosing place by hand, independent of Wikidata. Also
+  missing: alternate names, historical locations, code, and a name's own
+  language/date.
 - **Source** — missing: repository links (there's no way yet to attach a
   Source to where it's physically held).
 - **Note** — missing: text formatting/links (notes are plain text only),
@@ -79,6 +84,11 @@ exception: LDS ordinances are fully read-only — no edit, add, or detach.
   to browse "who changed what, when" after the fact — that data exists in
   `gramps-web-api`'s transaction log, but nothing in the UI surfaces it
   yet.
+- **Concurrent edits are caught, not merged.** If a record changed on the
+  server after you opened its edit form — someone else, or another tab of
+  your own — saving is refused with an error rather than silently
+  overwriting their change. There's still no way to see what changed or
+  merge the two edits; you just have to reopen and redo yours.
 
 See [Roadmap and Known Limitations](Roadmap) for where these stand in
 terms of active work.

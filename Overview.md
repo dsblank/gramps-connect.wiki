@@ -71,7 +71,15 @@ only difference is whether anyone else is in the tree with you.
   modern map. A built-in editor lets you draw your own items directly on the
   map — lines, shapes, and images — and attach them to a place: outline a
   family farm's boundary, mark a route someone traveled, or overlay an old
-  survey map or photo onto its real location.
+  survey map or photo onto its real location, dragging its four corners
+  independently (free-transform warping) to line it up with the real
+  terrain. If the place you want doesn't exist yet, you can create it right
+  from the editor, positioned wherever you've drawn.
+- **Look up a place on Wikidata.** Typing a place's name into a Place's
+  editor can search Wikidata and, with one confirmation step, fill in its
+  coordinates and create or link its whole enclosing hierarchy at once —
+  city, county, state, country — each with its own coordinates, instead of
+  creating and connecting every level by hand.
 - **A home person.** Set a particular person as your own point of reference
   in the tree, which the Home page and some community add-ons build on.
 

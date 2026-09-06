@@ -31,7 +31,11 @@ picking somewhere to contribute.
 - **Merge/conflict UX** for genuinely concurrent edits to the same
   object is an open design question, not yet resolved — the
   `dev-fixtures/layer3-sync/` fixture (see [Development](Development#dev-fixtures))
-  exists specifically to exercise this scenario.
+  exists specifically to exercise this scenario. A save now detects when a
+  record changed on the server since its edit form opened and refuses to
+  overwrite it (see [Data Model and Editing](Data-Model-and-Editing#cross-cutting-gaps)),
+  but that's conflict *detection*, not resolution — there's still no way
+  to see the two versions side by side or merge them.
 - **A `gramps-web-api` filter-pushdown gap**: the older
   `GrampsObjectsResource.get()` endpoint still unconditionally loads every
   object before applying `filter`/`rules`/`gql`/`oql` — a known
@@ -62,6 +66,12 @@ picking somewhere to contribute.
   its list page", ...) instead of today's button-styled clicks, so a
   browser's native right-click "Open in new tab" / middle-click work on
   them — handy for comparing two records side by side.
+- A real Gramps-level link between a map image overlay and the place it's
+  attached to. Today the overlay's KML embeds the source image's handle in
+  an app-internal way that Gramps itself can't see, so it won't show up in
+  a "referenced by" search and desktop Gramps' remove-unused-objects tool
+  won't know the two are related — if the image is later detached from
+  whatever else references it, the overlay would silently break.
 
 ## CI and build gating
 
