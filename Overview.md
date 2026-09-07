@@ -70,13 +70,16 @@ only difference is whether anyone else is in the tree with you.
   glance.
 - **Maps.** See where events took place, and switch the map's appearance to
   look the way the area did during that historical period rather than a
-  modern map. A built-in editor lets you draw your own items directly on the
-  map — lines, shapes, and images — and attach them to a place: outline a
-  family farm's boundary, mark a route someone traveled, or overlay an old
-  survey map or photo onto its real location, dragging its four corners
+  modern map. Every map overlay — outline a family farm's boundary, mark a
+  route someone traveled, or overlay an old survey map or photo onto its
+  real location — belongs to a place, and is added from that place's own
+  "Map overlays" section: one button offers both drawing a brand new item
+  and picking an already-existing overlay to attach here instead (which
+  moves it from wherever it was, rather than duplicating it — an overlay
+  only ever belongs to one place at a time). The drawing editor itself lets
+  you place lines, shapes, and images, dragging an image's four corners
   independently (free-transform warping) to line it up with the real
-  terrain. If the place you want doesn't exist yet, you can create it right
-  from the editor, positioned wherever you've drawn.
+  terrain.
   An overlay's transparency and stacking order (which one sits on top when
   several overlap, like an old county map layered under a more detailed
   township survey) are adjustable from a live panel on the map itself, no
