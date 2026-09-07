@@ -77,6 +77,16 @@ only difference is whether anyone else is in the tree with you.
   independently (free-transform warping) to line it up with the real
   terrain. If the place you want doesn't exist yet, you can create it right
   from the editor, positioned wherever you've drawn.
+  An overlay's transparency and stacking order (which one sits on top when
+  several overlap, like an old county map layered under a more detailed
+  township survey) are adjustable from a live panel on the map itself, no
+  need to reopen the editor. An overlay's visible date range comes from the
+  date on the place it's attached to — so a farm outline with no date shows
+  all the time, while an old map only appears when the historical mode's
+  year falls inside the era its place's name applied. Overlays with
+  different eras at the same spot need their own place records (one for the
+  county-era name, one for the township-era one, say), since a place's date
+  lives on its name, not a per-overlay field.
 - **Look up a place on Wikidata.** Typing a place's name into a Place's
   editor can search Wikidata and, with one confirmation step, fill in its
   coordinates and create or link its whole enclosing hierarchy at once —

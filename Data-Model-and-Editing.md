@@ -54,9 +54,14 @@ exception: LDS ordinances are fully read-only — no edit, add, or detach.
   a Wikidata lookup right in the Place editor (search by name, confirm a
   match, and it creates or links the city/county/state/country chain with
   each level's own coordinates); there's still no way to add, remove, or
-  reorder an enclosing place by hand, independent of Wikidata. Also
-  missing: alternate names, historical locations, code, and a name's own
-  language/date.
+  reorder an enclosing place by hand, independent of Wikidata. A place's
+  own (primary) name can now carry a date and language, the same date
+  editor used for events and citations — this is what the map overlay
+  feature's date-based visibility reads (see [Overview](Overview#exploring-your-tree)).
+  Still missing: alternate names (add/edit/remove — a place's `alt_names`
+  list is displayed read-only but has no editor; each entry is its own name
+  with its own date/language, e.g. for recording an older name and the era
+  it applied), historical locations, and code.
 - **Source** — missing: repository links (there's no way yet to attach a
   Source to where it's physically held).
 - **Note** — missing: text formatting/links (notes are plain text only),

@@ -72,6 +72,13 @@ picking somewhere to contribute.
   a "referenced by" search and desktop Gramps' remove-unused-objects tool
   won't know the two are related — if the image is later detached from
   whatever else references it, the overlay would silently break.
+- Alternate-name editing for Place (see
+  [Data Model and Editing](Data-Model-and-Editing#whats-partially-editable-by-type))
+  would also let a map overlay's date-visibility read from a specific
+  alternate name instead of requiring a separate place record per era —
+  today, two overlays with different date ranges at the same physical spot
+  each need their own place, since a place's date lives on its (primary)
+  name.
 
 ## CI and build gating
 
