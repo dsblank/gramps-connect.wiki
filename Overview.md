@@ -21,13 +21,16 @@ only difference is whether anyone else is in the tree with you.
 
 - **See each other's changes as they happen.** When someone else corrects a
   date or adds a person, your screen updates on its own — no reloading, and
-  no risk of working from a copy of the tree that's already gone stale. See
-  [Architecture](Architecture#live-sync) for how this actually works under
-  the hood.
+  no risk of working from a copy of the tree that's already gone stale.
+  Anyone who's changed something in the last few minutes shows up as an
+  avatar next to the user menu, so you can see who else is actively working
+  in the tree with you right now. See [Architecture](Architecture#live-sync)
+  for how this actually works under the hood.
 - **A running conversation attached to the tree.** A message board built
   into the tree itself, so you can leave notes for other researchers —
   including whoever joins the project next year — either about a specific
-  record or as a general note or to-do. See [Messaging](Messaging) for
+  record or as a general note or to-do, plus one-on-one direct messages for
+  anything not meant for the whole tree. See [Messaging](Messaging) for
   details.
 - **Shared results.** When someone runs a report or exports the tree, the
   finished file shows up where everyone can find and download it, not just
@@ -72,24 +75,30 @@ only difference is whether anyone else is in the tree with you.
   look the way the area did during that historical period rather than a
   modern map. Every map overlay — outline a family farm's boundary, mark a
   route someone traveled, or overlay an old survey map or photo onto its
-  real location — belongs to a place, and is added from that place's own
-  "Map overlays" section: one button offers both drawing a brand new item
-  and picking an already-existing overlay to attach here instead (which
-  moves it from wherever it was, rather than duplicating it — an overlay
-  only ever belongs to one place at a time). The drawing editor itself lets
-  you place lines, shapes, and images, dragging an image's four corners
-  independently (free-transform warping) to line it up with the real
-  terrain.
-  An overlay's transparency and stacking order (which one sits on top when
-  several overlap, like an old county map layered under a more detailed
-  township survey) are adjustable from a live panel on the map itself, no
-  need to reopen the editor. An overlay's visible date range comes from the
-  date on the place it's attached to — so a farm outline with no date shows
-  all the time, while an old map only appears when the historical mode's
-  year falls inside the era its place's name applied. Overlays with
-  different eras at the same spot need their own place records (one for the
-  county-era name, one for the township-era one, say), since a place's date
-  lives on its name, not a per-overlay field.
+  real location — belongs to at least one place, and is added from that
+  place's own "Map overlays" section: one button offers both drawing a
+  brand new item and attaching an already-existing overlay here too. An
+  overlay can span several places at once (a boundary or route that covers
+  more than one, say) — it just can't be attached to the same place twice.
+  The drawing editor itself lets you place lines, shapes, and images,
+  dragging an image's four corners independently (free-transform warping)
+  to line it up with the real terrain, and set each image overlay's own
+  opacity and stacking order (which one sits on top when several overlap,
+  like an old county map layered under a more detailed township survey) —
+  a description is required before it can be saved, same as the place
+  attachment. Once saved, a live panel on the map itself lists every
+  overlay and drawn region on the currently open place, where you can hide
+  any of them or preview a different opacity for the rest of this
+  session — a quick way to compare a modern map against an old one without
+  touching the saved settings — and clicking one flies the map to fit its
+  full extent. An overlay's visible date range comes from the date on
+  whichever place you're currently viewing it from — so a farm outline
+  with no date shows all the time, while an old map only appears when the
+  historical mode's year falls inside the era its place's name applied.
+  Overlays with different eras at the same physical spot need their own
+  place records (one for the county-era name, one for the township-era
+  one, say), since a place's date lives on its name, not a per-overlay
+  field.
 - **Look up a place on Wikidata.** Typing a place's name into a Place's
   editor can search Wikidata and, with one confirmation step, fill in its
   coordinates and create or link its whole enclosing hierarchy at once —
