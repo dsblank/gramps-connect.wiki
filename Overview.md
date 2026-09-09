@@ -112,7 +112,11 @@ only difference is whether anyone else is in the tree with you.
   editor can search Wikidata and, with one confirmation step, fill in its
   coordinates and create or link its whole enclosing hierarchy at once —
   city, county, state, country — each with its own coordinates, instead of
-  creating and connecting every level by hand.
+  creating and connecting every level by hand. A checkbox on that same
+  confirmation screen (on by default) also fetches each newly-created
+  level's outline from Wikidata, when it has one, so a state or country
+  created this way shows its actual boundary on the map instead of just a
+  pin — the same way a hand-drawn shape or historical map overlay does.
 - **A home person.** Set a particular person as your own point of reference
   in the tree, which the Home page and some community add-ons build on.
 

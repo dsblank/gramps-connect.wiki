@@ -54,7 +54,14 @@ exception: LDS ordinances are fully read-only — no edit, add, or detach.
   a Wikidata lookup right in the Place editor (search by name, confirm a
   match, and it creates or links the city/county/state/country chain with
   each level's own coordinates); there's still no way to add, remove, or
-  reorder an enclosing place by hand, independent of Wikidata. A place's
+  reorder an enclosing place by hand, independent of Wikidata. That same
+  lookup can optionally fetch each newly-created level's outline from
+  Wikidata too (a checkbox on the confirmation screen, on by default), so
+  the map shows a state's or country's actual boundary rather than only a
+  pin at its coordinates — attached the same way a hand-drawn map shape is,
+  so it's editable/removable from the Media view afterward like any other
+  attachment. Existing/reused levels in the hierarchy don't get one
+  retrofitted. A place's
   own (primary) name can now carry a date and language, the same date
   editor used for events and citations — this is what the map overlay
   feature's date-based visibility reads (see [Overview](Overview#exploring-your-tree)).
