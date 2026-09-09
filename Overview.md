@@ -102,7 +102,12 @@ only difference is whether anyone else is in the tree with you.
   Overlays with different eras at the same physical spot need their own
   place records (one for the county-era name, one for the township-era
   one, say), since a place's date lives on its name, not a per-overlay
-  field.
+  field. Saving an overlay also fills in coordinates for any of its
+  places that don't have any yet, using the center of whatever was
+  drawn — so a place created just to hold a farm boundary or a route
+  ends up located on the map without having to look up and enter its
+  latitude/longitude by hand. It never overwrites coordinates a place
+  already has.
 - **Look up a place on Wikidata.** Typing a place's name into a Place's
   editor can search Wikidata and, with one confirmation step, fill in its
   coordinates and create or link its whole enclosing hierarchy at once —
