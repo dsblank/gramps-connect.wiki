@@ -119,18 +119,27 @@ only difference is whether anyone else is in the tree with you.
   chip in the header — clicking empty map to look around closes that card,
   and clicking the chip's label brings it right back without having to find
   the marker again.
-- **Look up a place on Wikidata.** Typing a place's name into a Place's
-  editor can search Wikidata and, with one confirmation step, fill in its
-  coordinates and create or link its whole enclosing hierarchy at once —
-  city, county, state, country — each with its own coordinates, instead of
-  creating and connecting every level by hand. A checkbox on that same
-  confirmation screen (on by default) also fetches each newly-created
-  level's outline from Wikidata, when it has one, so a state or country
-  created this way shows its actual boundary on the map instead of just a
-  pin — the same way a hand-drawn shape or historical map overlay does. The
-  outline is labeled with the place's name, both in the overlay's own media
-  description and in the Overlays panel's list, instead of showing up as an
-  untitled region.
+- **Look up a place on Wikidata.** Adding a brand-new place first asks how
+  you want to add it — manually, or from Wikidata — rather than mixing a
+  "look up on Wikidata…" button in among the plain fields; picking Wikidata
+  opens the search flow up front, and picking manual just goes straight to
+  the usual fields. Editing an *existing* place still offers the Wikidata
+  lookup as a plain enrichment button, since there's no such either/or to
+  make there. Either way, searching by name and confirming a match fills in
+  the place's coordinates and creates or links its whole enclosing
+  hierarchy at once — city, county, state, country — each with its own
+  coordinates, instead of creating and connecting every level by hand. A
+  checkbox on that same confirmation screen (on by default) also fetches an
+  outline from Wikidata, when one exists, for each newly-created level *and*
+  for the place being added itself, so a state or country added this way
+  shows its actual boundary on the map instead of just a pin — the same way
+  a hand-drawn shape or historical map overlay does. Each outline is filled
+  with a color: a hue per place type (country/state/county/city, etc., so
+  every county reads as the same family next to a state's outline) shaded
+  by the place's own Wikidata ID, so sibling places of the same type are
+  still visually distinct from each other. The outline is labeled with the
+  place's name, both in the overlay's own media description and in the
+  Overlays panel's list, instead of showing up as an untitled region.
 - **A home person.** Set a particular person as your own point of reference
   in the tree, which the Home page and some community add-ons build on.
 
