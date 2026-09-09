@@ -106,8 +106,14 @@ only difference is whether anyone else is in the tree with you.
   places that don't have any yet, using the center of whatever was
   drawn — so a place created just to hold a farm boundary or a route
   ends up located on the map without having to look up and enter its
-  latitude/longitude by hand. It never overwrites coordinates a place
-  already has.
+  latitude/longitude by hand. When several places share one overlay this
+  way, each gets spread out slightly around that center instead of landing
+  on the exact same point, so they still separate into their own markers on
+  the map rather than merging into one. It never overwrites coordinates a
+  place already has. If markers ever do end up stacked on the same spot
+  (nothing keeps two places from sharing coordinates by hand), clicking
+  their combined number lists the places underneath so you can still pick
+  one, rather than just zooming in on an empty-looking dot.
 - **Look up a place on Wikidata.** Typing a place's name into a Place's
   editor can search Wikidata and, with one confirmation step, fill in its
   coordinates and create or link its whole enclosing hierarchy at once —
