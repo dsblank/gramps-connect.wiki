@@ -127,7 +127,10 @@ only difference is whether anyone else is in the tree with you.
   confirmation screen (on by default) also fetches each newly-created
   level's outline from Wikidata, when it has one, so a state or country
   created this way shows its actual boundary on the map instead of just a
-  pin — the same way a hand-drawn shape or historical map overlay does.
+  pin — the same way a hand-drawn shape or historical map overlay does. The
+  outline is labeled with the place's name, both in the overlay's own media
+  description and in the Overlays panel's list, instead of showing up as an
+  untitled region.
 - **A home person.** Set a particular person as your own point of reference
   in the tree, which the Home page and some community add-ons build on.
 
