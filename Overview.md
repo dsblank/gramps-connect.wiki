@@ -41,7 +41,11 @@ only difference is whether anyone else is in the tree with you.
 - **Automatically generated life stories.** For any person or family, the
   app puts together a narrative slideshow of their lives — their events,
   the places they happened, and any related photos — with a short written
-  description for each moment. These are editable, not fixed.
+  description for each moment. These are editable, not fixed. Generating
+  one offers a couple of options first: for a person, whether to pull in
+  their families too (spouse, children, parents, siblings — not just their
+  own events); for a family, which members' own births and deaths to
+  include.
 - **Photo comparisons.** Place two photos on top of each other — useful for
   "then and now" pairs, or comparing photos of the same person at different
   ages.
