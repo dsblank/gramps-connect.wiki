@@ -113,7 +113,12 @@ only difference is whether anyone else is in the tree with you.
   place already has. If markers ever do end up stacked on the same spot
   (nothing keeps two places from sharing coordinates by hand), clicking
   their combined number lists the places underneath so you can still pick
-  one, rather than just zooming in on an empty-looking dot.
+  one, rather than just zooming in on an empty-looking dot. Arriving on the
+  map from a specific place (its own "Map" link, or a Wikidata-imported
+  overlay) opens its detail card and overlay already showing, named on a
+  chip in the header — clicking empty map to look around closes that card,
+  and clicking the chip's label brings it right back without having to find
+  the marker again.
 - **Look up a place on Wikidata.** Typing a place's name into a Place's
   editor can search Wikidata and, with one confirmation step, fill in its
   coordinates and create or link its whole enclosing hierarchy at once —
