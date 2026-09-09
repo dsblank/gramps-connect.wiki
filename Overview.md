@@ -91,11 +91,17 @@ only difference is whether anyone else is in the tree with you.
   like an old county map layered under a more detailed township survey) —
   a description is required before it can be saved, same as the place
   attachment. Once saved, a live panel on the map itself lists every
-  overlay and drawn region on the currently open place, where you can hide
-  any of them or preview a different opacity for the rest of this
-  session — a quick way to compare a modern map against an old one without
-  touching the saved settings — and clicking one flies the map to fit its
-  full extent. An overlay's visible date range comes from the date on
+  overlay and drawn region on the currently open place *and* on whatever
+  it directly encloses — opening a state shows its own overlay alongside
+  each of its counties', not just its own, without reaching further down
+  to their townships or cities until you open one of those directly — where
+  you can hide any of them or preview a different opacity for the rest of
+  this session — a quick way to compare a modern map against an old one
+  without touching the saved settings — and clicking one flies the map to
+  fit its full extent. A child place's shape or image renders on top of its
+  parent's rather than underneath, so a smaller overlay never disappears
+  under a larger one that encloses it. An overlay's visible date range comes
+  from the date on
   whichever place you're currently viewing it from — so a farm outline
   with no date shows all the time, while an old map only appears when the
   historical mode's year falls inside the era its place's name applied.
