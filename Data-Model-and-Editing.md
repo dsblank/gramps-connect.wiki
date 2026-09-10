@@ -54,7 +54,12 @@ exception: LDS ordinances are fully read-only — no edit, add, or detach.
   a Wikidata lookup (search by name, confirm a match, and it creates or
   links the city/county/state/country chain with each level's own
   coordinates); there's still no way to add, remove, or reorder an
-  enclosing place by hand, independent of Wikidata. A brand-new place's
+  enclosing place by hand, independent of Wikidata. Each level's Type field
+  is guessed from Wikidata too, from a table covering ~2700 administrative-
+  division and settlement classes across most countries (not just the
+  U.S.-shaped city/county/state/country); an unrecognized class still
+  leaves Type blank on the confirmation screen for you to fill in by hand.
+  A brand-new place's
   editor asks up front whether to add it manually or from Wikidata, rather
   than showing the lookup as just another field alongside the manual ones;
   an already-saved place being re-edited keeps the lookup as a plain
