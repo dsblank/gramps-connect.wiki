@@ -92,10 +92,13 @@ only difference is whether anyone else is in the tree with you.
   a description is required before it can be saved, same as the place
   attachment. Once saved, a live panel on the map itself lists every
   overlay and drawn region on the currently open place *and* on whatever
-  it directly encloses — opening a state shows its own overlay alongside
-  each of its counties', not just its own, without reaching further down
-  to their townships or cities until you open one of those directly — where
-  you can hide any of them or preview a different opacity for the rest of
+  it encloses — opening a state shows its own overlay alongside each of
+  its counties', not just its own. If the next level down has none of its
+  own (say a country whose regions carry no outline but whose smaller
+  divisions do), it keeps descending until it finds a reasonable number of
+  overlays or runs out of places, rather than stopping after exactly one
+  level down — where you can hide any of them or preview a different
+  opacity for the rest of
   this session — a quick way to compare a modern map against an old one
   without touching the saved settings — and clicking one flies the map to
   fit its full extent. A child place's shape or image renders on top of its
