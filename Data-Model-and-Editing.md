@@ -59,7 +59,10 @@ exception: LDS ordinances are fully read-only — no edit, add, or detach.
   division and settlement classes across most countries (not just the
   U.S.-shaped city/county/state/country); an unrecognized class still
   leaves Type blank on the confirmation screen for you to fill in by hand.
-  A brand-new place's
+  Every level the lookup creates gets a descriptive title that includes its
+  confirmed ancestors (e.g. "Marion County, Indiana, United States"), not
+  just its own bare name — its underlying name field stays the bare name,
+  so a later lookup can still recognize it as the same place. A brand-new place's
   editor asks up front whether to add it manually or from Wikidata, rather
   than showing the lookup as just another field alongside the manual ones;
   an already-saved place being re-edited keeps the lookup as a plain
