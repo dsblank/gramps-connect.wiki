@@ -43,3 +43,23 @@ If per-user isolation is ever wanted, the fix is the same pattern
 `homePersonPreference.ts` already uses for per-tree scoping — key the
 stored object by user id (or username) instead of, or in addition to,
 tree id.
+
+## Related/detail pane: instant repaint on revisit
+
+The upper-right (and bottom "Reference detail") pane's per-record fetch
+(`fetchObjectExtended`, `app/src/store/objectDetail.ts`) is backed by a
+small in-memory, stale-while-revalidate cache, keyed by view + handle and
+capped at 50 entries (LRU-evicted). Navigating away from a record and back
+to it repaints the last-known detail immediately instead of showing a
+loading spinner — the underlying list views (`DataTable`) already did this
+via their persistent `ViewStore`/SQLite cache (see
+[Architecture](Architecture)); this closes the same gap for the detail
+pane, which previously refetched from scratch on every single mount.
+
+It's not a real cache in the "skip the fetch" sense: every mount still
+calls `fetchObjectExtended` exactly as before and overwrites the cache
+entry with the fresh result, so a stale cached value (e.g. an edit made to
+some *other* record embedded in this one's resolved refs) only affects
+what's on screen for the gap between mount and that fetch resolving, never
+the final state. Like the `localStorage` keys above, it's a module-level
+cache — not cleared on logout or tree switch.
