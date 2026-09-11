@@ -19,6 +19,10 @@ only difference is whether anyone else is in the tree with you.
 
 ## Working together
 
+- **Know which tree you're in.** The header names the active tree next to
+  the Gramps Connect logo, so if you're signed into more than one (or
+  sharing a hosted instance with other family trees), it's always clear
+  which one you're looking at.
 - **See each other's changes as they happen.** When someone else corrects a
   date or adds a person, your screen updates on its own — no reloading, and
   no risk of working from a copy of the tree that's already gone stale.
