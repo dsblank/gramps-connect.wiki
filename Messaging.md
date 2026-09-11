@@ -17,7 +17,10 @@ from the record or list you're on: the window floats on top, you can keep
 browsing and editing underneath it, and it stays open across whatever you
 click next. Its header bar minimizes it down to a small title strip (click
 to expand again) or closes it outright; more than one discussion can be
-open at once, each its own window.
+open at once, each its own window, up to 5 — opening a 6th closes the
+oldest one to make room. Nothing about the discussion itself is lost when
+its window closes this way (or any other way); reopen it any time from
+its own Discuss button or its record's Discussions section.
 
 Inside, it's a message thread — everything anyone has said, oldest first,
 each bubble showing who wrote it and when, with your own messages aligned
