@@ -182,6 +182,24 @@ over `people()`/`families()`/etc. when you only need one or two fields —
 `people()` means a full-object network fetch per record, which is wasteful
 for a chart that only plots, say, age at death.
 
+### Side-by-side layout
+
+```python
+col1, col2 = st.columns([2, 1])
+with col1:
+    row("Wider column")
+with col2:
+    row("Narrower column")
+```
+
+`st.columns(spec)` lays out `spec` regions side by side — an int for that
+many equal-width columns, or a list of weights (`st.columns([2, 1])`) for
+proportional widths — and hands back one region per column. Anything
+written inside `with col:` (`row()`/`html()`/`print()`, or another `st.*`
+call, including a nested `st.columns()`) lands in that column instead of
+at the top level; `col.write(x)` works the same way without a `with`
+block.
+
 ### Installing a third-party package
 
 ```python
@@ -241,7 +259,5 @@ on the first problem rather than publishing a broken catalog.
 
 Gramplets are read-only against the tree today — they can query
 (`filter()`/`get_object()`) but not edit or create objects. There's also
-no equivalent yet for other Gramps add-on types (tools, reports), and no
-`st.columns()`-style layout helper for arranging multiple Gramplet outputs
-side by side. See [Roadmap and Known Limitations](Roadmap) for the current
-state of these.
+no equivalent yet for other Gramps add-on types (tools, reports). See
+[Roadmap and Known Limitations](Roadmap) for the current state of these.

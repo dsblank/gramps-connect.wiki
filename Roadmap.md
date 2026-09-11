@@ -11,8 +11,8 @@ picking somewhere to contribute.
   means everyone sees changes arrive in real time, but there's no browsable
   "who changed what, when" after the fact, even though the underlying data
   (`gramps-web-api`'s transaction log) already exists.
-- **Editing coverage isn't complete.** Place, Source, and Note are each
-  missing specific fields. See
+- **Editing coverage isn't complete.** Place and Note are each missing
+  specific fields. See
   [Data Model and Editing](Data-Model-and-Editing) for the full,
   type-by-type breakdown.
 
@@ -52,8 +52,6 @@ merges client-side instead) — see
 
 ## Feature ideas and backlog
 
-- A `st.columns()`-style layout helper for [Gramplets](Gramplets), to
-  arrange multiple outputs side by side.
 - Letting Gramplets edit or create objects, not just read them (currently
   read-only via `filter()`/`get_object()`).
 - Supporting more Gramps add-on types beyond Gramplets — tools, reports.

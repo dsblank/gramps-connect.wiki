@@ -82,8 +82,6 @@ exception: LDS ordinances are fully read-only — no edit, add, or detach.
   list is displayed read-only but has no editor; each entry is its own name
   with its own date/language, e.g. for recording an older name and the era
   it applied), historical locations, and code.
-- **Source** — missing: repository links (there's no way yet to attach a
-  Source to where it's physically held).
 - **Note** — missing: text formatting/links (notes are plain text only),
   and the format flag (Flowed/Formatted).
 - **Media** — description, date, and privacy are editable via an Edit
