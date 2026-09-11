@@ -7,16 +7,18 @@ picking somewhere to contribute.
 
 ## Biggest gaps today
 
-- **No merge tooling.** There's no way to find and merge duplicate
-  records. See [Data Model and Editing](Data-Model-and-Editing#cross-cutting-gaps).
 - **No user-facing edit history.** Live sync ([Architecture](Architecture#live-sync))
   means everyone sees changes arrive in real time, but there's no browsable
   "who changed what, when" after the fact, even though the underlying data
   (`gramps-web-api`'s transaction log) already exists.
-- **Editing coverage isn't complete.** Media records can't be edited at
-  all yet; Place, Source, and Note are each missing specific fields. See
+- **Editing coverage isn't complete.** Place, Source, and Note are each
+  missing specific fields. See
   [Data Model and Editing](Data-Model-and-Editing) for the full,
   type-by-type breakdown.
+
+Merging duplicate records is supported for every type except Tag (which
+merges client-side instead) — see
+[Data Model and Editing](Data-Model-and-Editing#merging-duplicate-records).
 
 ## Architecture and product direction
 

@@ -170,6 +170,11 @@ Not every field of every record type is editable yet — see
 [Data Model and Editing](Data-Model-and-Editing) for exactly what's covered
 today.
 
+Duplicate records can be found and merged, too: select two records of the
+same type and choose Merge. See
+[Data Model and Editing](Data-Model-and-Editing#merging-duplicate-records)
+for how conflicts between the two are handled.
+
 ## Community add-ons, written and editable in Python
 
 Alongside the built-in features, there's a browsable catalog of small tools
@@ -199,8 +204,7 @@ local cache makes this possible.
 ## Still growing
 
 Gramps Connect is under active development, and a couple of things aren't
-there yet worth knowing about: there's no tool for finding and merging
-duplicate records, and there's no user-facing view of a record's edit
+there yet worth knowing about: there's no user-facing view of a record's edit
 history (the live updates work, but you can't browse "who changed what,
 when" after the fact). See [Roadmap and Known Limitations](Roadmap) for the
 fuller picture.

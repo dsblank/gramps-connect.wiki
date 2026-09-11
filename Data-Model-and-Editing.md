@@ -86,18 +86,29 @@ exception: LDS ordinances are fully read-only — no edit, add, or detach.
   Source to where it's physically held).
 - **Note** — missing: text formatting/links (notes are plain text only),
   and the format flag (Flowed/Formatted).
+- **Media** — description, date, and privacy are editable via an Edit
+  button; the file itself, its type, and its checksum stay server-derived
+  from the upload. Attributes, citations, notes, and tags are already
+  editable via the same related-records sections every other record type
+  uses.
 
-## What's not editable at all
+## Merging duplicate records
 
-- **Media** — no edit dialog exists yet. Description and tags only change
-  via a narrow internal path used when promoting report output to a media
-  record, not a user-facing Edit button.
+Every record type except Tag can be merged: select two records of the
+same type (ctrl/cmd+click in a list), then Merge. Pick which one survives
+— its own defining fields (name, title, date, etc., depending on type) are
+kept and the other's are discarded, while list-shaped things like notes,
+citations, media, and attributes are combined from both. Every other
+reference to the record that didn't survive is repointed to the one that
+did before it's deleted. Family is the one type that can disagree on a
+parent between the two records being merged; when that happens you're
+asked, per role (father/mother), which side to keep. Tags have no merge
+route in Gramps itself, so merging two tags is handled client-side instead
+— everything tagged with the discarded tag is retagged with the survivor,
+which is then deleted.
 
 ## Cross-cutting gaps
 
-- **No merge tooling.** There's no way yet to find and merge duplicate
-  records — the single biggest remaining structural gap in the editing
-  story.
 - **GrampsType fields are mostly free text.** Family's relationship type,
   and Attribute/Url's own `type`, have a real dropdown with autocomplete
   against Gramps' known list of values. Other GrampsType fields are
