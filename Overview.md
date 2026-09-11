@@ -30,6 +30,13 @@ only difference is whether anyone else is in the tree with you.
   avatar next to the user menu, so you can see who else is actively working
   in the tree with you right now. See [Architecture](Architecture#live-sync)
   for how this actually works under the hood.
+- **See who changed what, when.** Every record has a History button — open
+  it for a log of that record's own edits (who, when, added/updated/
+  deleted), newest first, and click any entry for a field-by-field
+  before/after diff. The after-the-fact complement to live sync above: that
+  shows you changes as they happen, this lets you look back later. See
+  [Data Model and Editing](Data-Model-and-Editing#viewing-edit-history) for
+  more.
 - **Discussions: threads that can be about something.** Discuss a specific
   record with one click and keep chatting in a floating window while you
   browse — it never takes over the page you were on — or open the
@@ -207,11 +214,10 @@ local cache makes this possible.
 
 ## Still growing
 
-Gramps Connect is under active development, and a couple of things aren't
-there yet worth knowing about: there's no user-facing view of a record's edit
-history (the live updates work, but you can't browse "who changed what,
-when" after the fact). See [Roadmap and Known Limitations](Roadmap) for the
-fuller picture.
+Gramps Connect is under active development, and there are things worth
+knowing aren't there yet — starting with finding and merging duplicate
+records. See [Roadmap and Known Limitations](Roadmap) for the fuller
+picture.
 
 ## Part of the Gramps family
 

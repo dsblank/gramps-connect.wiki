@@ -105,6 +105,20 @@ route in Gramps itself, so merging two tags is handled client-side instead
 — everything tagged with the discarded tag is retagged with the survivor,
 which is then deleted.
 
+## Viewing edit history
+
+Every record has a History button alongside its Map/Timeline/Graph links.
+It opens a log of that record's own changes — who made each one, when, and
+whether it was an add, update, or delete — newest first, a page at a time.
+Click any entry to see exactly what changed: a field-by-field before/after
+diff, not just the fact that something changed. This is the after-the-fact
+complement to live sync (see [Architecture](Architecture#live-sync)), which
+only shows edits as they arrive; both read from the same
+`gramps-web-api` transaction log.
+
+There's no undo yet — reverting a change means editing the record back by
+hand. See [Roadmap and Known Limitations](Roadmap) for where that stands.
+
 ## Cross-cutting gaps
 
 - **GrampsType fields are mostly free text.** Family's relationship type,
@@ -112,12 +126,6 @@ which is then deleted.
   against Gramps' known list of values. Other GrampsType fields are
   functionally editable as plain text, just without that autocomplete or
   validation yet.
-- **No edit history.** Live sync means you see other people's edits
-  arrive in real time (see
-  [Architecture](Architecture#live-sync)), but there's no user-facing way
-  to browse "who changed what, when" after the fact — that data exists in
-  `gramps-web-api`'s transaction log, but nothing in the UI surfaces it
-  yet.
 - **Concurrent edits are caught, not merged.** If a record changed on the
   server after you opened its edit form — someone else, or another tab of
   your own — saving is refused with an error rather than silently

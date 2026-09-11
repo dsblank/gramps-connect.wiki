@@ -7,10 +7,6 @@ picking somewhere to contribute.
 
 ## Biggest gaps today
 
-- **No user-facing edit history.** Live sync ([Architecture](Architecture#live-sync))
-  means everyone sees changes arrive in real time, but there's no browsable
-  "who changed what, when" after the fact, even though the underlying data
-  (`gramps-web-api`'s transaction log) already exists.
 - **Editing coverage isn't complete.** Place and Note are each missing
   specific fields. See
   [Data Model and Editing](Data-Model-and-Editing) for the full,
@@ -60,8 +56,12 @@ merges client-side instead) — see
   among other things, this could open the door to translations through
   Gramps' existing Weblate infrastructure.
 - Recently-visited items.
-- Per-object change history in the UI, once the underlying data is
-  exposed for it (see "No user-facing edit history" above).
+- **Undo**, now that per-object change history (see
+  [Data Model and Editing](Data-Model-and-Editing#viewing-edit-history)) gives
+  a UI a place to offer it from — a real implementation would still need its
+  own review of correctness and conflict handling (what "undo" means once
+  someone else has edited the record since), not just a button wired to the
+  existing diff data.
 - Real `<a href>` links for in-app navigation (a record's title, "Open in
   its list page", ...) instead of today's button-styled clicks, so a
   browser's native right-click "Open in new tab" / middle-click work on
