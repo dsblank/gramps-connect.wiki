@@ -35,6 +35,7 @@ Examples already in the catalog include:
 | Attributes / Backlinks / Children / Citations / Coordinates / Events / Gallery / Notes | Desktop-Gramplet-style detail panels for the selected record |
 | Born In | Lookup by birthplace |
 | Crossing Relationships | Finds relationships that cross generations in unusual ways |
+| GOQL Query | Type a raw GOQL where clause, and pick field expressions as columns |
 | Hello Table | The minimal starting example |
 | Interactive Search | A live, as-you-type search Gramplet |
 | People Explorer | A richer people-browsing Gramplet |
