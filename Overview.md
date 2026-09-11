@@ -26,12 +26,14 @@ only difference is whether anyone else is in the tree with you.
   avatar next to the user menu, so you can see who else is actively working
   in the tree with you right now. See [Architecture](Architecture#live-sync)
   for how this actually works under the hood.
-- **A running conversation attached to the tree.** A message board built
-  into the tree itself, so you can leave notes for other researchers —
-  including whoever joins the project next year — either about a specific
-  record or as a general note or to-do, plus one-on-one direct messages for
-  anything not meant for the whole tree. See [Messaging](Messaging) for
-  details.
+- **Discussions: threads that can be about something.** Discuss a specific
+  record with one click and keep chatting in a floating window while you
+  browse — it never takes over the page you were on — or open the
+  Discussions view and start one from scratch, linking in whatever People,
+  Sources, Citations and Repositories a research question actually turns
+  on, so a discussion can grow into a real gathering point for one line of
+  research, not just a comment thread. One-on-one messages work the same
+  way, just unlinked to anything. See [Messaging](Messaging) for details.
 - **Shared results.** When someone runs a report or exports the tree, the
   finished file shows up where everyone can find and download it, not just
   in that person's own folder.

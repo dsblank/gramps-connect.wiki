@@ -25,8 +25,9 @@ or develop it.
   the single-user desktop build on Windows, macOS, or Linux.
 - **[Deploying](Deploying)** — run the real multi-user, server-hosted
   version for a family to share.
-- **[Messaging](Messaging)** — chat-style threads about a specific record,
-  a tree-wide message board and to-do list, and one-on-one direct messages.
+- **[Messaging](Messaging)** — Discussions: threads with a title, optionally
+  linked to any number of records, for anything from a quick comment on one
+  record to a full research goal gathering its sources and citations.
 - **[GOQL: the search query language](GOQL)** — the optional, more powerful
   mode (a checkbox away) for every list view's search box, for filtering
   the tree with joins and backlinks a plain-text search can't express.
