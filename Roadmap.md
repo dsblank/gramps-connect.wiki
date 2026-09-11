@@ -84,13 +84,15 @@ merges client-side instead) — see
 
 ## CI and build gating
 
-The project's CI workflows (`build-docker.yml`, `build-standalone.yml`)
-are currently manual-trigger only — nothing runs automatically on every
-push or pull request yet, and there's no linter (ESLint/Prettier)
-configured anywhere in the repo. Adding push/PR-triggered tests, type
-checking, and a build step — and deciding on a linting story — is tracked
-as open work. See [Development](Development#testing) for the test and
-typecheck commands that would run in such a workflow.
+A `CI` workflow now runs on every push and pull request: tests, type
+checking, and a build, so a broken commit is caught automatically instead
+of relying on someone running these by hand. `build-docker.yml` and
+`build-standalone.yml` stay manual-trigger only (they need a registry push
+or platform-specific runners, not worth spending on every commit). There's
+still no linter (ESLint/Prettier) configured anywhere in the repo —
+whether to add one is tracked as open work. See
+[Development](Development#testing) for the test and typecheck commands CI
+runs.
 
 ## Where this list lives
 
