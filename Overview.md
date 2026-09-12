@@ -47,7 +47,10 @@ only difference is whether anyone else is in the tree with you.
   way, just unlinked to anything. See [Messaging](Messaging) for details.
 - **Shared results.** When someone runs a report or exports the tree, the
   finished file shows up where everyone can find and download it, not just
-  in that person's own folder.
+  in that person's own folder. Clicking Download on one of these confirms
+  with an in-app toast once the save hands off to the browser/OS — helpful
+  on desktop, where the native save dialog it triggers can otherwise be
+  easy to miss.
 
 ## Telling the story
 
