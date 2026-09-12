@@ -63,6 +63,10 @@ they're a label, not a lock — anyone who can already see the tree can
 still join in even if they weren't on the original list. Add or remove
 invitees later from the discussion's management page.
 
+A Guest-role account can't be picked as an invited participant — since
+discussions are hidden from Guests entirely (see below), inviting one
+would only add a name no one could ever act on.
+
 Being named gets you a notification of its own — "You've been invited to
 a discussion," distinct from the ordinary activity toast — whether you
 were named when it was first started or added to its invite list later.
@@ -136,7 +140,9 @@ title-like tag if you go looking for it there.
 
 Every discussion and message note is marked `private` so it stays hidden
 from Guest-role accounts, the same flag an ordinary sensitive note would
-use. That's the only access control there is: it's not truly private in a
+use. Because of that, the sidebar's **Discussions** icon doesn't appear at
+all for a Guest-role account — there'd be nothing but an always-empty list
+behind it. That's the only access control there is: it's not truly private in a
 stronger sense, since anyone with regular note-viewing permission (any
 non-Guest role) can still read one via the API if they went looking — a
 one-on-one discussion is just an ordinary discussion with a
