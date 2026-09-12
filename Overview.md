@@ -51,8 +51,9 @@ only difference is whether anyone else is in the tree with you.
   with an in-app toast once the save hands off to the browser/OS — helpful
   on desktop, where the native save dialog it triggers can otherwise be
   easy to miss. Afterward it asks whether to keep the generated file as a
-  media object in the tree (green Save) or delete it (red Delete) — Save,
-  or just dismissing the dialog, is the safe default.
+  media object in the tree (green Save) or not (plain Don't Save) —
+  Save, or just dismissing the dialog, is the safe default; either way
+  it's a quick regenerate away, so the choice isn't a big deal.
 
 ## Telling the story
 
