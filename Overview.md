@@ -178,6 +178,11 @@ person, family, event, and so on — for changing that record's own details
 (a name, a date, a description) or its connections to other records, such
 as exactly how a child relates to their parents.
 
+Creating a brand-new record of the type you're browsing (a new person, a
+new place, and so on) sits right next to that record's own Edit/Delete
+buttons, rather than in a separate spot above the list — so adding one and
+acting on the one you're already looking at are both in the same place.
+
 For smaller, everyday changes, the "+" and "−" buttons are a shortcut:
 attach an existing citation, photo, or person without opening a full form,
 or remove one that's already linked. They only change what a record is
