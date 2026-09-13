@@ -88,7 +88,12 @@ exception: LDS ordinances are fully read-only — no edit, add, or detach.
   button; the file itself, its type, and its checksum stay server-derived
   from the upload. Attributes, citations, notes, and tags are already
   editable via the same related-records sections every other record type
-  uses.
+  uses. Photos already open full-size on click; a Media (or Output) item
+  whose file is a PDF, video, audio clip, or text-like format (HTML, JSON,
+  plain text, CSV, GEDCOM, KML/XML, ...) gets a View button next to it
+  instead, opening the same file in the browser rather than requiring a
+  download. HTML previews render sandboxed (no scripts) so a generated
+  report's formatting shows without ever executing anything in it.
 
 ## Merging duplicate records
 

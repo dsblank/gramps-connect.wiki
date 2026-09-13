@@ -53,7 +53,11 @@ only difference is whether anyone else is in the tree with you.
   easy to miss. Afterward it asks whether to keep the generated file as a
   media object in the tree (green Save) or not (plain Don't Save) —
   Save, or just dismissing the dialog, is the safe default; either way
-  it's a quick regenerate away, so the choice isn't a big deal.
+  it's a quick regenerate away, so the choice isn't a big deal. Most
+  generated files (and any other Media item) can be viewed in the browser
+  via a View button, not just downloaded — see
+  [Data Model and Editing](Data-Model-and-Editing#whats-partially-editable-by-type)
+  for which formats.
 
 ## Telling the story
 
