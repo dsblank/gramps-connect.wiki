@@ -109,7 +109,10 @@ only difference is whether anyone else is in the tree with you.
   reusable checkbox alongside the built-ins. And once you've built an
   arrangement worth keeping, "Save…" gives the whole combination a name so
   it can be reloaded later from the same dropdown, without rebuilding it
-  from scratch.
+  from scratch. Whenever a filter is active, the list header itself shows a
+  plain-language summary next to the "Filters" button and its clear
+  ("×") button — e.g. "Females AND NOT (Widowed OR Divorced)" — so you can
+  tell what's applied without opening the dialog.
 - **Family tree charts.** Ancestor and descendant charts, including a
   circular "fan" style with an option to shade each person's slice by how
   long they actually lived, so long and short lives are visible at a
