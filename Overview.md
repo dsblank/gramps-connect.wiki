@@ -102,7 +102,14 @@ only difference is whether anyone else is in the tree with you.
   a group inside another to mix the two, and negate any single condition
   or whole group with its own checkbox — no separate "not" filter to
   create, unlike the desktop app. Under the hood it builds the same GOQL
-  the search box's checkbox mode uses, shown read-only alongside it.
+  the search box's checkbox mode uses, shown read-only alongside it. Need a
+  condition that's not in the built-in list? "+ New custom condition…" lets
+  you name and save your own raw GOQL snippet — it's the one place raw
+  query text is accepted here — and it then shows up as an ordinary,
+  reusable checkbox alongside the built-ins. And once you've built an
+  arrangement worth keeping, "Save…" gives the whole combination a name so
+  it can be reloaded later from the same dropdown, without rebuilding it
+  from scratch.
 - **Family tree charts.** Ancestor and descendant charts, including a
   circular "fan" style with an option to shade each person's slice by how
   long they actually lived, so long and short lives are visible at a
