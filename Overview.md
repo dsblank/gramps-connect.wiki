@@ -109,7 +109,9 @@ only difference is whether anyone else is in the tree with you.
   checkbox alongside the built-ins. And once you've built an arrangement
   worth keeping, "Save…" gives the whole combination a name so it can be
   reloaded later from the same dropdown, without rebuilding it from
-  scratch. Whenever a filter is active, the list header itself shows a
+  scratch; "Copy…" does the same for an already-loaded saved filter,
+  under its own new name, leaving the original untouched. Whenever a
+  filter is active, the list header itself shows a
   plain-language summary next to the "Filters" button and its clear
   ("×") button — e.g. "Females AND NOT (Widowed OR Divorced)" — so you can
   tell what's applied without opening the dialog.
