@@ -95,21 +95,21 @@ only difference is whether anyone else is in the tree with you.
   a certain year, say, or every family where the mother died before the
   father.
 - **Curated filters, no query language required.** A "Filters" button next
-  to each list's title offers the same everyday conditions the desktop
-  app's old Custom Filter rules did — Females/Males, no recorded birth
-  date, missing parents, has media, tagged "ToDo", and dozens more — as
-  plain checkboxes, grouped by category. Combine several with AND/OR, nest
-  a group inside another to mix the two, and negate any single condition
-  or whole group with its own checkbox — no separate "not" filter to
+  to each list's title offers the same everyday rules the desktop app's
+  old Custom Filter rules did — Females/Males, no recorded birth date,
+  missing parents, has media, tagged "ToDo", and dozens more — as plain
+  checkboxes, grouped by category. Combine several with AND/OR, nest a
+  rule group inside another to mix the two, and negate any single rule or
+  whole rule group with its own checkbox — no separate "not" filter to
   create, unlike the desktop app. Under the hood it builds the same GOQL
-  the search box's checkbox mode uses, shown read-only alongside it. Need a
-  condition that's not in the built-in list? "+ New custom condition…" lets
-  you name and save your own raw GOQL snippet — it's the one place raw
-  query text is accepted here — and it then shows up as an ordinary,
-  reusable checkbox alongside the built-ins. And once you've built an
-  arrangement worth keeping, "Save…" gives the whole combination a name so
-  it can be reloaded later from the same dropdown, without rebuilding it
-  from scratch. Whenever a filter is active, the list header itself shows a
+  the search box's checkbox mode uses, shown read-only alongside it. Need
+  a rule that's not in the built-in list? "+ New custom rule…" lets you
+  name and save your own raw GOQL snippet — it's the one place raw query
+  text is accepted here — and it then shows up as an ordinary, reusable
+  checkbox alongside the built-ins. And once you've built an arrangement
+  worth keeping, "Save…" gives the whole combination a name so it can be
+  reloaded later from the same dropdown, without rebuilding it from
+  scratch. Whenever a filter is active, the list header itself shows a
   plain-language summary next to the "Filters" button and its clear
   ("×") button — e.g. "Females AND NOT (Widowed OR Divorced)" — so you can
   tell what's applied without opening the dialog.
