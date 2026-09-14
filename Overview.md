@@ -94,6 +94,15 @@ only difference is whether anyone else is in the tree with you.
   questions — everyone with a given surname born in a certain place before
   a certain year, say, or every family where the mother died before the
   father.
+- **Curated filters, no query language required.** A "Filters" button next
+  to each list's title offers the same everyday conditions the desktop
+  app's old Custom Filter rules did — Females/Males, no recorded birth
+  date, missing parents, has media, tagged "ToDo", and dozens more — as
+  plain checkboxes, grouped by category. Combine several with AND/OR, nest
+  a group inside another to mix the two, and negate any single condition
+  or whole group with its own checkbox — no separate "not" filter to
+  create, unlike the desktop app. Under the hood it builds the same GOQL
+  the search box's checkbox mode uses, shown read-only alongside it.
 - **Family tree charts.** Ancestor and descendant charts, including a
   circular "fan" style with an option to shade each person's slice by how
   long they actually lived, so long and short lives are visible at a

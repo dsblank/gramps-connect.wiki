@@ -22,6 +22,12 @@ calls and the `where=` argument to `people()`/`families()`/etc. — the same
 syntax you'd type into the search box with the checkbox on also works from
 inside an add-on's Python code.
 
+Don't want to write it by hand at all? The **"Filters" button** next to
+each list's title offers dozens of common conditions as plain checkboxes
+— combinable with AND/OR, nestable, and negatable — and builds the exact
+same GOQL underneath, shown read-only so you can see what it wrote. See
+the Overview page's feature list for that.
+
 ## The basic idea
 
 A query is always written in the context of a view — Person, Family,
