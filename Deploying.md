@@ -207,6 +207,16 @@ created once:
 docker compose -f deploy/docker-compose.yml exec app mkdir -p /app/media/<tree_id>
 ```
 
+**Large media uploads timing out**: both the single-file (`POST
+/api/media/`) and ZIP-archive (`POST /api/media/archive/upload/zip`)
+upload endpoints read the request body synchronously inside `app`'s
+gunicorn worker before handing off to Celery, so a large file or a slow
+connection can outlast gunicorn's per-request timeout — the browser then
+sees a bare `Internal Server Error` with no JSON body (from gunicorn/Caddy,
+not from Gramps). `deploy/docker-compose.yml` sets `GUNICORN_TIMEOUT` to
+600s by default; raise it further via `GUNICORN_TIMEOUT` in `deploy/.env`
+(see that file's comments) if uploads still fail.
+
 ## TLS
 
 `caddy` is the only service with published ports (80/443) and terminates
