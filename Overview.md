@@ -124,8 +124,10 @@ only difference is whether anyone else is in the tree with you.
   loaded yet) gives a fresh arrangement a name for the first time. Need
   a rule that's not in the built-in list? "Custom rules…" opens its own
   small manager — name and save a raw GOQL snippet (the one place raw
-  query text is accepted anywhere in this feature); it's actually run
-  against your tree in the background as you type, so "Create"/"Save"
+  query text is accepted anywhere in this feature), with the same
+  circled-"i" syntax reference next to it that the search box's own
+  GOQL mode uses, for whichever list you opened it from; it's actually
+  run against your tree in the background as you type, so "Create"/"Save"
   only enable once it's confirmed valid, catching a typo right there
   instead of the next time the rule gets used. Edit or delete any you've
   made, and each one shows up as an ordinary, reusable rule in "+ Add
