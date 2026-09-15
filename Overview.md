@@ -103,7 +103,11 @@ only difference is whether anyone else is in the tree with you.
     accepted anywhere in this dialog), and it's immediately selected and
     reusable from then on, alongside the built-ins.
   - **Load a saved filter** — load a whole named combination you saved
-    before, or its own "— Empty —" entry to start from nothing.
+    before, or its own "— Empty —" entry to start from nothing. Loaded
+    one you want to change? "Edit rules…" opens it in the Build tab (see
+    below) so you can adjust it, then "Update" saves your changes back
+    to that same filter, or "Save as new…" keeps the original untouched
+    and creates a separate one instead.
   - **Build a rule group** — the AND/OR/NOT rule-group editor, for
     anything more elaborate than a single rule, built or extended by
     hand. The built-in rules here cover the same everyday conditions the
