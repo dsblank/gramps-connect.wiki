@@ -94,41 +94,33 @@ only difference is whether anyone else is in the tree with you.
   questions — everyone with a given surname born in a certain place before
   a certain year, say, or every family where the mother died before the
   father.
-- **Curated filters, no query language required.** A "Filters" button next
-  to each list's title opens a dialog with three separate, switchable ways
-  to get a filter — pick whichever fits, they don't mix:
-  - **Pick a rule** — jump straight to any single built-in rule or your
-    own saved custom one. "+ New custom rule…" lives right here too: name
-    and save your own raw GOQL snippet (the one place raw query text is
-    accepted anywhere in this dialog), and it's immediately selected and
-    reusable from then on, alongside the built-ins.
-  - **Load a saved filter** — load a whole named combination you saved
-    before, or its own "— Empty —" entry to start from nothing. Loaded
-    one you want to change? "Edit rules…" opens it in the Build tab (see
-    below) so you can adjust it, then "Update" saves your changes back
-    to that same filter, or "Save as new…" keeps the original untouched
-    and creates a separate one instead.
-  - **Build a rule group** — the AND/OR/NOT rule-group editor, for
-    anything more elaborate than a single rule, built or extended by
-    hand. The built-in rules here cover the same everyday conditions the
-    desktop app's old Custom Filter rules did — Females/Males, no
-    recorded birth date, missing parents, has media, tagged "ToDo", and
-    dozens more — as plain checkboxes, grouped by category. Combine
-    several with AND/OR, nest a rule group inside another to mix the two,
-    and negate any single rule or whole rule group with its own checkbox
-    — no separate "not" filter to create, unlike the desktop app.
-
-  Under the hood, whichever tab you're on, it builds the same GOQL the
-  search box's checkbox mode uses, shown read-only underneath. Once
-  you've got an arrangement worth keeping, "Save…" gives it a name so it
-  can be reloaded later from the "Load a saved filter" tab, without
-  rebuilding it from scratch; from that tab, "Copy…" does the same for an
-  already-loaded saved filter, under its own new name, leaving the
-  original untouched. Whenever a
-  filter is active, the list header itself shows a
-  plain-language summary next to the "Filters" button and its clear
-  ("×") button — e.g. "Females AND NOT (Widowed OR Divorced)" — so you can
-  tell what's applied without opening the dialog.
+- **Curated filters, no query language required.** A "Filters" button
+  next to each list's title opens a dialog built around one AND/OR/NOT
+  rule-group editor — Females/Males, no recorded birth date, missing
+  parents, has media, tagged "ToDo", and dozens more of the same everyday
+  rules the desktop app's old Custom Filter rules offered, as plain
+  checkboxes grouped by category, the same ones "+ Add rule" always
+  opens to (already expanded when the list is empty, so applying a
+  single rule needs no extra click). Combine several with AND/OR, nest a
+  rule group inside another to mix the two, and negate any single rule
+  or whole rule group with its own checkbox — no separate "not" filter
+  to create, unlike the desktop app. Under the hood it builds the same
+  GOQL the search box's checkbox mode uses, shown read-only underneath.
+  Above the editor, "Load a saved filter…" reloads a whole named
+  combination you saved before (or its own "— Empty —" entry starts
+  fresh) — loading one and then editing its rules directly is all it
+  takes; "Update" saves your changes back to that same filter, "Copy…"
+  keeps the original untouched and makes a separate one instead, and
+  "Save…" (nothing loaded yet) gives a fresh arrangement a name for the
+  first time. Need a rule that's not in the built-in list? "Custom
+  rules…" opens its own small manager — name and save a raw GOQL
+  snippet (the one place raw query text is accepted anywhere in this
+  feature), edit or delete any you've made, and each one shows up as an
+  ordinary, reusable rule in "+ Add rule" from then on. Whenever a
+  filter is active, the list header itself shows a plain-language
+  summary next to the "Filters" button and its clear ("×") button — e.g.
+  "Females AND NOT (Widowed OR Divorced)" — so you can tell what's
+  applied without opening the dialog.
 - **Family tree charts.** Ancestor and descendant charts, including a
   circular "fan" style with an option to shade each person's slice by how
   long they actually lived, so long and short lives are visible at a
