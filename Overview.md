@@ -109,14 +109,19 @@ only difference is whether anyone else is in the tree with you.
   Above the editor, "Load a saved filter…" reloads a whole named
   combination you saved before (or its own "— Empty —" entry starts
   fresh) — loading one and then editing its rules directly is all it
-  takes; "Update" saves your changes back to that same filter, "Copy…"
-  keeps the original untouched and makes a separate one instead, and
-  "Save…" (nothing loaded yet) gives a fresh arrangement a name for the
-  first time. Need a rule that's not in the built-in list? "Custom
-  rules…" opens its own small manager — name and save a raw GOQL
-  snippet (the one place raw query text is accepted anywhere in this
-  feature), edit or delete any you've made, and each one shows up as an
-  ordinary, reusable rule in "+ Add rule" from then on. Whenever a
+  takes; "Save" (enabled once you've actually changed something) saves
+  those changes back to that same filter, "Copy…" keeps the original
+  untouched and makes a separate one instead — defaulting to "that
+  filter's name (copy)" so it's not left blank — and "Save…" (nothing
+  loaded yet) gives a fresh arrangement a name for the first time. Need
+  a rule that's not in the built-in list? "Custom rules…" opens its own
+  small manager — name and save a raw GOQL snippet (the one place raw
+  query text is accepted anywhere in this feature), edit or delete any
+  you've made, and each one shows up as an ordinary, reusable rule in
+  "+ Add rule" from then on. There's no separate "Cancel" button on the
+  main dialog — it writes nothing until you actually click Apply, Save,
+  or Copy, so closing it any other way (the × or clicking outside)
+  already does the same thing. Whenever a
   filter is active, the list header itself shows a plain-language
   summary next to the "Filters" button and its clear ("×") button — e.g.
   "Females AND NOT (Widowed OR Divorced)" — so you can tell what's
