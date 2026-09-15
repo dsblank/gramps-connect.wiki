@@ -23,6 +23,12 @@ only difference is whether anyone else is in the tree with you.
   the Gramps Connect logo, so if you're signed into more than one (or
   sharing a hosted instance with other family trees), it's always clear
   which one you're looking at.
+- **Know when the app itself has been updated.** On a shared, hosted
+  instance, a tab you've had open for a while can end up running an older
+  build than what the server is now serving. Gramps Connect notices and
+  shows a dismissible "Update available" notification with a Reload
+  button — it never reloads the page for you, since you might have
+  unsaved draft edits open.
 - **See each other's changes as they happen.** When someone else corrects a
   date or adds a person, your screen updates on its own — no reloading, and
   no risk of working from a copy of the tree that's already gone stale.
