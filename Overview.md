@@ -100,8 +100,10 @@ only difference is whether anyone else is in the tree with you.
   Tags) opens a dialog built around one AND/OR/NOT
   rule-group editor — Females/Males, no recorded birth date, missing
   parents, has media, tagged with a name you type in (any tag on the
-  tree, not a fixed list), and dozens more of the same everyday
-  rules the desktop app's old Custom Filter rules offered, as plain
+  tree, not a fixed list), born or died between two dates you type in
+  (any date Gramps understands, not just a bare year), and dozens more
+  of the same everyday rules the desktop app's old Custom Filter rules
+  offered, as plain
   checkboxes grouped by category, the same ones "+ Add rule" always
   opens to (already expanded when the list is empty, so applying a
   single rule needs no extra click). Combine several with AND/OR, nest a
