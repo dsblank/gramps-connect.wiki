@@ -155,8 +155,10 @@ selected the last time the Gramplet happened to run for some other reason.
 ### Reacting to the active filter
 
 A Gramplet can layer its own query on top of whatever filter is currently
-typed into the view's own search box, so filtering the list down to one
-branch of the tree narrows the Gramplet's own output the same way:
+applied to the view — either typed into the view's own search box or
+applied through the "Filters" picker (a saved filter or Custom Rule) — so
+filtering the list down to one branch of the tree narrows the Gramplet's
+own output the same way:
 
 ```python
 rows = filter(
@@ -243,7 +245,7 @@ gramplet-store/
 | `category` | yes | A short tag (`"example"`, `"detail"`, `"utility"`, `"chart"`, ...) used to group/filter entries. |
 | `views` | no | Which object-type views (`"person"`, `"family"`, ...) this Gramplet can be added to. Omit for "every type". |
 | `listensToSelection` | no | Whether this Gramplet should re-run when the selected record changes. |
-| `listensToFilter` | no | Whether this Gramplet should re-run when the active filter changes. |
+| `listensToFilter` | no | Whether this Gramplet should re-run when the active filter changes (search box or Filters picker). |
 
 After adding or editing an entry, regenerate `catalog.json` — the single
 file the app actually fetches:
