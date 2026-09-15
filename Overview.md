@@ -135,7 +135,12 @@ only difference is whether anyone else is in the tree with you.
   GOQL mode uses, for whichever list you opened it from; it's actually
   run against your tree in the background as you type, so "Create"/"Save"
   only enable once it's confirmed valid, catching a typo right there
-  instead of the next time the rule gets used. Edit or delete any you've
+  instead of the next time the rule gets used. A custom rule can take
+  its own named, typed parameters, just like a built-in rule (e.g. the
+  built-in tag/date rules already do) — add one or more `{name}` params
+  (String or Integer), reference each as `{name}` in the GOQL, and once
+  saved it shows a fill-in-the-value field right in "+ Add rule", same as
+  any built-in parameterized rule. Edit or delete any you've
   made, and each one shows up as an ordinary, reusable rule in "+ Add
   rule" from then on. There's no separate "Cancel" button on the
   main dialog — it writes nothing until you actually click Apply, Save,
