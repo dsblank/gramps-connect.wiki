@@ -103,7 +103,15 @@ only difference is whether anyone else is in the tree with you.
 - **Curated filters, no query language required.** A "Filters" button
   next to every primary list's title (People, Families, Events, Places,
   Repositories, Sources, Citations, Media, Notes — every list except
-  Tags) opens a dialog built around one AND/OR/NOT
+  Tags) opens a dialog for picking one from your saved combinations, or
+  building your own. "Load a saved filter…" reloads a whole named
+  combination you saved before (its empty first entry starts fresh); the
+  rest of the dialog stays tucked behind a collapsed "▸ Edit options"
+  toggle so picking a saved filter and hitting Apply stays a two-click
+  job, with the full editor one click away for anyone who needs it.
+  Opening "Edit options" reveals a left-aligned "Custom Rules" button
+  (styled like the page's own "Filters" button, not a plain text link)
+  and, under a small "Filter Builder" heading, one AND/OR/NOT
   rule-group editor — Females/Males, no recorded birth date, missing
   parents, has media, tagged with a name you type in (any tag on the
   tree, not a fixed list), born or died between two dates you type in
@@ -116,16 +124,15 @@ only difference is whether anyone else is in the tree with you.
   rule group inside another to mix the two, and negate any single rule
   or whole rule group with its own checkbox — no separate "not" filter
   to create, unlike the desktop app. Under the hood it builds the same
-  GOQL the search box's checkbox mode uses, shown read-only underneath.
-  (The curated checkbox list itself currently only covers People and
-  Family, matching the desktop app's own rule set for those two; every
-  other list still gets the full dialog — building your own rules,
-  saving/loading whole filters — just with an empty built-in list to
-  start from.)
-  Above the editor, "Load a saved filter…" reloads a whole named
-  combination you saved before (its empty first entry starts fresh) —
-  loading one and then editing its rules directly is all it takes -- a
-  small "Unsaved changes" note appears next to it as a reminder while
+  GOQL the search box's checkbox mode uses, shown read-only underneath,
+  also inside "Edit options". (The curated checkbox list itself
+  currently only covers People and Family, matching the desktop app's
+  own rule set for those two; every other list still gets the full
+  dialog — building your own rules, saving/loading whole filters — just
+  with an empty built-in list to start from.)
+  Loading a saved filter and then editing its rules directly (inside
+  "Edit options") is all it takes to change it -- a
+  small "Unsaved changes" note appears next to the dropdown as a reminder while
   you do, and switching to a different saved filter (or back to empty)
   while it's showing asks you to confirm first, so an edit in progress
   is never silently thrown away by picking something else from the same
@@ -133,8 +140,16 @@ only difference is whether anyone else is in the tree with you.
   those changes back to that same filter, "Copy…" keeps the original
   untouched and makes a separate one instead — defaulting to "that
   filter's name (copy)" so it's not left blank — and "Save…" (nothing
-  loaded yet) gives a fresh arrangement a name for the first time. Need
-  a rule that's not in the built-in list? "Custom rules…" opens its own
+  loaded yet) gives a fresh arrangement a name for the first time; either
+  one rejects a name that's already used by another saved filter in that
+  same list, right in the naming dialog, rather than letting a second
+  filter silently shadow the first.
+  "Delete" removes the currently loaded saved filter and empties the
+  Filter Builder along with it — it lives in the
+  button row at the bottom alongside Clear/Save/Apply, disabled whenever
+  nothing's loaded ("New Filter"). Need
+  a rule that's not in the built-in list? "Custom Rules", inside "Edit
+  options", opens its own
   small manager — name and save a raw GOQL snippet (the one place raw
   query text is accepted anywhere in this feature), with the same
   circled-"i" syntax reference next to it that the search box's own
