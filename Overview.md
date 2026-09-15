@@ -108,9 +108,10 @@ only difference is whether anyone else is in the tree with you.
   GOQL the search box's checkbox mode uses, shown read-only underneath.
   Above the editor, "Load a saved filter…" reloads a whole named
   combination you saved before (its empty first entry starts fresh) —
-  loading one and then editing its rules directly is all it takes;
-  "Save" (enabled once you've actually changed something) saves those
-  changes back to that same filter, "Copy…" keeps the original
+  loading one and then editing its rules directly is all it takes -- a
+  small "Unsaved changes" note appears next to it as a reminder while
+  you do; "Save" (enabled once you've actually changed something) saves
+  those changes back to that same filter, "Copy…" keeps the original
   untouched and makes a separate one instead — defaulting to "that
   filter's name (copy)" so it's not left blank — and "Save…" (nothing
   loaded yet) gives a fresh arrangement a name for the first time. Need
