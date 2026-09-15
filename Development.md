@@ -83,7 +83,18 @@ node app/scripts/copy-wasm.mjs          # registers them in public/pyodide/
 npm run test -w app         # Vitest: pure store/sync logic, not full-app rendering
 npm run typecheck -w app    # tsc --noEmit
 npm run test -w packages/gramps-date
+pytest tests/               # GOQL built-in filter presets vs. real gramps-core rules
 ```
+
+The `pytest` suite (`tests/gql_presets/`, see its own README) checks
+every built-in Filters preset (`app/src/data/gqlFilterPresets.ts`)
+against the real gramps-core `Rule` class it's meant to port, run
+against gramps-core's own bundled example tree — catching not just
+"does this compile" but "does it select the same rows the desktop rule
+would." Needs `gramps`/`gramps-object-query-language` importable
+(already true anywhere gramps-web-api itself runs); no separate step
+needed to keep its own JSON snapshot of the presets in sync, that
+happens automatically.
 
 ## Translations
 

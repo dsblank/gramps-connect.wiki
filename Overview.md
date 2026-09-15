@@ -95,7 +95,9 @@ only difference is whether anyone else is in the tree with you.
   a certain year, say, or every family where the mother died before the
   father.
 - **Curated filters, no query language required.** A "Filters" button
-  next to each list's title opens a dialog built around one AND/OR/NOT
+  next to every primary list's title (People, Families, Events, Places,
+  Repositories, Sources, Citations, Media, Notes — every list except
+  Tags) opens a dialog built around one AND/OR/NOT
   rule-group editor — Females/Males, no recorded birth date, missing
   parents, has media, tagged "ToDo", and dozens more of the same everyday
   rules the desktop app's old Custom Filter rules offered, as plain
@@ -106,6 +108,11 @@ only difference is whether anyone else is in the tree with you.
   or whole rule group with its own checkbox — no separate "not" filter
   to create, unlike the desktop app. Under the hood it builds the same
   GOQL the search box's checkbox mode uses, shown read-only underneath.
+  (The curated checkbox list itself currently only covers People and
+  Family, matching the desktop app's own rule set for those two; every
+  other list still gets the full dialog — building your own rules,
+  saving/loading whole filters — just with an empty built-in list to
+  start from.)
   Above the editor, "Load a saved filter…" reloads a whole named
   combination you saved before (its empty first entry starts fresh) —
   loading one and then editing its rules directly is all it takes -- a
