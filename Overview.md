@@ -95,29 +95,32 @@ only difference is whether anyone else is in the tree with you.
   a certain year, say, or every family where the mother died before the
   father.
 - **Curated filters, no query language required.** A "Filters" button next
-  to each list's title opens a dialog with three independent ways to get
-  a filter, all feeding the same working arrangement below them:
-  "Pick a rule…" jumps straight to any single built-in rule or your own
-  saved custom one; "Load a saved filter…" (or its own "— Empty —" entry)
-  loads a whole named combination you've saved before; and the rule-group
-  editor itself lets you build or extend anything more elaborate by hand.
-  The built-in rules cover the same everyday conditions the desktop app's
-  old Custom Filter rules did — Females/Males, no recorded birth date,
-  missing parents, has media, tagged "ToDo", and dozens more — as plain
-  checkboxes, grouped by category. Combine several with AND/OR, nest a
-  rule group inside another to mix the two, and negate any single rule or
-  whole rule group with its own checkbox — no separate "not" filter to
-  create, unlike the desktop app. Under the hood it builds the same GOQL
-  the search box's checkbox mode uses, shown read-only alongside it. Need
-  a rule that's not in the built-in list? "+ New custom rule…" lets you
-  name and save your own raw GOQL snippet — it's the one place raw query
-  text is accepted here — and it then shows up as an ordinary, reusable
-  rule alongside the built-ins, in both "+ Add rule" and "Pick a rule…".
-  And once you've built an arrangement worth keeping, "Save…" gives the
-  whole combination a name so it can be reloaded later from the "Load a
-  saved filter…" dropdown, without rebuilding it from scratch; "Copy…"
-  does the same for an already-loaded saved filter, under its own new
-  name, leaving the original untouched. Whenever a
+  to each list's title opens a dialog with three separate, switchable ways
+  to get a filter — pick whichever fits, they don't mix:
+  - **Pick a rule** — jump straight to any single built-in rule or your
+    own saved custom one. "+ New custom rule…" lives right here too: name
+    and save your own raw GOQL snippet (the one place raw query text is
+    accepted anywhere in this dialog), and it's immediately selected and
+    reusable from then on, alongside the built-ins.
+  - **Load a saved filter** — load a whole named combination you saved
+    before, or its own "— Empty —" entry to start from nothing.
+  - **Build a rule group** — the AND/OR/NOT rule-group editor, for
+    anything more elaborate than a single rule, built or extended by
+    hand. The built-in rules here cover the same everyday conditions the
+    desktop app's old Custom Filter rules did — Females/Males, no
+    recorded birth date, missing parents, has media, tagged "ToDo", and
+    dozens more — as plain checkboxes, grouped by category. Combine
+    several with AND/OR, nest a rule group inside another to mix the two,
+    and negate any single rule or whole rule group with its own checkbox
+    — no separate "not" filter to create, unlike the desktop app.
+
+  Under the hood, whichever tab you're on, it builds the same GOQL the
+  search box's checkbox mode uses, shown read-only underneath. Once
+  you've got an arrangement worth keeping, "Save…" gives it a name so it
+  can be reloaded later from the "Load a saved filter" tab, without
+  rebuilding it from scratch; from that tab, "Copy…" does the same for an
+  already-loaded saved filter, under its own new name, leaving the
+  original untouched. Whenever a
   filter is active, the list header itself shows a
   plain-language summary next to the "Filters" button and its clear
   ("×") button — e.g. "Females AND NOT (Widowed OR Divorced)" — so you can
