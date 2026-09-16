@@ -174,7 +174,22 @@ only difference is whether anyone else is in the tree with you.
 - **Family tree charts.** Ancestor and descendant charts, including a
   circular "fan" style with an option to shade each person's slice by how
   long they actually lived, so long and short lives are visible at a
-  glance.
+  glance. A third "Generations" style shows a person's parents and their full
+  sibling row — including half, step, and adopted siblings, which the
+  ordinary ancestor chart has no room to show at all — with a "+" to keep
+  expanding outward: a full sibling row appears at every generation you
+  expand to, not just the person you started from. Full siblings are
+  grouped together visually with one shared "+" (they always expand into
+  the same parents), while a half-sibling branch gets its own group and
+  label instead, each with its own line drawn up to its own father/mother
+  boxes rather than one ambiguous line in the middle. Selecting a person and
+  choosing "Expand spouses" from their detail card shows their spouse(s)
+  beside their own card, wherever it appears in the graph — each spouse
+  shown as their own full sibling group (with their own "+" to keep
+  expanding), not just a bare name, since every person here belongs in a
+  sibling group. Their children's own line down to them updates to connect
+  to both parents once the spouse is expanded, rather than just the one
+  person originally shown.
 - **Maps.** See where events took place, and switch the map's appearance to
   look the way the area did during that historical period rather than a
   modern map. Every map overlay — outline a family farm's boundary, mark a
