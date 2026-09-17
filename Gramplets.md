@@ -126,11 +126,12 @@ it) is a separate, by-hand lookup through `db`'s own methods —
 `db.get_event_from_handle(...)`, and so on — following the same handle
 indirection Gramps' own data model uses internally.
 
-Collections work too: `exists(children, given_name == 'Steve')` matches a
-family if any child satisfies a condition, and `count(children, gender ==
-Person.MALE) > 1` counts just the sons. See [GOQL](GOQL#collections-exists-and-count)
-for the full collections story, including its current limit (one hop into
-a collection, no further chaining past what's inside it).
+Collections work too: `any(c.given_name == 'Steve' for c in children)`
+matches a family if any child satisfies a condition, and `len([c for c in
+children if c.gender == Person.MALE]) > 1` counts just the sons. See
+[GOQL](GOQL#collections-any-and-len) for the full collections story,
+including its current limit (one hop into a collection, no further
+chaining past what's inside it).
 
 ### Reacting to the selected record
 

@@ -20,7 +20,9 @@ conditions — no programming experience needed.
 GOQL is also what powers [Gramplets](Gramplets)' `filter()`/`count()`
 calls and the `where=` argument to `people()`/`families()`/etc. — the same
 syntax you'd type into the search box with the checkbox on also works from
-inside an add-on's Python code.
+inside an add-on's Python code. (That `count()` is a Gramplet-API function
+for counting matching records, not GOQL's own `any`/`len` covered below —
+different thing, same name.)
 
 Don't want to write it by hand at all? The **"Filters" button** next to
 each list's title offers dozens of common rules as plain checkboxes —
@@ -120,22 +122,22 @@ through three different kinds of record, ending at the place's name, all
 in one line. The same chaining works from any view, in whatever
 combination the relationships above allow.
 
-## Collections: `exists` and `count`
+## Collections: `any` and `len`
 
 A person has exactly one birth event, but any number of children, notes,
 citations, or attached media — those need a different kind of check.
-`exists(children, given_name == 'Steve')` matches a family if *any* child
-satisfies the condition; leaving the condition out (`exists(notes)`) just
-asks whether anything is attached at all, which is how `not
-exists(notes)` finds people with no notes recorded. `count(...)` asks
-"how many" instead of "at least one" — `count(children) > 2` finds
-families with more than two children, and `count(children, gender ==
-Person.MALE) > 1` narrows that to counting only the sons.
+`any(c.given_name == 'Steve' for c in children)` matches a family if *any*
+child satisfies the condition; leaving the condition out (`any(n for n in
+notes)`) just asks whether anything is attached at all, which is how `not
+any(n for n in notes)` finds people with no notes recorded. `len(...)` asks
+"how many" instead of "at least one" — `len([c for c in children]) > 2`
+finds families with more than two children, and `len([c for c in children
+if c.gender == Person.MALE]) > 1` narrows that to counting only the sons.
 
 A collection is as far as a single query can reach in that direction,
 though. The chaining described above (`father.birth.place.title`) only
 works through relationships that connect to exactly one record —
-`exists`/`count` can tell you whether something *inside* a collection
+`any`/`len` can tell you whether something *inside* a collection
 matches a condition, but the query can't then keep chaining past that
 match to reach one of *its* own related records. A family's father has
 his own parent family, for instance — but since a person can be recorded
@@ -155,14 +157,14 @@ own, but plenty of records can be tagged, so `Tag`'s own `backlinks`
 condition finds tags nothing uses):
 
 ```python
-not exists(backlinks)                          # nothing references this record at all
-exists(backlinks, _class == 'Person')           # at least one Person references it
-exists(backlinks) and count(backlinks) > 1      # referenced by more than one thing
+not any(bl for bl in backlinks)                                    # nothing references this record at all
+any(bl._class == 'Person' for bl in backlinks)                     # at least one Person references it
+any(bl for bl in backlinks) and len([bl for bl in backlinks]) > 1  # referenced by more than one thing
 ```
 
 This is what makes a query like "every source nobody cites any more" or
-"every place with no events recorded at it" possible — `not
-exists(backlinks)`, run in the Source or Place view.
+"every place with no events recorded at it" possible — `not any(bl for bl
+in backlinks)`, run in the Source or Place view.
 
 `_class` is the one field a `backlinks` condition can test — the
 referrer's own record type (`'Person'`, `'Family'`, ...). Since a
@@ -171,11 +173,11 @@ can't be followed any deeper the way a normal relationship can — there's
 no `_class.primary_name` — but it does accept `in`/`not in` against a list:
 
 ```python
-exists(backlinks, _class in ['Person', 'Family'])
-exists(backlinks, _class != 'Media')
+any(bl._class in ['Person', 'Family'] for bl in backlinks)
+any(bl._class != 'Media' for bl in backlinks)
 ```
 
-`count(backlinks)` works exactly like `count(...)` above.
+`len([bl for bl in backlinks])` works exactly like `len(...)` above.
 
 ## Dates
 
