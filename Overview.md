@@ -180,9 +180,14 @@ only difference is whether anyone else is in the tree with you.
   expanding outward: a full sibling row appears at every generation you
   expand to, not just the person you started from. Full siblings are
   grouped together visually with one shared "+" (they always expand into
-  the same parents), while a half-sibling branch gets its own group and
-  label instead, each with its own line drawn up to its own father/mother
-  boxes rather than one ambiguous line in the middle. Selecting a person and
+  the same parents), while a half- or step-sibling branch gets its own group
+  and label instead, each with its own line drawn up to its own
+  father/mother boxes rather than one ambiguous line in the middle. A group
+  is labeled "half" only when it shares one parent by birth; a group that
+  shares no parent by birth — e.g. a later spouse's own children from an
+  earlier marriage — is labeled "step" instead, even though that later
+  marriage's family record is otherwise indistinguishable from a half-sibling
+  one. Selecting a person and
   choosing "Expand spouses" from their detail card shows their spouse(s)
   beside their own card, wherever it appears in the graph — each spouse
   shown as their own full sibling group (with their own "+" to keep
