@@ -17,11 +17,12 @@ and even reaching backward across them ("every note nothing points to
 any more"). This page is for anyone who wants to write one of those
 conditions — no programming experience needed.
 
-GOQL is also what powers [Gramplets](Gramplets)' `filter()`/`count()`
-calls and the `where=` argument to `people()`/`families()`/etc. — the same
-syntax you'd type into the search box with the checkbox on also works from
-inside an add-on's Python code. (That `count()` is a Gramplet-API function
-for counting matching records, not GOQL's own `any`/`len` covered below —
+GOQL is also what powers [Gramplets](Gramplets)' `filter()`/`db.
+get_number_of()` calls and the `where=` argument to `people()`/
+`families()`/etc. — the same syntax you'd type into the search box with
+the checkbox on also works from inside an add-on's Python code. (`db.
+get_number_of()`/the older bare `count()` are Gramplet-API functions for
+counting matching records, not GOQL's own `any`/`len` covered below —
 different thing, same name.)
 
 Don't want to write it by hand at all? The **"Filters" button** next to

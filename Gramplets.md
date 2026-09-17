@@ -97,14 +97,14 @@ you added it.
 
 ```python
 total_people = db.get_number_of_people()
-women = count("person", where="gender == Person.FEMALE")
-no_birth_date = count("person", where="birth.date.sortval is None")
+women = db.get_number_of("person", where="gender == Person.FEMALE")
+no_birth_date = db.get_number_of("person", where="birth.date.sortval is None")
 ```
 
 `db.get_number_of_<type>()` is a cheap, whole-tree count — the total comes
-back in a response header, no records are actually downloaded. `count(
-object_type, where=...)` is the conditional equivalent, since `db`'s own
-count methods have no `where=` parameter of their own.
+back in a response header, no records are actually downloaded. `db.
+get_number_of(object_type, where=...)` is the conditional equivalent, for
+when the count itself needs a filter.
 
 ### Reaching across relationships in a query, and back out for display
 
