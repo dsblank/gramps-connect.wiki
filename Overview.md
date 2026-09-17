@@ -189,7 +189,12 @@ only difference is whether anyone else is in the tree with you.
   expanding), not just a bare name, since every person here belongs in a
   sibling group. Their children's own line down to them updates to connect
   to both parents once the spouse is expanded, rather than just the one
-  person originally shown.
+  person originally shown. A horizontal divider marks the boundary between
+  each generation. A "Compact" checkbox (next to the chart's own
+  instructions) drops each card's photo, puts birth/death dates beside the
+  name instead of below it, and lists a sibling or children group as a
+  vertical stack instead of side by side — useful once a sibling row gets
+  wide.
 - **Maps.** See where events took place, and switch the map's appearance to
   look the way the area did during that historical period rather than a
   modern map. Every map overlay — outline a family farm's boundary, mark a
