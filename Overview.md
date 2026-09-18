@@ -178,7 +178,12 @@ only difference is whether anyone else is in the tree with you.
   sibling row — including half, step, and adopted siblings, which the
   ordinary ancestor chart has no room to show at all — with a "+" to keep
   expanding outward: a full sibling row appears at every generation you
-  expand to, not just the person you started from. Full siblings are
+  expand to, not just the person you started from. Besides the scrollbars,
+  you can click-and-drag anywhere on the diagram to pan it around, the same
+  way the ancestor/descendant and fan charts already work. A muted gray "−"
+  appears alongside any "+" once that branch has actually been revealed, to
+  fold it back down again without losing anything — the underlying data
+  stays loaded, so expanding it again is instant. Full siblings are
   grouped together visually with one shared "+" (they always expand into
   the same parents), while a half- or step-sibling branch gets its own group
   and label instead, each with its own line drawn up to its own
