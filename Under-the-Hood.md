@@ -58,8 +58,17 @@ pane, which previously refetched from scratch on every single mount.
 
 It's not a real cache in the "skip the fetch" sense: every mount still
 calls `fetchObjectExtended` exactly as before and overwrites the cache
-entry with the fresh result, so a stale cached value (e.g. an edit made to
-some *other* record embedded in this one's resolved refs) only affects
-what's on screen for the gap between mount and that fetch resolving, never
-the final state. Like the `localStorage` keys above, it's a module-level
-cache — not cleared on logout or tree switch.
+entry with the fresh result. Like the `localStorage` keys above, it's a
+module-level cache — not cleared on logout or tree switch.
+
+The pane also refetches whenever [live sync](Architecture#live-sync)
+reports *any* tree change, not only a change to its own (view, handle).
+Live sync's normal path only bumps a `ViewStore`'s revision for a change
+matching that store's own table/handle, which is precise for list views
+but not enough here: an edit made to some *other* record embedded in this
+one's resolved refs (a Note's text, an Event's date pulled in via
+`extend=all`/backlinks) wouldn't otherwise trigger a refetch, so it would
+stay stale until the pane was remounted. Refetching on every tree change
+trades a little extra polling traffic for correctness, rather than
+re-deriving which handles are embedded — that shape varies by object type
+(see [Data Model and Editing](Data-Model-and-Editing)).
