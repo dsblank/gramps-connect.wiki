@@ -194,8 +194,11 @@ only difference is whether anyone else is in the tree with you.
   expanding), not just a bare name, since every person here belongs in a
   sibling group. Their children's own line down to them updates to connect
   to both parents once the spouse is expanded, rather than just the one
-  person originally shown. A horizontal divider marks the boundary between
-  each generation. A "Compact" checkbox (next to the chart's own
+  person originally shown. A person with children from more than one
+  marriage gets a separate children box per marriage instead of one box
+  merging every child together, each with its own connector line drawn up
+  to that specific marriage's two parents. A horizontal divider marks the
+  boundary between each generation. A "Compact" checkbox (next to the chart's own
   instructions) drops each card's photo, puts birth/death dates beside the
   name instead of below it, and lists a sibling or children group as a
   vertical stack instead of side by side — useful once a sibling row gets
