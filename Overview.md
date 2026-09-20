@@ -72,6 +72,9 @@ only difference is whether anyone else is in the tree with you.
   researcher contact info (name, address, phone, email) — the details
   GEDCOM export headers conventionally carry. Anyone on the tree can view
   it; an Edit button to change it only shows for the tree's owner.
+- **This wiki, one click away.** Help → Documentation opens this wiki in a
+  new tab — the same place the app's own "Read the overview" link (Help →
+  About) points to.
 
 ## Telling the story
 
