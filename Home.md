@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](Home.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # Gramps Connect
 
 Gramps Connect is a faster, real-time-collaborative web frontend for
