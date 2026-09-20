@@ -78,6 +78,12 @@ only difference is whether anyone else is in the tree with you.
   on GitHub" link in the dialog still reaches the real wiki page for anyone
   who wants to edit or comment. The app's own "Read the overview" link
   (Help → About) still opens this wiki directly in a new tab.
+- **Translated pages, when they exist.** If a page has a translation for
+  the app's current language — stored as an ordinary sibling wiki page,
+  e.g. `Home.de.md` — Documentation shows that instead, falling back to
+  English silently for any page not yet translated. Only Home.md has a
+  German translation so far, as a proof of concept; more pages and
+  languages are planned.
 
 ## Telling the story
 
