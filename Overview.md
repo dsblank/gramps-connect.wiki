@@ -64,6 +64,14 @@ only difference is whether anyone else is in the tree with you.
   via a View button, not just downloaded — see
   [Data Model and Editing](Data-Model-and-Editing#whats-partially-editable-by-type)
   for which formats.
+- **Tree owner administration.** A tree's owner gets an Administration
+  dialog from the user menu, with a "My Tree" tab covering the tree's
+  name and its usage against any configured people/media quotas, and a
+  "Users" tab alongside it for managing accounts on that tree.
+- **Researcher information.** Help → Researcher shows the tree's
+  researcher contact info (name, address, phone, email) — the details
+  GEDCOM export headers conventionally carry. Anyone on the tree can view
+  it; an Edit button to change it only shows for the tree's owner.
 
 ## Telling the story
 
