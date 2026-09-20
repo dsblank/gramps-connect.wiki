@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](Data-Model-and-Editing.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # Data Model and Editing
 
 Gramps Connect works with the same object model as Gramps itself. There

@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](Messaging.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # Messaging
 
 Gramps Connect has a built-in way to discuss the tree with the other

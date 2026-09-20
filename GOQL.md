@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](GOQL.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # GOQL
 
 Every list view in Gramps Connect — People, Families, Events, and so on —

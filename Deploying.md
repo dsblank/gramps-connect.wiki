@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](Deploying.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # Deploying
 
 `deploy/` is the real multi-user shape of Gramps Connect: a containerized

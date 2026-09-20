@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](Architecture.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # Architecture
 
 Gramps Connect is a React frontend (`app/`) talking to a `gramps-web-api`

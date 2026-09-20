@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](Roadmap.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # Roadmap and Known Limitations
 
 Gramps Connect is under active development. This page is an honest account

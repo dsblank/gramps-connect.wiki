@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](Installing.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # Installing (gramps-connect-desktop)
 
 **gramps-connect-desktop** is the standalone build of Gramps Connect: one

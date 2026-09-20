@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](FAQ.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # FAQ
 
 ## How does gramps-connect-desktop differ from the server-based deployment?

@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](Gramplets.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # Gramplets and the Add-on Store
 
 Gramplets are Gramps Connect's add-on system: small Python programs,

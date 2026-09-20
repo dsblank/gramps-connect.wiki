@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](Under-the-Hood.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # Under the Hood
 
 Implementation notes that don't fit the narrative arc of

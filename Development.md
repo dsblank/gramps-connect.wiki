@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](Development.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # Development
 
 This page covers setting up a local development environment for `app/`

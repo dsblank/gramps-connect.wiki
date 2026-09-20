@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](Overview.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # Overview
 
 Gramps Connect is an HTML-based way to work on a family tree built with
@@ -82,9 +86,8 @@ only difference is whether anyone else is in the tree with you.
   the app's current language — stored as an ordinary sibling wiki page,
   e.g. `Home.de.md` — Documentation shows that instead, falling back to
   English silently for any page not yet translated. The sidebar
-  navigation is translated the same way. Only Home.md and the sidebar
-  have German translations so far, as a proof of concept; more pages and
-  languages are planned.
+  navigation is translated the same way. This whole wiki has a complete
+  German translation as of now; more languages are planned.
 
 ## Telling the story
 
