@@ -72,9 +72,12 @@ only difference is whether anyone else is in the tree with you.
   researcher contact info (name, address, phone, email) — the details
   GEDCOM export headers conventionally carry. Anyone on the tree can view
   it; an Edit button to change it only shows for the tree's owner.
-- **This wiki, one click away.** Help → Documentation opens this wiki in a
-  new tab — the same place the app's own "Read the overview" link (Help →
-  About) points to.
+- **This wiki, without leaving the app.** Help → Documentation opens this
+  wiki's pages inside the app itself — sidebar navigation, in-app links
+  between pages, images — rather than switching to a browser tab. An "Open
+  on GitHub" link in the dialog still reaches the real wiki page for anyone
+  who wants to edit or comment. The app's own "Read the overview" link
+  (Help → About) still opens this wiki directly in a new tab.
 
 ## Telling the story
 
