@@ -207,7 +207,11 @@ only difference is whether anyone else is in the tree with you.
   person originally shown. A person with children from more than one
   marriage gets a separate children box per marriage instead of one box
   merging every child together, each with its own connector line drawn up
-  to that specific marriage's two parents. A horizontal divider marks the
+  to that specific marriage's two parents. Any card whose tie to its parent
+  isn't a plain birth relationship — a sibling or a child alike — carries
+  its own small badge naming it (Adopted, Stepchild, Foster, Sponsored,
+  Unknown), the same Gramps relationship vocabulary used everywhere else in
+  the app. A horizontal divider marks the
   boundary between each generation. A "Compact" checkbox (next to the chart's own
   instructions) drops each card's photo, puts birth/death dates beside the
   name instead of below it, and lists a sibling or children group as a
