@@ -99,7 +99,12 @@ only difference is whether anyone else is in the tree with you.
   into [GOQL](GOQL), a small query language for much more specific
   questions — everyone with a given surname born in a certain place before
   a certain year, say, or every family where the mother died before the
-  father.
+  father. Typing a new search, clearing it, applying a saved/custom filter,
+  or clicking a column header to sort all keep whatever record you had
+  selected exactly where it was, as long as it's still in the results;
+  if it isn't, selection falls back to the first row of what's now
+  showing, the same "don't lose your place" treatment drilling down
+  already gets.
 - **Curated filters, no query language required.** A "Filters" button
   next to every primary list's title (People, Families, Events, Places,
   Repositories, Sources, Citations, Media, Notes — every list except
