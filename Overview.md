@@ -81,8 +81,9 @@ only difference is whether anyone else is in the tree with you.
 - **Translated pages, when they exist.** If a page has a translation for
   the app's current language — stored as an ordinary sibling wiki page,
   e.g. `Home.de.md` — Documentation shows that instead, falling back to
-  English silently for any page not yet translated. Only Home.md has a
-  German translation so far, as a proof of concept; more pages and
+  English silently for any page not yet translated. The sidebar
+  navigation is translated the same way. Only Home.md and the sidebar
+  have German translations so far, as a proof of concept; more pages and
   languages are planned.
 
 ## Telling the story
