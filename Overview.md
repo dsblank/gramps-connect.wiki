@@ -100,6 +100,12 @@ only difference is whether anyone else is in the tree with you.
   their families too (spouse, children, parents, siblings — not just their
   own events); for a family, which members' own births and deaths to
   include.
+- **A family blog.** Write your own posts — a title, author, free-text body
+  and photos — rather than a generated one. The Blog view in the sidebar
+  lists every post as a browsable magazine-style feed; click View to see one
+  full-screen, and the newest post also shows up on Home. Under the hood a
+  post is just an ordinary Source tagged "Blog" with its body as an attached
+  Note, so it's still fully searchable and editable like any other record.
 - **Photo comparisons.** Place two photos on top of each other — useful for
   "then and now" pairs, or comparing photos of the same person at different
   ages.
