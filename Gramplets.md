@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Gramplets.de)*
+🌐 *Also available in: [Deutsch](Gramplets.de) · [Français](Gramplets.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Gramplets and the Add-on Store

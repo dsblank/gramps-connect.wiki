@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 6f873b40fec1 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](FAQ)*
+🌐 *[English](FAQ) · [Français](FAQ.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # FAQ

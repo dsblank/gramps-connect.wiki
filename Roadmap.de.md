@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 4f19138eacbf -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Roadmap)*
+🌐 *[English](Roadmap) · [Français](Roadmap.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Roadmap und bekannte Einschränkungen

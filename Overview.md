@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Overview.de)*
+🌐 *Also available in: [Deutsch](Overview.de) · [Français](Overview.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Overview
@@ -86,8 +86,9 @@ only difference is whether anyone else is in the tree with you.
   the app's current language — stored as an ordinary sibling wiki page,
   e.g. `Home.de.md` — Documentation shows that instead, falling back to
   English silently for any page not yet translated. The sidebar
-  navigation is translated the same way. This whole wiki has a complete
-  German translation as of now; more languages are planned.
+  navigation is translated the same way. This whole wiki has complete
+  German and French translations as of now; more languages are
+  planned.
 
 ## Telling the story
 

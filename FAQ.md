@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](FAQ.de)*
+🌐 *Also available in: [Deutsch](FAQ.de) · [Français](FAQ.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # FAQ

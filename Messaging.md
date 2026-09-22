@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Messaging.de)*
+🌐 *Also available in: [Deutsch](Messaging.de) · [Français](Messaging.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Messaging

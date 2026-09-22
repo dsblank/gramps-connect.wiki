@@ -1,6 +1,6 @@
 <!-- translated-from-sha: a0e9ef288eeb -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Under-the-Hood)*
+🌐 *[English](Under-the-Hood) · [Français](Under-the-Hood.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Unter der Haube

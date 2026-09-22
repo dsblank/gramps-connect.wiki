@@ -1,0 +1,78 @@
+<!-- translated-from-sha: c17617055bba -->
+<!-- Cette page est une traduction française de Home.md. Si elle semble
+     obsolète, comparez-la avec la page originale en anglais. -->
+<!-- wiki-i18n:available-in:start -->
+🌐 *[English](Home) · [Deutsch](Home.de)*
+<!-- wiki-i18n:available-in:end -->
+
+# Gramps Connect
+
+Gramps Connect est un frontend web plus rapide et collaboratif en temps
+réel pour [Gramps](https://gramps-project.org/), le logiciel libre de
+généalogie, construit sur le serveur
+[gramps-web-api](https://github.com/gramps-project/gramps-web-api). Il
+suit la même disposition et le même vocabulaire que Gramps lui-même,
+reste rapide même sur de très grands arbres généalogiques, et est conçu
+pour que plusieurs personnes puissent travailler en même temps sur le
+même arbre.
+
+Il existe sous deux formes : une version autonome pour ordinateur que
+l'on peut exécuter dès aujourd'hui sur sa propre machine
+(**gramps-connect-desktop**), et un déploiement conteneurisé
+multi-utilisateur pour héberger un arbre auquel toute une famille se
+connecte et qu'elle partage. L'interface est identique dans les deux
+cas — la seule différence est de savoir si quelqu'un d'autre se trouve
+en même temps dans l'arbre.
+
+Ce wiki couvre ce que fait l'application, comment elle est construite,
+et comment l'exécuter ou la développer.
+
+## Utiliser l'application
+
+- **[Aperçu](Overview)** — un tour de ce que fait réellement Gramps
+  Connect : collaboration en direct, récits de vie générés
+  automatiquement, étiquetage de photos, recherche, diagrammes, cartes,
+  édition, et le catalogue d'extensions.
+- **[Installation (gramps-connect-desktop)](Installing)** — télécharger
+  et exécuter la version autonome mono-utilisateur sous Windows, macOS
+  ou Linux.
+- **[Déploiement](Deploying)** — exécuter la véritable version
+  multi-utilisateur hébergée sur serveur, à partager en famille.
+- **[Messagerie](Messaging)** — Discussions : des fils avec un titre,
+  optionnellement liés à n'importe quel nombre de fiches, pour tout,
+  d'un simple commentaire sur une fiche à un objectif de recherche
+  complet rassemblant ses sources et citations.
+- **[GOQL : le langage de requête de recherche](GOQL)** — le mode
+  optionnel et plus puissant (à une case à cocher près) pour le champ de
+  recherche de chaque liste, pour filtrer l'arbre avec des jointures et
+  des rétro-liens qu'une recherche en texte simple ne peut pas exprimer.
+- **[Gramplets et la boutique d'extensions](Gramplets)** — de petits
+  programmes Python modifiables qui s'exécutent dans le navigateur et
+  étendent l'application.
+- **[Modèle de données et édition](Data-Model-and-Editing)** — les dix
+  types de fiches avec lesquels Gramps Connect travaille, et un état des
+  lieux honnête de ce qui est entièrement modifiable aujourd'hui et de
+  ce qui ne l'est pas encore.
+- **[FAQ](FAQ)** — questions courantes sur la version pour ordinateur,
+  la sécurité des données, et sa comparaison avec Gramps Desktop.
+
+## Construire et contribuer
+
+- **[Architecture](Architecture)** — comment le cache local et la
+  synchronisation en direct fonctionnent réellement, et comment le
+  dépôt est organisé.
+- **[Sous le capot](Under-the-Hood)** — des notes d'implémentation plus
+  petites et des pièges, comme ce qui est stocké dans le navigateur et
+  comment c'est délimité.
+- **[Développement](Development)** — mettre en place un environnement
+  de développement, les tests, et les traductions.
+- **[Feuille de route et limitations connues](Roadmap)** — ce qui manque
+  encore et ce sur quoi on travaille activement.
+
+## Partie de la famille Gramps
+
+Gramps Connect lit et écrit les mêmes formats de fichiers que Gramps
+Desktop et gramps-web (GEDCOM et Gramps XML), un arbre peut donc circuler
+librement entre les trois.
+
+![L'écosystème Gramps](images/gramps-repo-map.svg)

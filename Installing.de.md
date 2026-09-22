@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 2e3eb6d89e8c -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Installing)*
+🌐 *[English](Installing) · [Français](Installing.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Installation (gramps-connect-desktop)

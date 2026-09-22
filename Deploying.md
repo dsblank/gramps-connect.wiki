@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Deploying.de)*
+🌐 *Also available in: [Deutsch](Deploying.de) · [Français](Deploying.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Deploying

@@ -1,6 +1,6 @@
 <!-- translated-from-sha: ae14bcf9957b -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Development)*
+🌐 *[English](Development) · [Français](Development.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Entwicklung

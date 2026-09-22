@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 5bf3f2ec1948 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Data-Model-and-Editing)*
+🌐 *[English](Data-Model-and-Editing) · [Français](Data-Model-and-Editing.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Datenmodell und Bearbeitung

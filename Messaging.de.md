@@ -1,6 +1,6 @@
 <!-- translated-from-sha: f0e3cca9489d -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Messaging)*
+🌐 *[English](Messaging) · [Français](Messaging.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Nachrichten
