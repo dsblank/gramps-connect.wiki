@@ -210,7 +210,12 @@ only difference is whether anyone else is in the tree with you.
 - **Family tree charts.** Ancestor and descendant charts, including a
   circular "fan" style with an option to shade each person's slice by how
   long they actually lived, so long and short lives are visible at a
-  glance. A third "Generations" style shows a person's parents and their full
+  glance. Its status bar has "+"/"−" buttons to grow or shrink how many
+  generations are shown — shrinking never re-fetches anything, so growing
+  back out is instant — plus a download icon that saves the fan as a PNG
+  image, the same idea as the original Gramps desktop's own chart export.
+  Each wedge shows a birth date under the person's name, and a death date
+  too wherever there's enough room for a third line. A third "Generations" style shows a person's parents and their full
   sibling row — including half, step, and adopted siblings, which the
   ordinary ancestor chart has no room to show at all — with a "+" to keep
   expanding outward: a full sibling row appears at every generation you

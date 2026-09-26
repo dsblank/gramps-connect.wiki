@@ -1,4 +1,4 @@
-<!-- translated-from-sha: b0d5ec94f6b5 -->
+<!-- translated-from-sha: 186e220e1ab0 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Français](Overview.fr)*
 <!-- wiki-i18n:available-in:end -->
@@ -245,7 +245,14 @@ Stammbaum ist.
   einschließlich eines kreisförmigen „Fächer“-Stils mit der Option, jedes
   Personensegment danach einzufärben, wie lange die Person tatsächlich
   gelebt hat, sodass lange und kurze Leben auf einen Blick sichtbar sind.
-  Ein dritter Stil, „Generationen“, zeigt die Eltern einer Person und ihre
+  In seiner Statuszeile lassen „+“/„−“-Schaltflächen die Anzahl der
+  angezeigten Generationen wachsen oder schrumpfen — Schrumpfen lädt nie
+  erneut Daten nach, sodass ein erneutes Vergrößern sofort wieder möglich
+  ist —, dazu ein Download-Symbol, das den Fächer als PNG-Bild speichert,
+  nach demselben Prinzip wie der Diagrammexport im ursprünglichen
+  Gramps-Desktop. Jedes Segment zeigt ein Geburtsdatum unter dem Namen der
+  Person an, und, wo genug Platz für eine dritte Zeile ist, auch ein
+  Sterbedatum. Ein dritter Stil, „Generationen“, zeigt die Eltern einer Person und ihre
   vollständige Geschwisterreihe — einschließlich Halb-, Stief- und
   Adoptivgeschwistern, für die das gewöhnliche Vorfahrendiagramm gar
   keinen Platz hat — mit einem „+“ zum weiteren Ausklappen: eine

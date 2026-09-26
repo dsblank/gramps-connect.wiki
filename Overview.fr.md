@@ -1,4 +1,4 @@
-<!-- translated-from-sha: b0d5ec94f6b5 -->
+<!-- translated-from-sha: 186e220e1ab0 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Deutsch](Overview.de)*
 <!-- wiki-i18n:available-in:end -->
@@ -252,7 +252,14 @@ l'arbre avec vous.
   descendance, y compris un style circulaire en « éventail » avec une
   option pour teinter la part de chaque personne selon la durée réelle
   de sa vie, pour que les vies longues et courtes soient visibles d'un
-  coup d'œil. Un troisième style « Générations » montre les parents
+  coup d'œil. Dans sa barre d'état, des boutons « + »/« − » permettent
+  d'augmenter ou de réduire le nombre de générations affichées —
+  réduire ne recharge jamais rien, donc ré-agrandir est instantané —
+  ainsi qu'une icône de téléchargement qui enregistre l'éventail sous
+  forme d'image PNG, la même idée que l'export de diagramme de Gramps
+  desktop d'origine. Chaque part affiche une date de naissance sous le
+  nom de la personne, et une date de décès également dès qu'il y a assez
+  de place pour une troisième ligne. Un troisième style « Générations » montre les parents
   d'une personne et leur rangée complète de fratrie — y compris les
   demi-frères/sœurs, beaux-frères/sœurs et frères/sœurs adoptifs, que le
   diagramme d'ascendance ordinaire n'a absolument pas la place de
