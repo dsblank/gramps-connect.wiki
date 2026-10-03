@@ -49,6 +49,14 @@ Examples already in the catalog include:
 | To-Do / Todo Tracker | Tracks research to-do items across the tree |
 | Tree Statistics | A dashboard of record counts and derived percentages |
 
+On each list view (People, Families, Events, …), the Gramplets you've
+added to that view show up as tabs in a collapsible **Gramplets** panel
+under the table. The panel starts collapsed, and a Gramplet only runs while
+the panel is open: expanding it runs the selected tab. The first run in a
+session also loads the in-browser Python runtime, so it can take a few
+seconds; later runs are quick. Keeping the panel collapsed costs nothing,
+since no Python is loaded until you open it.
+
 ## Writing a Gramplet
 
 A Gramplet's code runs in a sandbox with a set of functions and objects

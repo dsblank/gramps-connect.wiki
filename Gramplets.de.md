@@ -1,4 +1,4 @@
-<!-- translated-from-sha: a90e0cc6f5bd -->
+<!-- translated-from-sha: f45b0134dbc7 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Gramplets) · [Français](Gramplets.fr)*
 <!-- wiki-i18n:available-in:end -->
@@ -53,6 +53,16 @@ Beispiele, die bereits im Katalog stehen:
 | Selected Record | Reagiert auf den gerade geöffneten Datensatz |
 | To-Do / Todo Tracker | Verfolgt Forschungs-To-dos über den ganzen Stammbaum |
 | Tree Statistics | Ein Dashboard mit Datensatzzahlen und abgeleiteten Prozentwerten |
+
+In jeder Listenansicht (Personen, Familien, Ereignisse, …) erscheinen die
+Gramplets, die Sie dieser Ansicht hinzugefügt haben, als Reiter in einem
+einklappbaren **Gramplets**-Bereich unter der Tabelle. Der Bereich ist
+anfangs eingeklappt, und ein Gramplet läuft nur, solange er geöffnet ist:
+Beim Ausklappen wird der ausgewählte Reiter ausgeführt. Der erste Lauf in
+einer Sitzung lädt außerdem die Python-Laufzeitumgebung im Browser und kann
+deshalb ein paar Sekunden dauern; spätere Läufe sind schnell. Ein
+eingeklappter Bereich kostet nichts, da Python erst beim Öffnen geladen
+wird.
 
 ## Ein Gramplet schreiben
 

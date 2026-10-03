@@ -1,4 +1,4 @@
-<!-- translated-from-sha: a90e0cc6f5bd -->
+<!-- translated-from-sha: f45b0134dbc7 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Gramplets) · [Deutsch](Gramplets.de)*
 <!-- wiki-i18n:available-in:end -->
@@ -54,6 +54,15 @@ Des exemples déjà présents dans le catalogue incluent :
 | Selected Record | Réagit à la fiche actuellement ouverte |
 | To-Do / Todo Tracker | Suit les tâches de recherche à faire sur tout l'arbre |
 | Tree Statistics | Un tableau de bord des comptes de fiches et pourcentages dérivés |
+
+Dans chaque vue en liste (Personnes, Familles, Événements, …), les Gramplets
+que vous avez ajoutés à cette vue apparaissent sous forme d'onglets dans un
+panneau **Gramplets** repliable, sous le tableau. Le panneau est replié au
+départ, et un Gramplet ne s'exécute que lorsque le panneau est ouvert : le
+déplier exécute l'onglet sélectionné. La première exécution d'une session
+charge aussi l'environnement Python du navigateur et peut donc prendre
+quelques secondes ; les suivantes sont rapides. Un panneau replié ne coûte
+rien, puisque Python n'est chargé qu'à son ouverture.
 
 ## Écrire un Gramplet
 
