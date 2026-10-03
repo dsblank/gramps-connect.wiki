@@ -347,7 +347,10 @@ acting on the one you're already looking at are both in the same place.
 For smaller, everyday changes, the "+" and "−" buttons are a shortcut:
 attach an existing citation, photo, or person without opening a full form,
 or remove one that's already linked. They only change what a record is
-connected to, not the record's own details.
+connected to, not the record's own details. Each section's "+" sits right
+next to its heading (hover it to see what it adds, e.g. "Add a child"),
+so a record with mostly-empty sections stays compact. Tags are shown on
+their heading's line too, next to their own "+".
 
 Not every field of every record type is editable yet — see
 [Data Model and Editing](Data-Model-and-Editing) for exactly what's covered
