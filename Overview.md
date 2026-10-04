@@ -78,6 +78,17 @@ only difference is whether anyone else is in the tree with you.
   dialog from the user menu, with a "My Tree" tab covering the tree's
   name and its usage against any configured people/media quotas, and a
   "Users" tab alongside it for managing accounts on that tree.
+- **API keys.** User menu → API keys… lists the keys that let Gramps on
+  your computer, or another program, open your family tree, with when each
+  was created and last used. Create one with a name like "Gramps on my
+  laptop", copy it once, and paste it where the program asks for a Gramps
+  Web API key (`GRAMPS_WEB_API_KEY`). Removing a key cuts off just that
+  program or computer, e.g. a lost laptop. A key can read and edit the tree
+  but not change your account. Keys that Gramps Web Sync creates for itself
+  show up here too. On a server older than gramps-web-api 3.23.0 the dialog
+  instead offers to copy your current session's key, which has full access,
+  never expires and can't be removed later, not even by changing your
+  password.
 - **Researcher information.** Help → Researcher shows the tree's
   researcher contact info (name, address, phone, email) — the details
   GEDCOM export headers conventionally carry. Anyone on the tree can view
