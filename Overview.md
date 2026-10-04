@@ -93,6 +93,13 @@ only difference is whether anyone else is in the tree with you.
   researcher contact info (name, address, phone, email) — the details
   GEDCOM export headers conventionally carry. Anyone on the tree can view
   it; an Edit button to change it only shows for the tree's owner.
+- **System information for bug reports.** Help → System Information shows
+  the versions of everything involved (Gramps, Gramps Web API, Gramps
+  Connect, Gramps Object Query Language) and the server features that
+  affect what you see, such as whether email is set up and which files get
+  thumbnails, with a Copy button for pasting into a report. A site admin,
+  or the owner of a single-tree server, also sees a Warnings section
+  listing any server settings that are deprecated and what to use instead.
 - **This wiki, without leaving the app.** Help → Documentation opens this
   wiki's pages inside the app itself — sidebar navigation, in-app links
   between pages, images — rather than switching to a browser tab. An "Open
