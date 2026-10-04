@@ -43,9 +43,15 @@ you deliberately set it up.
 ## Can I import my real family tree into gramps-connect-desktop?
 
 Yes — Family Trees → Import... takes a Gramps XML (`.gramps`) or GEDCOM
-(`.ged`) file, same as the real deployment. Just don't treat it as your
-only copy — keep a backup regardless, the way you should for any tool
-still under active development.
+(`.ged`) file, same as the real deployment. Its preview step lists what
+the file contains and, if the importer had trouble with any of it (most
+often GEDCOM lines it doesn't understand), shows that report — with the
+offending file line numbers and a Copy button — before you commit to
+importing. If the real import reports problems too, the dialog shows them
+before reloading instead of reloading straight away. (The report needs a
+gramps-web-api server from v3.23.0 on; older servers just skip it.) Just
+don't treat it as your only copy — keep a backup regardless, the way you
+should for any tool still under active development.
 
 ## Does upgrading gramps-connect-desktop wipe my data?
 
