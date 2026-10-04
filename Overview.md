@@ -68,6 +68,12 @@ only difference is whether anyone else is in the tree with you.
   via a View button, not just downloaded — see
   [Data Model and Editing](Data-Model-and-Editing#whats-partially-editable-by-type)
   for which formats.
+  An export that had to leave something out — the GEDCOM 7 export
+  reports, for example, data GEDCOM 7 has no place for — says so in a
+  yellow "Export ready" notice, and the full list is attached to the
+  exported file as a note, so anyone who opens it in the Output view sees
+  what's missing. Choosing Don't Save removes that note along with the
+  file. (This needs a gramps-web-api server from v3.23.0 on.)
 - **Tree owner administration.** A tree's owner gets an Administration
   dialog from the user menu, with a "My Tree" tab covering the tree's
   name and its usage against any configured people/media quotas, and a
