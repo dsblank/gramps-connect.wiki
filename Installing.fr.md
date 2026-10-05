@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 2e3eb6d89e8c -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Installing) · [Deutsch](Installing.de)*
+🌐 *[English](Installing) · [Deutsch](Installing.de) · [Español](Installing.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # Installation (gramps-connect-desktop)
@@ -69,7 +69,7 @@ Pour les Mac Intel plus anciens (avant Apple Silicon). Mêmes étapes que
 pour Apple Silicon ci-dessus, mais télécharger plutôt
 `gramps-connect-desktop-macos-intel.zip`.
 
-## Linux (.deb — Debian, Ubuntu et dérivés)
+## Linux (.deb — Debian, Ubuntu et dérivés) <a id="linux-deb--debian-ubuntu-and-derivatives"></a>
 
 1. Télécharger le fichier `.deb`
    (`gramps-connect-desktop_*_amd64.deb`) depuis la
@@ -88,7 +88,7 @@ pour Apple Silicon ci-dessus, mais télécharger plutôt
    connecter avec `admin` / `admin`.
 5. Pour désinstaller : `sudo apt remove gramps-connect-desktop`.
 
-## Linux (.rpm — Fedora, RHEL, AlmaLinux et dérivés)
+## Linux (.rpm — Fedora, RHEL, AlmaLinux et dérivés) <a id="linux-rpm--fedora-rhel-almalinux-and-derivatives"></a>
 
 1. Télécharger le fichier `.rpm`
    (`gramps-connect-desktop-*.x86_64.rpm`) depuis la
@@ -156,7 +156,7 @@ la webview native quand quelque chose semble anormal :
 ./gramps-connect-desktop --browser
 ```
 
-## Dépannage
+## Dépannage <a id="troubleshooting"></a>
 
 - **Windows SmartScreen (« Windows a protégé votre ordinateur »)** —
   attendu, puisque ce build n'est pas signé. Cliquer sur

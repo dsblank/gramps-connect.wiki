@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 5bf3f2ec1948 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Data-Model-and-Editing) · [Français](Data-Model-and-Editing.fr)*
+🌐 *[English](Data-Model-and-Editing) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Datenmodell und Bearbeitung
@@ -30,7 +30,7 @@ Connect wechseln kann (siehe
 Datensatztypen und Felder, die Gramps XML und GEDCOM ohnehin schon
 tragen — Gramps Connect fügt keine hinzu und entfernt keine.
 
-## Durchsuchen
+## Durchsuchen <a id="browsing"></a>
 
 Einen Datensatz aus einer Liste auswählen, und alles Zugehörige —
 Ereignisse, Familie, Fotos, Notizen, Quellen — erscheint daneben. In
@@ -38,7 +38,7 @@ eines davon klicken, öffnet dessen eigene Details darunter, während die
 Liste und die ursprüngliche Auswahl dort bleiben, wo sie waren, egal wie
 tief man geht (siehe [Übersicht](Overview#exploring-your-tree)).
 
-## Bearbeiten
+## Bearbeiten <a id="editing"></a>
 
 Ein Klick auf die Bearbeiten-Schaltfläche eines beliebigen Datensatzes
 öffnet dessen vollständiges Bearbeitungsformular für die eigenen Details
@@ -52,13 +52,13 @@ anhängen, ohne ein vollständiges Formular zu öffnen, oder eine bereits
 verknüpfte entfernen. Sie ändern nur, womit ein Datensatz verbunden ist,
 nicht dessen eigene Details.
 
-## Was heute vollständig bearbeitbar ist
+## Was heute vollständig bearbeitbar ist <a id="whats-fully-editable-today"></a>
 
 **Person**- und **Family**-Datensätze sind am vollständigsten, mit einer
 bemerkenswerten Ausnahme: LDS-Ordinanzen sind vollständig
 schreibgeschützt — kein Bearbeiten, Hinzufügen oder Loslösen.
 
-## Was teilweise bearbeitbar ist, nach Typ
+## Was teilweise bearbeitbar ist, nach Typ <a id="whats-partially-editable-by-type"></a>
 
 - **Place** — die umschließende/übergeordnete Hierarchie eines Orts kann
   jetzt über einen Wikidata-Abgleich ausgefüllt werden (nach Namen
@@ -120,7 +120,7 @@ schreibgeschützt — kein Bearbeiten, Hinzufügen oder Loslösen.
   lädt jedes darin per relativem Pfad verlinkte Asset nicht, da nur
   diese eine Datei verfügbar ist, kein Ordner mit Geschwisterdateien).
 
-## Doppelte Datensätze zusammenführen
+## Doppelte Datensätze zusammenführen <a id="merging-duplicate-records"></a>
 
 Jeder Datensatztyp außer Tag lässt sich zusammenführen: zwei Datensätze
 desselben Typs auswählen (Strg/Cmd-Klick in einer Liste), dann
@@ -138,7 +138,7 @@ Zusammenführen zweier Etiketten wird also stattdessen clientseitig
 behandelt — alles, was mit dem verworfenen Etikett versehen war, wird
 mit dem erhaltenen neu etikettiert, das verworfene wird dann gelöscht.
 
-## Bearbeitungsverlauf ansehen
+## Bearbeitungsverlauf ansehen <a id="viewing-edit-history"></a>
 
 Jeder Datensatz hat eine Verlauf-Schaltfläche neben seinen
 Karte-/Zeitleiste-/Diagramm-Links. Sie öffnet ein Protokoll der eigenen
@@ -157,7 +157,7 @@ bedeutet, den Datensatz von Hand zurückzubearbeiten. Siehe
 [Roadmap und bekannte Einschränkungen](Roadmap) für den aktuellen Stand
 dazu.
 
-## Übergreifende Lücken
+## Übergreifende Lücken <a id="cross-cutting-gaps"></a>
 
 - **GrampsType-Felder sind größtenteils Freitext.** Der
   Beziehungstyp von Family sowie das eigene `type` von

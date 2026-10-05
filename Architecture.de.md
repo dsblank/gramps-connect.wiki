@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 103fab6fb4a0 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Architecture) · [Français](Architecture.fr)*
+🌐 *[English](Architecture) · [Español](Architecture.es) · [Français](Architecture.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Architektur
@@ -13,7 +13,7 @@ gleichzeitig schnell und kollaborativ anfühlt: ein lokaler Cache und ein
 leichtgewichtiges Live-Sync-Polling, aufgesetzt auf einen Endpunkt, den
 `gramps-web-api` bereits mitbringt.
 
-## Lokaler Cache
+## Lokaler Cache <a id="local-first-cache"></a>
 
 Ein WASM-Build von SQLite läuft im Browser, spiegelt Serverdaten in
 lokale Tabellen und speichert sie dauerhaft in
@@ -49,7 +49,7 @@ Datenidentität. Sehen Daten nach einem Backend-Wechsel jemals veraltet
 aus, von Hand leeren: DevTools → Application → Storage → Website-Daten
 löschen (oder gezielt OPFS).
 
-## Live-Synchronisierung
+## Live-Synchronisierung <a id="live-sync"></a>
 
 Der Client fragt den bereits bestehenden Endpunkt
 `GET /api/transactions/history/` von `gramps-web-api` ab (das
@@ -76,7 +76,7 @@ Präsenzschicht (wer gerade was ansieht oder bearbeitet) und keinen
 benutzerseitigen Verlaufs-Browser — siehe
 [Roadmap und bekannte Einschränkungen](Roadmap).
 
-## Repository-Aufbau
+## Repository-Aufbau <a id="repo-layout"></a>
 
 - **`app/`** — der produktive React-Client: alle zehn
   Objekttyp-Ansichten (Person, Familie, Ereignis, Ort, Aufbewahrungsort,
@@ -131,7 +131,7 @@ darin erweitert, abwärtskompatibel), über
 [gramps-object-query-language](https://github.com/dsblank/gramps-object-query-language),
 GOQLs eigener Implementierung — nicht in diesem Repository.
 
-## Add-ons führen Python im Browser aus
+## Add-ons führen Python im Browser aus <a id="add-ons-run-python-in-the-browser"></a>
 
 [Gramplets](Gramplets) — die Add-ons der App — laufen unter
 [Pyodide](https://pyodide.org/) (nach WebAssembly kompiliertes CPython)

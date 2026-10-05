@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Data-Model-and-Editing.de) · [Français](Data-Model-and-Editing.fr)*
+🌐 *Also available in: [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Data Model and Editing

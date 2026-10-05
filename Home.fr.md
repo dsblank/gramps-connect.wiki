@@ -2,7 +2,7 @@
 <!-- Cette page est une traduction française de Home.md. Si elle semble
      obsolète, comparez-la avec la page originale en anglais. -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Home) · [Deutsch](Home.de)*
+🌐 *[English](Home) · [Deutsch](Home.de) · [Español](Home.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # Gramps Connect
@@ -27,7 +27,7 @@ en même temps dans l'arbre.
 Ce wiki couvre ce que fait l'application, comment elle est construite,
 et comment l'exécuter ou la développer.
 
-## Utiliser l'application
+## Utiliser l'application <a id="using-the-app"></a>
 
 - **[Aperçu](Overview)** — un tour de ce que fait réellement Gramps
   Connect : collaboration en direct, récits de vie générés
@@ -56,7 +56,7 @@ et comment l'exécuter ou la développer.
 - **[FAQ](FAQ)** — questions courantes sur la version pour ordinateur,
   la sécurité des données, et sa comparaison avec Gramps Desktop.
 
-## Construire et contribuer
+## Construire et contribuer <a id="building-and-contributing"></a>
 
 - **[Architecture](Architecture)** — comment le cache local et la
   synchronisation en direct fonctionnent réellement, et comment le
@@ -69,7 +69,7 @@ et comment l'exécuter ou la développer.
 - **[Feuille de route et limitations connues](Roadmap)** — ce qui manque
   encore et ce sur quoi on travaille activement.
 
-## Partie de la famille Gramps
+## Partie de la famille Gramps <a id="part-of-the-gramps-family"></a>
 
 Gramps Connect lit et écrit les mêmes formats de fichiers que Gramps
 Desktop et gramps-web (GEDCOM et Gramps XML), un arbre peut donc circuler

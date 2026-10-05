@@ -1,6 +1,6 @@
 <!-- translated-from-sha: f0e3cca9489d -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Messaging) · [Deutsch](Messaging.de)*
+🌐 *[English](Messaging) · [Deutsch](Messaging.de) · [Español](Messaging.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # Messagerie
@@ -14,7 +14,7 @@ nombre de fiches — un objectif de recherche rassemblant les Individus,
 Sources, Citations et Dépôts sur lesquels il s'appuie, ou simplement une
 conversation informelle sur une fiche, ou sur rien de particulier.
 
-## Une fenêtre flottante, pas une page
+## Une fenêtre flottante, pas une page <a id="a-floating-window-not-a-page"></a>
 
 Une discussion s'ouvre comme une petite fenêtre flottante — une bulle
 de discussion ancrée dans le coin inférieur droit de l'écran, dans le
@@ -49,7 +49,7 @@ stricte de « seulement ses propres messages ». Dans les deux cas,
 chaque fenêtre ouverte montrant cette discussion le reflète
 immédiatement, y compris celle de quelqu'un d'autre, en direct.
 
-## Discuter d'une fiche
+## Discuter d'une fiche <a id="discussing-a-record"></a>
 
 La plupart des types de fiches — Individus, Familles, Événements,
 Lieux, Dépôts, Sources, Citations — ont un bouton **Discuter** dans
@@ -93,7 +93,7 @@ Elle ne se déclenche qu'une fois par discussion, la première fois que
 vous êtes trouvé sur la liste, donc elle ne se réannoncera pas à chaque
 fois que quelqu'un d'autre modifie ensuite cette même discussion.
 
-## Parcourir et gérer les discussions
+## Parcourir et gérer les discussions <a id="browsing-and-managing-discussions"></a>
 
 La vue **Discussions** de la barre latérale est une liste, à l'échelle
 de tout l'arbre, de chaque discussion, qu'elle soit liée à quelque
@@ -126,7 +126,7 @@ titre/sa description, pour que rien ne subsiste, et ferme sa propre
 fenêtre flottante si elle était ouverte — il n'y a pas d'annulation,
 donc une confirmation est demandée d'abord.
 
-## De vrais noms, pas des identifiants
+## De vrais noms, pas des identifiants <a id="real-names-not-usernames"></a>
 
 Un message montre le vrai nom de qui l'a envoyé, pas son identifiant de
 connexion, chaque fois que ce nom est disponible — résolu depuis une
@@ -137,7 +137,7 @@ du fait que votre rôle ait une visibilité sur la liste des
 utilisateurs. Un identifiant sans nom résoluble s'affiche simplement
 tel quel.
 
-## Sous le capot
+## Sous le capot <a id="under-the-hood"></a>
 
 Une discussion est une `Note` Gramps ordinaire, marquée d'un type de
 note personnalisé (« topic » — le nom dans les données sous-jacentes,

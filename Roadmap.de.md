@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 4f19138eacbf -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Roadmap) · [Français](Roadmap.fr)*
+🌐 *[English](Roadmap) · [Español](Roadmap.es) · [Français](Roadmap.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Roadmap und bekannte Einschränkungen
@@ -11,7 +11,7 @@ Liste offener Punkte des Projekts — nützlich, um zu entscheiden, ob es
 bereits das abdeckt, was gebraucht wird, oder um eine Stelle zum
 Mitwirken auszusuchen.
 
-## Größte Lücken heute
+## Größte Lücken heute <a id="biggest-gaps-today"></a>
 
 - **Die Bearbeitungsabdeckung ist nicht vollständig.** Place und Note
   fehlen jeweils bestimmte Felder. Siehe
@@ -22,7 +22,7 @@ Das Zusammenführen doppelter Datensätze wird für jeden Typ außer Tag
 unterstützt (das stattdessen clientseitig zusammenführt) — siehe
 [Datenmodell und Bearbeitung](Data-Model-and-Editing#merging-duplicate-records).
 
-## Architektur und Produktrichtung
+## Architektur und Produktrichtung <a id="architecture-and-product-direction"></a>
 
 - **Eine Präsenzschicht** (wer gerade was ansieht oder bearbeitet) ist
   als bewusst kurzlebiger, speicherinterner/Redis-Mechanismus geplant,
@@ -58,7 +58,7 @@ unterstützt (das stattdessen clientseitig zusammenführt) — siehe
   richtiges Designsystem und Suche-als-Navigation sind allesamt in
   Erwägung gezogene Richtungen, noch nicht eingeplant.
 
-## Funktionsideen und Rückstand
+## Funktionsideen und Rückstand <a id="feature-ideas-and-backlog"></a>
 
 - Gramplets erlauben, Objekte zu bearbeiten oder anzulegen, nicht nur
   zu lesen (derzeit nur lesend über `filter()`/`get_object()`).
@@ -100,7 +100,7 @@ unterstützt (das stattdessen clientseitig zusammenführt) — siehe
   selben physischen Ort jeweils einen eigenen Ort, da das Datum eines
   Orts an seinem (primären) Namen hängt.
 
-## CI und Build-Absicherung
+## CI und Build-Absicherung <a id="ci-and-build-gating"></a>
 
 Ein `CI`-Workflow läuft jetzt bei jedem Push und Pull Request: Tests,
 Typprüfung und ein Build, sodass ein defekter Commit automatisch
@@ -113,7 +113,7 @@ Repository konfiguriert — ob einer hinzugefügt werden soll, wird als
 offene Arbeit verfolgt. Siehe [Entwicklung](Development#testing) für
 die Test- und Typprüfungsbefehle, die CI ausführt.
 
-## Wo diese Liste lebt
+## Wo diese Liste lebt <a id="where-this-list-lives"></a>
 
 Diese Seite ist eine Momentaufnahme. Die maßgebliche, laufend
 aktualisierte Version ist `TODO.md` im

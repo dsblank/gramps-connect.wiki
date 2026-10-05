@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 98ab31947227 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Deploying) · [Français](Deploying.fr)*
+🌐 *[English](Deploying) · [Español](Deploying.es) · [Français](Deploying.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Bereitstellung
@@ -45,7 +45,7 @@ Einstiegspunkt), `app` (gunicorn, liefert das Frontend + `/api/*` aus),
 `postgres` (Stammbaumdaten über SharedPostgreSQL), `redis`
 (Celery-Broker).
 
-## Lokal ausführen
+## Lokal ausführen <a id="running-it-locally"></a>
 
 ```sh
 cp deploy/.env.example deploy/.env    # dann bearbeiten -- siehe die Kommentare in der Datei
@@ -56,7 +56,7 @@ Dann `https://localhost` aufrufen (Caddy stellt sich automatisch selbst
 ein lokales, selbstsigniertes Zertifikat aus — die Browser-Warnung
 akzeptieren).
 
-## Auf einem echten Host ausführen
+## Auf einem echten Host ausführen <a id="running-it-on-a-real-host"></a>
 
 Einmalig auf GitHubs Runnern bauen statt auf dem Host
 (`gh workflow run build-docker.yml`, oder im Actions-Tab auslösen), was
@@ -73,7 +73,7 @@ Eine Domain auf den Host zeigen lassen und `deploy/Caddyfile` bearbeiten
 (siehe [TLS](#tls) unten), um statt des selbstsignierten ein echtes
 Zertifikat zu bekommen.
 
-## Docker-Befehle
+## Docker-Befehle <a id="docker-commands"></a>
 
 Alle folgenden Befehle setzen voraus, im Wurzelverzeichnis des
 Repositorys zu sein. `docker compose` ist die Plugin-Form; hat die
@@ -104,7 +104,7 @@ docker compose -f deploy/docker-compose.yml down -v
 docker compose -f deploy/docker-compose.yml exec app sh
 ```
 
-### Anmeldedaten: diese Bereitstellung vs. die eigenständige Version
+### Anmeldedaten: diese Bereitstellung vs. die eigenständige Version <a id="login-credentials-this-deploy-vs-the-standalone-build"></a>
 
 Diese Docker-Bereitstellung hat **kein Standardpasswort** — man setzt
 `GRAMPSWEB_ADMIN_USER`/`GRAMPSWEB_ADMIN_PASSWORD` selbst in
@@ -117,7 +117,7 @@ Docker-Bereitstellung): dort wird immer ein festes Konto `admin`/`admin`
 eingesät, was dort in Ordnung ist, da es eine wegwerfbare lokale Demo
 ist, nichts, was auf einem echten Server exponiert wird.
 
-## Ersteinrichtung: der eingesäte Admin
+## Ersteinrichtung: der eingesäte Admin <a id="first-time-setup-the-seeded-admin"></a>
 
 Beim ersten Start (wenn die Volumes `app-users`/`app-db` erstmals leer
 sind) macht der Entrypoint Folgendes:
@@ -187,7 +187,7 @@ anmelden — bereits vor einer Stammbaum-Zuweisung ausgestellte Tokens
 tragen sie nicht, also bei einer wiederverwendeten, bereits offenen
 Sitzung ab- und wieder anmelden.
 
-## Daten importieren (z. B. `example.gramps`, mit Medien)
+## Daten importieren (z. B. `example.gramps`, mit Medien) <a id="importing-data-eg-examplegramps-with-media"></a>
 
 ```sh
 TOKEN=$(curl -sk -X POST https://localhost/api/token/ \
@@ -267,7 +267,7 @@ echte `https://`-Domain aktualisieren, dann
 `docker compose -f deploy/docker-compose.yml up -d`, um beide Änderungen
 zu übernehmen.
 
-## gramps-web neben Gramps Connect ausführen
+## gramps-web neben Gramps Connect ausführen <a id="running-gramps-web-alongside-gramps-connect"></a>
 
 Standardmäßig nicht eingebunden (kein `grampsweb`-Dienst in
 `docker-compose.yml`), aber gut zu wissen: da das Backend eine
@@ -306,7 +306,7 @@ auf einem eigenen Port veröffentlicht (entweder direkt, z. B.
 `:8443 { reverse_proxy grampsweb:80 }` in `deploy/Caddyfile` für TLS
 passend zum `app`-Dienst).
 
-## Anmerkungen
+## Anmerkungen <a id="notes"></a>
 
 - Daten bleiben in benannten Docker-Volumes erhalten (`app-db`,
   `app-media`, `app-indexdir`, `app-users`, `app-secret`, `app-cache`,

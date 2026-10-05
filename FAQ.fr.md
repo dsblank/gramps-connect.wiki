@@ -1,11 +1,11 @@
 <!-- translated-from-sha: 6f873b40fec1 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](FAQ) · [Deutsch](FAQ.de)*
+🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Español](FAQ.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # FAQ
 
-## En quoi gramps-connect-desktop diffère-t-il du déploiement basé sur serveur ?
+## En quoi gramps-connect-desktop diffère-t-il du déploiement basé sur serveur ? <a id="how-does-gramps-connect-desktop-differ-from-the-server-based-deployment"></a>
 
 gramps-connect-desktop est la version autonome (voir
 [Installation](Installing)). Un seul fichier regroupe le frontend de
@@ -26,7 +26,7 @@ direct en action — la version autonome est conçue pour un seul
 utilisateur, il n'y a donc personne d'autre dont regarder apparaître
 les modifications.
 
-## Comment gramps-connect-desktop se compare-t-il à Gramps Desktop ?
+## Comment gramps-connect-desktop se compare-t-il à Gramps Desktop ? <a id="how-does-gramps-connect-desktop-compare-to-gramps-desktop"></a>
 
 Plus proche que ne le suggère peut-être « déploiement basé sur
 serveur » ci-dessus — les deux sont des applications mono-utilisateur,
@@ -38,7 +38,7 @@ pas un remplacement direct. Mais une interface plus rapide, basée sur
 le navigateur, sur les mêmes données, est un vrai candidat pour
 finalement rivaliser avec Desktop pour un usage quotidien.
 
-## Mes données ou tout ce que je fais dans gramps-connect-desktop sont-elles envoyées quelque part ?
+## Mes données ou tout ce que je fais dans gramps-connect-desktop sont-elles envoyées quelque part ? <a id="will-my-data-or-anything-i-do-in-gramps-connect-desktop-get-sent-anywhere"></a>
 
 Non. Il n'écoute que sur `127.0.0.1`, la télémétrie est désactivée, et
 tout ce qu'il stocke réside dans `~/.gramps-connect-desktop` sur votre
@@ -47,7 +47,7 @@ l'e-mail sortant (réinitialisation de mot de passe, etc.) — voir
 [Installation#configuration](Installing#configuration) — qui est
 désactivé sauf à le configurer délibérément.
 
-## Puis-je importer mon véritable arbre familial dans gramps-connect-desktop ?
+## Puis-je importer mon véritable arbre familial dans gramps-connect-desktop ? <a id="can-i-import-my-real-family-tree-into-gramps-connect-desktop"></a>
 
 Oui — Arbres généalogiques → Importer… accepte un fichier Gramps XML
 (`.gramps`) ou GEDCOM (`.ged`), comme le vrai déploiement. Simplement
@@ -55,13 +55,13 @@ ne pas le traiter comme votre seule copie — garder une sauvegarde dans
 tous les cas, comme il se doit pour tout outil encore en développement
 actif.
 
-## Mettre à jour gramps-connect-desktop efface-t-il mes données ?
+## Mettre à jour gramps-connect-desktop efface-t-il mes données ? <a id="does-upgrading-gramps-connect-desktop-wipe-my-data"></a>
 
 Non — `~/.gramps-connect-desktop` est séparé du binaire de
 l'application, installer une version plus récente réutilise donc ce
 qui est déjà là. Supprimer ce dossier vous-même pour repartir de zéro.
 
-## gramps-web (l'autre frontend web de Gramps) peut-il tourner contre le même backend ?
+## gramps-web (l'autre frontend web de Gramps) peut-il tourner contre le même backend ? <a id="can-gramps-web-the-other-gramps-web-frontend-run-against-the-same-backend"></a>
 
 Oui, pour le déploiement serveur. Le backend dans
 [Déploiement](Deploying) est une instance `gramps-web-api` ordinaire et
@@ -71,13 +71,13 @@ différente sur un port différent. Voir
 [Déploiement#running-gramps-web-alongside-gramps-connect](Deploying#running-gramps-web-alongside-gramps-connect)
 pour savoir comment configurer cela.
 
-## Quels formats de fichiers généalogiques Gramps Connect prend-il en charge ?
+## Quels formats de fichiers généalogiques Gramps Connect prend-il en charge ? <a id="what-genealogy-file-formats-does-gramps-connect-support"></a>
 
 Gramps XML (`.gramps`) et GEDCOM (`.ged`) — les mêmes formats
 qu'utilisent Gramps Desktop et gramps-web, un arbre peut donc circuler
 librement entre les trois.
 
-## Puis-je avoir Gramps Connect ouvert dans plus d'un onglet de navigateur à la fois ?
+## Puis-je avoir Gramps Connect ouvert dans plus d'un onglet de navigateur à la fois ? <a id="can-i-have-gramps-connect-open-in-more-than-one-browser-tab-at-once"></a>
 
 Oui — chaque onglet est un client indépendant du même backend
 `gramps-web-api` (voir [Architecture](Architecture)) ; les onglets ne
@@ -111,7 +111,7 @@ correct » :
   une erreur invitant à rouvrir la fiche, plutôt que d'écraser
   silencieusement qui a enregistré en premier.
 
-## La base de données SQLite de la version pour ordinateur est-elle sûre à utiliser depuis plusieurs onglets ?
+## La base de données SQLite de la version pour ordinateur est-elle sûre à utiliser depuis plusieurs onglets ? <a id="is-the-desktop-builds-sqlite-database-safe-to-use-from-multiple-tabs"></a>
 
 Oui. Même si gramps-connect-desktop stocke l'arbre dans un seul fichier
 SQLite, chaque onglet de navigateur parle à la même copie locale de
@@ -128,7 +128,7 @@ thread contourne complètement cette course, le fichier n'est donc
 jamais touché par deux requêtes à la fois, peu importe le nombre
 d'onglets ouverts.
 
-## Où puis-je poser des questions ou signaler un problème ?
+## Où puis-je poser des questions ou signaler un problème ? <a id="where-do-i-ask-questions-or-report-a-problem"></a>
 
 Les discussions ont lieu sur le
 [forum Discourse de Gramps](https://gramps.discourse.group/) ; les

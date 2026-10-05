@@ -1,6 +1,6 @@
 <!-- translated-from-sha: a0e9ef288eeb -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Under-the-Hood) · [Français](Under-the-Hood.fr)*
+🌐 *[English](Under-the-Hood) · [Español](Under-the-Hood.es) · [Français](Under-the-Hood.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Unter der Haube
@@ -10,7 +10,7 @@ Implementierungsnotizen, die nicht in den erzählerischen Bogen von
 wenn etwas zu debuggen ist, geprüft wird, was die App wo speichert, oder
 man sich fragt, warum sie sich auf eine bestimmte Weise verhält.
 
-## Browser-Speicher: `sessionStorage` vs. `localStorage`
+## Browser-Speicher: `sessionStorage` vs. `localStorage` <a id="browser-storage-sessionstorage-vs-localstorage"></a>
 
 Beide sind auf **Browser-Profil + Ursprung** eingegrenzt, nicht darauf,
 wer angemeldet ist. Meldet sich Benutzer A ab und Benutzer B im selben
@@ -55,7 +55,7 @@ Abgrenzung pro Stammbaum verwendet — das gespeicherte Objekt nach
 Benutzer-ID (oder Benutzername) schlüsseln, statt nach oder zusätzlich
 zu Stammbaum-ID.
 
-## Verwandtes/Detail-Bereich: sofortiges Neuzeichnen beim erneuten Besuch
+## Verwandtes/Detail-Bereich: sofortiges Neuzeichnen beim erneuten Besuch <a id="relateddetail-pane-instant-repaint-on-revisit"></a>
 
 Der Abruf pro Datensatz (`fetchObjectExtended`,
 `app/src/store/objectDetail.ts`) des oberen rechten (und unteren

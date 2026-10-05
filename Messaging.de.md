@@ -1,6 +1,6 @@
 <!-- translated-from-sha: f0e3cca9489d -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Messaging) · [Français](Messaging.fr)*
+🌐 *[English](Messaging) · [Español](Messaging.es) · [Français](Messaging.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Nachrichten
@@ -15,7 +15,7 @@ und Aufbewahrungsorte sammelt, auf denen es aufbaut, oder einfach ein
 beiläufiges Gespräch über einen Datensatz, oder über gar nichts
 Bestimmtes.
 
-## Ein schwebendes Fenster, keine Seite
+## Ein schwebendes Fenster, keine Seite <a id="a-floating-window-not-a-page"></a>
 
 Eine Diskussion öffnet sich als kleines schwebendes Fenster — ein
 Chat-Kopf, unten rechts am Bildschirmrand verankert, im
@@ -49,7 +49,7 @@ Bearbeitung/Löschung in Gramps Connect folgt, statt einer strengeren
 Fenster, das diese Diskussion zeigt, das sofort wider, auch das einer
 anderen Person, live.
 
-## Einen Datensatz diskutieren
+## Einen Datensatz diskutieren <a id="discussing-a-record"></a>
 
 Die meisten Datensatztypen — Personen, Familien, Ereignisse, Orte,
 Aufbewahrungsorte, Quellen, Fundstellen — haben in ihrem Detailbereich
@@ -94,7 +94,7 @@ Diskussion, beim ersten Auftauchen auf der Liste, kündigt sich also
 nicht jedes Mal erneut an, wenn jemand anderes dieselbe Diskussion
 danach bearbeitet.
 
-## Diskussionen durchsuchen und verwalten
+## Diskussionen durchsuchen und verwalten <a id="browsing-and-managing-discussions"></a>
 
 Die Ansicht **Diskussionen** in der Seitenleiste ist eine
 stammbaumweite Liste jeder Diskussion, ob mit etwas verknüpft oder
@@ -127,7 +127,7 @@ zurückbleibt, und schließt ihr eigenes schwebendes Fenster, falls es
 offen war — es gibt kein Rückgängig, daher wird vorher um Bestätigung
 gebeten.
 
-## Echte Namen, keine Benutzernamen
+## Echte Namen, keine Benutzernamen <a id="real-names-not-usernames"></a>
 
 Eine Nachricht zeigt den echten Namen der absendenden Person, nicht
 deren Login-Benutzernamen, wann immer dieser Name verfügbar ist —
@@ -138,7 +138,7 @@ echten Namen aller anderen zu sehen, hängt davon ab, ob die eigene Rolle
 Einblick in die Benutzerliste hat. Ein Benutzername ohne auflösbaren
 Namen wird einfach unverändert angezeigt.
 
-## Unter der Haube
+## Unter der Haube <a id="under-the-hood"></a>
 
 Eine Diskussion ist eine gewöhnliche Gramps-`Note`, markiert mit einem
 eigenen Notiztyp („topic“ — der Name in den zugrunde liegenden Daten,

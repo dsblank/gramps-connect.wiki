@@ -1,6 +1,6 @@
 <!-- translated-from-sha: a0e9ef288eeb -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Under-the-Hood) · [Deutsch](Under-the-Hood.de)*
+🌐 *[English](Under-the-Hood) · [Deutsch](Under-the-Hood.de) · [Español](Under-the-Hood.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # Sous le capot
@@ -10,7 +10,7 @@ Notes d'implémentation qui ne s'intègrent pas dans le fil narratif de
 déboguez quelque chose, vérifiez ce que l'application stocke et où, ou
 vous demandez pourquoi elle se comporte d'une certaine façon.
 
-## Stockage navigateur : `sessionStorage` vs `localStorage`
+## Stockage navigateur : `sessionStorage` vs `localStorage` <a id="browser-storage-sessionstorage-vs-localstorage"></a>
 
 Les deux sont délimités au **profil de navigateur + origine**, pas à
 qui est connecté. Si l'Utilisateur A se déconnecte et que l'Utilisateur
@@ -56,7 +56,7 @@ le même schéma que `homePersonPreference.ts` utilise déjà pour la
 délimitation par arbre — indexer l'objet stocké par ID utilisateur (ou
 nom d'utilisateur) au lieu de, ou en plus de, l'ID d'arbre.
 
-## Panneau lié/détail : redessin instantané en cas de nouvelle visite
+## Panneau lié/détail : redessin instantané en cas de nouvelle visite <a id="relateddetail-pane-instant-repaint-on-revisit"></a>
 
 La récupération par fiche (`fetchObjectExtended`,
 `app/src/store/objectDetail.ts`) du panneau supérieur droit (et du bas

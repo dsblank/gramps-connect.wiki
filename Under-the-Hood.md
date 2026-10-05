@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Under-the-Hood.de) · [Français](Under-the-Hood.fr)*
+🌐 *Also available in: [Deutsch](Under-the-Hood.de) · [Español](Under-the-Hood.es) · [Français](Under-the-Hood.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Under the Hood

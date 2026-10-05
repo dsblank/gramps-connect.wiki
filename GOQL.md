@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](GOQL.de) · [Français](GOQL.fr)*
+🌐 *Also available in: [Deutsch](GOQL.de) · [Español](GOQL.es) · [Français](GOQL.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # GOQL

@@ -1,6 +1,6 @@
 <!-- translated-from-sha: ba9dd59445f6 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](GOQL) · [Français](GOQL.fr)*
+🌐 *[English](GOQL) · [Español](GOQL.es) · [Français](GOQL.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # GOQL
@@ -45,7 +45,7 @@ GOQL-Bedingung von Hand entgegennimmt, dieselbe Syntax wie diese ganze
 Seite — einmal gespeichert und benannt, wird sie von da an als
 gewöhnliches Kontrollkästchen wiederverwendet, nie erneut eingetippt.
 
-## Die Grundidee
+## Die Grundidee <a id="the-basic-idea"></a>
 
 Eine Abfrage wird immer im Kontext einer Ansicht geschrieben — Person,
 Familie, Ereignis und so weiter — und ist einfach eine Bedingung:
@@ -73,7 +73,7 @@ Ein paar Symbole kommen immer wieder vor:
 Textwerte stehen in einfachen Anführungszeichen (`'Smith'`); Zahlen
 nicht (`1968`).
 
-## Bedingungen kombinieren
+## Bedingungen kombinieren <a id="combining-conditions"></a>
 
 `and` verlangt, dass beide Seiten wahr sind; `or` braucht nur eine.
 Beide lesen sich natürlich: `gender == Person.MALE and surname ==
@@ -93,7 +93,7 @@ echtes Python erlaubt — `Date('Jan 1, 1900') < birth.date.sortval <
 Date('Jan 1, 1950')` findet jeden, der streng zwischen diesen beiden
 Daten geboren wurde, in einer Zeile statt zwei mit `and` verbundenen.
 
-## Text abgleichen
+## Text abgleichen <a id="matching-text"></a>
 
 Über ein einfaches `==` hinaus decken ein paar lockerere Wege, Text
 abzugleichen, die meisten alltäglichen Suchen ab. `given_name in
@@ -107,7 +107,7 @@ sich mit regulären Ausdrücken schon auskennen, ist `regex(field,
 Smith und Doyle auf einen Schlag, etwas, das `like(...)` ohne eine
 eigene Bedingung pro Anfangsbuchstaben nicht ausdrücken kann.
 
-## Verwandte Datensätze erreichen
+## Verwandte Datensätze erreichen <a id="reaching-related-records"></a>
 
 Ein Feld muss nicht direkt auf dem gesuchten Datensatz liegen. `birth`
 und `death` reichen von einer Person zu ihrem Geburts- oder
@@ -140,7 +140,7 @@ durch drei verschiedene Arten von Datensatz, endend beim Namen des
 Orts, alles in einer Zeile. Dieselbe Verkettung funktioniert von jeder
 Ansicht aus, in jeder Kombination, die die obigen Beziehungen erlauben.
 
-## Sammlungen: `any` und `len`
+## Sammlungen: `any` und `len` <a id="collections-any-and-len"></a>
 
 Eine Person hat genau ein Geburtsereignis, aber beliebig viele Kinder,
 Notizen, Fundstellen oder angehängte Medien — die brauchen eine andere
@@ -167,7 +167,7 @@ eine Sammlung, einen Schritt weiter, als eine Abfrage derzeit folgen
 kann. „Jede Familie, deren Vater und Großvater im selben Landkreis
 geboren wurden“ lässt sich mit GOQL also noch nicht ausdrücken.
 
-## Rückverweise: `backlinks`
+## Rückverweise: `backlinks` <a id="reverse-references-backlinks"></a>
 
 Jede Sammlung oben reicht *nach außen* — die eigenen Kinder einer
 Familie, die eigenen Notizen einer Person. `backlinks` ist die eine
@@ -203,7 +203,7 @@ any(bl._class != 'Media' for bl in backlinks)
 
 `len([bl for bl in backlinks])` funktioniert genau wie `len(...)` oben.
 
-## Daten
+## Daten <a id="dates"></a>
 
 `Date('...')` versteht gewöhnlichen Datumstext, `birth.date.sortval >=
 Date('Jan 1, 1968')` findet also jeden, der an oder nach diesem Tag
@@ -216,7 +216,7 @@ das Gegenteil bedeutet. Wo dieser Unterschied wichtig ist, stattdessen
 `birth.date.modifier` gegen eine benannte Konstante vergleichen, etwa
 `Date.MOD_ABOUT`.
 
-## Benannte Konstanten
+## Benannte Konstanten <a id="named-constants"></a>
 
 Manche Felder, wie das Geschlecht einer Person oder die
 Vertrauenswürdigkeit einer Fundstelle, vergleichen gegen eine benannte
@@ -225,13 +225,13 @@ Konstante statt gegen eine rohe Zahl — `gender == Person.MALE` oder
 übernommen, damit sie nie aus dem Gleichschritt mit dem geraten, was
 Gramps tatsächlich speichert.
 
-## Was GOQL nicht kann
+## Was GOQL nicht kann <a id="things-goql-cant-do"></a>
 
 GOQL ist ein kleines, festes Set an Bausteinen, keine vollständige
 Programmiersprache — alles außerhalb der obigen Muster wird mit einem
 Fehler abgelehnt statt geraten.
 
-## Mehr erfahren
+## Mehr erfahren <a id="learning-more"></a>
 
 Diese Seite deckt die alltäglichen Muster ab; der eigene „i“-Knopf des
 Suchfelds, neben dem Suchfeld jeder Ansicht, listet die genauen Felder

@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Architecture.de) · [Français](Architecture.fr)*
+🌐 *Also available in: [Deutsch](Architecture.de) · [Español](Architecture.es) · [Français](Architecture.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Architecture

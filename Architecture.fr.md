@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 103fab6fb4a0 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Architecture) · [Deutsch](Architecture.de)*
+🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # Architecture
@@ -13,7 +13,7 @@ rapide et collaboratif : un cache local, et une requête légère de
 synchronisation en direct superposée à un endpoint que `gramps-web-api`
 fournit déjà.
 
-## Cache local
+## Cache local <a id="local-first-cache"></a>
 
 Un build WASM de SQLite s'exécute dans le navigateur, reflétant les
 données du serveur dans des tables locales et les conservant dans
@@ -48,7 +48,7 @@ données. Si les données semblent un jour obsolètes après un changement
 de backend, les effacer manuellement : DevTools → Application →
 Storage → effacer les données du site (ou spécifiquement OPFS).
 
-## Synchronisation en direct
+## Synchronisation en direct <a id="live-sync"></a>
 
 Le client interroge l'endpoint déjà existant
 `GET /api/transactions/history/` de `gramps-web-api` (le journal
@@ -75,7 +75,7 @@ de couche de présence (qui consulte ou modifie quoi en ce moment) ni de
 navigateur d'historique côté utilisateur — voir
 [Feuille de route et limitations connues](Roadmap).
 
-## Organisation du dépôt
+## Organisation du dépôt <a id="repo-layout"></a>
 
 - **`app/`** — le client React de production : les dix vues de type
   d'objet (personne, famille, événement, lieu, dépôt, source, citation,
@@ -132,7 +132,7 @@ dedans, rétrocompatible), via
 [gramps-object-query-language](https://github.com/dsblank/gramps-object-query-language),
 la propre implémentation de GOQL — pas dans ce dépôt.
 
-## Les extensions exécutent du Python dans le navigateur
+## Les extensions exécutent du Python dans le navigateur <a id="add-ons-run-python-in-the-browser"></a>
 
 Les [Gramplets](Gramplets) — les extensions de l'application —
 s'exécutent sous [Pyodide](https://pyodide.org/) (CPython compilé en

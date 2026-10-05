@@ -1,6 +1,6 @@
 <!-- translated-from-sha: ba9dd59445f6 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](GOQL) · [Deutsch](GOQL.de)*
+🌐 *[English](GOQL) · [Deutsch](GOQL.de) · [Español](GOQL.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # GOQL
@@ -48,7 +48,7 @@ main, même syntaxe que toute cette page — une fois enregistrée et
 nommée, elle est réutilisée comme une case à cocher ordinaire à partir
 de là, jamais retapée.
 
-## L'idée de base
+## L'idée de base <a id="the-basic-idea"></a>
 
 Une requête s'écrit toujours dans le contexte d'une vue — Individu,
 Famille, Événement, et ainsi de suite — et n'est qu'une seule
@@ -77,7 +77,7 @@ Quelques symboles reviennent sans cesse :
 Les valeurs textuelles vont entre apostrophes simples (`'Smith'`) ; pas
 les nombres (`1968`).
 
-## Combiner des conditions
+## Combiner des conditions <a id="combining-conditions"></a>
 
 `and` exige que les deux côtés soient vrais ; `or` n'en a besoin que
 d'un. Les deux se lisent naturellement : `gender == Person.MALE and
@@ -98,7 +98,7 @@ aussi être enchaînées, comme le permet le vrai Python — `Date('Jan 1,
 strictement entre ces deux dates, en une ligne au lieu de deux jointes
 par `and`.
 
-## Correspondance de texte
+## Correspondance de texte <a id="matching-text"></a>
 
 Au-delà d'un simple `==`, quelques façons plus souples de faire
 correspondre du texte couvrent la plupart des recherches quotidiennes.
@@ -113,7 +113,7 @@ plus puissant — `regex(surname, '^[SD]')` trouve chaque Smith et Doyle
 d'un coup, quelque chose que `like(...)` ne peut pas exprimer sans
 écrire une condition séparée pour chaque lettre de départ.
 
-## Atteindre des fiches liées
+## Atteindre des fiches liées <a id="reaching-related-records"></a>
 
 Un champ n'a pas besoin de résider directement sur la fiche recherchée.
 `birth` et `death` mènent d'une personne à son événement de naissance
@@ -146,7 +146,7 @@ de fiches différents, se terminant au nom du lieu, tout en une seule
 ligne. Le même enchaînement fonctionne depuis n'importe quelle vue,
 dans toute combinaison que les relations ci-dessus permettent.
 
-## Collections : `any` et `len`
+## Collections : `any` et `len` <a id="collections-any-and-len"></a>
 
 Une personne a exactement un événement de naissance, mais un nombre
 quelconque d'enfants, de notes, de citations, ou de médias attachés —
@@ -175,7 +175,7 @@ requête ne peut actuellement suivre. « Chaque famille dont le père et
 le grand-père sont nés dans le même comté » n'est donc pas quelque
 chose que GOQL peut encore exprimer.
 
-## Références inverses : `backlinks`
+## Références inverses : `backlinks` <a id="reverse-references-backlinks"></a>
 
 Chaque collection ci-dessus mène *vers l'extérieur* — les propres
 enfants d'une famille, les propres notes d'une personne. `backlinks`
@@ -226,7 +226,7 @@ si « avant » signifie le contraire. Quand cette distinction compte,
 comparer plutôt `birth.date.modifier` à une constante nommée, comme
 `Date.MOD_ABOUT`.
 
-## Constantes nommées
+## Constantes nommées <a id="named-constants"></a>
 
 Certains champs, comme le genre d'une personne ou la confiance d'une
 citation, se comparent à une constante nommée plutôt qu'à un nombre
@@ -234,13 +234,13 @@ brut — `gender == Person.MALE` ou `confidence >= Citation.CONF_HIGH` —
 tirées directement de Gramps lui-même pour qu'elles ne dérivent jamais
 de ce que Gramps stocke réellement.
 
-## Ce que GOQL ne peut pas faire
+## Ce que GOQL ne peut pas faire <a id="things-goql-cant-do"></a>
 
 GOQL est un petit ensemble fixe de briques de base, pas un langage de
 programmation complet — tout ce qui sort des motifs ci-dessus est
 rejeté avec une erreur plutôt que deviné.
 
-## En savoir plus
+## En savoir plus <a id="learning-more"></a>
 
 Cette page couvre les motifs quotidiens ; le propre bouton « i » du
 champ de recherche, à côté du champ de recherche de chaque vue, liste

@@ -1,6 +1,6 @@
 <!-- translated-from-sha: f45b0134dbc7 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Gramplets) · [Français](Gramplets.fr)*
+🌐 *[English](Gramplets) · [Español](Gramplets.es) · [Français](Gramplets.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Gramplets und der Add-on-Store
@@ -24,7 +24,7 @@ Einstellungsbereich. Wie ein Diagramm aussieht ändern, wonach eine
 Abfrage sucht anpassen, oder eine ganz neue von Grund auf schreiben,
 alles ohne die App zu verlassen.
 
-## Durchsuchen und installieren
+## Durchsuchen und installieren <a id="browsing-and-installing"></a>
 
 Der Gramplet-Store ist ein durchsuchbarer Katalog innerhalb der App.
 Jeden Eintrag mit einem Klick installieren, aktualisieren oder
@@ -64,7 +64,7 @@ deshalb ein paar Sekunden dauern; spätere Läufe sind schnell. Ein
 eingeklappter Bereich kostet nichts, da Python erst beim Öffnen geladen
 wird.
 
-## Ein Gramplet schreiben
+## Ein Gramplet schreiben <a id="writing-a-gramplet"></a>
 
 Der Code eines Gramplets läuft in einer Sandbox mit bereits verfügbaren
 Funktionen und Objekten — keine Imports nötig, um an den Stammbaum zu
@@ -75,7 +75,7 @@ Einfachsten zum Fortgeschrittensten; dieselbe Referenz ist auch aus der
 App selbst heraus verfügbar, über die Hilfe-Schaltfläche (i)
 „Ein Gramplet schreiben“ im Gramplet-Editor.
 
-### Das kleinste nützliche Gramplet
+### Das kleinste nützliche Gramplet <a id="the-smallest-useful-gramplet"></a>
 
 ```python
 matches = people(
@@ -116,7 +116,7 @@ zeigt. `row()`, `html()` und `print()` lassen sich jeweils beliebig oft
 aufrufen, in beliebiger Reihenfolge — alles erscheint in der
 Reihenfolge, in der es hinzugefügt wurde.
 
-### Günstiges Zählen, ohne den Stammbaum herunterzuladen
+### Günstiges Zählen, ohne den Stammbaum herunterzuladen <a id="cheap-counting-without-downloading-the-tree"></a>
 
 ```python
 total_people = db.get_number_of_people()
@@ -130,7 +130,7 @@ werden keine Datensätze tatsächlich heruntergeladen. `db.
 get_number_of(object_type, where=...)` ist das bedingte Äquivalent,
 für wenn die Zählung selbst einen Filter braucht.
 
-### Über Beziehungen hinweg abfragen und für die Anzeige wieder herausreichen
+### Über Beziehungen hinweg abfragen und für die Anzeige wieder herausreichen <a id="reaching-across-relationships-in-a-query-and-back-out-for-display"></a>
 
 Eine `where=`-Bedingung kann über eine Beziehung reichen, um darauf zu
 *filtern* — das Geburtsereignis einer Person, der Vater einer Familie,
@@ -162,7 +162,7 @@ Sammlungen, einschließlich ihrer aktuellen Grenze (ein Sprung in eine
 Sammlung hinein, kein weiteres Verketten über das darin Enthaltene
 hinaus).
 
-### Auf den ausgewählten Datensatz reagieren
+### Auf den ausgewählten Datensatz reagieren <a id="reacting-to-the-selected-record"></a>
 
 ```python
 record = get_selected()
@@ -186,7 +186,7 @@ des Gramplets einschalten — ausgeschaltet (der Standard) funktioniert
 Mal ausgewählt war, als das Gramplet aus irgendeinem anderen Grund
 zufällig lief.
 
-### Auf den aktiven Filter reagieren
+### Auf den aktiven Filter reagieren <a id="reacting-to-the-active-filter"></a>
 
 Ein Gramplet kann seine eigene Abfrage über den gerade auf die Ansicht
 angewendeten Filter legen — entweder ins eigene Suchfeld der Ansicht
@@ -207,7 +207,7 @@ gibt nur einen `where_expr` passend zum eigenen Objekttyp der Ansicht
 zurück) und `listensToFilter: true`, damit sich das Gramplet
 tatsächlich neu rendert, wenn sich der Filter ändert.
 
-### Diagramme
+### Diagramme <a id="charts"></a>
 
 pygal, matplotlib und plotly sind alle vorgebündelt — ein schlichtes
 `import` (oder, für plotly, `from plotly.subplots import
@@ -222,7 +222,7 @@ ein oder zwei Felder gebraucht werden — `people()` bedeutet einen
 vollständigen Objekt-Netzwerkabruf pro Datensatz, was für ein Diagramm
 verschwenderisch ist, das nur, sagen wir, das Sterbealter plottet.
 
-### Nebeneinander-Layout
+### Nebeneinander-Layout <a id="side-by-side-layout"></a>
 
 ```python
 col1, col2 = st.columns([2, 1])
@@ -241,7 +241,7 @@ geschrieben wird (`row()`/`html()`/`print()`, oder ein anderer
 landet in dieser Spalte statt auf oberster Ebene; `col.write(x)`
 funktioniert genauso, ohne einen `with`-Block.
 
-### Ein Fremdpaket installieren
+### Ein Fremdpaket installieren <a id="installing-a-third-party-package"></a>
 
 ```python
 %pip install unidecode
@@ -258,7 +258,7 @@ brauchen es nicht, da sie vorgebündelt sind, aber die meisten kleinen,
 reinen Python-Hilfspakete auf PyPI installieren sich auf diese Weise
 problemlos.
 
-## Im Store veröffentlichen
+## Im Store veröffentlichen <a id="publishing-to-the-store"></a>
 
 Ein Ordner pro Gramplet in
 [`gramplet-store/`](https://github.com/dsblank/gramps-connect/tree/main/gramplet-store),
@@ -299,7 +299,7 @@ passt zu seinem Ordner, `version` sieht wie Semver aus, `code.py` nicht
 leer) und schlägt beim ersten Problem laut fehl, statt einen defekten
 Katalog zu veröffentlichen.
 
-## Was Gramplets noch nicht können
+## Was Gramplets noch nicht können <a id="what-gramplets-cant-do-yet"></a>
 
 Gramplets sind gegenüber dem Stammbaum heute nur lesend — sie können
 abfragen (`filter()`/`get_object()`), aber keine Objekte bearbeiten

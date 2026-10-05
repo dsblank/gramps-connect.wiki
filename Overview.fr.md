@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 186e220e1ab0 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Overview) · [Deutsch](Overview.de)*
+🌐 *[English](Overview) · [Deutsch](Overview.de) · [Español](Overview.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # Aperçu
@@ -26,7 +26,7 @@ direct décrites ci-dessous prennent tout leur sens (voir
 la seule différence est de savoir si quelqu'un d'autre se trouve dans
 l'arbre avec vous.
 
-## Travailler ensemble
+## Travailler ensemble <a id="working-together"></a>
 
 - **Savoir dans quel arbre vous êtes.** L'en-tête nomme l'arbre actif à
   côté du logo Gramps Connect, donc si vous êtes connecté à plus d'un
@@ -113,10 +113,10 @@ l'arbre avec vous.
   affiche celle-ci à la place, et revient silencieusement à l'anglais
   pour toute page pas encore traduite. La navigation de la barre
   latérale est traduite de la même façon. Ce wiki entier a désormais des
-  traductions complètes en allemand et en français ; d'autres langues
-  sont prévues.
+  traductions complètes en allemand, en français et en espagnol ;
+  d'autres langues sont prévues.
 
-## Raconter l'histoire
+## Raconter l'histoire <a id="telling-the-story"></a>
 
 - **Récits de vie générés automatiquement.** Pour n'importe quelle
   personne ou famille, l'application assemble un diaporama narratif de
@@ -135,7 +135,7 @@ l'arbre avec vous.
   écran et cliquer directement sur un visage ou un objet étiqueté pour
   sauter directement à la page de cette personne ou de cette fiche.
 
-## Explorer votre arbre
+## Explorer votre arbre <a id="exploring-your-tree"></a>
 
 - **Aller dans le détail sans perdre sa place.** Choisir une personne
   (ou une famille, un lieu, un événement…) dans une liste, et tout ce
@@ -402,7 +402,7 @@ l'arbre avec vous.
   comme son propre point de repère dans l'arbre, sur lequel s'appuient
   la page d'accueil et certaines extensions communautaires.
 
-## Éditer
+## Éditer <a id="editing"></a>
 
 Cliquer sur le bouton de modification de n'importe quelle fiche ouvre
 son formulaire d'édition complet — une personne, une famille, un
@@ -432,7 +432,7 @@ sélectionner deux fiches du même type et choisir Fusionner. Voir
 [Modèle de données et édition](Data-Model-and-Editing#merging-duplicate-records)
 pour savoir comment les conflits entre les deux sont gérés.
 
-## Extensions communautaires, écrites et modifiables en Python
+## Extensions communautaires, écrites et modifiables en Python <a id="community-add-ons-written-and-editable-in-python"></a>
 
 En plus des fonctionnalités intégrées, il existe un catalogue
 consultable de petits outils que d'autres personnes ont écrits et
@@ -455,7 +455,7 @@ au milieu d'une page web — véritablement inhabituel pour un logiciel de
 généalogie, où « personnaliser » signifie normalement attendre que
 quelqu'un d'autre ajoute la fonctionnalité voulue.
 
-## Rapidité
+## Rapidité <a id="speed"></a>
 
 Une fois qu'une partie de votre arbre a été consultée, l'application
 s'en souvient, donc parcourir, trier et rechercher redeviennent
@@ -464,7 +464,7 @@ milliers de personnes, où ce genre de recherche peut sinon prendre très
 longtemps. Voir [Architecture](Architecture#local-first-cache) pour
 comment le cache local rend cela possible.
 
-## Encore en croissance
+## Encore en croissance <a id="still-growing"></a>
 
 Gramps Connect est en développement actif, et il y a des choses qu'il
 vaut la peine de savoir ne sont pas encore là — à commencer par trouver
@@ -472,7 +472,7 @@ et fusionner les fiches en double. Voir
 [Feuille de route et limitations connues](Roadmap) pour le tableau plus
 complet.
 
-## Partie de la famille Gramps
+## Partie de la famille Gramps <a id="part-of-the-gramps-family"></a>
 
 Gramps Connect lit et écrit les mêmes formats de fichiers que Gramps
 Desktop et gramps-web (GEDCOM et Gramps XML), un arbre peut donc

@@ -1,6 +1,6 @@
 <!-- translated-from-sha: ae14bcf9957b -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Development) · [Deutsch](Development.de)*
+🌐 *[English](Development) · [Deutsch](Development.de) · [Español](Development.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # Développement
@@ -12,7 +12,7 @@ empaquetée) ou [Déploiement](Deploying) (exécuter la forme de
 production conteneurisée). Voir d'abord [Architecture](Architecture)
 pour comment les pièces s'assemblent.
 
-## Premiers pas
+## Premiers pas <a id="getting-started"></a>
 
 ```sh
 npm install                 # installe le workspace (app/ + packages/gramps-date)
@@ -49,7 +49,7 @@ construit ont atterri dans le master de
 `gramps-project/gramps-web-api` — un fork ou une branche plus ancienne
 renvoie un 404 pour chacun d'eux.
 
-## Fixtures de développement
+## Fixtures de développement <a id="dev-fixtures"></a>
 
 `dev-fixtures/` contient de véritables backends `gramps-web-api` pour
 faire tourner `app/` localement contre eux. Ils ne font pas partie du
@@ -79,7 +79,7 @@ fixture se connecte comme `gramps`/`gramps`.
   l'extension `SharedPostgreSQL` en plus de tout ce dont les fixtures
   SQLite ont besoin.
 
-## Construire les wheels de Gramplet
+## Construire les wheels de Gramplet <a id="building-gramplet-wheels"></a>
 
 Les [Gramplets](Gramplets) exécutent du Python dans le navigateur sous
 Pyodide, contre des wheels construits localement que l'étape
@@ -94,7 +94,7 @@ python3 scripts/build-gramps-wheel.py   # gramps.gen.lib comme wheel Pyodide
 node app/scripts/copy-wasm.mjs          # les enregistre dans public/pyodide/
 ```
 
-## Tester
+## Tester <a id="testing"></a>
 
 ```sh
 npm run test -w app         # Vitest : logique pure de store/sync, pas de rendu complet de l'application
@@ -115,7 +115,7 @@ aucune étape séparée n'est nécessaire pour garder sa propre
 instantanée JSON des préréglages synchronisée, cela se passe
 automatiquement.
 
-## Traductions
+## Traductions <a id="translations"></a>
 
 Les chaînes d'interface de `app/` passent par `t()`
 (`app/src/i18n/i18n.ts`), ce qui reflète la propre approche de
@@ -164,7 +164,7 @@ vue/colonne dans `app/src/store/views.ts`, données d'API dynamiques,
 appels `notifications.show()`) nécessite à la place un `t(...)` manuel
 à l'endroit où le composant correspondant le rend.
 
-## Contribuer
+## Contribuer <a id="contributing"></a>
 
 Les discussions ont lieu sur le
 [forum Discourse de Gramps](https://gramps.discourse.group/) ; les
@@ -172,7 +172,7 @@ issues et pull requests contre le
 [dépôt gramps-connect](https://github.com/dsblank/gramps-connect) sont
 les bienvenues.
 
-## Licence
+## Licence <a id="license"></a>
 
 AGPL-3.0-or-later, assortie à `gramps-web-api` et `gramps-web`.
 `packages/gramps-date` traduit du code GPL-2.0-or-later du cœur de

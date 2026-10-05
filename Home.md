@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Home.de) · [Français](Home.fr)*
+🌐 *Also available in: [Deutsch](Home.de) · [Español](Home.es) · [Français](Home.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Gramps Connect

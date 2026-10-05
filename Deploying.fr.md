@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 98ab31947227 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Deploying) · [Deutsch](Deploying.de)*
+🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # Déploiement
@@ -46,7 +46,7 @@ publié), `app` (gunicorn, sert le frontend + `/api/*`), `worker`
 `postgres` (données d'arbre via SharedPostgreSQL), `redis` (broker
 Celery).
 
-## L'exécuter localement
+## L'exécuter localement <a id="running-it-locally"></a>
 
 ```sh
 cp deploy/.env.example deploy/.env    # puis le modifier -- voir les commentaires du fichier
@@ -56,7 +56,7 @@ docker compose -f deploy/docker-compose.yml --env-file deploy/.env up -d --build
 Puis visiter `https://localhost` (Caddy s'émet automatiquement un
 certificat local auto-signé — accepter l'avertissement du navigateur).
 
-## L'exécuter sur un vrai hôte
+## L'exécuter sur un vrai hôte <a id="running-it-on-a-real-host"></a>
 
 Construire une fois sur les runners de GitHub plutôt que sur l'hôte
 (`gh workflow run build-docker.yml`, ou le déclencher depuis l'onglet
@@ -73,7 +73,7 @@ Faire pointer un domaine vers l'hôte et modifier `deploy/Caddyfile`
 (voir [TLS](#tls) ci-dessous) pour obtenir un vrai certificat au lieu
 de l'auto-signé.
 
-## Commandes Docker
+## Commandes Docker <a id="docker-commands"></a>
 
 Toutes les commandes ci-dessous supposent d'être à la racine du dépôt.
 `docker compose` est la forme plugin ; si votre installation Docker n'a
@@ -104,7 +104,7 @@ docker compose -f deploy/docker-compose.yml down -v
 docker compose -f deploy/docker-compose.yml exec app sh
 ```
 
-### Identifiants de connexion : ce déploiement vs. la version autonome
+### Identifiants de connexion : ce déploiement vs. la version autonome <a id="login-credentials-this-deploy-vs-the-standalone-build"></a>
 
 Ce déploiement Docker n'a **pas de mot de passe par défaut** — vous
 définissez vous-même `GRAMPSWEB_ADMIN_USER`/`GRAMPSWEB_ADMIN_PASSWORD`
@@ -117,7 +117,7 @@ déploiement Docker) : il sème toujours un compte fixe `admin`/`admin`,
 ce qui est acceptable là puisque c'est une démo locale jetable, pas
 quelque chose exposé sur un vrai serveur.
 
-## Configuration initiale : l'admin semé
+## Configuration initiale : l'admin semé <a id="first-time-setup-the-seeded-admin"></a>
 
 Au premier démarrage (la première fois que les volumes
 `app-users`/`app-db` sont vides), le point d'entrée :
@@ -186,7 +186,7 @@ vient d'être créé — les jetons existants émis avant une affectation à
 un arbre ne le porteront pas, donc se déconnecter/reconnecter si une
 session déjà ouverte a été réutilisée.
 
-## Importer des données (par ex. `example.gramps`, avec médias)
+## Importer des données (par ex. `example.gramps`, avec médias) <a id="importing-data-eg-examplegramps-with-media"></a>
 
 ```sh
 TOKEN=$(curl -sk -X POST https://localhost/api/token/ \
@@ -266,7 +266,7 @@ vrai domaine `https://`, puis
 `docker compose -f deploy/docker-compose.yml up -d` pour prendre en
 compte les deux changements.
 
-## Exécuter gramps-web à côté de Gramps Connect
+## Exécuter gramps-web à côté de Gramps Connect <a id="running-gramps-web-alongside-gramps-connect"></a>
 
 Non branché par défaut (pas de service `grampsweb` dans
 `docker-compose.yml`), mais utile à savoir : puisque le backend est une
@@ -305,7 +305,7 @@ publié sur son propre port (soit directement, par ex.
 style `:8443 { reverse_proxy grampsweb:80 }` dans `deploy/Caddyfile`
 pour un TLS assorti au service `app`).
 
-## Remarques
+## Remarques <a id="notes"></a>
 
 - Les données persistent dans des volumes Docker nommés (`app-db`,
   `app-media`, `app-indexdir`, `app-users`, `app-secret`, `app-cache`,

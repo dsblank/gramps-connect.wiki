@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 186e220e1ab0 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Overview) · [Français](Overview.fr)*
+🌐 *[English](Overview) · [Español](Overview.es) · [Français](Overview.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Übersicht
@@ -26,7 +26,7 @@ Live-Zusammenarbeits-Funktionen erst richtig zur Geltung (siehe
 der einzige Unterschied ist, ob noch jemand anderes gleichzeitig im
 Stammbaum ist.
 
-## Gemeinsam arbeiten
+## Gemeinsam arbeiten <a id="working-together"></a>
 
 - **Wissen, in welchem Stammbaum man ist.** Die Kopfzeile nennt den
   aktiven Stammbaum neben dem Gramps-Connect-Logo, sodass bei mehreren
@@ -106,13 +106,13 @@ Stammbaum ist.
   Dokumentation diese an statt des Originals, und fällt für jede noch
   nicht übersetzte Seite stillschweigend auf Englisch zurück. Die
   Navigation in der Seitenleiste wird genauso übersetzt. Dieses ganze
-  Wiki hat inzwischen vollständige deutsche und französische
-  Übersetzungen; weitere Sprachen sind geplant.
+  Wiki hat inzwischen vollständige deutsche, französische und
+  spanische Übersetzungen; weitere Sprachen sind geplant.
 - **Ein Ausgangsperson.** Eine bestimmte Person als eigenen Bezugspunkt
   im Stammbaum festlegen, auf den die Startseite und einige
   Community-Add-ons aufbauen.
 
-## Die Geschichte erzählen
+## Die Geschichte erzählen <a id="telling-the-story"></a>
 
 - **Automatisch erzeugte Lebensgeschichten.** Für jede Person oder
   Familie stellt die App eine erzählende Diaschau ihres Lebens zusammen —
@@ -132,7 +132,7 @@ Stammbaum ist.
   Gesicht oder Objekt klicken, um direkt zur Seite dieser Person oder
   dieses Datensatzes zu springen.
 
-## Den Stammbaum erkunden
+## Den Stammbaum erkunden <a id="exploring-your-tree"></a>
 
 - **In die Tiefe gehen, ohne den Überblick zu verlieren.** Eine Person
   (oder Familie, Ort, Ereignis, …) aus einer Liste auswählen, und alles
@@ -388,7 +388,7 @@ Stammbaum ist.
   als auch in der Liste des Überlagerungs-Panels, statt als unbetitelte
   Region zu erscheinen.
 
-## Bearbeiten
+## Bearbeiten <a id="editing"></a>
 
 Ein Klick auf die Bearbeiten-Schaltfläche eines beliebigen Datensatzes
 öffnet dessen vollständiges Bearbeitungsformular — Person, Familie,
@@ -418,7 +418,7 @@ Datensätze desselben Typs auswählen und Zusammenführen wählen. Siehe
 [Datenmodell und Bearbeitung](Data-Model-and-Editing#merging-duplicate-records)
 dafür, wie Konflikte zwischen beiden behandelt werden.
 
-## Community-Add-ons, in Python geschrieben und bearbeitbar
+## Community-Add-ons, in Python geschrieben und bearbeitbar <a id="community-add-ons-written-and-editable-in-python"></a>
 
 Neben den eingebauten Funktionen gibt es einen durchsuchbaren Katalog
 kleiner Werkzeuge, die andere Leute geschrieben und geteilt haben — nicht
@@ -439,7 +439,7 @@ Python-Umgebung mitten in einer Webseite — für Ahnenforschungs-Software
 ausgesprochen ungewöhnlich, wo „Anpassen“ normalerweise heißt, darauf zu
 warten, dass jemand anderes die gewünschte Funktion einbaut.
 
-## Geschwindigkeit
+## Geschwindigkeit <a id="speed"></a>
 
 Sobald ein Teil des Stammbaums einmal angesehen wurde, merkt die App
 sich das, sodass Durchsuchen, Sortieren und Suchen sich danach sofort
@@ -448,7 +448,7 @@ diese Art der Suche sonst sehr lange dauern kann. Siehe
 [Architektur](Architecture#local-first-cache) dafür, wie der lokale
 Zwischenspeicher das ermöglicht.
 
-## Noch im Wachsen
+## Noch im Wachsen <a id="still-growing"></a>
 
 Gramps Connect wird aktiv weiterentwickelt, und es gibt Dinge, von denen
 man wissen sollte, dass sie noch fehlen — allen voran das Finden und
@@ -456,7 +456,7 @@ Zusammenführen doppelter Datensätze. Siehe
 [Roadmap und bekannte Einschränkungen](Roadmap) für das vollständigere
 Bild.
 
-## Teil der Gramps-Familie
+## Teil der Gramps-Familie <a id="part-of-the-gramps-family"></a>
 
 Gramps Connect liest und schreibt dieselben Dateiformate wie Gramps
 Desktop und gramps-web (GEDCOM und Gramps XML), sodass ein Stammbaum

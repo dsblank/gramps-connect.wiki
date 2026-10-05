@@ -1,6 +1,6 @@
 <!-- translated-from-sha: ae14bcf9957b -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Development) · [Français](Development.fr)*
+🌐 *[English](Development) · [Español](Development.es) · [Français](Development.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Entwicklung
@@ -11,7 +11,7 @@ verpackte Desktop-Version ausführen) oder [Bereitstellung](Deploying)
 (die containerisierte Produktionsform ausführen). Zuerst
 [Architektur](Architecture) lesen, wie die Teile zusammenpassen.
 
-## Erste Schritte
+## Erste Schritte <a id="getting-started"></a>
 
 ```sh
 npm install                 # installiert den Workspace (app/ + packages/gramps-date)
@@ -77,7 +77,7 @@ bereits befüllten Stammbaum. Jede Fixture meldet sich als
   Add-on `SharedPostgreSQL` zusätzlich zu allem, was die
   SQLite-Fixtures brauchen.
 
-## Gramplet-Wheels bauen
+## Gramplet-Wheels bauen <a id="building-gramplet-wheels"></a>
 
 [Gramplets](Gramplets) führen Python im Browser unter Pyodide aus, gegen
 lokal gebaute Wheels, die der postinstall-Schritt von `npm install`
@@ -91,7 +91,7 @@ python3 scripts/build-gramps-wheel.py   # gramps.gen.lib als Pyodide-Wheel
 node app/scripts/copy-wasm.mjs          # registriert sie in public/pyodide/
 ```
 
-## Testen
+## Testen <a id="testing"></a>
 
 ```sh
 npm run test -w app         # Vitest: reine Store-/Sync-Logik, kein vollständiges App-Rendering
@@ -112,7 +112,7 @@ gramps-web-api selbst läuft); kein separater Schritt nötig, um die
 eigene JSON-Momentaufnahme der Voreinstellungen synchron zu halten,
 das passiert automatisch.
 
-## Übersetzungen
+## Übersetzungen <a id="translations"></a>
 
 Die UI-Zeichenketten von `app/` laufen über `t()`
 (`app/src/i18n/i18n.ts`), was den eigenen Ansatz von
@@ -163,7 +163,7 @@ dynamische API-Daten, `notifications.show()`-Aufrufe), braucht
 stattdessen ein manuelles `t(...)` an der Stelle, an der die
 jeweilige Komponente es rendert.
 
-## Mitwirken
+## Mitwirken <a id="contributing"></a>
 
 Diskussionen finden im
 [Gramps-Discourse-Forum](https://gramps.discourse.group/) statt; Issues
@@ -171,7 +171,7 @@ und Pull Requests gegen das
 [gramps-connect-Repository](https://github.com/dsblank/gramps-connect)
 sind willkommen.
 
-## Lizenz
+## Lizenz <a id="license"></a>
 
 AGPL-3.0-or-later, passend zu `gramps-web-api` und `gramps-web`.
 `packages/gramps-date` übersetzt GPL-2.0-or-later-Code von Gramps core

@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 2e3eb6d89e8c -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Installing) · [Français](Installing.fr)*
+🌐 *[English](Installing) · [Español](Installing.es) · [Français](Installing.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Installation (gramps-connect-desktop)
@@ -70,7 +70,7 @@ Für ältere Intel-basierte Macs (vor Apple Silicon). Dieselben Schritte
 wie oben bei Apple Silicon, aber stattdessen
 `gramps-connect-desktop-macos-intel.zip` herunterladen.
 
-## Linux (.deb — Debian, Ubuntu und Derivate)
+## Linux (.deb — Debian, Ubuntu und Derivate) <a id="linux-deb--debian-ubuntu-and-derivatives"></a>
 
 1. Die `.deb`-Datei (`gramps-connect-desktop_*_amd64.deb`) vom
    [neuesten Release](https://github.com/dsblank/gramps-connect/releases/latest)
@@ -89,7 +89,7 @@ wie oben bei Apple Silicon, aber stattdessen
    `admin` / `admin`.
 5. Zum Deinstallieren: `sudo apt remove gramps-connect-desktop`.
 
-## Linux (.rpm — Fedora, RHEL, AlmaLinux und Derivate)
+## Linux (.rpm — Fedora, RHEL, AlmaLinux und Derivate) <a id="linux-rpm--fedora-rhel-almalinux-and-derivatives"></a>
 
 1. Die `.rpm`-Datei (`gramps-connect-desktop-*.x86_64.rpm`) vom
    [neuesten Release](https://github.com/dsblank/gramps-connect/releases/latest)
@@ -107,7 +107,7 @@ wie oben bei Apple Silicon, aber stattdessen
    `admin` / `admin`.
 5. Zum Deinstallieren: `sudo dnf remove gramps-connect-desktop`.
 
-## Konfiguration
+## Konfiguration <a id="configuration"></a>
 
 gramps-connect-desktop funktioniert ganz ohne Konfiguration. Der einzige
 optionale Regler ist ausgehende E-Mail: standardmäßig schlägt alles, was
@@ -157,7 +157,7 @@ ausschließen möchte, wenn etwas seltsam aussieht:
 ./gramps-connect-desktop --browser
 ```
 
-## Fehlerbehebung
+## Fehlerbehebung <a id="troubleshooting"></a>
 
 - **Windows SmartScreen („Windows hat den Computer geschützt“)** —
   erwartet, da dieser Build nicht code-signiert ist. Auf **Weitere

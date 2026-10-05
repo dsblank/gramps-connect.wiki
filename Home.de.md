@@ -2,7 +2,7 @@
 <!-- Diese Seite ist eine deutsche Übersetzung von Home.md. Wenn sie
      veraltet aussieht, vergleiche mit der englischen Originalseite. -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Home) · [Français](Home.fr)*
+🌐 *[English](Home) · [Español](Home.es) · [Français](Home.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Gramps Connect
@@ -25,7 +25,7 @@ Unterschied ist, ob noch jemand anderes gleichzeitig im Stammbaum ist.
 Dieses Wiki beschreibt, was die App tut, wie sie aufgebaut ist, und wie
 man sie betreibt oder weiterentwickelt.
 
-## Die App nutzen
+## Die App nutzen <a id="using-the-app"></a>
 
 - **[Übersicht](Overview)** — ein Rundgang durch das, was Gramps Connect
   tatsächlich bietet: Live-Zusammenarbeit, automatisch generierte
@@ -53,7 +53,7 @@ man sie betreibt oder weiterentwickelt.
 - **[FAQ](FAQ)** — häufige Fragen zum Desktop-Build, zur Datensicherheit
   und zum Vergleich mit Gramps Desktop.
 
-## Mitwirken und Entwicklung
+## Mitwirken und Entwicklung <a id="building-and-contributing"></a>
 
 - **[Architektur](Architecture)** — wie der lokale Cache und die
   Live-Synchronisierung tatsächlich funktionieren und wie das Repository
@@ -66,7 +66,7 @@ man sie betreibt oder weiterentwickelt.
 - **[Roadmap und bekannte Einschränkungen](Roadmap)** — was noch fehlt und
   woran aktiv gearbeitet wird.
 
-## Teil der Gramps-Familie
+## Teil der Gramps-Familie <a id="part-of-the-gramps-family"></a>
 
 Gramps Connect liest und schreibt dieselben Dateiformate wie Gramps
 Desktop und gramps-web (GEDCOM und Gramps XML), sodass ein Stammbaum

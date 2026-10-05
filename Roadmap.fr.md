@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 4f19138eacbf -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Roadmap) · [Deutsch](Roadmap.de)*
+🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # Feuille de route et limitations connues
@@ -10,7 +10,7 @@ lieux honnête de ce qui n'est pas encore là, tiré de la propre liste
 des points ouverts du projet — utile pour décider si cela couvre déjà
 ce dont vous avez besoin, ou pour choisir où contribuer.
 
-## Plus grandes lacunes aujourd'hui
+## Plus grandes lacunes aujourd'hui <a id="biggest-gaps-today"></a>
 
 - **La couverture d'édition n'est pas complète.** Place et Note ont
   chacun des champs manquants spécifiques. Voir
@@ -21,7 +21,7 @@ La fusion de fiches en double est prise en charge pour tous les types
 sauf Étiquette (qui fusionne côté client à la place) — voir
 [Modèle de données et édition](Data-Model-and-Editing#merging-duplicate-records).
 
-## Architecture et orientation produit
+## Architecture et orientation produit <a id="architecture-and-product-direction"></a>
 
 - **Une couche de présence** (qui consulte ou modifie quoi en ce
   moment) est prévue comme un mécanisme délibérément éphémère, en
@@ -58,7 +58,7 @@ sauf Étiquette (qui fusionne côté client à la place) — voir
   système de design, et la recherche-comme-navigation sont toutes des
   directions envisagées, pas encore planifiées.
 
-## Idées de fonctionnalités et arriéré
+## Idées de fonctionnalités et arriéré <a id="feature-ideas-and-backlog"></a>
 
 - Permettre aux Gramplets de modifier ou créer des objets, pas
   seulement de les lire (en lecture seule actuellement via
@@ -101,7 +101,7 @@ sauf Étiquette (qui fusionne côté client à la place) — voir
   chacune besoin de leur propre lieu, puisque la date d'un lieu réside
   sur son nom (principal).
 
-## CI et contrôle de build
+## CI et contrôle de build <a id="ci-and-build-gating"></a>
 
 Un workflow `CI` s'exécute désormais à chaque push et pull request :
 tests, vérification de type, et un build, pour qu'un commit défectueux
@@ -115,7 +115,7 @@ ajouter un est suivie comme travail ouvert. Voir
 [Développement](Development#testing) pour les commandes de test et de
 vérification de type que CI exécute.
 
-## Où vit cette liste
+## Où vit cette liste <a id="where-this-list-lives"></a>
 
 Cette page est une photographie instantanée. La version faisant
 autorité, mise à jour en continu, est `TODO.md` dans le

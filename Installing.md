@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Installing.de) · [Français](Installing.fr)*
+🌐 *Also available in: [Deutsch](Installing.de) · [Español](Installing.es) · [Français](Installing.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Installing (gramps-connect-desktop)

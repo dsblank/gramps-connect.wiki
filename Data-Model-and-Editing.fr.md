@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 5bf3f2ec1948 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de)*
+🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # Modèle de données et édition
@@ -30,7 +30,7 @@ gramps-web, et Gramps Connect (voir
 types de fiches et les champs que Gramps XML et GEDCOM portent déjà —
 Gramps Connect n'en ajoute ni n'en retire aucun.
 
-## Parcourir
+## Parcourir <a id="browsing"></a>
 
 Choisir une fiche dans une liste, et tout ce qui s'y rapporte —
 événements, famille, photos, notes, sources — apparaît à côté. Cliquer
@@ -39,7 +39,7 @@ liste et la sélection d'origine restent où elles étaient, quelle que
 soit la profondeur atteinte (voir
 [Aperçu](Overview#exploring-your-tree)).
 
-## Éditer
+## Éditer <a id="editing"></a>
 
 Cliquer sur le bouton de modification de n'importe quelle fiche ouvre
 son formulaire d'édition complet pour les propres détails de cette
@@ -53,13 +53,13 @@ personne existante sans ouvrir un formulaire complet, ou en retirer une
 déjà liée. Ils ne changent que ce à quoi une fiche est connectée, pas
 les propres détails de la fiche.
 
-## Ce qui est entièrement modifiable aujourd'hui
+## Ce qui est entièrement modifiable aujourd'hui <a id="whats-fully-editable-today"></a>
 
 Les fiches **Person** et **Family** sont les plus complètes, avec une
 exception notable : les ordinances mormones (LDS) sont entièrement en
 lecture seule — aucune modification, ajout, ou détachement.
 
-## Ce qui est partiellement modifiable, par type
+## Ce qui est partiellement modifiable, par type <a id="whats-partially-editable-by-type"></a>
 
 - **Place** — la hiérarchie englobante/parente d'un lieu peut
   désormais être remplie via une recherche Wikidata (rechercher par
@@ -122,7 +122,7 @@ lecture seule — aucune modification, ajout, ou détachement.
   qu'il lie par chemin relatif ne se charge, puisque seul ce fichier
   est disponible, pas un dossier de fichiers frères).
 
-## Fusionner des fiches en double
+## Fusionner des fiches en double <a id="merging-duplicate-records"></a>
 
 Tout type de fiche sauf Étiquette peut être fusionné : sélectionner
 deux fiches du même type (ctrl/cmd-clic dans une liste), puis
@@ -139,7 +139,7 @@ lui-même, fusionner deux étiquettes est donc géré côté client à la
 place — tout ce qui portait l'étiquette abandonnée est réétiqueté avec
 la survivante, qui est ensuite supprimée.
 
-## Consulter l'historique des modifications
+## Consulter l'historique des modifications <a id="viewing-edit-history"></a>
 
 Chaque fiche a un bouton Historique à côté de ses liens
 Carte/Chronologie/Graphe. Il ouvre un journal des propres
@@ -158,7 +158,7 @@ rééditer la fiche à la main pour revenir en arrière. Voir
 [Feuille de route et limitations connues](Roadmap) pour l'état de la
 question.
 
-## Lacunes transversales
+## Lacunes transversales <a id="cross-cutting-gaps"></a>
 
 - **Les champs GrampsType sont surtout du texte libre.** Le type de
   relation de Family, et le propre `type` de Attribute/Url, ont un

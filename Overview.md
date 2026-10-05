@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Overview.de) · [Français](Overview.fr)*
+🌐 *Also available in: [Deutsch](Overview.de) · [Español](Overview.es) · [Français](Overview.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Overview
@@ -111,8 +111,8 @@ only difference is whether anyone else is in the tree with you.
   e.g. `Home.de.md` — Documentation shows that instead, falling back to
   English silently for any page not yet translated. The sidebar
   navigation is translated the same way. This whole wiki has complete
-  German and French translations as of now; more languages are
-  planned.
+  German, French, and Spanish translations as of now; more languages
+  are planned.
 
 ## Telling the story
 
