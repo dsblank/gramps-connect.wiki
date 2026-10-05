@@ -1,6 +1,6 @@
 <!-- translated-from-sha: f45b0134dbc7 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Gramplets) · [Deutsch](Gramplets.de) · [Français](Gramplets.fr)*
+🌐 *[English](Gramplets) · [Deutsch](Gramplets.de) · [Français](Gramplets.fr) · [简体中文](Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Gramplets y la tienda de complementos

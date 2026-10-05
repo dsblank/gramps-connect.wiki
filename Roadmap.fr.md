@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 4f19138eacbf -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es)*
+🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Feuille de route et limitations connues

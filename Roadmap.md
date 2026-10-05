@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [Français](Roadmap.fr)*
+🌐 *Also available in: [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [Français](Roadmap.fr) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Roadmap and Known Limitations

@@ -1,6 +1,6 @@
-<!-- translated-from-sha: 4f2ceb3442f1 -->
+<!-- translated-from-sha: 20eeaa43df8b -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Overview) · [Español](Overview.es) · [Français](Overview.fr)*
+🌐 *[English](Overview) · [Español](Overview.es) · [Français](Overview.fr) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Übersicht
@@ -136,8 +136,9 @@ Stammbaum ist.
   Dokumentation diese an statt des Originals, und fällt für jede noch
   nicht übersetzte Seite stillschweigend auf Englisch zurück. Die
   Navigation in der Seitenleiste wird genauso übersetzt. Dieses ganze
-  Wiki hat inzwischen vollständige deutsche, französische und
-  spanische Übersetzungen; weitere Sprachen sind geplant.
+  Wiki hat inzwischen vollständige deutsche, französische, spanische
+  und vereinfacht-chinesische Übersetzungen; weitere Sprachen sind
+  geplant.
 - **Ein Ausgangsperson.** Eine bestimmte Person als eigenen Bezugspunkt
   im Stammbaum festlegen, auf den die Startseite und einige
   Community-Add-ons aufbauen.

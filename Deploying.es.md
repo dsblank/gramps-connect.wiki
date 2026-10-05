@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 98ab31947227 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Français](Deploying.fr)*
+🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Français](Deploying.fr) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Despliegue

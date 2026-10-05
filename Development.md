@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Development.de) · [Español](Development.es) · [Français](Development.fr)*
+🌐 *Also available in: [Deutsch](Development.de) · [Español](Development.es) · [Français](Development.fr) · [简体中文](Development.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Development

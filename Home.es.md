@@ -2,7 +2,7 @@
 <!-- Esta página es una traducción al español de Home.md. Si parece
      desactualizada, compárela con la página original en inglés. -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Home) · [Deutsch](Home.de) · [Français](Home.fr)*
+🌐 *[English](Home) · [Deutsch](Home.de) · [Français](Home.fr) · [简体中文](Home.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Gramps Connect
