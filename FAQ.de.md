@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 6f873b40fec1 -->
+<!-- translated-from-sha: 10c6350067e3 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Español](FAQ.es) · [Français](FAQ.fr)*
 <!-- wiki-i18n:available-in:end -->
@@ -50,9 +50,16 @@ sofern sie nicht bewusst eingerichtet wird.
 
 Ja — Stammbäume → Importieren … nimmt eine Gramps-XML-Datei
 (`.gramps`) oder GEDCOM-Datei (`.ged`), genau wie die echte
-Bereitstellung. Nur nicht als einzige Kopie behandeln — trotzdem ein
-Backup aufbewahren, wie man es bei jedem Werkzeug tun sollte, das noch
-aktiv weiterentwickelt wird.
+Bereitstellung. Der Vorschauschritt listet auf, was die Datei enthält,
+und zeigt — falls der Importer mit etwas davon Probleme hatte (meist
+GEDCOM-Zeilen, die er nicht versteht) — diesen Bericht an, mit den
+betroffenen Zeilennummern der Datei und einer Kopieren-Schaltfläche,
+bevor man sich auf den Import festlegt. Meldet auch der eigentliche
+Import Probleme, zeigt der Dialog sie an, bevor neu geladen wird, statt
+sofort neu zu laden. (Der Bericht braucht einen gramps-web-api-Server ab
+v3.23.0; ältere Server lassen ihn einfach weg.) Nur nicht als einzige
+Kopie behandeln — trotzdem ein Backup aufbewahren, wie man es bei jedem
+Werkzeug tun sollte, das noch aktiv weiterentwickelt wird.
 
 ## Löscht ein Upgrade von gramps-connect-desktop meine Daten? <a id="does-upgrading-gramps-connect-desktop-wipe-my-data"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 6f873b40fec1 -->
+<!-- translated-from-sha: 10c6350067e3 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Español](FAQ.es)*
 <!-- wiki-i18n:available-in:end -->
@@ -50,7 +50,15 @@ désactivé sauf à le configurer délibérément.
 ## Puis-je importer mon véritable arbre familial dans gramps-connect-desktop ? <a id="can-i-import-my-real-family-tree-into-gramps-connect-desktop"></a>
 
 Oui — Arbres généalogiques → Importer… accepte un fichier Gramps XML
-(`.gramps`) ou GEDCOM (`.ged`), comme le vrai déploiement. Simplement
+(`.gramps`) ou GEDCOM (`.ged`), comme le vrai déploiement. Son étape
+d'aperçu liste ce que contient le fichier et, si l'importateur a eu du
+mal avec une partie (le plus souvent des lignes GEDCOM qu'il ne comprend
+pas), affiche ce rapport — avec les numéros de ligne concernés du
+fichier et un bouton Copier — avant que vous ne vous engagiez à
+importer. Si l'import réel signale lui aussi des problèmes, la boîte de
+dialogue les affiche avant de recharger au lieu de recharger
+directement. (Le rapport nécessite un serveur gramps-web-api v3.23.0 ou
+ultérieur ; les serveurs plus anciens l'omettent simplement.) Simplement
 ne pas le traiter comme votre seule copie — garder une sauvegarde dans
 tous les cas, comme il se doit pour tout outil encore en développement
 actif.

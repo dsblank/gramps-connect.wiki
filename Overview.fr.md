@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 186e220e1ab0 -->
+<!-- translated-from-sha: 4f2ceb3442f1 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Deutsch](Overview.de) · [Español](Overview.es)*
 <!-- wiki-i18n:available-in:end -->
@@ -86,18 +86,47 @@ l'arbre avec vous.
   bouton Voir, pas seulement téléchargés — voir
   [Modèle de données et édition](Data-Model-and-Editing.fr#whats-partially-editable-by-type)
   pour savoir quels formats.
+  Un export qui a dû laisser quelque chose de côté — l'export GEDCOM 7
+  signale par exemple les données pour lesquelles GEDCOM 7 n'a pas de
+  place — l'indique dans une notification jaune « Export prêt », et la
+  liste complète est jointe au fichier exporté sous forme de note, de
+  sorte que quiconque l'ouvre dans la vue Sortie voit ce qui manque.
+  Choisir Ne pas enregistrer supprime cette note avec le fichier. (Cela
+  nécessite un serveur gramps-web-api v3.23.0 ou ultérieur.)
 - **Administration par le propriétaire de l'arbre.** Le propriétaire
   d'un arbre obtient depuis le menu utilisateur une boîte de dialogue
   d'administration, avec un onglet « Mon arbre » couvrant le nom de
   l'arbre et son utilisation par rapport aux quotas de personnes/médias
   configurés, et un onglet « Utilisateurs » à côté pour gérer les
   comptes de cet arbre.
+- **Clés d'API.** Menu utilisateur → Clés d'API… liste les clés qui
+  permettent à Gramps sur votre ordinateur, ou à un autre programme,
+  d'ouvrir votre arbre généalogique, avec leur date de création et de
+  dernière utilisation. Créez-en une avec un nom comme « Gramps sur mon
+  portable », copiez-la une fois, et collez-la là où le programme demande
+  une clé d'API Gramps Web (`GRAMPS_WEB_API_KEY`). Supprimer une clé ne
+  coupe l'accès qu'à ce programme ou cet ordinateur, par ex. un portable
+  perdu. Une clé peut lire et modifier l'arbre, mais pas changer votre
+  compte. Les clés que Gramps Web Sync crée pour lui-même apparaissent
+  aussi ici. Sur un serveur antérieur à gramps-web-api 3.23.0, la boîte
+  de dialogue propose à la place de copier la clé de votre session
+  actuelle, qui a un accès complet, n'expire jamais et ne peut pas être
+  supprimée ensuite, pas même en changeant votre mot de passe.
 - **Informations sur le chercheur.** Aide → Chercheur affiche les
   coordonnées du chercheur responsable de l'arbre (nom, adresse,
   téléphone, e-mail) — les informations que les en-têtes d'export GEDCOM
   portent traditionnellement. Tout le monde sur l'arbre peut les
   consulter ; un bouton Modifier pour les changer n'apparaît que pour le
   propriétaire de l'arbre.
+- **Informations système pour les rapports de bogue.** Aide →
+  Informations système affiche les versions de tout ce qui est en jeu
+  (Gramps, Gramps Web API, Gramps Connect, Gramps Object Query Language)
+  et les fonctionnalités du serveur qui influent sur ce que vous voyez,
+  comme la configuration ou non de l'e-mail et les fichiers qui ont des
+  vignettes, avec un bouton Copier pour coller le tout dans un rapport.
+  Un administrateur du site, ou le propriétaire d'un serveur à arbre
+  unique, voit aussi une section Avertissements listant les paramètres
+  du serveur obsolètes et ce qu'il faut utiliser à la place.
 - **Ce wiki, sans quitter l'application.** Aide → Documentation ouvre
   les pages de ce wiki à l'intérieur de l'application elle-même —
   navigation dans la barre latérale, liens internes entre les pages,
@@ -259,7 +288,10 @@ l'arbre avec vous.
   forme d'image PNG, la même idée que l'export de diagramme de Gramps
   desktop d'origine. Chaque part affiche une date de naissance sous le
   nom de la personne, et une date de décès également dès qu'il y a assez
-  de place pour une troisième ligne. Un troisième style « Générations » montre les parents
+  de place pour une troisième ligne. Ctrl+glisser (ou Cmd+glisser)
+  n'importe où sur l'éventail — dans l'un ou l'autre mode d'ombrage — le
+  fait tourner librement autour de son centre, pour amener une branche
+  donnée en haut. Un troisième style « Générations » montre les parents
   d'une personne et leur rangée complète de fratrie — y compris les
   demi-frères/sœurs, beaux-frères/sœurs et frères/sœurs adoptifs, que le
   diagramme d'ascendance ordinaire n'a absolument pas la place de
@@ -420,7 +452,11 @@ Pour des changements plus petits et quotidiens, les boutons « + » et
 « − » sont un raccourci : attacher une citation, une photo ou une
 personne existante sans ouvrir un formulaire complet, ou en retirer une
 déjà liée. Ils ne changent que ce à quoi une fiche est connectée, pas
-les propres détails de la fiche.
+les propres détails de la fiche. Le « + » de chaque section se trouve
+juste à côté de son titre (survolez-le pour voir ce qu'il ajoute, par
+ex. « Ajouter un enfant »), de sorte qu'une fiche aux sections
+majoritairement vides reste compacte. Les étiquettes s'affichent elles
+aussi sur la ligne de leur titre, à côté de leur propre « + ».
 
 Tous les champs de tous les types de fiches ne sont pas encore
 modifiables — voir

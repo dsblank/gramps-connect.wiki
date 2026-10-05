@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 5bf3f2ec1948 -->
+<!-- translated-from-sha: dbbd994cc1b0 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr)*
 <!-- wiki-i18n:available-in:end -->
@@ -50,7 +50,11 @@ Für kleinere, alltägliche Änderungen sind die Schaltflächen „+“ und „�
 eine Abkürzung: eine bestehende Fundstelle, ein Foto oder eine Person
 anhängen, ohne ein vollständiges Formular zu öffnen, oder eine bereits
 verknüpfte entfernen. Sie ändern nur, womit ein Datensatz verbunden ist,
-nicht dessen eigene Details.
+nicht dessen eigene Details. Das „+“ jedes Abschnitts sitzt direkt neben
+dessen Überschrift (mit der Maus darüberfahren zeigt, was es hinzufügt,
+z. B. „Kind hinzufügen“), sodass ein Datensatz mit überwiegend leeren
+Abschnitten kompakt bleibt. Markierungen stehen ebenfalls in der Zeile
+ihrer Überschrift, neben ihrem eigenen „+“.
 
 ## Was heute vollständig bearbeitbar ist <a id="whats-fully-editable-today"></a>
 

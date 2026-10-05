@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 186e220e1ab0 -->
+<!-- translated-from-sha: 4f2ceb3442f1 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Español](Overview.es) · [Français](Overview.fr)*
 <!-- wiki-i18n:available-in:end -->
@@ -83,16 +83,46 @@ Stammbaum ist.
   nicht nur herunterladen — siehe
   [Datenmodell und Bearbeitung](Data-Model-and-Editing.de#whats-partially-editable-by-type)
   für welche Formate.
+  Ein Export, der etwas weglassen musste — der GEDCOM-7-Export meldet zum
+  Beispiel Daten, für die GEDCOM 7 keinen Platz hat —, sagt das in einem
+  gelben Hinweis „Export bereit“, und die vollständige Liste wird der
+  exportierten Datei als Notiz angehängt, sodass jeder, der sie in der
+  Ausgabe-Ansicht öffnet, sieht, was fehlt. Nicht speichern entfernt
+  diese Notiz zusammen mit der Datei. (Das braucht einen
+  gramps-web-api-Server ab v3.23.0.)
 - **Verwaltung durch den Stammbaum-Eigentümer.** Der Eigentümer eines
   Stammbaums bekommt über das Benutzermenü einen Verwaltungsdialog mit
   einem Reiter „Mein Stammbaum“ für Namen und Auslastung gegenüber
   eingerichteten Personen-/Medienkontingenten sowie einem Reiter
   „Benutzer“ daneben zur Kontenverwaltung für diesen Stammbaum.
+- **API-Schlüssel.** Benutzermenü → API-Schlüssel … listet die Schlüssel
+  auf, mit denen Gramps auf dem eigenen Rechner oder ein anderes Programm
+  den Stammbaum öffnen kann, jeweils mit Erstellungs- und letztem
+  Nutzungsdatum. Einen mit einem Namen wie „Gramps auf meinem Laptop“
+  anlegen, einmal kopieren und dort einfügen, wo das Programm nach einem
+  Gramps-Web-API-Schlüssel fragt (`GRAMPS_WEB_API_KEY`). Das Entfernen
+  eines Schlüssels sperrt nur dieses Programm bzw. diesen Rechner aus,
+  z. B. einen verlorenen Laptop. Ein Schlüssel kann den Stammbaum lesen
+  und bearbeiten, aber nicht das Benutzerkonto ändern. Schlüssel, die
+  Gramps Web Sync für sich selbst anlegt, erscheinen hier ebenfalls. Auf
+  einem Server älter als gramps-web-api 3.23.0 bietet der Dialog
+  stattdessen an, den Schlüssel der aktuellen Sitzung zu kopieren — der
+  hat vollen Zugriff, läuft nie ab und lässt sich später nicht entfernen,
+  nicht einmal durch eine Passwortänderung.
 - **Forscherangaben.** Hilfe → Forscher zeigt die Kontaktdaten der für
   den Stammbaum zuständigen Forschungsperson (Name, Adresse, Telefon,
   E-Mail) — die Angaben, die GEDCOM-Exportköpfe üblicherweise enthalten.
   Jeder im Stammbaum kann sie ansehen; eine Bearbeiten-Schaltfläche zum
   Ändern erscheint nur für den Eigentümer des Stammbaums.
+- **Systeminformationen für Fehlerberichte.** Hilfe → Systeminformationen
+  zeigt die Versionen aller Beteiligten (Gramps, Gramps Web API, Gramps
+  Connect, Gramps Object Query Language) und die Serverfunktionen, die
+  beeinflussen, was man sieht — etwa ob E-Mail eingerichtet ist und
+  welche Dateien Vorschaubilder bekommen —, mit einer
+  Kopieren-Schaltfläche zum Einfügen in einen Bericht. Ein
+  Site-Administrator oder der Eigentümer eines Servers mit nur einem
+  Stammbaum sieht außerdem einen Abschnitt „Warnungen“ mit allen
+  veralteten Servereinstellungen und was stattdessen zu verwenden ist.
 - **Dieses Wiki, ohne die App zu verlassen.** Hilfe → Dokumentation
   öffnet die Seiten dieses Wikis innerhalb der App selbst — Navigation in
   der Seitenleiste, appinterne Links zwischen Seiten, Bilder — statt in
@@ -252,7 +282,9 @@ Stammbaum ist.
   nach demselben Prinzip wie der Diagrammexport im ursprünglichen
   Gramps-Desktop. Jedes Segment zeigt ein Geburtsdatum unter dem Namen der
   Person an, und, wo genug Platz für eine dritte Zeile ist, auch ein
-  Sterbedatum. Ein dritter Stil, „Generationen“, zeigt die Eltern einer Person und ihre
+  Sterbedatum. Strg+Ziehen (oder Cmd+Ziehen) irgendwo auf dem Fächer — in
+  beiden Schattierungsmodi — dreht ihn frei um seinen eigenen Mittelpunkt,
+  um einen bestimmten Zweig nach oben zu bringen. Ein dritter Stil, „Generationen“, zeigt die Eltern einer Person und ihre
   vollständige Geschwisterreihe — einschließlich Halb-, Stief- und
   Adoptivgeschwistern, für die das gewöhnliche Vorfahrendiagramm gar
   keinen Platz hat — mit einem „+“ zum weiteren Ausklappen: eine
@@ -407,7 +439,11 @@ Für kleinere, alltägliche Änderungen sind die Schaltflächen „+“ und „�
 eine Abkürzung: eine bestehende Fundstelle, ein Foto oder eine Person
 anhängen, ohne ein vollständiges Formular zu öffnen, oder eine bereits
 verknüpfte entfernen. Sie ändern nur, womit ein Datensatz verbunden ist,
-nicht dessen eigene Details.
+nicht dessen eigene Details. Das „+“ jedes Abschnitts sitzt direkt neben
+dessen Überschrift (mit der Maus darüberfahren zeigt, was es hinzufügt,
+z. B. „Kind hinzufügen“), sodass ein Datensatz mit überwiegend leeren
+Abschnitten kompakt bleibt. Markierungen stehen ebenfalls in der Zeile
+ihrer Überschrift, neben ihrem eigenen „+“.
 
 Noch ist nicht jedes Feld jedes Datensatztyps bearbeitbar — siehe
 [Datenmodell und Bearbeitung](Data-Model-and-Editing.de) für den genauen

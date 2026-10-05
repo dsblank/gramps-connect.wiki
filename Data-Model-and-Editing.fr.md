@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 5bf3f2ec1948 -->
+<!-- translated-from-sha: dbbd994cc1b0 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es)*
 <!-- wiki-i18n:available-in:end -->
@@ -51,7 +51,11 @@ Pour des changements plus petits et quotidiens, les boutons « + » et
 « − » sont un raccourci : attacher une citation, une photo ou une
 personne existante sans ouvrir un formulaire complet, ou en retirer une
 déjà liée. Ils ne changent que ce à quoi une fiche est connectée, pas
-les propres détails de la fiche.
+les propres détails de la fiche. Le « + » de chaque section se trouve
+juste à côté de son titre (survolez-le pour voir ce qu'il ajoute, par
+ex. « Ajouter un enfant »), de sorte qu'une fiche aux sections
+majoritairement vides reste compacte. Les étiquettes s'affichent elles
+aussi sur la ligne de leur titre, à côté de leur propre « + ».
 
 ## Ce qui est entièrement modifiable aujourd'hui <a id="whats-fully-editable-today"></a>
 
