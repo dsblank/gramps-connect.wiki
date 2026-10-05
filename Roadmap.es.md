@@ -13,12 +13,12 @@ dónde contribuir.
 ## Las mayores carencias hoy <a id="biggest-gaps-today"></a>
 
 - **La edición no está completa.** A Lugar y a Nota les faltan campos
-  concretos. Consulte [Modelo de datos y edición](Data-Model-and-Editing)
+  concretos. Consulte [Modelo de datos y edición](Data-Model-and-Editing.es)
   para ver el desglose completo, tipo por tipo.
 
 La fusión de registros duplicados está disponible para todos los tipos
 excepto Etiqueta (que se fusiona en el cliente); véase
-[Modelo de datos y edición](Data-Model-and-Editing#merging-duplicate-records).
+[Modelo de datos y edición](Data-Model-and-Editing.es#merging-duplicate-records).
 
 ## Arquitectura y dirección del producto <a id="architecture-and-product-direction"></a>
 
@@ -26,20 +26,20 @@ excepto Etiqueta (que se fusiona en el cliente); véase
   momento) está prevista como un mecanismo deliberadamente efímero, en
   memoria/Redis, separado de la ruta de sincronización duradera basada en
   el historial de transacciones que se describe en
-  [Arquitectura](Architecture#live-sync).
+  [Arquitectura](Architecture.es#live-sync).
 - **Autenticación/permisos.** `app/` tiene un formulario de inicio de
   sesión mínimo que usa credenciales reales (nada fijo en el código fuera
-  de la [versión de escritorio](Installing)), pero todavía no gestiona la
+  de la [versión de escritorio](Installing.es)), pero todavía no gestiona la
   rotación de tokens de actualización ni su caducidad. La clase `Auth` de
   gramps-web es la referencia que se está siguiendo.
 - **La experiencia de fusión/conflictos** ante ediciones realmente
   simultáneas del mismo objeto es una cuestión de diseño abierta, aún sin
   resolver; el entorno de prueba `dev-fixtures/layer3-sync/` (véase
-  [Desarrollo](Development#dev-fixtures)) existe precisamente para
+  [Desarrollo](Development.es#dev-fixtures)) existe precisamente para
   ejercitar este escenario. Al guardar, ahora se detecta si un registro
   cambió en el servidor desde que se abrió su formulario de edición y se
   rechaza sobrescribirlo (véase
-  [Modelo de datos y edición](Data-Model-and-Editing#cross-cutting-gaps)),
+  [Modelo de datos y edición](Data-Model-and-Editing.es#cross-cutting-gaps)),
   pero eso es *detección* de conflictos, no resolución: todavía no hay
   forma de ver las dos versiones lado a lado ni de fusionarlas.
 - **Una carencia de delegación de filtros en `gramps-web-api`**: el
@@ -48,7 +48,7 @@ excepto Etiqueta (que se fusiona en el cliente); véase
   `filter`/`rules`/`gql`/`oql`, un problema de rendimiento conocido en
   árboles muy grandes. Un endpoint más nuevo, `ObjectQueryResource` (del
   que dependen los propios endpoints `/query/` de Gramps Connect y
-  [GOQL](GOQL)), ya delega realmente en SQL por otra ruta de código; si
+  [GOQL](GOQL.es)), ya delega realmente en SQL por otra ruta de código; si
   eso hace innecesario corregir el endpoint antiguo sigue siendo una
   cuestión abierta.
 - Un rediseño completo de la interfaz del modelo de objetos, un sistema de
@@ -67,7 +67,7 @@ excepto Etiqueta (que se fusiona en el cliente); véase
   la infraestructura de Weblate que ya tiene Gramps.
 - Elementos visitados recientemente.
 - **Deshacer**, ahora que el historial de cambios por objeto (véase
-  [Modelo de datos y edición](Data-Model-and-Editing#viewing-edit-history))
+  [Modelo de datos y edición](Data-Model-and-Editing.es#viewing-edit-history))
   da a la interfaz un lugar desde el que ofrecerlo; una implementación
   real seguiría necesitando su propia revisión de corrección y de manejo
   de conflictos (qué significa «deshacer» cuando otra persona ha editado
@@ -87,7 +87,7 @@ excepto Etiqueta (que se fusiona en el cliente); véase
   están relacionados; si la imagen se desvincula más tarde de todo lo
   demás que la referencia, la superposición se rompería sin aviso.
 - La edición de nombres alternativos de Lugar (véase
-  [Modelo de datos y edición](Data-Model-and-Editing#whats-partially-editable-by-type))
+  [Modelo de datos y edición](Data-Model-and-Editing.es#whats-partially-editable-by-type))
   también permitiría que la visibilidad por fechas de una superposición
   del mapa se leyera de un nombre alternativo concreto en lugar de exigir
   un registro de lugar distinto por época; hoy, dos superposiciones con
@@ -105,7 +105,7 @@ siguen siendo de activación manual (necesitan subir imágenes a un
 registro o runners específicos de cada plataforma, y no vale la pena
 gastarlos en cada commit). Todavía no hay ningún linter (ESLint/Prettier)
 configurado en el repositorio; si añadir uno se sigue como trabajo
-pendiente. Consulte [Desarrollo](Development#testing) para ver los
+pendiente. Consulte [Desarrollo](Development.es#testing) para ver los
 comandos de pruebas y de comprobación de tipos que ejecuta la CI.
 
 ## Dónde vive esta lista <a id="where-this-list-lives"></a>

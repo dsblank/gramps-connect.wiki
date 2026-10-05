@@ -26,7 +26,7 @@ richtet sich an alle, die eine solche Bedingung schreiben möchten — keine
 Programmiererfahrung nötig.
 
 GOQL treibt außerdem die Aufrufe `filter()`/`db.get_number_of()` von
-[Gramplets](Gramplets) sowie das Argument `where=` von
+[Gramplets](Gramplets.de) sowie das Argument `where=` von
 `people()`/`families()`/usw. an — dieselbe Syntax, die man bei
 eingeschaltetem Kontrollkästchen ins Suchfeld tippen würde, funktioniert
 auch aus dem Python-Code eines Add-ons heraus. (`db.get_number_of()`/das

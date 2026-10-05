@@ -7,7 +7,7 @@
 
 Gramps Connect arbeitet mit demselben Objektmodell wie Gramps selbst. Es
 gibt zehn Datensatztypen, jeder mit eigener Listenansicht, eigenem
-durchsuchbarem Suchfeld (standardmäßig reiner Text, oder [GOQL](GOQL)
+durchsuchbarem Suchfeld (standardmäßig reiner Text, oder [GOQL](GOQL.de)
 über ein Kontrollkästchen) und eigenem REST-Endpunkt auf
 `gramps-web-api`:
 
@@ -26,7 +26,7 @@ durchsuchbarem Suchfeld (standardmäßig reiner Text, oder [GOQL](GOQL)
 
 Da ein Stammbaum frei zwischen Gramps Desktop, gramps-web und Gramps
 Connect wechseln kann (siehe
-[Übersicht](Overview#part-of-the-gramps-family)), sind das genau die
+[Übersicht](Overview.de#part-of-the-gramps-family)), sind das genau die
 Datensatztypen und Felder, die Gramps XML und GEDCOM ohnehin schon
 tragen — Gramps Connect fügt keine hinzu und entfernt keine.
 
@@ -36,7 +36,7 @@ Einen Datensatz aus einer Liste auswählen, und alles Zugehörige —
 Ereignisse, Familie, Fotos, Notizen, Quellen — erscheint daneben. In
 eines davon klicken, öffnet dessen eigene Details darunter, während die
 Liste und die ursprüngliche Auswahl dort bleiben, wo sie waren, egal wie
-tief man geht (siehe [Übersicht](Overview#exploring-your-tree)).
+tief man geht (siehe [Übersicht](Overview.de#exploring-your-tree)).
 
 ## Bearbeiten <a id="editing"></a>
 
@@ -96,7 +96,7 @@ schreibgeschützt — kein Bearbeiten, Hinzufügen oder Loslösen.
   tragen, mit demselben Datumseditor, den Ereignisse und Fundstellen
   verwenden — das ist es, was die datumsbasierte Sichtbarkeit der
   Kartenüberlagerungs-Funktion ausliest (siehe
-  [Übersicht](Overview#exploring-your-tree)). Weiterhin fehlend:
+  [Übersicht](Overview.de#exploring-your-tree)). Weiterhin fehlend:
   alternative Namen (Hinzufügen/Bearbeiten/Entfernen — die eigene
   `alt_names`-Liste eines Orts wird schreibgeschützt angezeigt, hat aber
   keinen Editor; jeder Eintrag ist ein eigener Name mit eigenem
@@ -148,13 +148,13 @@ Seite auf einmal. Auf einen Eintrag klicken, um genau zu sehen, was sich
 geändert hat: ein feldweiser Vorher/Nachher-Vergleich, nicht nur die
 Tatsache, dass sich etwas geändert hat. Das ist die nachträgliche
 Ergänzung zur Live-Synchronisierung (siehe
-[Architektur](Architecture#live-sync)), die nur Änderungen zeigt,
+[Architektur](Architecture.de#live-sync)), die nur Änderungen zeigt,
 während sie eintreffen; beide lesen aus demselben
 Transaktionsprotokoll von `gramps-web-api`.
 
 Es gibt noch kein Rückgängig — eine Änderung rückgängig zu machen
 bedeutet, den Datensatz von Hand zurückzubearbeiten. Siehe
-[Roadmap und bekannte Einschränkungen](Roadmap) für den aktuellen Stand
+[Roadmap und bekannte Einschränkungen](Roadmap.de) für den aktuellen Stand
 dazu.
 
 ## Übergreifende Lücken <a id="cross-cutting-gaps"></a>
@@ -174,5 +174,5 @@ dazu.
   oder die beiden Bearbeitungen zusammenzuführen; man muss einfach neu
   öffnen und die eigene Änderung wiederholen.
 
-Siehe [Roadmap und bekannte Einschränkungen](Roadmap) für den Stand der
+Siehe [Roadmap und bekannte Einschränkungen](Roadmap.de) für den Stand der
 aktiven Arbeit daran.

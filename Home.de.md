@@ -27,43 +27,43 @@ man sie betreibt oder weiterentwickelt.
 
 ## Die App nutzen <a id="using-the-app"></a>
 
-- **[Übersicht](Overview)** — ein Rundgang durch das, was Gramps Connect
+- **[Übersicht](Overview.de)** — ein Rundgang durch das, was Gramps Connect
   tatsächlich bietet: Live-Zusammenarbeit, automatisch generierte
   Lebensgeschichten, Foto-Verschlagwortung, Suche, Diagramme, Karten,
   Bearbeitung und den Add-on-Katalog.
-- **[Installation (gramps-connect-desktop)](Installing)** — den
+- **[Installation (gramps-connect-desktop)](Installing.de)** — den
   Einzelbenutzer-Desktop-Build unter Windows, macOS oder Linux
   herunterladen und ausführen.
-- **[Bereitstellung](Deploying)** — die echte, server-gehostete
+- **[Bereitstellung](Deploying.de)** — die echte, server-gehostete
   Mehrbenutzer-Version für eine gemeinsam genutzte Familie betreiben.
-- **[Nachrichten](Messaging)** — Diskussionen: Themenstränge mit einem
+- **[Nachrichten](Messaging.de)** — Diskussionen: Themenstränge mit einem
   Titel, optional mit beliebig vielen Datensätzen verknüpft, für alles
   vom kurzen Kommentar zu einem Datensatz bis zum vollständigen
   Forschungsziel mit gesammelten Quellen und Zitaten.
-- **[GOQL: die Such-Abfragesprache](GOQL)** — der optionale,
+- **[GOQL: die Such-Abfragesprache](GOQL.de)** — der optionale,
   leistungsfähigere Modus (ein Kontrollkästchen entfernt) für die
   Suchleiste jeder Listenansicht, um den Stammbaum mit Verknüpfungen und
   Rückverweisen zu filtern, die eine reine Textsuche nicht ausdrücken
   kann.
-- **[Gramplets und der Add-on-Store](Gramplets)** — kleine, editierbare
+- **[Gramplets und der Add-on-Store](Gramplets.de)** — kleine, editierbare
   Python-Programme, die im Browser laufen und die App erweitern.
-- **[Datenmodell und Bearbeitung](Data-Model-and-Editing)** — die zehn
+- **[Datenmodell und Bearbeitung](Data-Model-and-Editing.de)** — die zehn
   Datensatztypen, mit denen Gramps Connect arbeitet, und eine ehrliche
   Übersicht, was heute vollständig editierbar ist und was noch nicht.
-- **[FAQ](FAQ)** — häufige Fragen zum Desktop-Build, zur Datensicherheit
+- **[FAQ](FAQ.de)** — häufige Fragen zum Desktop-Build, zur Datensicherheit
   und zum Vergleich mit Gramps Desktop.
 
 ## Mitwirken und Entwicklung <a id="building-and-contributing"></a>
 
-- **[Architektur](Architecture)** — wie der lokale Cache und die
+- **[Architektur](Architecture.de)** — wie der lokale Cache und die
   Live-Synchronisierung tatsächlich funktionieren und wie das Repository
   aufgebaut ist.
-- **[Unter der Haube](Under-the-Hood)** — kleinere Implementierungsdetails
+- **[Unter der Haube](Under-the-Hood.de)** — kleinere Implementierungsdetails
   und Fallstricke, etwa was im Browser gespeichert wird und wie es
   abgegrenzt ist.
-- **[Entwicklung](Development)** — eine Entwicklungsumgebung einrichten,
+- **[Entwicklung](Development.de)** — eine Entwicklungsumgebung einrichten,
   testen und Übersetzungen.
-- **[Roadmap und bekannte Einschränkungen](Roadmap)** — was noch fehlt und
+- **[Roadmap und bekannte Einschränkungen](Roadmap.de)** — was noch fehlt und
   woran aktiv gearbeitet wird.
 
 ## Teil der Gramps-Familie <a id="part-of-the-gramps-family"></a>

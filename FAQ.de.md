@@ -8,15 +8,15 @@
 ## Wie unterscheidet sich gramps-connect-desktop von der serverbasierten Bereitstellung? <a id="how-does-gramps-connect-desktop-differ-from-the-server-based-deployment"></a>
 
 gramps-connect-desktop ist die eigenständige Version (siehe
-[Installation](Installing)). Eine Datei bündelt das Frontend von
-[`app/`](Architecture) und das Backend von `gramps-web-api` zusammen mit
+[Installation](Installing.de)). Eine Datei bündelt das Frontend von
+[`app/`](Architecture.de) und das Backend von `gramps-web-api` zusammen mit
 SQLite, läuft komplett auf dem eigenen Rechner und lauscht nur auf
 `127.0.0.1` — nichts davon ist über ein Netzwerk erreichbar, und es hat
 immer genau einen fest eingebauten Benutzer (`admin`/`admin`). Es ist
 dafür da, Gramps Connect auf dem eigenen Rechner auszuprobieren, nicht
 um einen Stammbaum mit jemand anderem zu teilen.
 
-[`deploy/`](Deploying) ist die echte Mehrbenutzer-Form: ein
+[`deploy/`](Deploying.de) ist die echte Mehrbenutzer-Form: ein
 containerisiertes `app/` + `gramps-web-api`-Backend, unterlegt mit
 echtem Postgres, vorgeschaltet mit Caddy für TLS, gedacht dafür,
 wirklich irgendwo gehostet zu werden — echte Geheimnisse, eine echte
@@ -43,7 +43,7 @@ Nein. Es lauscht nur auf `127.0.0.1`, Telemetrie ist deaktiviert, und
 alles, was es speichert, liegt in `~/.gramps-connect-desktop` auf dem
 eigenen Rechner. Die eine Opt-in-Ausnahme ist ausgehende E-Mail
 (Passwort zurücksetzen usw.) — siehe
-[Installation#configuration](Installing#configuration) — die aus ist,
+[Installation#configuration](Installing.de#configuration) — die aus ist,
 sofern sie nicht bewusst eingerichtet wird.
 
 ## Kann ich meinen echten Familienstammbaum in gramps-connect-desktop importieren? <a id="can-i-import-my-real-family-tree-into-gramps-connect-desktop"></a>
@@ -63,11 +63,11 @@ da ist. Diesen Ordner selbst löschen, für einen wirklich sauberen Neustart.
 ## Kann gramps-web (das andere Gramps-Web-Frontend) gegen dasselbe Backend laufen? <a id="can-gramps-web-the-other-gramps-web-frontend-run-against-the-same-backend"></a>
 
 Ja, für die Server-Bereitstellung. Das Backend in
-[Bereitstellung](Deploying) ist eine schlichte, unveränderte
+[Bereitstellung](Deploying.de) ist eine schlichte, unveränderte
 `gramps-web-api`-Instanz, `gramps-project/gramps-web` kann also
 ebenfalls darauf zeigen — dieselben Daten, dieselben Stammbäume/
 Benutzer, nur eine andere Oberfläche auf einem anderen Port. Siehe
-[Bereitstellung#running-gramps-web-alongside-gramps-connect](Deploying#running-gramps-web-alongside-gramps-connect)
+[Bereitstellung#running-gramps-web-alongside-gramps-connect](Deploying.de#running-gramps-web-alongside-gramps-connect)
 dafür, wie man das einrichtet.
 
 ## Welche genealogischen Dateiformate unterstützt Gramps Connect? <a id="what-genealogy-file-formats-does-gramps-connect-support"></a>
@@ -79,20 +79,20 @@ zwischen allen dreien wechseln.
 ## Kann ich Gramps Connect in mehr als einem Browser-Tab gleichzeitig geöffnet haben? <a id="can-i-have-gramps-connect-open-in-more-than-one-browser-tab-at-once"></a>
 
 Ja — jeder Tab ist ein unabhängiger Client desselben
-`gramps-web-api`-Backends (siehe [Architektur](Architecture)); Tabs
+`gramps-web-api`-Backends (siehe [Architektur](Architecture.de)); Tabs
 sprechen nie miteinander und speichern die Stammbaumdaten auch nicht
 selbst. An unterschiedlichen Personen, Orten oder Ereignissen in
 unterschiedlichen Tabs zu arbeiten, ist völlig sicher und verursacht
 vernachlässigbare Last — die einzige Hintergrundaktivität jedes Tabs
 ist die kleine Abfrage der Live-Synchronisierung alle paar Sekunden
-(siehe [Architektur#live-sync](Architecture#live-sync)).
+(siehe [Architektur#live-sync](Architecture.de#live-sync)).
 
 Zwei Dinge machen das wirklich sicher, nicht nur „meistens in Ordnung“:
 
 - **Speicherung ist so abgegrenzt, dass Tabs sich nicht in die Quere
   kommen können.** Der Login lebt in tab-eigenem `sessionStorage`,
   jeder Tab startet also seine eigene Sitzung (siehe
-  [Unter der Haube](Under-the-Hood#browser-storage-sessionstorage-vs-localstorage)).
+  [Unter der Haube](Under-the-Hood.de#browser-storage-sessionstorage-vs-localstorage)).
   Das Einzige, was Tabs sich *teilen*, sind kleine
   `localStorage`-Oberflächen-Einstellungen (Spaltenbreiten, zuletzt
   aufgeklappter Stammbaum-Knoten, …) — nie genealogische Daten.
@@ -130,4 +130,4 @@ Diskussionen finden im
 [Gramps-Discourse-Forum](https://gramps.discourse.group/) statt; Issues
 und Pull Requests gegen das
 [gramps-connect-Repository](https://github.com/dsblank/gramps-connect)
-sind willkommen. Siehe [Entwicklung](Development#contributing).
+sind willkommen. Siehe [Entwicklung](Development.de#contributing).

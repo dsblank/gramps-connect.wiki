@@ -8,15 +8,15 @@
 ## En quoi gramps-connect-desktop diffère-t-il du déploiement basé sur serveur ? <a id="how-does-gramps-connect-desktop-differ-from-the-server-based-deployment"></a>
 
 gramps-connect-desktop est la version autonome (voir
-[Installation](Installing)). Un seul fichier regroupe le frontend de
-[`app/`](Architecture) et le backend de `gramps-web-api` avec SQLite,
+[Installation](Installing.fr)). Un seul fichier regroupe le frontend de
+[`app/`](Architecture.fr) et le backend de `gramps-web-api` avec SQLite,
 s'exécute entièrement sur votre propre machine, et n'écoute que sur
 `127.0.0.1` — rien n'est accessible via un réseau, et il a toujours
 exactement un utilisateur fixé en dur (`admin`/`admin`). C'est fait
 pour essayer Gramps Connect sur votre propre machine, pas pour partager
 un arbre avec quelqu'un d'autre.
 
-[`deploy/`](Deploying) est la véritable forme multi-utilisateur : un
+[`deploy/`](Deploying.fr) est la véritable forme multi-utilisateur : un
 `app/` conteneurisé + backend `gramps-web-api` adossé à un véritable
 Postgres, devant lequel se trouve Caddy pour le TLS, destiné à être
 réellement hébergé quelque part — de vrais secrets, un vrai
@@ -44,7 +44,7 @@ Non. Il n'écoute que sur `127.0.0.1`, la télémétrie est désactivée, et
 tout ce qu'il stocke réside dans `~/.gramps-connect-desktop` sur votre
 propre machine. La seule exception, à activation volontaire, est
 l'e-mail sortant (réinitialisation de mot de passe, etc.) — voir
-[Installation#configuration](Installing#configuration) — qui est
+[Installation#configuration](Installing.fr#configuration) — qui est
 désactivé sauf à le configurer délibérément.
 
 ## Puis-je importer mon véritable arbre familial dans gramps-connect-desktop ? <a id="can-i-import-my-real-family-tree-into-gramps-connect-desktop"></a>
@@ -64,11 +64,11 @@ qui est déjà là. Supprimer ce dossier vous-même pour repartir de zéro.
 ## gramps-web (l'autre frontend web de Gramps) peut-il tourner contre le même backend ? <a id="can-gramps-web-the-other-gramps-web-frontend-run-against-the-same-backend"></a>
 
 Oui, pour le déploiement serveur. Le backend dans
-[Déploiement](Deploying) est une instance `gramps-web-api` ordinaire et
+[Déploiement](Deploying.fr) est une instance `gramps-web-api` ordinaire et
 non modifiée, `gramps-project/gramps-web` peut donc aussi y pointer —
 mêmes données, mêmes arbres/utilisateurs, juste une interface
 différente sur un port différent. Voir
-[Déploiement#running-gramps-web-alongside-gramps-connect](Deploying#running-gramps-web-alongside-gramps-connect)
+[Déploiement#running-gramps-web-alongside-gramps-connect](Deploying.fr#running-gramps-web-alongside-gramps-connect)
 pour savoir comment configurer cela.
 
 ## Quels formats de fichiers généalogiques Gramps Connect prend-il en charge ? <a id="what-genealogy-file-formats-does-gramps-connect-support"></a>
@@ -80,14 +80,14 @@ librement entre les trois.
 ## Puis-je avoir Gramps Connect ouvert dans plus d'un onglet de navigateur à la fois ? <a id="can-i-have-gramps-connect-open-in-more-than-one-browser-tab-at-once"></a>
 
 Oui — chaque onglet est un client indépendant du même backend
-`gramps-web-api` (voir [Architecture](Architecture)) ; les onglets ne
+`gramps-web-api` (voir [Architecture](Architecture.fr)) ; les onglets ne
 se parlent jamais entre eux et ne stockent pas non plus eux-mêmes vos
 données d'arbre. Travailler sur des personnes, lieux, ou événements
 différents dans des onglets différents est parfaitement sûr et ajoute
 une charge négligeable — la seule activité en arrière-plan de chaque
 onglet est la petite requête de la synchronisation en direct toutes
 les quelques secondes (voir
-[Architecture#live-sync](Architecture#live-sync)).
+[Architecture#live-sync](Architecture.fr#live-sync)).
 
 Deux choses rendent cela vraiment sûr, pas seulement « généralement
 correct » :
@@ -95,7 +95,7 @@ correct » :
 - **Le stockage est délimité de sorte que les onglets ne puissent pas
   interférer.** La connexion réside dans un `sessionStorage` propre à
   chaque onglet, chaque onglet démarre donc sa propre session (voir
-  [Sous le capot](Under-the-Hood#browser-storage-sessionstorage-vs-localstorage)).
+  [Sous le capot](Under-the-Hood.fr#browser-storage-sessionstorage-vs-localstorage)).
   La seule chose que les onglets *partagent* réellement, ce sont de
   petites préférences d'interface dans `localStorage` (largeurs de
   colonnes, dernier nœud d'arbre déplié, …) — jamais des données
@@ -134,4 +134,4 @@ Les discussions ont lieu sur le
 [forum Discourse de Gramps](https://gramps.discourse.group/) ; les
 issues et pull requests contre le
 [dépôt gramps-connect](https://github.com/dsblank/gramps-connect) sont
-les bienvenues. Voir [Développement](Development#contributing).
+les bienvenues. Voir [Développement](Development.fr#contributing).

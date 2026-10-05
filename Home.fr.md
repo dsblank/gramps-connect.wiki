@@ -29,44 +29,44 @@ et comment l'exécuter ou la développer.
 
 ## Utiliser l'application <a id="using-the-app"></a>
 
-- **[Aperçu](Overview)** — un tour de ce que fait réellement Gramps
+- **[Aperçu](Overview.fr)** — un tour de ce que fait réellement Gramps
   Connect : collaboration en direct, récits de vie générés
   automatiquement, étiquetage de photos, recherche, diagrammes, cartes,
   édition, et le catalogue d'extensions.
-- **[Installation (gramps-connect-desktop)](Installing)** — télécharger
+- **[Installation (gramps-connect-desktop)](Installing.fr)** — télécharger
   et exécuter la version autonome mono-utilisateur sous Windows, macOS
   ou Linux.
-- **[Déploiement](Deploying)** — exécuter la véritable version
+- **[Déploiement](Deploying.fr)** — exécuter la véritable version
   multi-utilisateur hébergée sur serveur, à partager en famille.
-- **[Messagerie](Messaging)** — Discussions : des fils avec un titre,
+- **[Messagerie](Messaging.fr)** — Discussions : des fils avec un titre,
   optionnellement liés à n'importe quel nombre de fiches, pour tout,
   d'un simple commentaire sur une fiche à un objectif de recherche
   complet rassemblant ses sources et citations.
-- **[GOQL : le langage de requête de recherche](GOQL)** — le mode
+- **[GOQL : le langage de requête de recherche](GOQL.fr)** — le mode
   optionnel et plus puissant (à une case à cocher près) pour le champ de
   recherche de chaque liste, pour filtrer l'arbre avec des jointures et
   des rétro-liens qu'une recherche en texte simple ne peut pas exprimer.
-- **[Gramplets et la boutique d'extensions](Gramplets)** — de petits
+- **[Gramplets et la boutique d'extensions](Gramplets.fr)** — de petits
   programmes Python modifiables qui s'exécutent dans le navigateur et
   étendent l'application.
-- **[Modèle de données et édition](Data-Model-and-Editing)** — les dix
+- **[Modèle de données et édition](Data-Model-and-Editing.fr)** — les dix
   types de fiches avec lesquels Gramps Connect travaille, et un état des
   lieux honnête de ce qui est entièrement modifiable aujourd'hui et de
   ce qui ne l'est pas encore.
-- **[FAQ](FAQ)** — questions courantes sur la version pour ordinateur,
+- **[FAQ](FAQ.fr)** — questions courantes sur la version pour ordinateur,
   la sécurité des données, et sa comparaison avec Gramps Desktop.
 
 ## Construire et contribuer <a id="building-and-contributing"></a>
 
-- **[Architecture](Architecture)** — comment le cache local et la
+- **[Architecture](Architecture.fr)** — comment le cache local et la
   synchronisation en direct fonctionnent réellement, et comment le
   dépôt est organisé.
-- **[Sous le capot](Under-the-Hood)** — des notes d'implémentation plus
+- **[Sous le capot](Under-the-Hood.fr)** — des notes d'implémentation plus
   petites et des pièges, comme ce qui est stocké dans le navigateur et
   comment c'est délimité.
-- **[Développement](Development)** — mettre en place un environnement
+- **[Développement](Development.fr)** — mettre en place un environnement
   de développement, les tests, et les traductions.
-- **[Feuille de route et limitations connues](Roadmap)** — ce qui manque
+- **[Feuille de route et limitations connues](Roadmap.fr)** — ce qui manque
   encore et ce sur quoi on travaille activement.
 
 ## Partie de la famille Gramps <a id="part-of-the-gramps-family"></a>

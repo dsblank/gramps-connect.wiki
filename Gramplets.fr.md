@@ -15,7 +15,7 @@ navigateur sous [Pyodide](https://pyodide.org/) (CPython compilé en
 WebAssembly), contre des wheels construits localement du propre modèle
 de données `gramps.gen.lib` de Gramps. Rien n'est installé sur votre
 machine, et rien ne s'exécute sur un serveur — voir
-[Architecture](Architecture#add-ons-run-python-in-the-browser).
+[Architecture](Architecture.fr#add-ons-run-python-in-the-browser).
 
 Cela veut aussi dire que chaque Gramplet est modifiable. En ouvrir un
 depuis l'éditeur de Gramplets de l'application, et vous regardez (et
@@ -94,7 +94,7 @@ for person in matches:
   `repositories()`/`sources()`/`citations()`/`media()`/`notes()`/
   `tags()` pour chaque autre type d'objet, même signature, juste une
   table différente.
-- `where=` s'écrit en [GOQL](GOQL) — *exactement la même* syntaxe que
+- `where=` s'écrit en [GOQL](GOQL.fr) — *exactement la même* syntaxe que
   le champ de recherche de n'importe quelle vue de liste, y compris
   atteindre à travers des relations (`birth.date.sortval`) même quand
   le champ filtré n'est pas un de ceux affichés.
@@ -156,7 +156,7 @@ Les collections fonctionnent aussi : `any(c.given_name == 'Steve' for c
 in children)` correspond à une famille si un enfant quelconque satisfait
 une condition, et `len([c for c in children if c.gender ==
 Person.MALE]) > 1` compte seulement les fils. Voir
-[GOQL](GOQL#collections-any-and-len) pour l'histoire complète des
+[GOQL](GOQL.fr#collections-any-and-len) pour l'histoire complète des
 collections, y compris sa limite actuelle (un saut dans une collection,
 pas d'enchaînement supplémentaire au-delà de ce qu'elle contient).
 
@@ -300,5 +300,5 @@ Les Gramplets sont en lecture seule contre l'arbre aujourd'hui — ils
 peuvent interroger (`filter()`/`get_object()`) mais pas modifier ou
 créer d'objets. Il n'y a pas non plus encore d'équivalent pour les
 autres types d'add-ons de Gramps (outils, rapports). Voir
-[Feuille de route et limitations connues](Roadmap) pour l'état actuel
+[Feuille de route et limitations connues](Roadmap.fr) pour l'état actuel
 de tout cela.

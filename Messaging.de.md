@@ -144,7 +144,7 @@ Eine Diskussion ist eine gewöhnliche Gramps-`Note`, markiert mit einem
 eigenen Notiztyp („topic“ — der Name in den zugrunde liegenden Daten,
 von bevor „Diskussion“ zum in der App angezeigten Namen wurde), damit sie
 sich von einer gewöhnlichen Notiz oder einer automatisch erzeugten
-[Lebensgeschichte](Overview#telling-the-story) unterscheiden lässt —
+[Lebensgeschichte](Overview.de#telling-the-story) unterscheiden lässt —
 derselbe Trick, mit dem sich diese beiden gegenseitig aus dem Weg
 gehen. Titel und Beschreibung stehen im eigenen Text der Notiz als
 kleines JSON-Objekt statt als Freitext, genau wie der Text einer

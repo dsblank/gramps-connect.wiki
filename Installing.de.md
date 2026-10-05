@@ -6,7 +6,7 @@
 # Installation (gramps-connect-desktop)
 
 **gramps-connect-desktop** ist die eigenständige Version von Gramps
-Connect: eine herunterladbare App, die das [`app/`](Architecture)-Frontend
+Connect: eine herunterladbare App, die das [`app/`](Architecture.de)-Frontend
 und das Backend von `gramps-web-api` zusammen mit SQLite bündelt und
 komplett auf dem eigenen Rechner läuft. Es ist der einfachste Weg, Gramps
 Connect heute auszuprobieren, und eine echte Alternative zu Gramps
@@ -18,7 +18,7 @@ auf `127.0.0.1`, sodass nichts davon über ein Netzwerk erreichbar ist,
 und es hat immer genau einen fest eingebauten Login, `admin` / `admin`.
 Wer eine ganze Familie in einen gemeinsamen Stammbaum einloggen oder die
 Live-Zusammenarbeits-Funktionen in Aktion sehen möchte, findet das
-stattdessen unter [Bereitstellung](Deploying) — die eigenständige Version
+stattdessen unter [Bereitstellung](Deploying.de) — die eigenständige Version
 hat niemand sonst, dessen Änderungen man beim Erscheinen zusehen könnte.
 
 Jeder aktuelle Download liegt beim
@@ -148,7 +148,7 @@ GRAMPSWEB_DEFAULT_FROM_EMAIL=you@gmail.com \
 Aus einem Terminal gestartet, überspringt `--browser` das native Fenster
 unter macOS/Windows und öffnet immer stattdessen den eigenen
 Standardbrowser — derselbe Rückfall, den Linux immer verwendet (siehe
-[Architektur](Architecture#repo-layout)), nur bewusst gewählt statt
+[Architektur](Architecture.de#repo-layout)), nur bewusst gewählt statt
 automatisch. Praktisch, wenn man lieber die eigenen Entwicklertools/
 Erweiterungen des eigenen Browsers nutzen oder das native Webview
 ausschließen möchte, wenn etwas seltsam aussieht:
@@ -212,8 +212,8 @@ ausschließen möchte, wenn etwas seltsam aussieht:
   neu starten.
 - **Auf der Suche nach einer echten Mehrbenutzer-Bereitstellung statt
   dieser lokalen Einzelbenutzer-Version?** Siehe
-  [Bereitstellung](Deploying).
+  [Bereitstellung](Deploying.de).
 
-Siehe auch [FAQ](FAQ) für Fragen zur Datensicherheit und dazu, wie sich
+Siehe auch [FAQ](FAQ.de) für Fragen zur Datensicherheit und dazu, wie sich
 gramps-connect-desktop mit Gramps Desktop und der
 Server-Bereitstellung vergleicht.

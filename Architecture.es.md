@@ -22,11 +22,11 @@ los datos del servidor en tablas locales y guardándolos en
 visita posterior puede omitir la red por completo. Los datos se obtienen
 mediante los endpoints rápidos `/api/<type>/query/` de `gramps-web-api`,
 que delegan el trabajo en SQL —los mismos endpoints a los que se compilan
-las condiciones de [GOQL](GOQL) y las cláusulas `where=` de los
-[Gramplets](Gramplets)—, en lugar de paginar respuestas REST completas
+las condiciones de [GOQL](GOQL.es) y las cláusulas `where=` de los
+[Gramplets](Gramplets.es)—, en lugar de paginar respuestas REST completas
 objeto por objeto.
 
-La recompensa es lo que describe la [Descripción general](Overview#speed):
+La recompensa es lo que describe la [Descripción general](Overview.es#speed):
 una vez que ha visto una parte de su árbol, volver a navegar, ordenar y
 buscar en esa parte es instantáneo, incluso en árboles con decenas de miles
 de personas, donde este tipo de búsqueda podría tardar más de un minuto
@@ -62,22 +62,22 @@ estilo WebSocket ni captura de cambios específica de Postgres, solo un
 *cualquier* backend `gramps-web-api`, no solo con uno basado en Postgres.
 Así es como funciona en realidad que «otra persona corrige una fecha y su
 pantalla se actualiza sola» (véase la
-[Descripción general](Overview#working-together)), y también es como los
-[entornos de prueba de desarrollo](Development#dev-fixtures) pueden
+[Descripción general](Overview.es#working-together)), y también es como los
+[entornos de prueba de desarrollo](Development.es#dev-fixtures) pueden
 ejercitar la sincronización sin necesitar una instancia real de Postgres:
 incluso los que usan SQLite simple la admiten, porque es solo un sondeo.
 
 Lo que la sincronización en vivo *todavía* no hace: no hay capa de
 presencia (quién está viendo o editando qué en este momento) ni un
 navegador de historial para el usuario; véase
-[Hoja de ruta y limitaciones conocidas](Roadmap).
+[Hoja de ruta y limitaciones conocidas](Roadmap.es).
 
 ## Organización del repositorio <a id="repo-layout"></a>
 
 - **`app/`**: el cliente React de producción: las diez vistas de tipos de
   objeto (persona, familia, evento, lugar, repositorio, fuente, cita,
   objeto multimedia, nota, etiqueta; véase
-  [Modelo de datos y edición](Data-Model-and-Editing)), el filtrado con
+  [Modelo de datos y edición](Data-Model-and-Editing.es)), el filtrado con
   `where_expr`/GOQL, una caché SQLite WASM guardada en OPFS y la
   sincronización en vivo, detrás de una capa de almacén basada en
   `useSyncExternalStore` (`app/src/store/`) con `@tanstack/react-virtual`
@@ -85,7 +85,7 @@ navegador de historial para el usuario; véase
 - **`dev-fixtures/`**: backends `gramps-web-api` reales contra los que
   ejecutar `app/` localmente; no forman parte del producto distribuido,
   simplemente hacen posible el desarrollo local sin configurar un servidor
-  a mano. Consulte [Desarrollo](Development#dev-fixtures) para ver las tres
+  a mano. Consulte [Desarrollo](Development.es#dev-fixtures) para ver las tres
   variantes (`layer2-local-cache/api-fixture`, `api-fixture-example` y
   `layer3-sync/api-fixture`) y para qué sirve cada una.
 - **`packages/gramps-date/`**: una adaptación a TypeScript del modelo
@@ -111,13 +111,13 @@ navegador de historial para el usuario; véase
   PyInstaller: un lanzador en Python (`launcher.py`) que empaqueta el
   frontend compilado de `app/` con `gramps-web-api` y SQLite en una única
   aplicación con ventana nativa (o, en su defecto, en el navegador).
-  Véase [Instalación](Installing).
+  Véase [Instalación](Installing.es).
 - **`deploy/`**: el despliegue multiusuario en contenedores (`app/` +
   `gramps-web-api` + Postgres + Caddy + Redis/Celery). Véase
-  [Despliegue](Deploying).
+  [Despliegue](Deploying.es).
 - **`gramplet_examples/`** y **`gramplet-store/`**: Gramplets de ejemplo
   y el contenido fuente del catálogo de la tienda de Gramplets integrada
-  en la aplicación. Véase [Gramplets](Gramplets).
+  en la aplicación. Véase [Gramplets](Gramplets.es).
 
 Un espacio de trabajo npm en la raíz (`packages/*`, `app`) une `app/` y
 `packages/gramps-date` como dependencias reales del espacio de trabajo.
@@ -129,13 +129,13 @@ la implementación de GOQL, no en este repositorio.
 
 ## Los complementos ejecutan Python en el navegador <a id="add-ons-run-python-in-the-browser"></a>
 
-Los [Gramplets](Gramplets) —los complementos de la aplicación— se ejecutan
+Los [Gramplets](Gramplets.es) —los complementos de la aplicación— se ejecutan
 con [Pyodide](https://pyodide.org/) (CPython compilado a WebAssembly)
 directamente en la pestaña del navegador, sobre wheels compiladas
 localmente de `gramps.gen.lib` (el propio modelo de datos de Gramps, de
 modo que el código Python de un Gramplet ve objetos
 `Person`/`Family`/... reales, no una reimplementación). Nada se ejecuta en
 el servidor y no se instala nada en su equipo; consulte
-[Desarrollo](Development#building-gramplet-wheels) para ver cómo se
-compilan esas wheels, y [Gramplets](Gramplets) para ver cómo se compone la
+[Desarrollo](Development.es#building-gramplet-wheels) para ver cómo se
+compilan esas wheels, y [Gramplets](Gramplets.es) para ver cómo se compone la
 API aislada (`people()`, `filter()`, `db`, `row()`, `html()`, ...).

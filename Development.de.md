@@ -6,10 +6,10 @@
 # Entwicklung
 
 Diese Seite behandelt das Einrichten einer lokalen Entwicklungsumgebung
-für `app/` selbst — im Gegensatz zu [Installation](Installing) (die
-verpackte Desktop-Version ausführen) oder [Bereitstellung](Deploying)
+für `app/` selbst — im Gegensatz zu [Installation](Installing.de) (die
+verpackte Desktop-Version ausführen) oder [Bereitstellung](Deploying.de)
 (die containerisierte Produktionsform ausführen). Zuerst
-[Architektur](Architecture) lesen, wie die Teile zusammenpassen.
+[Architektur](Architecture.de) lesen, wie die Teile zusammenpassen.
 
 ## Erste Schritte <a id="getting-started"></a>
 
@@ -79,7 +79,7 @@ bereits befüllten Stammbaum. Jede Fixture meldet sich als
 
 ## Gramplet-Wheels bauen <a id="building-gramplet-wheels"></a>
 
-[Gramplets](Gramplets) führen Python im Browser unter Pyodide aus, gegen
+[Gramplets](Gramplets.de) führen Python im Browser unter Pyodide aus, gegen
 lokal gebaute Wheels, die der postinstall-Schritt von `npm install`
 *überspringt* (mit einer Log-Zeile), wenn sie noch nicht da sind — dann
 schlagen Gramplets zur Laufzeit mit `No known package with name
@@ -176,5 +176,5 @@ sind willkommen.
 AGPL-3.0-or-later, passend zu `gramps-web-api` und `gramps-web`.
 `packages/gramps-date` übersetzt GPL-2.0-or-later-Code von Gramps core
 in die AGPL-3.0-or-later-Codebasis dieses Projekts — siehe seine
-eigene README (und [Architektur](Architecture#repo-layout)) dafür, wie
+eigene README (und [Architektur](Architecture.de#repo-layout)) dafür, wie
 diese beiden Lizenzen zusammenpassen.

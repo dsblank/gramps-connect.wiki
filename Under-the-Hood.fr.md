@@ -6,7 +6,7 @@
 # Sous le capot
 
 Notes d'implémentation qui ne s'intègrent pas dans le fil narratif de
-[Architecture](Architecture) — des détails utiles à connaître si vous
+[Architecture](Architecture.fr) — des détails utiles à connaître si vous
 déboguez quelque chose, vérifiez ce que l'application stocke et où, ou
 vous demandez pourquoi elle se comporte d'une certaine façon.
 
@@ -66,7 +66,7 @@ entrées (évincées en LRU). Quitter une fiche puis y revenir redessine
 immédiatement le dernier détail connu au lieu d'afficher un indicateur
 de chargement — les vues de liste sous-jacentes (`DataTable`) le
 faisaient déjà via leur propre cache persistant `ViewStore`/SQLite
-(voir [Architecture](Architecture)) ; cela comble la même lacune pour
+(voir [Architecture](Architecture.fr)) ; cela comble la même lacune pour
 le panneau de détail, qui auparavant récupérait tout depuis zéro à
 chaque montage.
 
@@ -77,7 +77,7 @@ et écrase l'entrée du cache avec le résultat frais. Comme les clés
 effacé à la déconnexion ou au changement d'arbre.
 
 Le panneau récupère aussi à nouveau chaque fois que la
-[synchronisation en direct](Architecture#live-sync) signale
+[synchronisation en direct](Architecture.fr#live-sync) signale
 *n'importe quel* changement de l'arbre, pas seulement un changement à
 sa propre (vue, handle). Le chemin normal de la synchronisation en
 direct n'incrémente que la révision d'un `ViewStore` pour un
@@ -91,4 +91,4 @@ panneau soit remonté. Récupérer à nouveau à chaque changement de
 l'arbre échange un peu de trafic de requêtes supplémentaire contre la
 correctitude, plutôt que de redériver quels handles sont intégrés —
 cette forme varie selon le type d'objet (voir
-[Modèle de données et édition](Data-Model-and-Editing)).
+[Modèle de données et édition](Data-Model-and-Editing.fr)).

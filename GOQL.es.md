@@ -25,7 +25,7 @@ cualquiera que quiera escribir una de esas condiciones; no hace falta
 experiencia en programación.
 
 GOQL es también lo que hay detrás de las llamadas `filter()`/`db.
-get_number_of()` de los [Gramplets](Gramplets) y del argumento `where=` de
+get_number_of()` de los [Gramplets](Gramplets.es) y del argumento `where=` de
 `people()`/`families()`/etc.: la misma sintaxis que escribiría en el
 cuadro de búsqueda con la casilla activada también funciona desde el
 código Python de un complemento. (`db.get_number_of()` y el antiguo

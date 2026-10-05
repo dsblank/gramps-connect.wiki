@@ -6,7 +6,7 @@
 # Unter der Haube
 
 Implementierungsnotizen, die nicht in den erzählerischen Bogen von
-[Architektur](Architecture) passen — Details, die man kennen sollte,
+[Architektur](Architecture.de) passen — Details, die man kennen sollte,
 wenn etwas zu debuggen ist, geprüft wird, was die App wo speichert, oder
 man sich fragt, warum sie sich auf eine bestimmte Weise verhält.
 
@@ -66,7 +66,7 @@ Datensatz wegzunavigieren und zu ihm zurückzukehren, zeichnet den
 zuletzt bekannten Detailstand sofort neu, statt einen Ladekreisel zu
 zeigen — die zugrunde liegenden Listenansichten (`DataTable`) haben das
 bereits über ihren dauerhaften `ViewStore`/SQLite-Cache getan (siehe
-[Architektur](Architecture)); das schließt dieselbe Lücke für den
+[Architektur](Architecture.de)); das schließt dieselbe Lücke für den
 Detailbereich, der vorher bei jedem einzelnen Mount von Grund auf neu
 abgerufen hat.
 
@@ -77,7 +77,7 @@ Mount ruft weiterhin `fetchObjectExtended` genau wie vorher auf und
 Abmeldung oder Stammbaum-Wechsel geleert.
 
 Der Bereich ruft außerdem erneut ab, wann immer
-[Live-Synchronisierung](Architecture#live-sync) *irgendeine*
+[Live-Synchronisierung](Architecture.de#live-sync) *irgendeine*
 Stammbaum-Änderung meldet, nicht nur eine Änderung an der eigenen
 (Ansicht, Handle). Der normale Weg der Live-Synchronisierung erhöht nur
 die Revision eines `ViewStore` für eine Änderung, die zu dessen eigener
@@ -90,4 +90,4 @@ veraltet, bis der Bereich neu gemountet wird. Bei jeder
 Stammbaum-Änderung erneut abzurufen, tauscht etwas zusätzlichen
 Abfrageverkehr gegen Korrektheit, statt neu herzuleiten, welche Handles
 eingebettet sind — diese Form variiert je nach Objekttyp (siehe
-[Datenmodell und Bearbeitung](Data-Model-and-Editing)).
+[Datenmodell und Bearbeitung](Data-Model-and-Editing.de)).

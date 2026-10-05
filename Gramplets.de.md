@@ -15,7 +15,7 @@ ausgeführt wird (nach WebAssembly kompiliertes CPython), gegen lokal
 gebaute Wheels von Gramps' eigenem Datenmodell `gramps.gen.lib`. Nichts
 wird auf dem eigenen Rechner installiert, und nichts läuft auf einem
 Server — siehe
-[Architektur](Architecture#add-ons-run-python-in-the-browser).
+[Architektur](Architecture.de#add-ons-run-python-in-the-browser).
 
 Das bedeutet auch, dass jedes Gramplet bearbeitbar ist. Eines aus dem
 Gramplet-Editor der App heraus öffnen, und man sieht dessen echten
@@ -93,7 +93,7 @@ for person in matches:
   — und es gibt `families()`/`events()`/`places()`/`repositories()`/
   `sources()`/`citations()`/`media()`/`notes()`/`tags()` für jeden
   anderen Objekttyp, dieselbe Signatur, nur eine andere Tabelle.
-- `where=` wird in [GOQL](GOQL) geschrieben — *exakt derselben* Syntax
+- `where=` wird in [GOQL](GOQL.de) geschrieben — *exakt derselben* Syntax
   wie das Suchfeld jeder Listenansicht, einschließlich des Reichens über
   Beziehungen hinweg (`birth.date.sortval`), selbst wenn das gefilterte
   Feld nicht eines der angezeigten ist.
@@ -157,7 +157,7 @@ Sammlungen funktionieren auch: `any(c.given_name == 'Steve' for c in
 children)` trifft auf eine Familie zu, wenn irgendein Kind eine
 Bedingung erfüllt, und `len([c for c in children if c.gender ==
 Person.MALE]) > 1` zählt nur die Söhne. Siehe
-[GOQL](GOQL#collections-any-and-len) für die vollständige Geschichte zu
+[GOQL](GOQL.de#collections-any-and-len) für die vollständige Geschichte zu
 Sammlungen, einschließlich ihrer aktuellen Grenze (ein Sprung in eine
 Sammlung hinein, kein weiteres Verketten über das darin Enthaltene
 hinaus).
@@ -305,5 +305,5 @@ Gramplets sind gegenüber dem Stammbaum heute nur lesend — sie können
 abfragen (`filter()`/`get_object()`), aber keine Objekte bearbeiten
 oder anlegen. Es gibt auch noch kein Äquivalent für andere
 Gramps-Add-on-Typen (Werkzeuge, Berichte). Siehe
-[Roadmap und bekannte Einschränkungen](Roadmap) für den aktuellen Stand
+[Roadmap und bekannte Einschränkungen](Roadmap.de) für den aktuellen Stand
 dazu.

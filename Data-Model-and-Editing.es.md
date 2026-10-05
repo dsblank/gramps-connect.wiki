@@ -7,7 +7,7 @@
 
 Gramps Connect trabaja con el mismo modelo de objetos que el propio
 Gramps. Hay diez tipos de registro, cada uno con su propia vista de lista,
-su propio cuadro de búsqueda (texto simple por defecto, o [GOQL](GOQL)
+su propio cuadro de búsqueda (texto simple por defecto, o [GOQL](GOQL.es)
 mediante una casilla) y su propio endpoint REST en `gramps-web-api`:
 
 | Tipo | Vista de lista | Endpoint de consulta |
@@ -25,7 +25,7 @@ mediante una casilla) y su propio endpoint REST en `gramps-web-api`:
 
 Como un árbol puede pasar libremente entre Gramps Desktop, gramps-web y
 Gramps Connect (véase la
-[Descripción general](Overview#part-of-the-gramps-family)), estos son
+[Descripción general](Overview.es#part-of-the-gramps-family)), estos son
 exactamente los tipos de registro y los campos que ya contienen Gramps XML
 y GEDCOM: Gramps Connect no añade ni quita ninguno.
 
@@ -35,7 +35,7 @@ Elija un registro de una lista y todo lo relacionado con él (eventos,
 familia, fotos, notas, fuentes) aparece a su lado. Haga clic en
 cualquiera de ellos y sus propios detalles se abren debajo, mientras la
 lista y su selección original permanecen donde estaban, por mucho que
-profundice (véase la [Descripción general](Overview#exploring-your-tree)).
+profundice (véase la [Descripción general](Overview.es#exploring-your-tree)).
 
 ## Edición <a id="editing"></a>
 
@@ -94,7 +94,7 @@ se pueden editar, añadir ni desvincular).
   ahora puede llevar una fecha y un idioma, con el mismo editor de fechas
   que se usa para eventos y citas: es lo que lee la visibilidad por fechas
   de la función de superposiciones del mapa (véase la
-  [Descripción general](Overview#exploring-your-tree)). Todavía falta:
+  [Descripción general](Overview.es#exploring-your-tree)). Todavía falta:
   nombres alternativos (añadir/editar/quitar: la lista `alt_names` de un
   lugar se muestra en solo lectura pero no tiene editor; cada entrada es
   un nombre con su propia fecha/idioma, p. ej. para registrar un nombre
@@ -143,13 +143,13 @@ eliminación, del más reciente al más antiguo, página a página. Haga clic
 en cualquier entrada para ver exactamente qué cambió: una comparación
 campo por campo del antes y el después, no solo el hecho de que algo
 cambió. Es el complemento a posteriori de la sincronización en vivo
-(véase [Arquitectura](Architecture#live-sync)), que solo muestra las
+(véase [Arquitectura](Architecture.es#live-sync)), que solo muestra las
 ediciones a medida que llegan; ambos leen del mismo registro de
 transacciones de `gramps-web-api`.
 
 Todavía no hay deshacer: revertir un cambio significa volver a editar el
 registro a mano. Consulte
-[Hoja de ruta y limitaciones conocidas](Roadmap) para ver en qué punto
+[Hoja de ruta y limitaciones conocidas](Roadmap.es) para ver en qué punto
 está.
 
 ## Carencias transversales <a id="cross-cutting-gaps"></a>
@@ -166,5 +166,5 @@ está.
   hay forma de ver qué cambió ni de fusionar las dos ediciones; solo queda
   volver a abrirlo y rehacer la suya.
 
-Consulte [Hoja de ruta y limitaciones conocidas](Roadmap) para ver en qué
+Consulte [Hoja de ruta y limitaciones conocidas](Roadmap.es) para ver en qué
 punto del trabajo activo están estas carencias.

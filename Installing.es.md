@@ -7,7 +7,7 @@
 
 **gramps-connect-desktop** es la versión independiente de Gramps Connect:
 una aplicación descargable que empaqueta el frontend de
-[`app/`](Architecture) y el backend de `gramps-web-api` junto con SQLite,
+[`app/`](Architecture.es) y el backend de `gramps-web-api` junto con SQLite,
 y se ejecuta por completo en su propio equipo. Es la forma más fácil de
 probar Gramps Connect hoy, y una alternativa real a Gramps Desktop para el
 trabajo diario en su propio árbol, no una vista previa limitada de otra
@@ -17,7 +17,7 @@ Es de un solo usuario por diseño: solo escucha en `127.0.0.1`, así que no
 es accesible en absoluto a través de una red, y siempre tiene exactamente
 un inicio de sesión fijo, `admin` / `admin`. Si quiere que toda una
 familia trabaje en un árbol compartido, o ver en acción las funciones de
-colaboración en vivo, consulte en cambio [Despliegue](Deploying): en la
+colaboración en vivo, consulte en cambio [Despliegue](Deploying.es): en la
 versión independiente no hay ediciones de nadie más que ver aparecer.
 
 Todas las descargas actuales están en la
@@ -142,7 +142,7 @@ GRAMPSWEB_DEFAULT_FROM_EMAIL=you@gmail.com \
 Al ejecutarlo desde una terminal, `--browser` omite la ventana nativa en
 macOS/Windows y abre siempre la aplicación en su navegador
 predeterminado: la misma alternativa que Linux usa siempre (véase
-[Arquitectura](Architecture#repo-layout)), solo que elegida en lugar de
+[Arquitectura](Architecture.es#repo-layout)), solo que elegida en lugar de
 automática. Es útil si prefiere usar las herramientas de desarrollo o las
 extensiones de su propio navegador, o si quiere descartar la vista web
 nativa cuando algo parece ir mal:
@@ -202,8 +202,8 @@ nativa cuando algo parece ir mal:
   `.gramps-connect-desktop` de su directorio personal y vuelva a iniciar
   la aplicación.
 - **¿Busca un despliegue multiusuario real en lugar de esta versión
-  local de un solo usuario?** Consulte [Despliegue](Deploying).
+  local de un solo usuario?** Consulte [Despliegue](Deploying.es).
 
-Consulte también las [Preguntas frecuentes](FAQ) para dudas sobre la
+Consulte también las [Preguntas frecuentes](FAQ.es) para dudas sobre la
 seguridad de los datos y cómo se compara gramps-connect-desktop con Gramps
 Desktop y con el despliegue en servidor.

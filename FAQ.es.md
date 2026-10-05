@@ -8,15 +8,15 @@
 ## ¿En qué se diferencia gramps-connect-desktop del despliegue en servidor? <a id="how-does-gramps-connect-desktop-differ-from-the-server-based-deployment"></a>
 
 gramps-connect-desktop es la versión independiente (véase
-[Instalación](Installing)). Un solo archivo empaqueta el frontend de
-[`app/`](Architecture) y el backend de `gramps-web-api` junto con SQLite,
+[Instalación](Installing.es)). Un solo archivo empaqueta el frontend de
+[`app/`](Architecture.es) y el backend de `gramps-web-api` junto con SQLite,
 se ejecuta por completo en su propio equipo y solo escucha en
 `127.0.0.1`: no es accesible en absoluto a través de una red, y siempre
 tiene exactamente un usuario fijo (`admin`/`admin`). Sirve para probar
 Gramps Connect en su propio equipo, no para compartir un árbol con nadie
 más.
 
-[`deploy/`](Deploying) es la forma multiusuario real: `app/` +
+[`deploy/`](Deploying.es) es la forma multiusuario real: `app/` +
 `gramps-web-api` en contenedores, con un Postgres real, detrás de Caddy
 para TLS, pensado para alojarse de verdad en algún sitio: secretos reales,
 un dominio/certificado real y varios usuarios, cada uno con su propio
@@ -41,7 +41,7 @@ No. Solo escucha en `127.0.0.1`, la telemetría está desactivada y todo lo
 que guarda está en `~/.gramps-connect-desktop` en su propio equipo. La
 única excepción opcional es el correo electrónico saliente
 (restablecimiento de contraseña, etc.), véase
-[Installing#configuration](Installing#configuration), que está desactivado
+[Installing#configuration](Installing.es#configuration), que está desactivado
 a menos que lo configure deliberadamente.
 
 ## ¿Puedo importar mi árbol genealógico real en gramps-connect-desktop? <a id="can-i-import-my-real-family-tree-into-gramps-connect-desktop"></a>
@@ -67,11 +67,11 @@ haya allí. Borre usted mismo esa carpeta si quiere empezar de cero.
 
 ## ¿Puede gramps-web (el otro frontend web de Gramps) usar el mismo backend? <a id="can-gramps-web-the-other-gramps-web-frontend-run-against-the-same-backend"></a>
 
-Sí, en el despliegue en servidor. El backend de [Despliegue](Deploying) es
+Sí, en el despliegue en servidor. El backend de [Despliegue](Deploying.es) es
 una instancia normal y sin modificar de `gramps-web-api`, así que
 `gramps-project/gramps-web` también puede apuntar a él: los mismos datos,
 los mismos árboles/usuarios, solo una interfaz distinta en otro puerto.
-Consulte [Deploying#running-gramps-web-alongside-gramps-connect](Deploying#running-gramps-web-alongside-gramps-connect)
+Consulte [Deploying#running-gramps-web-alongside-gramps-connect](Deploying.es#running-gramps-web-alongside-gramps-connect)
 para ver cómo conectarlo.
 
 ## ¿Qué formatos de archivo genealógico admite Gramps Connect? <a id="what-genealogy-file-formats-does-gramps-connect-support"></a>
@@ -83,20 +83,20 @@ los tres.
 ## ¿Puedo tener Gramps Connect abierto en más de una pestaña del navegador a la vez? <a id="can-i-have-gramps-connect-open-in-more-than-one-browser-tab-at-once"></a>
 
 Sí: cada pestaña es un cliente independiente del mismo backend
-`gramps-web-api` (véase [Arquitectura](Architecture)); las pestañas nunca
+`gramps-web-api` (véase [Arquitectura](Architecture.es)); las pestañas nunca
 se comunican entre sí ni guardan por sí mismas los datos de su árbol.
 Trabajar en distintas personas, lugares o eventos en distintas pestañas es
 totalmente seguro y añade una carga insignificante: la única actividad en
 segundo plano de cada pestaña es el pequeño sondeo de la sincronización en
 vivo cada pocos segundos (véase
-[Architecture#live-sync](Architecture#live-sync)).
+[Architecture#live-sync](Architecture.es#live-sync)).
 
 Dos cosas hacen que esto sea seguro y no solo «normalmente bien»:
 
 - **El almacenamiento está delimitado para que las pestañas no
   interfieran.** Su inicio de sesión vive en el `sessionStorage` de cada
   pestaña, así que cada pestaña inicia su propia sesión (véase
-  [Bajo el capó](Under-the-Hood#browser-storage-sessionstorage-vs-localstorage)).
+  [Bajo el capó](Under-the-Hood.es#browser-storage-sessionstorage-vs-localstorage)).
   Lo único que las pestañas *sí* comparten son pequeñas preferencias de
   interfaz en `localStorage` (anchos de columna, último nodo del árbol
   expandido, ...), nunca datos genealógicos.
@@ -132,4 +132,4 @@ Las conversaciones tienen lugar en el
 [foro Discourse de Gramps](https://gramps.discourse.group/); las
 incidencias y pull requests en el
 [repositorio de gramps-connect](https://github.com/dsblank/gramps-connect)
-son bienvenidas. Véase [Desarrollo](Development#contributing).
+son bienvenidas. Véase [Desarrollo](Development.es#contributing).

@@ -15,33 +15,33 @@ Mitwirken auszusuchen.
 
 - **Die Bearbeitungsabdeckung ist nicht vollständig.** Place und Note
   fehlen jeweils bestimmte Felder. Siehe
-  [Datenmodell und Bearbeitung](Data-Model-and-Editing) für die
+  [Datenmodell und Bearbeitung](Data-Model-and-Editing.de) für die
   vollständige Aufschlüsselung nach Typ.
 
 Das Zusammenführen doppelter Datensätze wird für jeden Typ außer Tag
 unterstützt (das stattdessen clientseitig zusammenführt) — siehe
-[Datenmodell und Bearbeitung](Data-Model-and-Editing#merging-duplicate-records).
+[Datenmodell und Bearbeitung](Data-Model-and-Editing.de#merging-duplicate-records).
 
 ## Architektur und Produktrichtung <a id="architecture-and-product-direction"></a>
 
 - **Eine Präsenzschicht** (wer gerade was ansieht oder bearbeitet) ist
   als bewusst kurzlebiger, speicherinterner/Redis-Mechanismus geplant,
   getrennt vom dauerhaften Transaktionsverlauf-Synchronisierungsweg,
-  der in [Architektur](Architecture#live-sync) beschrieben ist.
+  der in [Architektur](Architecture.de#live-sync) beschrieben ist.
 - **Auth/Berechtigungen.** `app/` hat ein minimales Login-Formular mit
   echten Zugangsdaten (nichts fest codiert außerhalb der
-  [Desktop-Version](Installing)), aber noch keine Refresh-Token-Rotation
+  [Desktop-Version](Installing.de)), aber noch keine Refresh-Token-Rotation
   oder Ablaufbehandlung. Die eigene `Auth`-Klasse von gramps-web ist die
   Referenz, gegen die entwickelt wird.
 - **Merge-/Konflikt-UX** für wirklich gleichzeitige Bearbeitungen
   desselben Objekts ist eine offene Designfrage, noch nicht gelöst — die
   Fixture `dev-fixtures/layer3-sync/` (siehe
-  [Entwicklung](Development#dev-fixtures)) existiert eigens, um genau
+  [Entwicklung](Development.de#dev-fixtures)) existiert eigens, um genau
   dieses Szenario auszuüben. Ein Speichervorgang erkennt inzwischen,
   wenn sich ein Datensatz auf dem Server geändert hat, seit sein
   Bearbeitungsformular geöffnet wurde, und verweigert das Überschreiben
   (siehe
-  [Datenmodell und Bearbeitung](Data-Model-and-Editing#cross-cutting-gaps)),
+  [Datenmodell und Bearbeitung](Data-Model-and-Editing.de#cross-cutting-gaps)),
   aber das ist Konflikt-*Erkennung*, keine -Auflösung — es gibt
   weiterhin keine Möglichkeit, die beiden Versionen nebeneinander zu
   sehen oder sie zusammenzuführen.
@@ -50,7 +50,7 @@ unterstützt (das stattdessen clientseitig zusammenführt) — siehe
   bedingungslos jedes Objekt, bevor `filter`/`rules`/`gql`/`oql`
   angewendet wird — ein bekanntes Performance-Problem bei sehr großen
   Stammbäumen. Ein neuerer Endpunkt `ObjectQueryResource` (der, von dem
-  die eigenen `/query/`-Endpunkte von Gramps Connect und [GOQL](GOQL)
+  die eigenen `/query/`-Endpunkte von Gramps Connect und [GOQL](GOQL.de)
   abhängen) macht bereits echtes SQL-Pushdown über einen anderen
   Codepfad; ob das die Reparatur des älteren Endpunkts überflüssig
   macht, ist noch eine offene Frage.
@@ -70,7 +70,7 @@ unterstützt (das stattdessen clientseitig zusammenführt) — siehe
   Gramps' bestehende Weblate-Infrastruktur öffnen.
 - Kürzlich besuchte Objekte.
 - **Rückgängig**, jetzt, wo der Änderungsverlauf pro Objekt (siehe
-  [Datenmodell und Bearbeitung](Data-Model-and-Editing#viewing-edit-history))
+  [Datenmodell und Bearbeitung](Data-Model-and-Editing.de#viewing-edit-history))
   einer Oberfläche eine Stelle gibt, es anzubieten — eine echte
   Umsetzung bräuchte noch eine eigene Prüfung von Korrektheit und
   Konfliktbehandlung (was „rückgängig“ bedeutet, sobald jemand anderes
@@ -92,7 +92,7 @@ unterstützt (das stattdessen clientseitig zusammenführt) — siehe
   allem, was sonst noch darauf verweist, gelöst, würde die Überlagerung
   stillschweigend kaputtgehen.
 - Bearbeitung alternativer Namen für Place (siehe
-  [Datenmodell und Bearbeitung](Data-Model-and-Editing#whats-partially-editable-by-type))
+  [Datenmodell und Bearbeitung](Data-Model-and-Editing.de#whats-partially-editable-by-type))
   würde auch erlauben, dass die datumsbasierte Sichtbarkeit einer
   Kartenüberlagerung von einem bestimmten alternativen Namen ausliest,
   statt einen separaten Ortsdatensatz pro Epoche zu verlangen — heute
@@ -110,7 +110,7 @@ manuell auslösbar (sie brauchen einen Registry-Push oder
 plattformspezifische Runner, nicht wert, bei jedem Commit ausgegeben zu
 werden). Es gibt weiterhin keinen Linter (ESLint/Prettier) irgendwo im
 Repository konfiguriert — ob einer hinzugefügt werden soll, wird als
-offene Arbeit verfolgt. Siehe [Entwicklung](Development#testing) für
+offene Arbeit verfolgt. Siehe [Entwicklung](Development.de#testing) für
 die Test- und Typprüfungsbefehle, die CI ausführt.
 
 ## Wo diese Liste lebt <a id="where-this-list-lives"></a>

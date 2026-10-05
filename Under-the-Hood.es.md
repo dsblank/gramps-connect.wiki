@@ -6,7 +6,7 @@
 # Bajo el capó
 
 Notas de implementación que no encajan en el hilo narrativo de
-[Arquitectura](Architecture): detalles que conviene conocer si está
+[Arquitectura](Architecture.es): detalles que conviene conocer si está
 depurando algo, revisando qué guarda la aplicación y dónde, o preguntándose
 por qué se comporta de cierta manera.
 
@@ -65,7 +65,7 @@ entradas (expulsión LRU). Al salir de un registro y volver a él, se
 repinta inmediatamente el último detalle conocido en lugar de mostrar un
 indicador de carga; las vistas de lista subyacentes (`DataTable`) ya lo
 hacían mediante su `ViewStore`/caché SQLite persistente (véase
-[Arquitectura](Architecture)); esto cierra la misma brecha para el panel
+[Arquitectura](Architecture.es)); esto cierra la misma brecha para el panel
 de detalles, que antes volvía a obtenerlo todo desde cero en cada montaje.
 
 No es una caché real en el sentido de «omitir la petición»: cada montaje
@@ -75,7 +75,7 @@ claves de `localStorage` anteriores, es una caché a nivel de módulo: no se
 borra al cerrar sesión ni al cambiar de árbol.
 
 El panel también vuelve a obtener los datos cada vez que la
-[sincronización en vivo](Architecture#live-sync) informa de *cualquier*
+[sincronización en vivo](Architecture.es#live-sync) informa de *cualquier*
 cambio en el árbol, no solo de un cambio en su propio par (vista, handle).
 La ruta normal de la sincronización en vivo solo incrementa la revisión de
 un `ViewStore` ante un cambio que coincida con la tabla/handle de ese
@@ -87,4 +87,4 @@ petición, así que seguiría obsoleta hasta que el panel se volviera a
 montar. Volver a pedir los datos ante cualquier cambio del árbol
 intercambia un poco más de tráfico de sondeo por corrección, en lugar de
 volver a deducir qué handles están incrustados: esa forma varía según el
-tipo de objeto (véase [Modelo de datos y edición](Data-Model-and-Editing)).
+tipo de objeto (véase [Modelo de datos y edición](Data-Model-and-Editing.es)).

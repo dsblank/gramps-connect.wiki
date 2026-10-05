@@ -15,7 +15,7 @@ ejecuta directamente en la pestaña del navegador con
 wheels compiladas localmente del propio modelo de datos `gramps.gen.lib`
 de Gramps. No se instala nada en su equipo y nada se ejecuta en un
 servidor; véase
-[Arquitectura](Architecture#add-ons-run-python-in-the-browser).
+[Arquitectura](Architecture.es#add-ons-run-python-in-the-browser).
 
 Eso también significa que todos los Gramplets son editables. Abra uno
 desde el editor de Gramplets de la aplicación y estará viendo (y podrá
@@ -92,7 +92,7 @@ for person in matches:
   `families()`/`events()`/`places()`/`repositories()`/`sources()`/
   `citations()`/`media()`/`notes()`/`tags()` para cada uno de los demás
   tipos de objeto, con la misma firma, solo que con otra tabla.
-- `where=` se escribe en [GOQL](GOQL): *exactamente* la misma sintaxis que
+- `where=` se escribe en [GOQL](GOQL.es): *exactamente* la misma sintaxis que
   el cuadro de búsqueda de cualquier vista de lista, incluida la
   posibilidad de recorrer relaciones (`birth.date.sortval`) aunque el
   campo por el que filtra no sea uno de los que muestra.
@@ -152,7 +152,7 @@ indirección por handles que usa internamente el modelo de datos de Gramps.
 Las colecciones también funcionan: `any(c.given_name == 'Steve' for c in
 children)` coincide con una familia si algún hijo cumple una condición, y
 `len([c for c in children if c.gender == Person.MALE]) > 1` cuenta solo
-los hijos varones. Consulte [GOQL](GOQL#collections-any-and-len) para ver
+los hijos varones. Consulte [GOQL](GOQL.es#collections-any-and-len) para ver
 todo lo relativo a las colecciones, incluido su límite actual (un salto
 dentro de una colección, sin seguir encadenando más allá de lo que
 contiene).
@@ -295,5 +295,5 @@ Hoy los Gramplets son de solo lectura sobre el árbol: pueden consultar
 (`filter()`/`get_object()`) pero no editar ni crear objetos. Tampoco hay
 todavía un equivalente para otros tipos de complementos de Gramps
 (herramientas, informes). Consulte
-[Hoja de ruta y limitaciones conocidas](Roadmap) para ver en qué punto
+[Hoja de ruta y limitaciones conocidas](Roadmap.es) para ver en qué punto
 están.

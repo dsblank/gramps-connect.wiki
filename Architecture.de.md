@@ -22,11 +22,11 @@ lokale Tabellen und speichert sie dauerhaft in
 wiederholter Besuch das Netzwerk komplett überspringen kann. Daten
 werden über die schnellen, SQL-heruntergedrückten
 `/api/<type>/query/`-Endpunkte von `gramps-web-api` abgerufen —
-dieselben Endpunkte, zu denen [GOQL](GOQL)-Bedingungen und
-[Gramplet](Gramplets)-`where=`-Klauseln kompilieren — statt sich durch
+dieselben Endpunkte, zu denen [GOQL](GOQL.de)-Bedingungen und
+[Gramplet](Gramplets.de)-`where=`-Klauseln kompilieren — statt sich durch
 vollständige, seitenweise REST-Antworten pro Objekt zu blättern.
 
-Der Lohn ist das, was die [Übersicht](Overview#speed) beschreibt: sobald
+Der Lohn ist das, was die [Übersicht](Overview.de#speed) beschreibt: sobald
 ein Teil des Stammbaums einmal angesehen wurde, fühlen sich Durchsuchen,
 Sortieren und Suchen in diesem Teil danach sofort an, selbst bei
 Stammbäumen mit Zehntausenden von Personen, wo diese Art der Suche
@@ -66,22 +66,22 @@ funktioniert also gegen *jedes* `gramps-web-api`-Backend, nicht nur
 eines mit Postgres dahinter. So funktioniert tatsächlich „jemand
 anderes korrigiert ein Datum und der eigene Bildschirm aktualisiert
 sich von selbst“ (siehe
-[Übersicht](Overview#working-together)), und so können auch die
-[Dev-Fixtures](Development#dev-fixtures) Synchronisierung ausüben, ohne
+[Übersicht](Overview.de#working-together)), und so können auch die
+[Dev-Fixtures](Development.de#dev-fixtures) Synchronisierung ausüben, ohne
 eine echte Postgres-Instanz zu brauchen — sogar die reinen
 SQLite-Varianten unterstützen es, da es nur eine Abfrage ist.
 
 Was Live-Synchronisierung noch *nicht* tut: es gibt keine
 Präsenzschicht (wer gerade was ansieht oder bearbeitet) und keinen
 benutzerseitigen Verlaufs-Browser — siehe
-[Roadmap und bekannte Einschränkungen](Roadmap).
+[Roadmap und bekannte Einschränkungen](Roadmap.de).
 
 ## Repository-Aufbau <a id="repo-layout"></a>
 
 - **`app/`** — der produktive React-Client: alle zehn
   Objekttyp-Ansichten (Person, Familie, Ereignis, Ort, Aufbewahrungsort,
   Quelle, Fundstelle, Medien, Notiz, Etikett — siehe
-  [Datenmodell und Bearbeitung](Data-Model-and-Editing)),
+  [Datenmodell und Bearbeitung](Data-Model-and-Editing.de)),
   `where_expr`/GOQL-Filterung, ein in OPFS gespeicherter WASM-SQLite-
   Cache und Live-Synchronisierung, hinter einer auf
   `useSyncExternalStore` basierenden Store-Schicht
@@ -90,7 +90,7 @@ benutzerseitigen Verlaufs-Browser — siehe
   lokal dagegen laufen zu lassen; nicht Teil des ausgelieferten
   Produkts, sondern das, was lokale Entwicklung ohne von Hand
   konfigurierten Server erst möglich macht. Siehe
-  [Entwicklung](Development#dev-fixtures) für die drei Varianten
+  [Entwicklung](Development.de#dev-fixtures) für die drei Varianten
   (`layer2-local-cache/api-fixture`, `api-fixture-example` und
   `layer3-sync/api-fixture`) und wofür jede da ist.
 - **`packages/gramps-date/`** — ein TypeScript-Port von Gramps' eigenem
@@ -115,13 +115,13 @@ benutzerseitigen Verlaufs-Browser — siehe
   gramps-connect-desktop: ein Python-Launcher (`launcher.py`), der das
   gebaute Frontend von `app/` mit `gramps-web-api` und SQLite zu einer
   einzigen App mit nativem Fenster (oder Browser-Rückfall) bündelt.
-  Siehe [Installation](Installing).
+  Siehe [Installation](Installing.de).
 - **`deploy/`** — die containerisierte Mehrbenutzer-Bereitstellung
   (`app/` + `gramps-web-api` + Postgres + Caddy + Redis/Celery). Siehe
-  [Bereitstellung](Deploying).
+  [Bereitstellung](Deploying.de).
 - **`gramplet_examples/`** und **`gramplet-store/`** — Beispiel-
   Gramplets und der Quellinhalt für den Katalog des In-App-
-  Gramplet-Stores. Siehe [Gramplets](Gramplets).
+  Gramplet-Stores. Siehe [Gramplets](Gramplets.de).
 
 Ein npm-Workspace auf oberster Ebene (`packages/*`, `app`) verbindet
 `app/` und `packages/gramps-date` als echte Workspace-Abhängigkeiten.
@@ -133,14 +133,14 @@ GOQLs eigener Implementierung — nicht in diesem Repository.
 
 ## Add-ons führen Python im Browser aus <a id="add-ons-run-python-in-the-browser"></a>
 
-[Gramplets](Gramplets) — die Add-ons der App — laufen unter
+[Gramplets](Gramplets.de) — die Add-ons der App — laufen unter
 [Pyodide](https://pyodide.org/) (nach WebAssembly kompiliertes CPython)
 direkt im Browser-Tab, gegen lokal gebaute Wheels von `gramps.gen.lib`
 (Gramps' eigenem Datenmodell, sodass der Python-Code eines Gramplets
 echte `Person`/`Family`/…-Objekte sieht, keine Neuimplementierung).
 Keine serverseitige Ausführung und nichts auf dem eigenen Rechner
 installiert — siehe
-[Entwicklung](Development#building-gramplet-wheels) dafür, wie diese
-Wheels gebaut werden, und [Gramplets](Gramplets) dafür, wie die
+[Entwicklung](Development.de#building-gramplet-wheels) dafür, wie diese
+Wheels gebaut werden, und [Gramplets](Gramplets.de) dafür, wie die
 sandboxed API (`people()`, `filter()`, `db`, `row()`, `html()`, …)
 zusammengesetzt ist.

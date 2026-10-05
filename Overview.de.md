@@ -18,11 +18,11 @@ Es gibt zwei Varianten. Eine eigenständige Version läuft komplett auf dem
 eigenen Rechner — eine echte Alternative zu Gramps Desktop für die
 tägliche Arbeit am eigenen Stammbaum, keine eingeschränkte Vorschau von
 irgendetwas anderem, und nichts, was man darin tut, wird irgendwohin
-gesendet (siehe [Installation](Installing)). Eine geteilte, gehostete
+gesendet (siehe [Installation](Installing.de)). Eine geteilte, gehostete
 Version lässt eine ganze Familie sich einloggen und gemeinsam an einem
 Stammbaum arbeiten — hier kommen die unten beschriebenen
 Live-Zusammenarbeits-Funktionen erst richtig zur Geltung (siehe
-[Bereitstellung](Deploying)). So oder so ist die Oberfläche dieselbe —
+[Bereitstellung](Deploying.de)). So oder so ist die Oberfläche dieselbe —
 der einzige Unterschied ist, ob noch jemand anderes gleichzeitig im
 Stammbaum ist.
 
@@ -46,7 +46,7 @@ Stammbaum ist.
   den letzten Minuten etwas geändert hat, erscheint als Avatar neben dem
   Benutzermenü, sodass man sieht, wer sonst noch gerade aktiv am
   Stammbaum arbeitet. Siehe
-  [Architektur](Architecture#live-sync) dafür, wie das technisch
+  [Architektur](Architecture.de#live-sync) dafür, wie das technisch
   funktioniert.
 - **Sehen, wer was wann geändert hat.** Jeder Datensatz hat eine
   Verlauf-Schaltfläche — sie öffnet ein Protokoll der eigenen
@@ -55,7 +55,7 @@ Stammbaum ist.
   feldweisen Vorher/Nachher-Vergleich. Die nachträgliche Ergänzung zur
   Live-Synchronisierung oben: die zeigt Änderungen, während sie
   passieren, dies erlaubt den Blick zurück. Siehe
-  [Datenmodell und Bearbeitung](Data-Model-and-Editing#viewing-edit-history)
+  [Datenmodell und Bearbeitung](Data-Model-and-Editing.de#viewing-edit-history)
   für mehr.
 - **Diskussionen: Themenstränge, die zu etwas gehören können.** Einen
   bestimmten Datensatz mit einem Klick diskutieren und beim Durchstöbern
@@ -66,7 +66,7 @@ Stammbaum ist.
   Forschungsfrage tatsächlich betrifft, sodass eine Diskussion zu einem
   echten Sammelpunkt für eine Forschungslinie werden kann, nicht nur zu
   einem Kommentarthread. Direktnachrichten funktionieren genauso, nur
-  ohne Verknüpfung zu etwas. Siehe [Nachrichten](Messaging) für Details.
+  ohne Verknüpfung zu etwas. Siehe [Nachrichten](Messaging.de) für Details.
 - **Geteilte Ergebnisse.** Wenn jemand einen Bericht erstellt oder den
   Stammbaum exportiert, erscheint die fertige Datei dort, wo alle sie
   finden und herunterladen können, nicht nur im eigenen Ordner. Ein Klick
@@ -81,7 +81,7 @@ Stammbaum ist.
   entscheidend. Die meisten erzeugten Dateien (und jedes andere
   Medienobjekt) lassen sich per Ansehen-Schaltfläche im Browser ansehen,
   nicht nur herunterladen — siehe
-  [Datenmodell und Bearbeitung](Data-Model-and-Editing#whats-partially-editable-by-type)
+  [Datenmodell und Bearbeitung](Data-Model-and-Editing.de#whats-partially-editable-by-type)
   für welche Formate.
 - **Verwaltung durch den Stammbaum-Eigentümer.** Der Eigentümer eines
   Stammbaums bekommt über das Benutzermenü einen Verwaltungsdialog mit
@@ -147,7 +147,7 @@ Stammbaum ist.
   Kontext-Ausschnitt. Jede Liste hat außerdem ihr eigenes Suchfeld, das
   standardmäßig einen schnellen reinen Textabgleich gegen die üblichen
   Felder dieses Datensatztyps durchführt; ein Kontrollkästchen daneben
-  schaltet dasselbe Feld auf [GOQL](GOQL) um, eine kleine Abfragesprache
+  schaltet dasselbe Feld auf [GOQL](GOQL.de) um, eine kleine Abfragesprache
   für viel gezieltere Fragen — etwa alle mit einem bestimmten Nachnamen,
   die vor einem bestimmten Jahr an einem bestimmten Ort geboren wurden,
   oder jede Familie, in der die Mutter vor dem Vater starb. Eine neue
@@ -410,12 +410,12 @@ verknüpfte entfernen. Sie ändern nur, womit ein Datensatz verbunden ist,
 nicht dessen eigene Details.
 
 Noch ist nicht jedes Feld jedes Datensatztyps bearbeitbar — siehe
-[Datenmodell und Bearbeitung](Data-Model-and-Editing) für den genauen
+[Datenmodell und Bearbeitung](Data-Model-and-Editing.de) für den genauen
 heutigen Stand.
 
 Auch doppelte Datensätze lassen sich finden und zusammenführen: zwei
 Datensätze desselben Typs auswählen und Zusammenführen wählen. Siehe
-[Datenmodell und Bearbeitung](Data-Model-and-Editing#merging-duplicate-records)
+[Datenmodell und Bearbeitung](Data-Model-and-Editing.de#merging-duplicate-records)
 dafür, wie Konflikte zwischen beiden behandelt werden.
 
 ## Community-Add-ons, in Python geschrieben und bearbeitbar <a id="community-add-ons-written-and-editable-in-python"></a>
@@ -426,7 +426,7 @@ beschränkt auf das, was die Kernentwickler selbst eingebaut haben. Ihn
 aus der App heraus durchsuchen und jedes davon mit einem Klick
 installieren, aktualisieren oder entfernen. Beispiele, die bereits im
 Katalog stehen, sind Verwandtschaftsrechner, Statistiken und eigene
-Abfragen. Siehe [Gramplets und der Add-on-Store](Gramplets) für das
+Abfragen. Siehe [Gramplets und der Add-on-Store](Gramplets.de) für das
 vollständige Bild.
 
 Was diese von einem typischen Plugin-System unterscheidet: Jedes ist ein
@@ -445,7 +445,7 @@ Sobald ein Teil des Stammbaums einmal angesehen wurde, merkt die App
 sich das, sodass Durchsuchen, Sortieren und Suchen sich danach sofort
 anfühlen — selbst bei Stammbäumen mit Zehntausenden von Personen, wo
 diese Art der Suche sonst sehr lange dauern kann. Siehe
-[Architektur](Architecture#local-first-cache) dafür, wie der lokale
+[Architektur](Architecture.de#local-first-cache) dafür, wie der lokale
 Zwischenspeicher das ermöglicht.
 
 ## Noch im Wachsen <a id="still-growing"></a>
@@ -453,7 +453,7 @@ Zwischenspeicher das ermöglicht.
 Gramps Connect wird aktiv weiterentwickelt, und es gibt Dinge, von denen
 man wissen sollte, dass sie noch fehlen — allen voran das Finden und
 Zusammenführen doppelter Datensätze. Siehe
-[Roadmap und bekannte Einschränkungen](Roadmap) für das vollständigere
+[Roadmap und bekannte Einschränkungen](Roadmap.de) für das vollständigere
 Bild.
 
 ## Teil der Gramps-Familie <a id="part-of-the-gramps-family"></a>

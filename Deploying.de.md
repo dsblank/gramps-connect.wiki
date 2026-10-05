@@ -6,13 +6,13 @@
 # Bereitstellung
 
 `deploy/` ist die echte Mehrbenutzer-Form von Gramps Connect: ein
-containerisiertes [`app/`](Architecture)-Frontend + `gramps-web-api`-
+containerisiertes [`app/`](Architecture.de)-Frontend + `gramps-web-api`-
 Backend, unterlegt mit echtem Postgres (über das `SharedPostgreSQL`-
 Add-on), vorgeschaltet mit Caddy für TLS, gedacht dafür, wirklich
 irgendwo gehostet zu werden — echte Geheimnisse, eine echte
 Domain/ein echtes Zertifikat und mehrere Benutzer mit jeweils eigenem
 Login. Es ist außerdem der einzige Weg, Live-Zusammenarbeit in Aktion zu
-sehen; die [eigenständige Desktop-Version](Installing) ist absichtlich
+sehen; die [eigenständige Desktop-Version](Installing.de) ist absichtlich
 für einen einzelnen Benutzer ausgelegt, es gibt dort also niemand
 sonst, dessen Änderungen man beim Erscheinen zusehen könnte.
 
@@ -111,7 +111,7 @@ Diese Docker-Bereitstellung hat **kein Standardpasswort** — man setzt
 `deploy/.env` vor dem ersten Start, und genau das sät der Entrypoint
 ein. Nichts erzeugt oder gibt ein Passwort für einen aus.
 
-Das unterscheidet sich von [gramps-connect-desktop](Installing) (der
+Das unterscheidet sich von [gramps-connect-desktop](Installing.de) (der
 Einzelbenutzer-PyInstaller-Demoversion, unabhängig von dieser
 Docker-Bereitstellung): dort wird immer ein festes Konto `admin`/`admin`
 eingesät, was dort in Ordnung ist, da es eine wegwerfbare lokale Demo
@@ -334,7 +334,7 @@ passend zum `app`-Dienst).
 - Der browserseitige lokale Cache von `app/` (sql.js, OPFS) ist nach
   einem festen Dateinamen pro Ansicht geschlüsselt, nicht nach
   Backend-URL oder Stammbaum-ID — siehe
-  [Architektur](Architecture#local-first-cache) für die Falle, die das
+  [Architektur](Architecture.de#local-first-cache) für die Falle, die das
   verursacht, und wie man sie löst.
 - `.github/workflows/build-docker.yml` (manuell ausgelöst —
   `gh workflow run build-docker.yml`, oder über den Actions-Tab) baut

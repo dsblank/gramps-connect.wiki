@@ -7,9 +7,9 @@
 
 Cette page couvre la mise en place d'un environnement de développement
 local pour `app/` lui-même — par opposition à
-[Installation](Installing) (exécuter la version pour ordinateur
-empaquetée) ou [Déploiement](Deploying) (exécuter la forme de
-production conteneurisée). Voir d'abord [Architecture](Architecture)
+[Installation](Installing.fr) (exécuter la version pour ordinateur
+empaquetée) ou [Déploiement](Deploying.fr) (exécuter la forme de
+production conteneurisée). Voir d'abord [Architecture](Architecture.fr)
 pour comment les pièces s'assemblent.
 
 ## Premiers pas <a id="getting-started"></a>
@@ -81,7 +81,7 @@ fixture se connecte comme `gramps`/`gramps`.
 
 ## Construire les wheels de Gramplet <a id="building-gramplet-wheels"></a>
 
-Les [Gramplets](Gramplets) exécutent du Python dans le navigateur sous
+Les [Gramplets](Gramplets.fr) exécutent du Python dans le navigateur sous
 Pyodide, contre des wheels construits localement que l'étape
 postinstall de `npm install` *saute* (avec une ligne de log) quand ils
 ne sont pas encore là — laissant les Gramplets échouer à l'exécution
@@ -177,5 +177,5 @@ les bienvenues.
 AGPL-3.0-or-later, assortie à `gramps-web-api` et `gramps-web`.
 `packages/gramps-date` traduit du code GPL-2.0-or-later du cœur de
 Gramps dans la base de code AGPL-3.0-or-later de ce projet — voir son
-propre README (et [Architecture](Architecture#repo-layout)) pour
+propre README (et [Architecture](Architecture.fr#repo-layout)) pour
 comment ces deux licences se combinent.

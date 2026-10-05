@@ -14,12 +14,12 @@ ce dont vous avez besoin, ou pour choisir où contribuer.
 
 - **La couverture d'édition n'est pas complète.** Place et Note ont
   chacun des champs manquants spécifiques. Voir
-  [Modèle de données et édition](Data-Model-and-Editing) pour la
+  [Modèle de données et édition](Data-Model-and-Editing.fr) pour la
   répartition complète, type par type.
 
 La fusion de fiches en double est prise en charge pour tous les types
 sauf Étiquette (qui fusionne côté client à la place) — voir
-[Modèle de données et édition](Data-Model-and-Editing#merging-duplicate-records).
+[Modèle de données et édition](Data-Model-and-Editing.fr#merging-duplicate-records).
 
 ## Architecture et orientation produit <a id="architecture-and-product-direction"></a>
 
@@ -27,21 +27,21 @@ sauf Étiquette (qui fusionne côté client à la place) — voir
   moment) est prévue comme un mécanisme délibérément éphémère, en
   mémoire/Redis, gardé séparé du chemin durable de synchronisation par
   historique de transactions décrit dans
-  [Architecture](Architecture#live-sync).
+  [Architecture](Architecture.fr#live-sync).
 - **Authentification/permissions.** `app/` a un formulaire de connexion
   minimal utilisant de vraies informations d'identification (rien de
-  fixé en dur en dehors de la [version pour ordinateur](Installing)),
+  fixé en dur en dehors de la [version pour ordinateur](Installing.fr)),
   mais pas encore de rotation de jeton de rafraîchissement ni de
   gestion d'expiration. La propre classe `Auth` de gramps-web est la
   référence par rapport à laquelle c'est construit.
 - **UX de fusion/conflit** pour des modifications réellement
   concurrentes du même objet est une question de conception ouverte,
   pas encore résolue — la fixture `dev-fixtures/layer3-sync/` (voir
-  [Développement](Development#dev-fixtures)) existe spécifiquement
+  [Développement](Development.fr#dev-fixtures)) existe spécifiquement
   pour exercer ce scénario. Un enregistrement détecte désormais quand
   une fiche a changé sur le serveur depuis l'ouverture de son
   formulaire d'édition et refuse de l'écraser (voir
-  [Modèle de données et édition](Data-Model-and-Editing#cross-cutting-gaps)),
+  [Modèle de données et édition](Data-Model-and-Editing.fr#cross-cutting-gaps)),
   mais c'est de la *détection* de conflit, pas une résolution — il n'y
   a toujours aucun moyen de voir les deux versions côte à côte ou de
   les fusionner.
@@ -51,7 +51,7 @@ sauf Étiquette (qui fusionne côté client à la place) — voir
   `filter`/`rules`/`gql`/`oql` — un problème de performance connu sur
   de très grands arbres. Un endpoint `ObjectQueryResource` plus récent
   (celui dont dépendent les propres endpoints `/query/` de Gramps
-  Connect et [GOQL](GOQL)) fait déjà du vrai SQL pushdown via un chemin
+  Connect et [GOQL](GOQL.fr)) fait déjà du vrai SQL pushdown via un chemin
   de code différent ; la question de savoir si cela rend inutile la
   correction de l'ancien endpoint reste ouverte.
 - Une refonte complète de l'interface du modèle d'objets, un véritable
@@ -72,7 +72,7 @@ sauf Étiquette (qui fusionne côté client à la place) — voir
 - Éléments récemment consultés.
 - **Annulation**, maintenant que l'historique des modifications par
   objet (voir
-  [Modèle de données et édition](Data-Model-and-Editing#viewing-edit-history))
+  [Modèle de données et édition](Data-Model-and-Editing.fr#viewing-edit-history))
   donne à une interface un endroit d'où la proposer — une véritable
   implémentation aurait encore besoin de sa propre revue de
   correctitude et de gestion des conflits (ce que « annuler » signifie
@@ -93,7 +93,7 @@ sauf Étiquette (qui fusionne côté client à la place) — voir
   de tout ce qui la référence par ailleurs, la superposition se
   casserait silencieusement.
 - L'édition des noms alternatifs pour Place (voir
-  [Modèle de données et édition](Data-Model-and-Editing#whats-partially-editable-by-type))
+  [Modèle de données et édition](Data-Model-and-Editing.fr#whats-partially-editable-by-type))
   permettrait aussi à la visibilité par date d'une superposition de
   carte de lire depuis un nom alternatif précis plutôt que d'exiger une
   fiche de lieu séparée par époque — aujourd'hui, deux superpositions
@@ -112,7 +112,7 @@ vers un registre ou des runners spécifiques à la plateforme, pas la
 peine de les dépenser à chaque commit). Il n'y a toujours aucun linter
 (ESLint/Prettier) configuré nulle part dans le dépôt — la question d'en
 ajouter un est suivie comme travail ouvert. Voir
-[Développement](Development#testing) pour les commandes de test et de
+[Développement](Development.fr#testing) pour les commandes de test et de
 vérification de type que CI exécute.
 
 ## Où vit cette liste <a id="where-this-list-lives"></a>

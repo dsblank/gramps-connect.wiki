@@ -18,10 +18,10 @@ Existe en dos formas. Una versión independiente se ejecuta por completo en
 su propio equipo: una verdadera alternativa a Gramps Desktop para el
 trabajo diario en su propio árbol, no una vista previa limitada de otra
 cosa, y nada de lo que haga en ella se envía a ningún sitio (véase
-[Instalación](Installing)). Una versión compartida y alojada permite que
+[Instalación](Installing.es)). Una versión compartida y alojada permite que
 toda una familia inicie sesión y trabaje junta en un árbol, que es donde
 las funciones de colaboración en vivo que se describen más abajo
-demuestran su valor (véase [Despliegue](Deploying)). En ambos casos la
+demuestran su valor (véase [Despliegue](Deploying.es)). En ambos casos la
 interfaz es la misma: la única diferencia es si hay alguien más en el
 árbol con usted.
 
@@ -44,7 +44,7 @@ interfaz es la misma: la única diferencia es si hay alguien más en el
   ha quedado obsoleta. Quien haya cambiado algo en los últimos minutos
   aparece como un avatar junto al menú de usuario, para que vea quién más
   está trabajando activamente en el árbol con usted en este momento.
-  Consulte [Arquitectura](Architecture#live-sync) para ver cómo funciona
+  Consulte [Arquitectura](Architecture.es#live-sync) para ver cómo funciona
   esto realmente por dentro.
 - **Vea quién cambió qué y cuándo.** Cada registro tiene un botón
   Historia: ábralo para ver un registro de las ediciones de ese registro
@@ -53,7 +53,7 @@ interfaz es la misma: la única diferencia es si hay alguien más en el
   campo por campo del antes y el después. Es el complemento a posteriori
   de la sincronización en vivo anterior: aquella le muestra los cambios a
   medida que ocurren; esto le permite mirar atrás más tarde. Consulte
-  [Modelo de datos y edición](Data-Model-and-Editing#viewing-edit-history)
+  [Modelo de datos y edición](Data-Model-and-Editing.es#viewing-edit-history)
   para más detalles.
 - **Discusiones: hilos que pueden tratar de algo.** Hable sobre un
   registro concreto con un clic y siga charlando en una ventana flotante
@@ -63,7 +63,7 @@ interfaz es la misma: la única diferencia es si hay alguien más en el
   de investigación, para que una discusión pueda convertirse en un
   verdadero punto de encuentro de una línea de investigación y no solo en
   un hilo de comentarios. Los mensajes entre dos personas funcionan igual,
-  solo que sin vincularse a nada. Consulte [Mensajería](Messaging) para
+  solo que sin vincularse a nada. Consulte [Mensajería](Messaging.es) para
   más detalles.
 - **Resultados compartidos.** Cuando alguien ejecuta un informe o exporta
   el árbol, el archivo terminado aparece donde todos pueden encontrarlo y
@@ -78,7 +78,7 @@ interfaz es la misma: la única diferencia es si hay alguien más en el
   generar rápidamente, así que la elección no es gran cosa. La mayoría de
   los archivos generados (y cualquier otro elemento de Objetos) se pueden
   ver en el navegador mediante un botón Ver, no solo descargar; consulte
-  [Modelo de datos y edición](Data-Model-and-Editing#whats-partially-editable-by-type)
+  [Modelo de datos y edición](Data-Model-and-Editing.es#whats-partially-editable-by-type)
   para ver qué formatos.
   Una exportación que tuvo que dejar algo fuera (la exportación GEDCOM 7
   informa, por ejemplo, de los datos para los que GEDCOM 7 no tiene sitio)
@@ -176,7 +176,7 @@ interfaz es la misma: la única diferencia es si hay alguien más en el
   fragmento de contexto. Cada lista tiene además su propio cuadro de
   búsqueda, que por defecto hace una coincidencia rápida de texto simple
   sobre los campos comunes de ese tipo de registro; una casilla a su lado
-  cambia ese mismo cuadro a [GOQL](GOQL), un pequeño lenguaje de consulta
+  cambia ese mismo cuadro a [GOQL](GOQL.es), un pequeño lenguaje de consulta
   para preguntas mucho más concretas: todas las personas con un apellido
   dado nacidas en cierto lugar antes de cierto año, por ejemplo, o todas
   las familias en las que la madre murió antes que el padre. Escribir una
@@ -437,12 +437,12 @@ registro con secciones casi vacías sigue siendo compacto. Las etiquetas
 también se muestran en la línea de su encabezado, junto a su propio «+».
 
 Todavía no se pueden editar todos los campos de todos los tipos de
-registro; consulte [Modelo de datos y edición](Data-Model-and-Editing)
+registro; consulte [Modelo de datos y edición](Data-Model-and-Editing.es)
 para ver exactamente qué está cubierto hoy.
 
 También se pueden encontrar y fusionar registros duplicados: seleccione
 dos registros del mismo tipo y elija Fusionar. Consulte
-[Modelo de datos y edición](Data-Model-and-Editing#merging-duplicate-records)
+[Modelo de datos y edición](Data-Model-and-Editing.es#merging-duplicate-records)
 para ver cómo se gestionan los conflictos entre ambos.
 
 ## Complementos de la comunidad, escritos y editables en Python <a id="community-add-ons-written-and-editable-in-python"></a>
@@ -453,7 +453,7 @@ lo que han creado los desarrolladores principales. Explórelo desde la
 aplicación e instale, actualice o quite cualquiera de ellas con un clic.
 Entre los ejemplos que ya hay en el catálogo hay calculadoras de
 relaciones, estadísticas y búsquedas personalizadas. Consulte
-[Gramplets y la tienda de complementos](Gramplets) para ver el panorama
+[Gramplets y la tienda de complementos](Gramplets.es) para ver el panorama
 completo.
 
 Lo que los diferencia de un sistema de plugins típico es que cada uno es
@@ -472,14 +472,14 @@ Una vez que ha visto una parte de su árbol, la aplicación la recuerda, así
 que navegar, ordenar y buscar resultan instantáneos a partir de entonces,
 incluso en árboles con decenas de miles de personas, donde este tipo de
 búsqueda podría tardar muchísimo. Consulte
-[Arquitectura](Architecture#local-first-cache) para ver cómo lo hace
+[Arquitectura](Architecture.es#local-first-cache) para ver cómo lo hace
 posible la caché local.
 
 ## Todavía en crecimiento <a id="still-growing"></a>
 
 Gramps Connect está en desarrollo activo, y hay cosas que conviene saber
 que todavía no están, empezando por la búsqueda y fusión de registros
-duplicados. Consulte [Hoja de ruta y limitaciones conocidas](Roadmap) para
+duplicados. Consulte [Hoja de ruta y limitaciones conocidas](Roadmap.es) para
 ver el panorama completo.
 
 ## Parte de la familia Gramps <a id="part-of-the-gramps-family"></a>

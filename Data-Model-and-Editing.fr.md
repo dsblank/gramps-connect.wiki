@@ -8,7 +8,7 @@
 Gramps Connect fonctionne avec le même modèle d'objets que Gramps
 lui-même. Il y a dix types de fiches, chacun avec sa propre vue de
 liste, son propre champ de recherche consultable (texte simple par
-défaut, ou [GOQL](GOQL) via une case à cocher), et son propre endpoint
+défaut, ou [GOQL](GOQL.fr) via une case à cocher), et son propre endpoint
 REST sur `gramps-web-api` :
 
 | Type | Vue de liste | Endpoint de requête |
@@ -26,7 +26,7 @@ REST sur `gramps-web-api` :
 
 Puisqu'un arbre peut circuler librement entre Gramps Desktop,
 gramps-web, et Gramps Connect (voir
-[Aperçu](Overview#part-of-the-gramps-family)), ce sont exactement les
+[Aperçu](Overview.fr#part-of-the-gramps-family)), ce sont exactement les
 types de fiches et les champs que Gramps XML et GEDCOM portent déjà —
 Gramps Connect n'en ajoute ni n'en retire aucun.
 
@@ -37,7 +37,7 @@ Choisir une fiche dans une liste, et tout ce qui s'y rapporte —
 sur l'un d'eux ouvre ses propres détails en dessous, tandis que la
 liste et la sélection d'origine restent où elles étaient, quelle que
 soit la profondeur atteinte (voir
-[Aperçu](Overview#exploring-your-tree)).
+[Aperçu](Overview.fr#exploring-your-tree)).
 
 ## Éditer <a id="editing"></a>
 
@@ -97,7 +97,7 @@ lecture seule — aucune modification, ajout, ou détachement.
   le même éditeur de date utilisé pour les événements et les
   citations — c'est ce que lit la visibilité basée sur la date de la
   fonctionnalité de superposition de carte (voir
-  [Aperçu](Overview#exploring-your-tree)). Toujours manquant : les
+  [Aperçu](Overview.fr#exploring-your-tree)). Toujours manquant : les
   noms alternatifs (ajouter/modifier/retirer — la liste `alt_names`
   d'un lieu s'affiche en lecture seule mais n'a pas d'éditeur ; chaque
   entrée est son propre nom avec sa propre date/langue, par ex. pour
@@ -149,13 +149,13 @@ ancien, une page à la fois. Cliquer sur une entrée pour voir exactement
 ce qui a changé : une comparaison avant/après champ par champ, pas
 seulement le fait que quelque chose a changé. C'est le complément a
 posteriori à la synchronisation en direct (voir
-[Architecture](Architecture#live-sync)), qui ne montre que les
+[Architecture](Architecture.fr#live-sync)), qui ne montre que les
 modifications au moment où elles arrivent ; les deux lisent le même
 journal de transactions de `gramps-web-api`.
 
 Il n'y a pas encore d'annulation — annuler une modification signifie
 rééditer la fiche à la main pour revenir en arrière. Voir
-[Feuille de route et limitations connues](Roadmap) pour l'état de la
+[Feuille de route et limitations connues](Roadmap.fr) pour l'état de la
 question.
 
 ## Lacunes transversales <a id="cross-cutting-gaps"></a>
@@ -174,5 +174,5 @@ question.
   moyen de voir ce qui a changé ou de fusionner les deux modifications ;
   il faut simplement rouvrir et refaire la sienne.
 
-Voir [Feuille de route et limitations connues](Roadmap) pour l'état de
+Voir [Feuille de route et limitations connues](Roadmap.fr) pour l'état de
 ces points en termes de travail actif.

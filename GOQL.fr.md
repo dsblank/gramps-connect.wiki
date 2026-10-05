@@ -27,7 +27,7 @@ pointe »). Cette page s'adresse à quiconque veut écrire une de ces
 conditions — aucune expérience de programmation nécessaire.
 
 GOQL est aussi ce qui fait fonctionner les appels
-`filter()`/`db.get_number_of()` des [Gramplets](Gramplets) et
+`filter()`/`db.get_number_of()` des [Gramplets](Gramplets.fr) et
 l'argument `where=` de `people()`/`families()`/etc. — la même syntaxe
 que l'on taperait dans le champ de recherche avec la case cochée
 fonctionne aussi depuis le code Python d'une extension. (`db.

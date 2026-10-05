@@ -6,12 +6,12 @@
 # Despliegue
 
 `deploy/` es la forma multiusuario real de Gramps Connect: un frontend
-[`app/`](Architecture) + backend `gramps-web-api` en contenedores, con un
+[`app/`](Architecture.es) + backend `gramps-web-api` en contenedores, con un
 Postgres real (mediante el complemento `SharedPostgreSQL`), detrás de
 Caddy para TLS, pensado para alojarse de verdad en algún sitio: secretos
 reales, un dominio/certificado real y varios usuarios, cada uno con su
 propio inicio de sesión. También es la única forma de ver en acción la
-colaboración en vivo; la [versión de escritorio independiente](Installing)
+colaboración en vivo; la [versión de escritorio independiente](Installing.es)
 es de un solo usuario por diseño, así que no hay ediciones de nadie más
 que ver aparecer.
 
@@ -107,7 +107,7 @@ define `GRAMPSWEB_ADMIN_USER`/`GRAMPSWEB_ADMIN_PASSWORD` en
 `deploy/.env` antes del primer arranque, y eso es lo que crea el punto de
 entrada. Nada genera ni muestra una contraseña por usted.
 
-Eso es distinto de [gramps-connect-desktop](Installing) (la versión de
+Eso es distinto de [gramps-connect-desktop](Installing.es) (la versión de
 demostración de un solo usuario con PyInstaller, sin relación con este
 despliegue con Docker): siempre crea una cuenta fija `admin`/`admin`, lo
 cual allí está bien porque es una demostración local desechable, no algo
@@ -319,7 +319,7 @@ TLS igual que el servicio `app`).
   revisarlo si el rendimiento del worker llega a ser un cuello de botella.
 - La caché local del navegador de `app/` (sql.js, OPFS) se identifica por
   un nombre de archivo fijo por vista, no por la URL del backend ni por el
-  ID del árbol; consulte [Arquitectura](Architecture#local-first-cache)
+  ID del árbol; consulte [Arquitectura](Architecture.es#local-first-cache)
   para ver la trampa que esto provoca y cómo borrarla.
 - `.github/workflows/build-docker.yml` (activación manual:
   `gh workflow run build-docker.yml`, o la pestaña Actions) compila

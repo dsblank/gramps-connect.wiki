@@ -143,7 +143,7 @@ Une discussion est une `Note` Gramps ordinaire, marquée d'un type de
 note personnalisé (« topic » — le nom dans les données sous-jacentes,
 d'avant que « Discussion » devienne le nom affiché dans l'application)
 pour qu'elle puisse être distinguée d'une note ordinaire ou d'un
-[récit de vie](Overview#telling-the-story) généré automatiquement — la
+[récit de vie](Overview.fr#telling-the-story) généré automatiquement — la
 même astuce utilisée pour que ces deux-là ne se gênent pas l'un
 l'autre. Son titre et sa description résident dans le propre texte de
 la note comme un petit objet JSON plutôt que du texte libre, de la

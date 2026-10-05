@@ -7,7 +7,7 @@
 
 **gramps-connect-desktop** est la version autonome de Gramps Connect :
 une application téléchargeable qui regroupe le frontend
-[`app/`](Architecture) et le backend de `gramps-web-api` avec SQLite, et
+[`app/`](Architecture.fr) et le backend de `gramps-web-api` avec SQLite, et
 s'exécute entièrement sur votre propre machine. C'est le moyen le plus
 simple d'essayer Gramps Connect dès aujourd'hui, et une véritable
 alternative à Gramps Desktop pour le travail quotidien sur votre propre
@@ -18,7 +18,7 @@ Elle est conçue pour un seul utilisateur : elle n'écoute que sur
 toujours exactement un identifiant fixé en dur, `admin` / `admin`. Pour
 connecter toute une famille à un même arbre partagé, ou pour voir les
 fonctionnalités de collaboration en direct en action, voir plutôt
-[Déploiement](Deploying) — la version autonome n'a personne d'autre
+[Déploiement](Deploying.fr) — la version autonome n'a personne d'autre
 dont regarder apparaître les modifications.
 
 Chaque téléchargement actuel se trouve sur la
@@ -147,7 +147,7 @@ GRAMPSWEB_DEFAULT_FROM_EMAIL=you@gmail.com \
 Lancé depuis un terminal, `--browser` saute la fenêtre native sous
 macOS/Windows et ouvre toujours le navigateur par défaut à la place —
 le même repli que Linux utilise toujours (voir
-[Architecture](Architecture#repo-layout)), simplement choisi
+[Architecture](Architecture.fr#repo-layout)), simplement choisi
 délibérément plutôt qu'automatique. Pratique pour utiliser les propres
 outils de développement/extensions de son navigateur, ou pour écarter
 la webview native quand quelque chose semble anormal :
@@ -210,8 +210,8 @@ la webview native quand quelque chose semble anormal :
   `.gramps-connect-desktop` dans votre répertoire personnel, puis
   relancer.
 - **Vous cherchez un vrai déploiement multi-utilisateur plutôt que ce
-  build local mono-utilisateur ?** Voir [Déploiement](Deploying).
+  build local mono-utilisateur ?** Voir [Déploiement](Deploying.fr).
 
-Voir aussi [FAQ](FAQ) pour des questions sur la sécurité des données et
+Voir aussi [FAQ](FAQ.fr) pour des questions sur la sécurité des données et
 la comparaison entre gramps-connect-desktop, Gramps Desktop et le
 déploiement serveur.

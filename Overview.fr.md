@@ -18,11 +18,11 @@ Il existe sous deux formes. Une version autonome fonctionne entièrement
 sur votre propre ordinateur — une véritable alternative à Gramps Desktop
 pour le travail quotidien sur votre propre arbre, pas un aperçu limité
 d'autre chose, et rien de ce que vous y faites n'est envoyé où que ce
-soit (voir [Installation](Installing)). Une version partagée et hébergée
+soit (voir [Installation](Installing.fr)). Une version partagée et hébergée
 permet à toute une famille de se connecter et de travailler ensemble sur
 un même arbre, c'est là que les fonctionnalités de collaboration en
 direct décrites ci-dessous prennent tout leur sens (voir
-[Déploiement](Deploying)). Dans les deux cas, l'interface est la même —
+[Déploiement](Deploying.fr)). Dans les deux cas, l'interface est la même —
 la seule différence est de savoir si quelqu'un d'autre se trouve dans
 l'arbre avec vous.
 
@@ -46,7 +46,7 @@ l'arbre avec vous.
   dans les dernières minutes apparaît sous forme d'avatar à côté du menu
   utilisateur, pour que vous puissiez voir qui d'autre travaille
   activement dans l'arbre en ce moment. Voir
-  [Architecture](Architecture#live-sync) pour comment cela fonctionne
+  [Architecture](Architecture.fr#live-sync) pour comment cela fonctionne
   réellement sous le capot.
 - **Voir qui a changé quoi, et quand.** Chaque fiche a un bouton
   Historique — l'ouvrir donne un journal des propres modifications de
@@ -56,7 +56,7 @@ l'arbre avec vous.
   synchronisation en direct ci-dessus : celle-ci montre les changements
   au moment où ils arrivent, ceci permet de revenir en arrière plus
   tard. Voir
-  [Modèle de données et édition](Data-Model-and-Editing#viewing-edit-history)
+  [Modèle de données et édition](Data-Model-and-Editing.fr#viewing-edit-history)
   pour en savoir plus.
 - **Discussions : des fils qui peuvent porter sur quelque chose.**
   Discuter d'une fiche précise en un clic et continuer à discuter dans
@@ -68,7 +68,7 @@ l'arbre avec vous.
   de rassemblement pour une piste de recherche, pas seulement un fil de
   commentaires. Les messages en tête-à-tête fonctionnent de la même
   façon, simplement sans lien avec quoi que ce soit. Voir
-  [Messagerie](Messaging) pour les détails.
+  [Messagerie](Messaging.fr) pour les détails.
 - **Résultats partagés.** Quand quelqu'un génère un rapport ou exporte
   l'arbre, le fichier terminé apparaît là où tout le monde peut le
   trouver et le télécharger, pas seulement dans le dossier de cette
@@ -84,7 +84,7 @@ l'arbre avec vous.
   choix n'est donc pas crucial. La plupart des fichiers générés (et tout
   autre élément Média) peuvent être consultés dans le navigateur via un
   bouton Voir, pas seulement téléchargés — voir
-  [Modèle de données et édition](Data-Model-and-Editing#whats-partially-editable-by-type)
+  [Modèle de données et édition](Data-Model-and-Editing.fr#whats-partially-editable-by-type)
   pour savoir quels formats.
 - **Administration par le propriétaire de l'arbre.** Le propriétaire
   d'un arbre obtient depuis le menu utilisateur une boîte de dialogue
@@ -151,7 +151,7 @@ l'arbre avec vous.
   avec un extrait de contexte. Chaque liste a aussi son propre champ de
   recherche, qui par défaut fait une correspondance rapide en texte
   simple sur les champs courants de ce type de fiche ; une case à cocher
-  à côté bascule ce même champ vers [GOQL](GOQL), un petit langage de
+  à côté bascule ce même champ vers [GOQL](GOQL.fr), un petit langage de
   requête pour des questions bien plus précises — tous ceux qui portent
   un certain nom, nés dans un certain lieu avant une certaine année, par
   exemple, ou chaque famille où la mère est morte avant le père. Taper
@@ -424,12 +424,12 @@ les propres détails de la fiche.
 
 Tous les champs de tous les types de fiches ne sont pas encore
 modifiables — voir
-[Modèle de données et édition](Data-Model-and-Editing) pour savoir
+[Modèle de données et édition](Data-Model-and-Editing.fr) pour savoir
 exactement ce qui est couvert aujourd'hui.
 
 Les fiches en double peuvent aussi être trouvées et fusionnées :
 sélectionner deux fiches du même type et choisir Fusionner. Voir
-[Modèle de données et édition](Data-Model-and-Editing#merging-duplicate-records)
+[Modèle de données et édition](Data-Model-and-Editing.fr#merging-duplicate-records)
 pour savoir comment les conflits entre les deux sont gérés.
 
 ## Extensions communautaires, écrites et modifiables en Python <a id="community-add-ons-written-and-editable-in-python"></a>
@@ -441,7 +441,7 @@ Le parcourir depuis l'application, et installer, mettre à jour ou
 retirer n'importe lequel d'entre eux en un clic. Les exemples déjà dans
 le catalogue incluent des calculateurs de relations, des statistiques,
 et des recherches personnalisées. Voir
-[Gramplets et la boutique d'extensions](Gramplets) pour le tableau
+[Gramplets et la boutique d'extensions](Gramplets.fr) pour le tableau
 complet.
 
 Ce qui rend ceux-ci différents d'un système de plugins habituel, c'est
@@ -461,7 +461,7 @@ Une fois qu'une partie de votre arbre a été consultée, l'application
 s'en souvient, donc parcourir, trier et rechercher redeviennent
 instantanés ensuite — même sur des arbres comptant des dizaines de
 milliers de personnes, où ce genre de recherche peut sinon prendre très
-longtemps. Voir [Architecture](Architecture#local-first-cache) pour
+longtemps. Voir [Architecture](Architecture.fr#local-first-cache) pour
 comment le cache local rend cela possible.
 
 ## Encore en croissance <a id="still-growing"></a>
@@ -469,7 +469,7 @@ comment le cache local rend cela possible.
 Gramps Connect est en développement actif, et il y a des choses qu'il
 vaut la peine de savoir ne sont pas encore là — à commencer par trouver
 et fusionner les fiches en double. Voir
-[Feuille de route et limitations connues](Roadmap) pour le tableau plus
+[Feuille de route et limitations connues](Roadmap.fr) pour le tableau plus
 complet.
 
 ## Partie de la famille Gramps <a id="part-of-the-gramps-family"></a>
