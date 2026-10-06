@@ -78,6 +78,37 @@ only difference is whether anyone else is in the tree with you.
   dialog from the user menu, with a "My Tree" tab covering the tree's
   name and its usage against any configured people/media quotas, and a
   "Users" tab alongside it for managing accounts on that tree.
+- **Tree preferences.** Administration → Preferences sets how this tree's
+  dates, names and places are written, for everyone using it in Gramps
+  Connect: a date format (each shown with an example), a name format (the
+  standard Gramps ones plus any custom formats saved in the tree), and
+  Gramps' place formats: automatic place titles on or off, which format
+  to use, and a list of formats you can add to, each choosing which levels
+  of the place hierarchy to show, a language, how a house number joins its
+  street, and whether to reverse the order, with an example of each on a
+  place from your tree. Only the tree's owner (or a site admin) can change
+  them. They apply across the app: dates in tables, details, the Timeline,
+  stories, search results and the Tree, Fan and Family charts; place
+  titles in the Places and Events tables, details, Map, Timeline, stories
+  and search results, with an event's place named as it was on the event's
+  date (Gramps' dated place names and enclosing places); and names in
+  details. New reports start out with the same date and name formats.
+  Exports, and the report's place format, keep the server's own Gramps
+  settings, and the Places table still sorts by each place's stored title.
+  The first time places are shown with automatic titles, Gramps Connect
+  downloads the places list once more to pick up the extra information it
+  needs.
+  **Import from Gramps desktop…** copies the same settings from Gramps on
+  your computer: choose its `gramps.ini` (Linux and macOS:
+  `~/.config/gramps/gramps60/`; Windows: `%APPDATA%\gramps\gramps60\`),
+  plus `place_formats.xml` from the folder above it if you've made your
+  own place formats. A preview lists each setting found, what it would
+  become and what it is now; settings you never changed on desktop are
+  marked "Gramps default" and left unticked. Because Gramps numbers its
+  date formats differently in each language, pick the language your
+  desktop Gramps runs in; a desktop date format with no match here (for
+  example Swedish's year-first ones) can't be imported. Nothing is saved
+  until you press Save.
 - **API keys.** User menu → API keys… lists the keys that let Gramps on
   your computer, or another program, open your family tree, with when each
   was created and last used. Create one with a name like "Gramps on my
