@@ -307,8 +307,15 @@ only difference is whether anyone else is in the tree with you.
   names in other scripts (Chinese, Arabic, Hebrew, …) is saved as a
   high-resolution picture inside the PDF instead. The dialog remembers
   your last choices.
-  Each wedge shows a birth date under the person's name, and a death date
-  too wherever there's enough room for a third line. Ctrl+drag (or
+  Each wedge shows the person's name with their birth and death dates
+  underneath, as much as fits. A name too long for one line splits onto
+  two (given names, then surname); where only one line fits, the given
+  name is kept, since that's what tells generations apart. In the narrow
+  wedges of distant generations the text turns to run outward from the
+  center, fitting far more of each name. With "Flip labels" on (the
+  default), text that would otherwise read upside down — in the lower
+  half of the fan, or wherever you've rotated it to — is turned to read
+  the right way up. Ctrl+drag (or
   Cmd+drag) anywhere on the fan — in either shading mode — spins it freely
   around its own center, to bring a particular branch to the top. Hold
   Shift as well to turn it in 15° steps, and a drag released within a few
