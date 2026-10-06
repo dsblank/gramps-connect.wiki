@@ -92,13 +92,25 @@ only difference is whether anyone else is in the tree with you.
   titles in the Places and Events tables, details, Map, Timeline, stories
   and search results, with an event's place named as it was on the event's
   date (Gramps' dated place names and enclosing places); and names in
-  details. New reports start out with the same date and name formats.
+  details. Date fields in edit dialogs show and accept the same date
+  format. New reports start out with the same date and name formats.
   Exports, and the report's place format, keep the server's own Gramps
   settings, and the Places table still sorts by each place's stored title.
   The first time places are shown with automatic titles, Gramps Connect
   downloads the places list once more to pick up the extra information it
   needs.
-  **Import from Gramps desktop…** copies the same settings from Gramps on
+  Under **New records**, set the Gramps ID format for each kind of record,
+  like Gramps' own `I%04d` (I0001, I0002, ...); "Use Gramps' default IDs"
+  fills in all nine. Gramps Connect gives a new record the next number
+  after the highest one already in use (unlike Gramps desktop, it doesn't
+  go back to fill gaps). If someone else takes the same ID at the same
+  moment, it simply tries again. A type left empty gets standard Gramps
+  IDs (I0001, F0001, ...) from the server, as before. These formats apply
+  to records created in Gramps Connect, not to imported files: those keep
+  the IDs in the file (a GEDCOM's @I12@ becomes I0012), and only an ID
+  that's already taken is renumbered.
+  **Import from Gramps desktop…** copies the same settings, ID formats
+  included, from Gramps on
   your computer: choose its `gramps.ini` (Linux and macOS:
   `~/.config/gramps/gramps60/`; Windows: `%APPDATA%\gramps\gramps60\`),
   plus `place_formats.xml` from the folder above it if you've made your
