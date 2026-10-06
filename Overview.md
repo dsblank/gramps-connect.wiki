@@ -80,7 +80,7 @@ only difference is whether anyone else is in the tree with you.
   "Users" tab alongside it for managing accounts on that tree.
 - **Tree preferences.** Administration → Preferences sets how this tree's
   dates, names and places are written, for everyone using it in Gramps
-  Connect: a date format (each shown with an example), a name format (the
+  Connect: a date format, a name format (the
   standard Gramps ones plus any custom formats saved in the tree), and
   Gramps' place formats: automatic place titles on or off, which format
   to use, and a list of formats you can add to, each choosing which levels
@@ -93,7 +93,20 @@ only difference is whether anyone else is in the tree with you.
   and search results, with an event's place named as it was on the event's
   date (Gramps' dated place names and enclosing places); and names in
   details. Date fields in edit dialogs show and accept the same date
-  format. New reports start out with the same date and name formats.
+  format. Dates are written in your interface language, the way Gramps
+  desktop writes them in that language: its month names, its words for
+  "about", "between … and" and the like, and its own layouts (German
+  "12. März 1854", French "12 mars 1854", British English 12/3/1854).
+  Date fields accept dates typed in that language too. The date format
+  list is your language's own Gramps list, with an example of each, as in
+  Gramps desktop's Preferences. Most formats exist in every language
+  ("Day Month Year" and the like), and choosing one sets it for everyone,
+  each in their own language. A format only your language has (German
+  "Numerisch mit führenden Nullen", French "JJ/MM/AAAA") applies to people
+  using that language; everyone else keeps the shared one, which the
+  setting shows underneath. This covers
+  English, British English, German, French and Spanish so far; other
+  languages show English dates for now. New reports start out with the same date and name formats.
   Exports, and the report's place format, keep the server's own Gramps
   settings. The Places table sorts by each place's own name, then by its
   stored title, so it lines up with automatic titles that start with the
