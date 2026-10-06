@@ -63,6 +63,94 @@ docker compose -f deploy/docker-compose.yml --env-file deploy/.env up -d
 Point a domain at the host and edit `deploy/Caddyfile` (see [TLS](#tls)
 below) to get a real certificate instead of the self-signed one.
 
+## Example: hosting on a DigitalOcean droplet
+
+A walkthrough from an empty account to a live site on a small cloud
+server (DigitalOcean calls these "droplets"). Any VPS provider works the
+same way once you have a Linux server with Docker on it.
+
+### 1. Create the droplet
+
+In the DigitalOcean console, **Create → Droplets**:
+
+- **Image**: *Marketplace* → **Docker on Ubuntu** (Docker preinstalled).
+- **Size**: Basic, **1 vCPU / 2 GB RAM** (`s-1vcpu-2gb`) is the smallest
+  that works well. The backend image is large (~4 GB, see above), so don't
+  go smaller.
+- **Region**: whichever is closest to your users.
+- **Authentication**: an SSH key (safer than a password).
+
+Then **Networking → Firewalls → Create Firewall**: allow inbound **22,
+80, and 443** only, and apply it to the droplet.
+
+### 2. Add swap
+
+2 GB of RAM is tight during imports and startup, so add a 2 GB swap file
+(SSH in as `root`):
+
+```sh
+fallocate -l 2G /swapfile && chmod 600 /swapfile && mkswap /swapfile && swapon /swapfile
+echo '/swapfile none swap sw 0 0' >> /etc/fstab
+```
+
+### 3. Point a domain at it
+
+Optional but recommended, since it's what gets you a real HTTPS
+certificate. A free [DuckDNS](https://www.duckdns.org/) name works, as
+does an `A` record on a domain you own. Either way, point it at the
+droplet's public IP.
+
+### 4. Install and start Gramps Connect
+
+```sh
+git clone https://github.com/dsblank/gramps-connect /opt/gramps-connect
+cd /opt/gramps-connect/deploy
+cp .env.example .env
+# edit .env: GRAMPSWEB_ADMIN_USER / GRAMPSWEB_ADMIN_PASSWORD,
+# PUBLIC_URL=https://your.domain, and the email settings (see below)
+docker compose pull
+docker compose up -d
+```
+
+This pulls the prebuilt, public `ghcr.io/dsblank/gramps-connect:latest`
+image, so nothing is built on the droplet itself.
+
+### 5. Turn on HTTPS
+
+Edit `deploy/Caddyfile` as described under [TLS](#tls): replace the
+`:443 { tls internal ... }` block with `your.domain { reverse_proxy app:5000 }`
+and delete the `:80` block, then `docker compose up -d` again. Caddy
+requests and renews a Let's Encrypt certificate on its own.
+
+### 6. Create the first tree
+
+Follow [First-time setup](#first-time-setup-the-seeded-admin) and
+[Importing data](#importing-data-eg-examplegramps-with-media) below,
+using `https://your.domain` in place of `https://localhost`.
+
+### Email (password resets, invitations)
+
+- New DigitalOcean accounts **block outbound SMTP**. Use a relay on port
+  587 (e.g. [Brevo](https://www.brevo.com/), SendGrid, Mailgun) and, if
+  mail still doesn't go out, open a DigitalOcean support ticket (category
+  *Networking*) to have the block lifted.
+- `GRAMPSWEB_EMAIL_USE_STARTTLS` must be lowercase `true`. `True` is
+  silently read as a string and the connection fails.
+- Brevo's SMTP login is a generated address (like `xxxx@smtp-brevo.com`),
+  not the email address you signed up with.
+
+### Updating later
+
+When a new version is released:
+
+```sh
+cd /opt/gramps-connect && git pull
+cd deploy && docker compose pull app && docker compose up -d
+```
+
+Only the `app` and `worker` containers are recreated; your data lives in
+Docker volumes and is kept (see [Notes](#notes)).
+
 ## Docker commands
 
 All commands below assume you're in the repo root. `docker compose` is the
