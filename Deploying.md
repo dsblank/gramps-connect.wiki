@@ -141,15 +141,102 @@ using `https://your.domain` in place of `https://localhost`.
 
 ### Updating later
 
-When a new version is released:
+See [Updating a hosted server](#updating-a-hosted-server) below.
+
+## Updating a hosted server
+
+These steps apply to any host running the `deploy/` stack, a droplet or
+otherwise. Commands assume the repo is cloned at `/opt/gramps-connect`
+and that you're in its `deploy/` directory.
+
+### 1. Back up
 
 ```sh
-cd /opt/gramps-connect && git pull
-cd deploy && docker compose pull app && docker compose up -d
+cd /opt/gramps-connect/deploy
+# Tree data (Postgres)
+docker compose exec -T postgres sh -c 'pg_dumpall -U "$POSTGRES_USER"' > backup-$(date +%F).sql
+# User accounts (sqlite) and media files
+docker compose cp app:/app/users  ./backup-users-$(date +%F)
+docker compose cp app:/app/media  ./backup-media-$(date +%F)
 ```
 
-Only the `app` and `worker` containers are recreated; your data lives in
-Docker volumes and is kept (see [Notes](#notes)).
+Updates can run database migrations on startup that don't run backwards,
+so a backup is the only way to fully undo one.
+
+### 2. Make sure the new image is built
+
+The server pulls `ghcr.io/dsblank/gramps-connect:latest`, which only
+changes when the `build-docker.yml` workflow runs. Right after a release
+is tagged, check that the Docker build has finished (the repo's
+**Actions** tab) before updating, or you'll pull the previous version.
+
+### 3. Update
+
+```sh
+cd /opt/gramps-connect && git pull       # updated deploy/ config
+cd deploy
+docker compose pull app                  # the new image
+docker compose up -d                     # recreate what changed
+```
+
+Only `app` and `worker` are recreated. `postgres`, `redis`, and `caddy`
+keep running, and all data stays in Docker volumes. Never add `-v` to
+`docker compose down` unless you mean to delete everything (see
+[Notes](#notes)).
+
+**If `git pull` refuses** because of local changes: a real-domain host
+has an edited `deploy/Caddyfile` (see [TLS](#tls)) that is never
+committed, so an update that changes the repo's copy conflicts with it.
+Keep your edits with:
+
+```sh
+git stash && git pull && git stash pop    # then fix any conflict in deploy/Caddyfile
+```
+
+`deploy/.env` is gitignored, so it's never affected.
+
+### 4. Check for new settings
+
+```sh
+diff .env.example .env
+```
+
+Copy any newly added settings from `.env.example` into `.env`, then run
+`docker compose up -d` again if you changed anything.
+
+### 5. Verify
+
+```sh
+docker compose ps                  # app and worker recently created, "Up"
+docker compose logs --tail 50 app  # gunicorn "Booting worker" lines, no tracebacks
+```
+
+Then load the site and log in. One `Gtk-CRITICAL ...
+gtk_icon_theme_get_for_screen` line per gunicorn worker is normal and
+harmless: the server has GTK installed but no display.
+
+### Rolling back
+
+Every image is also tagged with the commit it was built from,
+`ghcr.io/dsblank/gramps-connect:<commit-sha>` (see the repo's
+**Packages** page for the list). To go back, change the `image:` line
+under `x-app-image` at the top of `deploy/docker-compose.yml` to that
+tag, then:
+
+```sh
+docker compose up -d
+```
+
+If the newer version migrated the database, also restore the backup from
+step 1.
+
+### Running your own fork
+
+A fork publishes its own image. Run `build-docker.yml` in your fork
+(pushes `ghcr.io/<your-user>/gramps-connect`) and set the `image:` line
+above to it, or build on the server with `docker compose up -d --build`.
+Building on the server needs more disk and memory than the 2 GB droplet
+above, since the base image alone is around 4 GB.
 
 ## Docker commands
 
