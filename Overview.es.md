@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 923941094a32 -->
+<!-- translated-from-sha: b810abc85395 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Deutsch](Overview.de) · [Français](Overview.fr) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -272,9 +272,21 @@ interfaz es la misma: la única diferencia es si hay alguien más en el
   modo que las vidas largas y cortas se ven de un vistazo. Su barra de
   estado tiene botones «+»/«−» para aumentar o reducir cuántas
   generaciones se muestran (reducir nunca vuelve a pedir nada, así que
-  volver a ampliar es instantáneo), además de un icono de descarga que
-  guarda el abanico como imagen PNG, la misma idea que la exportación de
-  diagramas del Gramps de escritorio original. Cada sector muestra una
+  volver a ampliar es instantáneo), además de un icono de exportación (también en el
+  diagrama normal de ascendientes/descendientes) que guarda el diagrama
+  como PNG, JPEG, SVG o PDF, la misma idea que la exportación de
+  diagramas del Gramps de escritorio original. Por defecto exporta el
+  diagrama completo, sin importar cuánto lo haya ampliado o desplazado en
+  pantalla (o solo la vista actual, si lo prefiere), con colores claros
+  aptos para imprimir incluso en modo oscuro. Las imágenes se guardan con
+  el tamaño en píxeles que elija; SVG y PDF se mantienen nítidos a
+  cualquier tamaño, y en PDF puede elegir el tamaño de papel (A0–A5,
+  B3–B5, Carta, Oficio, Tabloide, ANSI C/D), la orientación y el margen.
+  Un abanico girado puede exportarse tal como se ve o derecho. Los nombres
+  en alfabeto latino, griego o cirílico siguen siendo texto real y
+  seleccionable en el PDF; un diagrama con nombres en otras escrituras
+  (chino, árabe, hebreo, …) se guarda en su lugar como una imagen de alta
+  resolución dentro del PDF. El diálogo recuerda sus últimas opciones. Cada sector muestra una
   fecha de nacimiento bajo el nombre de la persona, y también una fecha
   de defunción allí donde hay espacio suficiente para una tercera línea.
   Ctrl+arrastrar (o Cmd+arrastrar) en cualquier parte del abanico, en

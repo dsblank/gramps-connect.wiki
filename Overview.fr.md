@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 923941094a32 -->
+<!-- translated-from-sha: b810abc85395 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Deutsch](Overview.de) · [Español](Overview.es) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -284,9 +284,21 @@ l'arbre avec vous.
   coup d'œil. Dans sa barre d'état, des boutons « + »/« − » permettent
   d'augmenter ou de réduire le nombre de générations affichées —
   réduire ne recharge jamais rien, donc ré-agrandir est instantané —
-  ainsi qu'une icône de téléchargement qui enregistre l'éventail sous
-  forme d'image PNG, la même idée que l'export de diagramme de Gramps
-  desktop d'origine. Chaque part affiche une date de naissance sous le
+  ainsi qu'une icône d'export (aussi présente sur le diagramme
+  ordinaire d'ascendants/descendants) qui enregistre le diagramme en PNG,
+  JPEG, SVG ou PDF, la même idée que l'export de diagramme de Gramps
+  desktop d'origine. Par défaut, il exporte le diagramme entier, quel que
+  soit le zoom ou le déplacement à l'écran (ou seulement la vue actuelle,
+  si vous préférez), en couleurs claires adaptées à l'impression même en
+  mode sombre. Les images sont enregistrées à la taille en pixels de votre
+  choix ; SVG et PDF restent nets à toute taille, et le PDF permet de
+  choisir le format de papier (A0–A5, B3–B5, Letter, Legal, Tabloid,
+  ANSI C/D), l'orientation et la marge. Un éventail tourné peut être
+  exporté tel qu'affiché ou droit. Les noms en alphabet latin, grec ou
+  cyrillique restent du vrai texte sélectionnable dans le PDF ; un
+  diagramme comportant des noms dans d'autres écritures (chinois, arabe,
+  hébreu, …) est enregistré à la place comme image haute résolution dans
+  le PDF. La boîte de dialogue mémorise vos derniers choix. Chaque part affiche une date de naissance sous le
   nom de la personne, et une date de décès également dès qu'il y a assez
   de place pour une troisième ligne. Ctrl+glisser (ou Cmd+glisser)
   n'importe où sur l'éventail — dans l'un ou l'autre mode d'ombrage — le

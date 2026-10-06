@@ -236,8 +236,19 @@ only difference is whether anyone else is in the tree with you.
   long they actually lived, so long and short lives are visible at a
   glance. Its status bar has "+"/"−" buttons to grow or shrink how many
   generations are shown — shrinking never re-fetches anything, so growing
-  back out is instant — plus a download icon that saves the fan as a PNG
-  image, the same idea as the original Gramps desktop's own chart export.
+  back out is instant — plus an export icon (also on the ordinary ancestor/descendant chart)
+  that saves the chart as PNG, JPEG, SVG, or PDF, the same idea as the
+  original Gramps desktop's own chart export. It exports the whole chart
+  by default, however far you've zoomed or panned on screen (or just the
+  current view, if you prefer), in light print-friendly colors even in
+  dark mode. Images can be saved at a pixel size you choose; SVG and PDF
+  stay sharp at any size, and PDF lets you pick the paper size (A0–A5,
+  B3–B5, Letter, Legal, Tabloid, ANSI C/D), orientation, and margin. A
+  rotated fan can be exported as shown or upright. Names in Latin, Greek,
+  or Cyrillic scripts stay real, selectable text in the PDF; a chart with
+  names in other scripts (Chinese, Arabic, Hebrew, …) is saved as a
+  high-resolution picture inside the PDF instead. The dialog remembers
+  your last choices.
   Each wedge shows a birth date under the person's name, and a death date
   too wherever there's enough room for a third line. Ctrl+drag (or
   Cmd+drag) anywhere on the fan — in either shading mode — spins it freely

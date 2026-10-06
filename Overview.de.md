@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 923941094a32 -->
+<!-- translated-from-sha: b810abc85395 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Español](Overview.es) · [Français](Overview.fr) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -279,9 +279,21 @@ Stammbaum ist.
   In seiner Statuszeile lassen „+“/„−“-Schaltflächen die Anzahl der
   angezeigten Generationen wachsen oder schrumpfen — Schrumpfen lädt nie
   erneut Daten nach, sodass ein erneutes Vergrößern sofort wieder möglich
-  ist —, dazu ein Download-Symbol, das den Fächer als PNG-Bild speichert,
-  nach demselben Prinzip wie der Diagrammexport im ursprünglichen
-  Gramps-Desktop. Jedes Segment zeigt ein Geburtsdatum unter dem Namen der
+  ist —, dazu ein Export-Symbol (auch beim gewöhnlichen Vorfahren-/
+  Nachkommendiagramm), das das Diagramm als PNG, JPEG, SVG oder PDF
+  speichert, nach demselben Prinzip wie der Diagrammexport im
+  ursprünglichen Gramps-Desktop. Standardmäßig wird das ganze Diagramm
+  exportiert, egal wie weit Sie es auf dem Bildschirm gezoomt oder
+  verschoben haben (oder auf Wunsch nur die aktuelle Ansicht), in hellen,
+  druckfreundlichen Farben auch im Dunkelmodus. Bilder werden in einer
+  Pixelgröße Ihrer Wahl gespeichert; SVG und PDF bleiben in jeder Größe
+  scharf, und beim PDF wählen Sie Papierformat (A0–A5, B3–B5, Letter,
+  Legal, Tabloid, ANSI C/D), Ausrichtung und Rand. Ein gedrehter Fächer
+  kann wie angezeigt oder aufrecht exportiert werden. Namen in
+  lateinischer, griechischer oder kyrillischer Schrift bleiben im PDF
+  echter, markierbarer Text; ein Diagramm mit Namen in anderen Schriften
+  (Chinesisch, Arabisch, Hebräisch, …) wird stattdessen als hochauflösendes
+  Bild im PDF gespeichert. Der Dialog merkt sich Ihre letzte Auswahl. Jedes Segment zeigt ein Geburtsdatum unter dem Namen der
   Person an, und, wo genug Platz für eine dritte Zeile ist, auch ein
   Sterbedatum. Strg+Ziehen (oder Cmd+Ziehen) irgendwo auf dem Fächer — in
   beiden Schattierungsmodi — dreht ihn frei um seinen eigenen Mittelpunkt,
