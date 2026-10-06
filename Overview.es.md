@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 20eeaa43df8b -->
+<!-- translated-from-sha: 923941094a32 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Deutsch](Overview.de) · [Français](Overview.fr) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -279,7 +279,12 @@ interfaz es la misma: la única diferencia es si hay alguien más en el
   de defunción allí donde hay espacio suficiente para una tercera línea.
   Ctrl+arrastrar (o Cmd+arrastrar) en cualquier parte del abanico, en
   cualquiera de los dos modos de sombreado, lo hace girar libremente
-  alrededor de su centro, para llevar una rama concreta arriba. Un tercer
+  alrededor de su centro, para llevar una rama concreta arriba. Si además
+  mantiene pulsado Mayús, gira en pasos de 15°, y un arrastre que se suelta
+  a pocos grados de la vertical queda exactamente derecho. Mientras el
+  abanico está girado, un pequeño botón de brújula en su esquina superior
+  derecha indica hacia dónde apunta; al hacer clic en él, el abanico vuelve
+  suavemente a su orientación original. Un tercer
   estilo, «Generaciones», muestra los padres de una persona y su fila
   completa de hermanos (incluidos medio hermanos, hermanastros y hermanos
   adoptivos, para los que el diagrama de ascendientes normal no tiene

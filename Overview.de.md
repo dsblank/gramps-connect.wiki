@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 20eeaa43df8b -->
+<!-- translated-from-sha: 923941094a32 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Español](Overview.es) · [Français](Overview.fr) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -285,7 +285,12 @@ Stammbaum ist.
   Person an, und, wo genug Platz für eine dritte Zeile ist, auch ein
   Sterbedatum. Strg+Ziehen (oder Cmd+Ziehen) irgendwo auf dem Fächer — in
   beiden Schattierungsmodi — dreht ihn frei um seinen eigenen Mittelpunkt,
-  um einen bestimmten Zweig nach oben zu bringen. Ein dritter Stil, „Generationen“, zeigt die Eltern einer Person und ihre
+  um einen bestimmten Zweig nach oben zu bringen. Mit zusätzlich gedrückter
+  Umschalttaste dreht er sich in 15°-Schritten, und ein Ziehen, das wenige
+  Grad vor der Senkrechten losgelassen wird, rastet genau aufrecht ein.
+  Solange der Fächer gedreht ist, zeigt eine kleine Kompass-Schaltfläche
+  oben rechts, wohin er zeigt; ein Klick darauf dreht ihn sanft in seine
+  ursprüngliche Ausrichtung zurück. Ein dritter Stil, „Generationen“, zeigt die Eltern einer Person und ihre
   vollständige Geschwisterreihe — einschließlich Halb-, Stief- und
   Adoptivgeschwistern, für die das gewöhnliche Vorfahrendiagramm gar
   keinen Platz hat — mit einem „+“ zum weiteren Ausklappen: eine

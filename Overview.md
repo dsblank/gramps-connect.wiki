@@ -241,7 +241,12 @@ only difference is whether anyone else is in the tree with you.
   Each wedge shows a birth date under the person's name, and a death date
   too wherever there's enough room for a third line. Ctrl+drag (or
   Cmd+drag) anywhere on the fan — in either shading mode — spins it freely
-  around its own center, to bring a particular branch to the top. A third "Generations" style shows a person's parents and their full
+  around its own center, to bring a particular branch to the top. Hold
+  Shift as well to turn it in 15° steps, and a drag released within a few
+  degrees of upright lands exactly upright. While the fan is turned, a
+  small compass button in its top-right corner shows which way it's
+  pointing; click it to spin the fan smoothly back to its original
+  orientation. A third "Generations" style shows a person's parents and their full
   sibling row — including half, step, and adopted siblings, which the
   ordinary ancestor chart has no room to show at all — with a "+" to keep
   expanding outward: a full sibling row appears at every generation you

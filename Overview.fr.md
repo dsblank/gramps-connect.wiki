@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 20eeaa43df8b -->
+<!-- translated-from-sha: 923941094a32 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Deutsch](Overview.de) · [Español](Overview.es) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -291,7 +291,11 @@ l'arbre avec vous.
   de place pour une troisième ligne. Ctrl+glisser (ou Cmd+glisser)
   n'importe où sur l'éventail — dans l'un ou l'autre mode d'ombrage — le
   fait tourner librement autour de son centre, pour amener une branche
-  donnée en haut. Un troisième style « Générations » montre les parents
+  donnée en haut. En maintenant aussi Maj, il tourne par pas de 15°, et un
+  glisser relâché à quelques degrés de la verticale se cale exactement
+  droit. Tant que l'éventail est tourné, un petit bouton boussole dans son
+  coin supérieur droit indique son orientation ; un clic dessus le ramène
+  en douceur à son orientation d'origine. Un troisième style « Générations » montre les parents
   d'une personne et leur rangée complète de fratrie — y compris les
   demi-frères/sœurs, beaux-frères/sœurs et frères/sœurs adoptifs, que le
   diagramme d'ascendance ordinaire n'a absolument pas la place de
