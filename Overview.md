@@ -95,7 +95,9 @@ only difference is whether anyone else is in the tree with you.
   details. Date fields in edit dialogs show and accept the same date
   format. New reports start out with the same date and name formats.
   Exports, and the report's place format, keep the server's own Gramps
-  settings, and the Places table still sorts by each place's stored title.
+  settings. The Places table sorts by each place's own name, then by its
+  stored title, so it lines up with automatic titles that start with the
+  place's name, as the standard "Full" format does.
   The first time places are shown with automatic titles, Gramps Connect
   downloads the places list once more to pick up the extra information it
   needs.
