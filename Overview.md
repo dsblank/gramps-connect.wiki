@@ -110,7 +110,14 @@ only difference is whether anyone else is in the tree with you.
   and Czech, Finnish, Croatian, Slovak, Slovenian and Ukrainian work
   the same way. Where Gramps desktop itself writes a date it can't read
   back, or fails on one, Gramps Connect writes it correctly instead. Only
-  your own language is downloaded, when you first need it. New reports
+  your own language is downloaded, when you first need it. Dates in the
+  Chinese, Korean and Vietnamese lunar calendars (new in Gramps 6.2) are
+  shown and read too, in Chinese, Korean and Vietnamese the traditional
+  way ("2024年正月1日", "2024년 정월 1일", "Năm 2024 Tháng Giêng Ngày 1",
+  with 闰/윤 for a leap month). When the server runs Gramps 6.2 or later,
+  a date's full editor offers those calendars, with a "Leap month" switch
+  beside the month; an older server can't format or sort them, so there
+  they're only offered for a date that already uses one. New reports
   start out with the same date and name formats.
   Exports, and the report's place format, keep the server's own Gramps
   settings. The Places table sorts by each place's own name, then by its

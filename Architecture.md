@@ -82,7 +82,8 @@ see [Roadmap and Known Limitations](Roadmap).
   model, calendar conversion, and locale-aware date display, used by
   `app/` so it can render, parse or build a Gramps `Date` struct without a
   slow per-object round trip through Gramps' own Python date displayer
-  for every row in a table. It covers all seven Gramps calendars,
+  for every row in a table. It covers all ten Gramps calendars (with
+  Gramps 6.2's Chinese, Korean and Vietnamese lunar calendars),
   structured date entry and validation, and Gramps' date display and
   parsing in all 43 of Gramps' date languages (English built in, the rest
   loaded on demand), with their strings generated from a live Gramps by
