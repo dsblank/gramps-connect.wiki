@@ -104,9 +104,14 @@ only difference is whether anyone else is in the tree with you.
   each in their own language. A format only your language has (German
   "Numerisch mit führenden Nullen", French "JJ/MM/AAAA") applies to people
   using that language; everyone else keeps the shared one, which the
-  setting shows underneath. This covers
-  English, British English, German, French and Spanish so far; other
-  languages show English dates for now. New reports start out with the same date and name formats.
+  setting shows underneath. This covers every language Gramps writes
+  dates in (43), including those whose month names change form with the
+  words around them: Russian writes "март 1789" but "до 4 марта 1789",
+  and Czech, Finnish, Croatian, Slovak, Slovenian and Ukrainian work
+  the same way. Where Gramps desktop itself writes a date it can't read
+  back, or fails on one, Gramps Connect writes it correctly instead. Only
+  your own language is downloaded, when you first need it. New reports
+  start out with the same date and name formats.
   Exports, and the report's place format, keep the server's own Gramps
   settings. The Places table sorts by each place's own name, then by its
   stored title, so it lines up with automatic titles that start with the
@@ -133,9 +138,7 @@ only difference is whether anyone else is in the tree with you.
   become and what it is now; settings you never changed on desktop are
   marked "Gramps default" and left unticked. Because Gramps numbers its
   date formats differently in each language, pick the language your
-  desktop Gramps runs in; a desktop date format with no match here (for
-  example Swedish's year-first ones) can't be imported. Nothing is saved
-  until you press Save.
+  desktop Gramps runs in. Nothing is saved until you press Save.
 - **API keys.** User menu → API keys… lists the keys that let Gramps on
   your computer, or another program, open your family tree, with when each
   was created and last used. Create one with a name like "Gramps on my

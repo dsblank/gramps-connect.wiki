@@ -80,17 +80,18 @@ see [Roadmap and Known Limitations](Roadmap).
   `layer3-sync/api-fixture`) and what each is for.
 - **`packages/gramps-date/`** — a TypeScript port of Gramps' `Date`
   model, calendar conversion, and locale-aware date display, used by
-  `app/` so it can render or build a Gramps `Date` struct without a slow
-  per-object round trip through Gramps' own Python date displayer for
-  every row in a table. It handles calendar conversion for five calendars
-  (Gregorian, Julian, French Republican, Islamic, Swedish — Hebrew and
-  Persian display correctly but can't yet be validated on entry, since
-  their SDN conversion needs more machinery), structured date entry and
-  validation, and locale-pluggable display (`registerLocale()`; only
-  English ships today). It's a translation of Gramps core's own
-  `gramps/gen/lib/date.py`/`gcalendar.py`/`_datedisplay.py` from Python to
-  TypeScript, cross-checked against the real Python implementation in its
-  own test suite — see its own README for the full provenance and license
+  `app/` so it can render, parse or build a Gramps `Date` struct without a
+  slow per-object round trip through Gramps' own Python date displayer
+  for every row in a table. It covers all seven Gramps calendars,
+  structured date entry and validation, and Gramps' date display and
+  parsing in all 43 of Gramps' date languages (English built in, the rest
+  loaded on demand), with their strings generated from a live Gramps by
+  its `scripts/generate_gramps_locales.py`. It's a translation of Gramps
+  core's own `gramps/gen/lib/date.py`/`gcalendar.py`/`_datedisplay.py`/
+  `_dateparser.py` from Python to TypeScript, cross-checked against
+  Gramps' own output and unit-test date sets in its test suite; Gramps
+  bugs it fixes rather than copies are listed in its `GRAMPS_BUGS.md`.
+  See its own README for the full provenance and license
   story (it's GPL-2.0-or-later code folded into this AGPL-3.0-or-later
   project, the same way gramps-web's own `gcalendar.js` port already
   does).
