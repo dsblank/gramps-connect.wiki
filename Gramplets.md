@@ -73,6 +73,7 @@ the Gramplets menu:
 | Gramplet | What it does |
 |---|---|
 | Age at Death by Decade | Chart of the median age at death for each decade of birth or death |
+| Mark Unsourced People Private | Marks everyone with no source at all as private — changes data, so opening it is a dry run that lists who would change, and **Run** saves it (see [Changing data](#changing-data)) |
 | People Without Sources | Everyone with no citation on themselves or any of their events (a whole-tree scan with a progress bar) |
 | Possible Duplicate People | Same-named people born within a few years of each other, to check and merge |
 
@@ -360,6 +361,10 @@ record the way you'd change any Python object.
 for person in people("len(citation_list) == 0", limit=None):
     person.private = True
 ```
+
+The Store's **Mark Unsourced People Private** is a complete example: it
+finds people cheaply with `filter()` first, then fetches and changes only
+the ones that need it, inside one named `begin_changes()` group.
 
 - `record.field = value` changes a field, nested ones too
   (`person.primary_name.first_name = "Chris"`). So do list edits
