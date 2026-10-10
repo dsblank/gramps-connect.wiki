@@ -22,6 +22,30 @@ Gramplet editor, and you're looking at (and can change) its actual source
 what a lookup searches for, or write a new one from scratch, all without
 leaving the app.
 
+## Who can use Gramplets
+
+Anyone logged in to the tree can **run** its Gramplets, from the
+Gramplets menu or in a list's View Gramplets panel. Only the tree's
+**Owner** or a site **Admin** can **write** them: create one, edit one's
+code, or install, update, or remove one through the Gramplet Store. For
+everyone else, the Store, **New Gramplet…** and the edit pencils don't
+appear at all.
+
+| Role | Run Gramplets | Write / install Gramplets |
+|---|---|---|
+| Guest | ✓ (except private ones) | — |
+| Member | ✓ | — |
+| Contributor | ✓ | — |
+| Editor | ✓ | — |
+| Owner | ✓ | ✓ |
+| Admin | ✓ | ✓ |
+
+Writing a Gramplet takes more than an Editor's usual rights because its
+code runs in the browser of everyone who uses it, so changing it affects
+the tree for everyone, not just your own edits. A Gramplet is stored as
+an ordinary Media object tagged *Gramplet*, so the usual privacy rules
+apply: if it's marked private, Guests won't see it.
+
 ## Browsing and installing
 
 The Gramplet Store is a browsable catalog inside the app — open it from
@@ -97,7 +121,8 @@ there's more than one category — and it opens in a floating window:
 - **Move, resize, maximize.** Drag a window by its title bar, resize it
   from its corner, or maximize it (⤢, or double-click the title). Each
   Gramplet remembers its window's size and position in your browser.
-- **Editing.** If you're allowed to write Gramplets, the window's title
+- **Editing.** For the tree's Owner or a site Admin (see
+  [Who can use Gramplets](#who-can-use-gramplets)), the window's title
   bar has a pencil (✎) that opens the Gramplet editor; saving restarts the
   window with your changes.
 - **Closing.** To run a Gramplet again from the start, close its window
