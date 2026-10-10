@@ -52,9 +52,8 @@ merges client-side instead) — see
 
 ## Feature ideas and backlog
 
-- Letting Gramplets save changes to the tree, and create objects. Changing
-  and deleting records works as a dry run so far (see
-  [Gramplets](Gramplets#changing-data-dry-run-only-for-now)).
+- Letting Gramplets create objects. Changing and deleting records already
+  works (see [Gramplets](Gramplets#changing-data)).
 - Supporting more Gramps add-on types beyond Gramplets — tools, reports.
 - Generating PDF forms (would need a PDF importer).
 - Moving the project under the `gramps-project` GitHub organization —

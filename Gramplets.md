@@ -47,10 +47,11 @@ an ordinary Media object tagged *Gramplet*, so the usual privacy rules
 apply: if it's marked private, Guests won't see it.
 
 The same goes for **Allow data changes** (see
-[Changing data](#changing-data-dry-run-only-for-now)): only an Owner or
-Admin can turn it on for a Gramplet. For now, running such a Gramplet is
-always a dry run that saves nothing, so anyone who can run Gramplets can
-run it.
+[Changing data](#changing-data)): only an Owner or Admin can turn it on
+for a Gramplet. Anyone can do a **dry run** of such a Gramplet, which
+saves nothing; **saving** its changes takes **Editor** rights or above
+(the server's own add, edit and delete permissions), so for Guests,
+Members and Contributors the window's **Run** button is disabled.
 
 ## Browsing and installing
 
@@ -111,6 +112,9 @@ there's more than one category — and it opens in a floating window:
 - **It runs when it opens.** A Gramplet that needs input first — a
   surname, a number of generations — draws its own fields and a **Run**
   button, the same widgets View Gramplets use.
+- **Gramplets that change data** (marked ✎ in the menu) do a dry run
+  when they open and have **Dry run** / **Run** buttons and **Undo** —
+  see [Changing data](#changing-data).
 - **It looks at the list behind it.** If a list is open in the main view,
   the Gramplet sees its selected record and its current filter, as they
   were when the run started; navigating elsewhere afterwards doesn't
@@ -345,7 +349,7 @@ packages with no compiled/C-extension code; pygal/matplotlib/plotly don't
 need it because they're pre-bundled, but most small pure-Python utilities
 on PyPI install fine this way.
 
-### Changing data (dry run only, for now)
+### Changing data
 
 A Gramplet (not a View Gramplet — those never change data) can change and
 delete records once **Allow data changes** is turned on in the Gramplet
@@ -373,18 +377,35 @@ changed. `filter()` results can't, since they hold only some of a
 record's fields. Asking for the same record twice in a run gives back the
 same object, with your changes in it.
 
-**Every run is a dry run for now** — in the editor and in the Gramplet's
-window alike. Nothing is saved; below the output, a yellow **Dry run**
-box lists each record that would change, with every changed field's old
-and new value, and each record that would be deleted, with how many other
-records still refer to it. Each changed record is first checked against
-its Gramps schema, the same check the server makes; an invalid value
-stops the run and names the field. One way a dry run can differ from the
-real thing: searches (`filter()`, `count()`, `where=`) run on the server,
-so they still see the tree as it was before the run's changes.
+**Dry run first.** In the Gramplet editor every run is a dry run, and
+opening the Gramplet's window from the Gramplets menu does a dry run too.
+Nothing is saved; below the output, a yellow **Dry run** box lists each
+record that would change, with every changed field's old and new value,
+and each record that would be deleted, with how many other records still
+refer to it. Each changed record is first checked against its Gramps
+schema, the same check the server makes; an invalid value stops the run
+and names the field. One way a dry run can differ from the real thing:
+searches (`filter()`, `count()`, `where=`) run on the server, so they
+still see the tree as it was before the run's changes.
 
-Saving the changes for real — from the Gramplet's own window only, never
-from the editor, with Undo afterwards — is the next step.
+**Then Run.** The Gramplet's window has **Dry run** and **Run** buttons
+(the menu marks such Gramplets with ✎). **Run** saves each group of
+changes as the code closes it — at `end_changes()`, or when the run ends
+— as one transaction, so it shows up as one entry in the tree's history.
+While the result of a real run is shown, the title bar says **Saving
+changes**, and the box below the output turns green and marks each group
+*saved*. If the server refuses a group — most likely because someone else
+changed one of its records after the Gramplet read it — none of that
+group is saved, the run stops with an error, and groups saved before it
+stay saved. Widgets in the output (`st.button("Apply")` and so on) rerun
+the code in whichever mode the current result came from, so a Gramplet
+can show what it would change in a dry run and apply it after Run.
+
+**Undo.** After a real run the window shows how many groups it saved and
+an **Undo** button, which takes them back, last first. Undo refuses a
+group whose records someone has changed since, rather than overwriting
+those edits. It's only offered for the window's current result: running
+the Gramplet again, or closing its window, ends it.
 
 ## Publishing to the Store
 
@@ -415,7 +436,7 @@ gramplet-store/
 | `listensToSelection` | no | Whether this Gramplet should re-run when the selected record changes. |
 | `listensToFilter` | no | Whether this Gramplet should re-run when the active filter changes (search box or Filters picker). |
 | `kind` | no | `"view"` (the default) for a View Gramplet; `"window"` for a Gramplet run from the Gramplets menu. `views`/`listensTo*` only apply to View Gramplets. |
-| `allowChanges` | no | `true` to install it with **Allow data changes** on. Only allowed with `"kind": "window"`. |
+| `allowChanges` | no | `true` to install it with **Allow data changes** on (the Store shows a *Changes your data* badge). Only allowed with `"kind": "window"`. |
 
 After adding or editing an entry, regenerate `catalog.json` — the single
 file the app actually fetches:
@@ -430,9 +451,8 @@ on the first problem rather than publishing a broken catalog.
 
 ## What Gramplets can't do yet
 
-Gramplets can't save changes to the tree yet: one with **Allow data
-changes** on can change and delete records, but only as a dry run (see
-[Changing data](#changing-data-dry-run-only-for-now)), and none can create
-new records. There's also
+Gramplets can change and delete records (see
+[Changing data](#changing-data)) but can't create new ones yet. There's
+also
 no equivalent yet for other Gramps add-on types (tools, reports). See
 [Roadmap and Known Limitations](Roadmap) for the current state of these.
