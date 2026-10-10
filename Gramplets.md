@@ -46,6 +46,12 @@ the tree for everyone, not just your own edits. A Gramplet is stored as
 an ordinary Media object tagged *Gramplet*, so the usual privacy rules
 apply: if it's marked private, Guests won't see it.
 
+The same goes for **Allow data changes** (see
+[Changing data](#changing-data-dry-run-only-for-now)): only an Owner or
+Admin can turn it on for a Gramplet. For now, running such a Gramplet is
+always a dry run that saves nothing, so anyone who can run Gramplets can
+run it.
+
 ## Browsing and installing
 
 The Gramplet Store is a browsable catalog inside the app — open it from
@@ -339,6 +345,47 @@ packages with no compiled/C-extension code; pygal/matplotlib/plotly don't
 need it because they're pre-bundled, but most small pure-Python utilities
 on PyPI install fine this way.
 
+### Changing data (dry run only, for now)
+
+A Gramplet (not a View Gramplet — those never change data) can change and
+delete records once **Allow data changes** is turned on in the Gramplet
+editor. The API is the one Gram.py Script uses on Gramps desktop: change a
+record the way you'd change any Python object.
+
+```python
+for person in people("len(citation_list) == 0", limit=None):
+    person.private = True
+```
+
+- `record.field = value` changes a field, nested ones too
+  (`person.primary_name.first_name = "Chris"`). So do list edits
+  (`.append()`, `.pop()`, ...) and any `set_*()` method, e.g.
+  `person.set_privacy(True)`.
+- `delete(record)` deletes a record. It doesn't remove references to it
+  from other records.
+- `begin_changes("message")` / `end_changes()` group the changes in
+  between under that message. Optional: without them the whole run is one
+  group, named after the Gramplet.
+
+Records from `people()` and the other plural functions,
+`get_raw_object()`, `get_object()`, `get_selected()` and `db.*` can be
+changed. `filter()` results can't, since they hold only some of a
+record's fields. Asking for the same record twice in a run gives back the
+same object, with your changes in it.
+
+**Every run is a dry run for now** — in the editor and in the Gramplet's
+window alike. Nothing is saved; below the output, a yellow **Dry run**
+box lists each record that would change, with every changed field's old
+and new value, and each record that would be deleted, with how many other
+records still refer to it. Each changed record is first checked against
+its Gramps schema, the same check the server makes; an invalid value
+stops the run and names the field. One way a dry run can differ from the
+real thing: searches (`filter()`, `count()`, `where=`) run on the server,
+so they still see the tree as it was before the run's changes.
+
+Saving the changes for real — from the Gramplet's own window only, never
+from the editor, with Undo afterwards — is the next step.
+
 ## Publishing to the Store
 
 One folder per Gramplet in
@@ -368,6 +415,7 @@ gramplet-store/
 | `listensToSelection` | no | Whether this Gramplet should re-run when the selected record changes. |
 | `listensToFilter` | no | Whether this Gramplet should re-run when the active filter changes (search box or Filters picker). |
 | `kind` | no | `"view"` (the default) for a View Gramplet; `"window"` for a Gramplet run from the Gramplets menu. `views`/`listensTo*` only apply to View Gramplets. |
+| `allowChanges` | no | `true` to install it with **Allow data changes** on. Only allowed with `"kind": "window"`. |
 
 After adding or editing an entry, regenerate `catalog.json` — the single
 file the app actually fetches:
@@ -382,7 +430,9 @@ on the first problem rather than publishing a broken catalog.
 
 ## What Gramplets can't do yet
 
-Gramplets are read-only against the tree today — they can query
-(`filter()`/`get_object()`) but not edit or create objects. There's also
+Gramplets can't save changes to the tree yet: one with **Allow data
+changes** on can change and delete records, but only as a dry run (see
+[Changing data](#changing-data-dry-run-only-for-now)), and none can create
+new records. There's also
 no equivalent yet for other Gramps add-on types (tools, reports). See
 [Roadmap and Known Limitations](Roadmap) for the current state of these.

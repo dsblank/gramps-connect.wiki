@@ -52,8 +52,9 @@ merges client-side instead) — see
 
 ## Feature ideas and backlog
 
-- Letting Gramplets edit or create objects, not just read them (currently
-  read-only via `filter()`/`get_object()`).
+- Letting Gramplets save changes to the tree, and create objects. Changing
+  and deleting records works as a dry run so far (see
+  [Gramplets](Gramplets#changing-data-dry-run-only-for-now)).
 - Supporting more Gramps add-on types beyond Gramplets — tools, reports.
 - Generating PDF forms (would need a PDF importer).
 - Moving the project under the `gramps-project` GitHub organization —
