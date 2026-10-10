@@ -495,6 +495,11 @@ working Python environment sitting inside a web page — genuinely unusual for
 genealogy software, where "customizing" normally means waiting for someone
 else to add the feature you want.
 
+Some of these sit in a panel under a list and follow what you select
+there (View Gramplets); others you run from the **Gramplets** menu, where
+each opens in its own window, shows its progress, and can keep running minimized while you carry on working —
+several at once if you like.
+
 ## Speed
 
 Once you've looked at part of your tree, the app remembers it, so browsing,

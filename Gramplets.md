@@ -4,10 +4,12 @@
 
 # Gramplets and the Add-on Store
 
-Gramplets are Gramps Connect's add-on system: small Python programs,
-attached to a view (Person, Family, or any other object type — or "All"),
-that query the tree and render a result — a table, a chart, plain text, or
-HTML. What makes them unusual is *where* they run: each one is real
+Gramplets are Gramps Connect's add-on system: small Python programs that
+query the tree and render a result — a table, a chart, plain text, or
+HTML. They come in two kinds: **Gramplets**, which you run from the
+**Gramplets** menu in a window of their own, and **View Gramplets**,
+which sit in a panel under a list (Person, Family, or any other object
+type) and follow what you select there. What makes them unusual is *where* they run: each one is real
 Python, executing directly in your browser tab under
 [Pyodide](https://pyodide.org/) (CPython compiled to WebAssembly), against
 locally-built wheels of Gramps' own `gramps.gen.lib` data model. Nothing is
@@ -22,17 +24,30 @@ leaving the app.
 
 ## Browsing and installing
 
-The Gramplet Store is a browsable catalog inside the app. Install, update,
-or remove any entry with a click. It's published independently of Gramps
+The Gramplet Store is a browsable catalog inside the app — open it from
+**Gramplets → Gramplet Store…**. It has two tabs, **Gramplets** and **View
+Gramplets**; install, update, or remove any entry with a click. An
+installed Gramplet appears straight away in the Gramplets menu (grouped
+by its category); an installed View Gramplet is added to a list with the
+**+** in that list's View Gramplets panel. It's published independently of Gramps
 Connect's own releases — the catalog is static content
 ([`gramplet-store/`](https://github.com/dsblank/gramps-connect/tree/main/gramplet-store)
 in the repo) fetched by the running app at runtime, not bundled into the
 app build, so new Gramplets can appear in the Store without anyone
 upgrading Gramps Connect itself.
 
-Examples already in the catalog include:
+Examples already in the catalog include these Gramplets, which run from
+the Gramplets menu:
 
 | Gramplet | What it does |
+|---|---|
+| Age at Death by Decade | Chart of the median age at death for each decade of birth or death |
+| People Without Sources | Everyone with no citation on themselves or any of their events (a whole-tree scan with a progress bar) |
+| Possible Duplicate People | Same-named people born within a few years of each other, to check and merge |
+
+and these View Gramplets:
+
+| View Gramplet | What it does |
 |---|---|
 | Age-at-Death Histogram | Interactive plotly histogram of age at death across the tree (or the current filtered list) |
 | All Relationships | Relationship calculations across the tree |
@@ -49,13 +64,48 @@ Examples already in the catalog include:
 | To-Do / Todo Tracker | Tracks research to-do items across the tree |
 | Tree Statistics | A dashboard of record counts and derived percentages |
 
-On each list view (People, Families, Events, …), the Gramplets you've
-added to that view show up as tabs in a collapsible **Gramplets** panel
-under the table. The panel starts collapsed, and a Gramplet only runs while
-the panel is open: expanding it runs the selected tab. The first run in a
+On each list view (People, Families, Events, …), the View Gramplets you've
+added to that view show up as tabs in a collapsible **View Gramplets**
+panel under the table. The panel starts collapsed, and a View Gramplet only
+runs while the panel is open: expanding it runs the selected tab. The first run in a
 session also loads the in-browser Python runtime, so it can take a few
 seconds; later runs are quick. Keeping the panel collapsed costs nothing,
 since no Python is loaded until you open it.
+
+## Gramplets in their own window
+
+A Gramplet (as opposed to a View Gramplet) isn't tied to any list. Pick
+one from the **Gramplets** menu — grouped into submenus by category once
+there's more than one category — and it opens in a floating window:
+
+- **It runs when it opens.** A Gramplet that needs input first — a
+  surname, a number of generations — draws its own fields and a **Run**
+  button, the same widgets View Gramplets use.
+- **It looks at the list behind it.** If a list is open in the main view,
+  the Gramplet sees its selected record and its current filter, as they
+  were when the run started; navigating elsewhere afterwards doesn't
+  change a run in progress.
+- **Progress and Cancel.** A longer Gramplet shows a progress bar while it
+  works; **Cancel** stops it right away and keeps whatever it had produced
+  so far.
+- **Keep working meanwhile.** Minimize a window (▾) and it becomes a small
+  chip at the bottom of the screen showing how far along it is; the run
+  carries on. When a minimized Gramplet finishes you get a notification
+  with a **Show** button. Several Gramplets can run at the same time (up
+  to five windows), each independently, and they stay open as you move
+  between views.
+- **Move, resize, maximize.** Drag a window by its title bar, resize it
+  from its corner, or maximize it (⤢, or double-click the title). Each
+  Gramplet remembers its window's size and position in your browser.
+- **Editing.** If you're allowed to write Gramplets, the window's title
+  bar has a pencil (✎) that opens the Gramplet editor; saving restarts the
+  window with your changes.
+- **Closing.** To run a Gramplet again from the start, close its window
+  and pick it from the menu again. Closing a window that's still running
+  asks first, and so does leaving or reloading the page — closing the
+  browser tab stops every run.
+
+Results are shown in the window only; they aren't saved anywhere yet.
 
 ## Writing a Gramplet
 
@@ -216,6 +266,39 @@ call, including a nested `st.columns()`) lands in that column instead of
 at the top level; `col.write(x)` works the same way without a `with`
 block.
 
+### A Gramplet in its own window
+
+**Gramplets → New Gramplet…** opens the Gramplet editor ready for this
+kind (in an existing one, set **Kind** to *Gramplet — opens in a window
+from the Gramplets menu*). In place of the View Gramplet settings there's
+a **Category** field, which groups it with others in the Gramplets menu
+(e.g. `chart`); blank puts it under *Other*.
+
+The code runs as soon as the window opens. To ask for input first, draw
+it with the `st.*` widgets and do the real work behind an `st.button`.
+They follow [Streamlit](https://docs.streamlit.io/develop/api-reference)'s
+names and arguments: `st.button`, `st.text_input`, `st.number_input`,
+`st.checkbox`, `st.selectbox`, `st.radio`, `st.columns`, `st.progress`,
+the message boxes `st.info` / `st.success` / `st.warning` / `st.error`,
+and `st.session_state`. They work the same in View Gramplets.
+For a long-running Gramplet, show a bar with `st.progress(value, text)`,
+as in Streamlit: `value` is 0–100 (or 0.0–1.0), and the returned bar's
+`.progress(...)` moves it in place and `.empty()` removes it — cheap
+enough to call once per row. It works in View Gramplets too.
+`people(..., limit=None)` (and the other list functions) return every
+match rather than the first 50:
+
+```python
+surname = st.text_input("Surname", "Smith")
+if st.button("Run"):
+    everyone = people(f"primary_name.surname_list[0].surname == '{surname}'", limit=None)
+    bar = st.progress(0, text="Checking people...")
+    for i, person in enumerate(everyone):
+        bar.progress((i + 1) / len(everyone))
+        ...
+    bar.empty()
+```
+
 ### Installing a third-party package
 
 ```python
@@ -259,6 +342,7 @@ gramplet-store/
 | `views` | no | Which object-type views (`"person"`, `"family"`, ...) this Gramplet can be added to. Omit for "every type". |
 | `listensToSelection` | no | Whether this Gramplet should re-run when the selected record changes. |
 | `listensToFilter` | no | Whether this Gramplet should re-run when the active filter changes (search box or Filters picker). |
+| `kind` | no | `"view"` (the default) for a View Gramplet; `"window"` for a Gramplet run from the Gramplets menu. `views`/`listensTo*` only apply to View Gramplets. |
 
 After adding or editing an entry, regenerate `catalog.json` — the single
 file the app actually fetches:
@@ -268,7 +352,7 @@ npm --prefix app run build:gramplet-catalog
 ```
 
 This validates every entry (required fields present, `id` matches its
-folder, `version` looks like semver, `code.py` non-empty) and fails loudly
+folder, `version` looks like semver, `code.py` non-empty, `kind` valid) and fails loudly
 on the first problem rather than publishing a broken catalog.
 
 ## What Gramplets can't do yet
