@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 98ab31947227 -->
+<!-- translated-from-sha: 0a3c32fb69e5 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -72,6 +72,192 @@ docker compose -f deploy/docker-compose.yml --env-file deploy/.env up -d
 Faire pointer un domaine vers l'hôte et modifier `deploy/Caddyfile`
 (voir [TLS](#tls) ci-dessous) pour obtenir un vrai certificat au lieu
 de l'auto-signé.
+
+## Exemple : hébergement sur un droplet DigitalOcean <a id="example-hosting-on-a-digitalocean-droplet"></a>
+
+Un pas-à-pas depuis un compte vide jusqu'à un site en ligne sur un petit
+serveur cloud (DigitalOcean les appelle des « droplets »). N'importe quel
+fournisseur de VPS fonctionne de la même façon dès que vous avez un
+serveur Linux avec Docker.
+
+### 1. Créer le droplet <a id="1-create-the-droplet"></a>
+
+Dans la console DigitalOcean, **Create → Droplets** :
+
+- **Image** : *Marketplace* → **Docker on Ubuntu** (Docker préinstallé).
+- **Size** : Basic, **1 vCPU / 2 Go de RAM** (`s-1vcpu-2gb`) est le plus
+  petit qui fonctionne bien. L'image du backend est volumineuse (~4 Go,
+  voir plus haut), donc ne descendez pas plus bas.
+- **Region** : la plus proche de vos utilisateurs.
+- **Authentication** : une clé SSH (plus sûre qu'un mot de passe).
+
+Ensuite, **Networking → Firewalls → Create Firewall** : n'autorisez en
+entrée que les ports **22, 80 et 443**, et appliquez-le au droplet.
+
+### 2. Ajouter du swap <a id="2-add-swap"></a>
+
+2 Go de RAM, c'est juste pendant les imports et le démarrage, donc
+ajoutez un fichier de swap de 2 Go (connectez-vous en SSH en tant que
+`root`) :
+
+```sh
+fallocate -l 2G /swapfile && chmod 600 /swapfile && mkswap /swapfile && swapon /swapfile
+echo '/swapfile none swap sw 0 0' >> /etc/fstab
+```
+
+### 3. Faire pointer un domaine vers lui <a id="3-point-a-domain-at-it"></a>
+
+Facultatif mais recommandé, puisque c'est ce qui vous permet d'obtenir
+un vrai certificat HTTPS. Un nom gratuit [DuckDNS](https://www.duckdns.org/)
+convient, tout comme un enregistrement `A` sur un domaine qui vous
+appartient. Dans les deux cas, faites-le pointer vers l'IP publique du
+droplet.
+
+### 4. Installer et démarrer Gramps Connect <a id="4-install-and-start-gramps-connect"></a>
+
+```sh
+git clone https://github.com/dsblank/gramps-connect /opt/gramps-connect
+cd /opt/gramps-connect/deploy
+cp .env.example .env
+# modifier .env : GRAMPSWEB_ADMIN_USER / GRAMPSWEB_ADMIN_PASSWORD,
+# PUBLIC_URL=https://votre.domaine, et les réglages e-mail (voir ci-dessous)
+docker compose pull
+docker compose up -d
+```
+
+Cela télécharge l'image publique précompilée
+`ghcr.io/dsblank/gramps-connect:latest`, donc rien n'est compilé sur le
+droplet lui-même.
+
+### 5. Activer HTTPS <a id="5-turn-on-https"></a>
+
+Modifiez `deploy/Caddyfile` comme décrit dans [TLS](#tls) : remplacez le
+bloc `:443 { tls internal ... }` par `votre.domaine { reverse_proxy app:5000 }`
+et supprimez le bloc `:80`, puis relancez `docker compose up -d`. Caddy
+demande et renouvelle tout seul un certificat Let's Encrypt.
+
+### 6. Créer le premier arbre <a id="6-create-the-first-tree"></a>
+
+Suivez [Configuration initiale](#first-time-setup-the-seeded-admin) et
+[Importer des données](#importing-data-eg-examplegramps-with-media)
+ci-dessous, en utilisant `https://votre.domaine` à la place de
+`https://localhost`.
+
+### E-mail (réinitialisation de mot de passe, invitations) <a id="email-password-resets-invitations"></a>
+
+- Les nouveaux comptes DigitalOcean **bloquent le SMTP sortant**. Utilisez
+  un relais sur le port 587 (par ex. [Brevo](https://www.brevo.com/),
+  SendGrid, Mailgun) et, si les e-mails ne partent toujours pas, ouvrez
+  un ticket au support DigitalOcean (catégorie *Networking*) pour faire
+  lever le blocage.
+- `GRAMPSWEB_EMAIL_USE_STARTTLS` doit valoir `true` en minuscules. `True`
+  est lu silencieusement comme une chaîne et la connexion échoue.
+- L'identifiant SMTP de Brevo est une adresse générée (comme
+  `xxxx@smtp-brevo.com`), pas l'adresse e-mail avec laquelle vous vous
+  êtes inscrit.
+
+### Mettre à jour plus tard <a id="updating-later"></a>
+
+Voir [Mettre à jour un serveur hébergé](#updating-a-hosted-server)
+ci-dessous.
+
+## Mettre à jour un serveur hébergé <a id="updating-a-hosted-server"></a>
+
+Ces étapes s'appliquent à tout hôte qui exécute la pile `deploy/`, droplet
+ou non. Les commandes supposent que le dépôt est cloné dans
+`/opt/gramps-connect` et que vous êtes dans son répertoire `deploy/`.
+
+### 1. Sauvegarder <a id="1-back-up"></a>
+
+```sh
+cd /opt/gramps-connect/deploy
+# Données de l'arbre (Postgres)
+docker compose exec -T postgres sh -c 'pg_dumpall -U "$POSTGRES_USER"' > backup-$(date +%F).sql
+# Comptes utilisateurs (sqlite) et fichiers médias
+docker compose cp app:/app/users  ./backup-users-$(date +%F)
+docker compose cp app:/app/media  ./backup-media-$(date +%F)
+```
+
+Les mises à jour peuvent exécuter au démarrage des migrations de base de
+données irréversibles, donc une sauvegarde est le seul moyen d'en annuler
+complètement une.
+
+### 2. Vérifier que la nouvelle image est construite <a id="2-make-sure-the-new-image-is-built"></a>
+
+Le serveur télécharge `ghcr.io/dsblank/gramps-connect:latest`, qui ne
+change que lorsque le workflow `build-docker.yml` s'exécute. Juste après
+l'étiquetage d'une version, vérifiez que la construction Docker est
+terminée (onglet **Actions** du dépôt) avant de mettre à jour, sinon vous
+téléchargerez la version précédente.
+
+### 3. Mettre à jour <a id="3-update"></a>
+
+```sh
+cd /opt/gramps-connect && git pull       # configuration deploy/ mise à jour
+cd deploy
+docker compose pull app                  # la nouvelle image
+docker compose up -d                     # recrée ce qui a changé
+```
+
+Seuls `app` et `worker` sont recréés. `postgres`, `redis` et `caddy`
+continuent de tourner, et toutes les données restent dans des volumes
+Docker. N'ajoutez jamais `-v` à `docker compose down` sauf si vous
+voulez tout supprimer (voir [Remarques](#notes)).
+
+**Si `git pull` refuse** à cause de modifications locales : un hôte avec
+un vrai domaine a un `deploy/Caddyfile` modifié (voir [TLS](#tls)) qui
+n'est jamais commité, donc une mise à jour qui change la copie du dépôt
+entre en conflit avec lui. Conservez vos modifications avec :
+
+```sh
+git stash && git pull && git stash pop    # puis résoudre tout conflit dans deploy/Caddyfile
+```
+
+`deploy/.env` est dans le gitignore, il n'est donc jamais affecté.
+
+### 4. Vérifier les nouveaux réglages <a id="4-check-for-new-settings"></a>
+
+```sh
+diff .env.example .env
+```
+
+Copiez tout réglage nouvellement ajouté de `.env.example` vers `.env`,
+puis relancez `docker compose up -d` si vous avez changé quelque chose.
+
+### 5. Vérifier <a id="5-verify"></a>
+
+```sh
+docker compose ps                  # app et worker récemment créés, "Up"
+docker compose logs --tail 50 app  # lignes gunicorn "Booting worker", pas de tracebacks
+```
+
+Chargez ensuite le site et connectez-vous. Une ligne `Gtk-CRITICAL ...
+gtk_icon_theme_get_for_screen` par worker gunicorn est normale et sans
+danger : le serveur a GTK installé mais pas d'affichage.
+
+### Revenir en arrière <a id="rolling-back"></a>
+
+Chaque image est aussi étiquetée avec le commit à partir duquel elle a
+été construite, `ghcr.io/dsblank/gramps-connect:<commit-sha>` (voir la
+page **Packages** du dépôt pour la liste). Pour revenir en arrière,
+remplacez la ligne `image:` sous `x-app-image`, en haut de
+`deploy/docker-compose.yml`, par cette étiquette, puis :
+
+```sh
+docker compose up -d
+```
+
+Si la version plus récente a migré la base de données, restaurez aussi
+la sauvegarde de l'étape 1.
+
+### Utiliser votre propre fork <a id="running-your-own-fork"></a>
+
+Un fork publie sa propre image. Lancez `build-docker.yml` dans votre fork
+(qui pousse `ghcr.io/<votre-utilisateur>/gramps-connect`) et faites
+pointer la ligne `image:` ci-dessus vers elle, ou construisez sur le
+serveur avec `docker compose up -d --build`. Construire sur le serveur
+demande plus de disque et de mémoire que le droplet de 2 Go ci-dessus,
+puisque l'image de base seule fait environ 4 Go.
 
 ## Commandes Docker <a id="docker-commands"></a>
 

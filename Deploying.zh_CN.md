@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 98ab31947227 -->
+<!-- translated-from-sha: 0a3c32fb69e5 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [Français](Deploying.fr)*
 <!-- wiki-i18n:available-in:end -->
@@ -33,6 +33,137 @@ docker compose -f deploy/docker-compose.yml --env-file deploy/.env up -d
 ```
 
 把一个域名指向该主机，并编辑 `deploy/Caddyfile`（见下文 [TLS](#tls)），即可获得真正的证书来代替自签名证书。
+
+## 示例：在 DigitalOcean droplet 上托管 <a id="example-hosting-on-a-digitalocean-droplet"></a>
+
+从一个空账号到一个在小型云服务器（DigitalOcean 称之为“droplet”）上正式运行的站点的完整步骤。只要您有一台装了 Docker 的 Linux 服务器，任何 VPS 提供商的做法都一样。
+
+### 1. 创建 droplet <a id="1-create-the-droplet"></a>
+
+在 DigitalOcean 控制台中，选择 **Create → Droplets**：
+
+- **Image**：*Marketplace* → **Docker on Ubuntu**（预装 Docker）。
+- **Size**：Basic，**1 vCPU / 2 GB 内存**（`s-1vcpu-2gb`）是能良好运行的最小规格。后端镜像很大（约 4 GB，见上文），所以不要选更小的。
+- **Region**：离您的用户最近的区域。
+- **Authentication**：SSH 密钥（比密码更安全）。
+
+然后在 **Networking → Firewalls → Create Firewall** 中：只允许入站的 **22、80 和 443** 端口，并把它应用到该 droplet。
+
+### 2. 添加交换空间 <a id="2-add-swap"></a>
+
+在导入和启动期间，2 GB 内存比较紧张，所以请添加一个 2 GB 的交换文件（以 `root` 身份通过 SSH 登录）：
+
+```sh
+fallocate -l 2G /swapfile && chmod 600 /swapfile && mkswap /swapfile && swapon /swapfile
+echo '/swapfile none swap sw 0 0' >> /etc/fstab
+```
+
+### 3. 把一个域名指向它 <a id="3-point-a-domain-at-it"></a>
+
+这一步是可选的，但推荐这样做，因为有了域名才能获得真正的 HTTPS 证书。免费的 [DuckDNS](https://www.duckdns.org/) 名称就可以，您自己域名上的一条 `A` 记录也可以。无论哪种，都把它指向 droplet 的公网 IP。
+
+### 4. 安装并启动 Gramps Connect <a id="4-install-and-start-gramps-connect"></a>
+
+```sh
+git clone https://github.com/dsblank/gramps-connect /opt/gramps-connect
+cd /opt/gramps-connect/deploy
+cp .env.example .env
+# 编辑 .env：GRAMPSWEB_ADMIN_USER / GRAMPSWEB_ADMIN_PASSWORD、
+# PUBLIC_URL=https://your.domain，以及电子邮件设置（见下文）
+docker compose pull
+docker compose up -d
+```
+
+这会拉取预先构建好的公开镜像 `ghcr.io/dsblank/gramps-connect:latest`，所以不需要在 droplet 上构建任何东西。
+
+### 5. 启用 HTTPS <a id="5-turn-on-https"></a>
+
+按照 [TLS](#tls) 中的说明编辑 `deploy/Caddyfile`：把 `:443 { tls internal ... }` 块替换为 `your.domain { reverse_proxy app:5000 }`，并删除 `:80` 块，然后再次运行 `docker compose up -d`。Caddy 会自行申请并续期 Let's Encrypt 证书。
+
+### 6. 创建第一棵家谱 <a id="6-create-the-first-tree"></a>
+
+按照下文的[首次设置](#first-time-setup-the-seeded-admin)和[导入数据](#importing-data-eg-examplegramps-with-media)操作，用 `https://your.domain` 代替 `https://localhost`。
+
+### 电子邮件（重置密码、邀请） <a id="email-password-resets-invitations"></a>
+
+- 新的 DigitalOcean 账号会**屏蔽出站 SMTP**。请使用 587 端口上的中继服务（例如 [Brevo](https://www.brevo.com/)、SendGrid、Mailgun）；如果邮件仍然发不出去，请向 DigitalOcean 支持提交工单（类别 *Networking*），要求解除屏蔽。
+- `GRAMPSWEB_EMAIL_USE_STARTTLS` 必须是小写的 `true`。`True` 会被悄悄当作字符串读取，导致连接失败。
+- Brevo 的 SMTP 登录名是一个生成的地址（类似 `xxxx@smtp-brevo.com`），而不是您注册时使用的电子邮件地址。
+
+### 以后更新 <a id="updating-later"></a>
+
+见下文的[更新托管服务器](#updating-a-hosted-server)。
+
+## 更新托管服务器 <a id="updating-a-hosted-server"></a>
+
+这些步骤适用于任何运行 `deploy/` 栈的主机，无论是不是 droplet。命令假定仓库克隆在 `/opt/gramps-connect`，并且您位于其 `deploy/` 目录中。
+
+### 1. 备份 <a id="1-back-up"></a>
+
+```sh
+cd /opt/gramps-connect/deploy
+# 家谱数据（Postgres）
+docker compose exec -T postgres sh -c 'pg_dumpall -U "$POSTGRES_USER"' > backup-$(date +%F).sql
+# 用户账号（sqlite）和媒体文件
+docker compose cp app:/app/users  ./backup-users-$(date +%F)
+docker compose cp app:/app/media  ./backup-media-$(date +%F)
+```
+
+更新可能会在启动时运行无法回退的数据库迁移，所以备份是完全撤销一次更新的唯一办法。
+
+### 2. 确认新镜像已经构建好 <a id="2-make-sure-the-new-image-is-built"></a>
+
+服务器拉取的是 `ghcr.io/dsblank/gramps-connect:latest`，它只有在 `build-docker.yml` 工作流运行时才会改变。刚给一个版本打上标签后，请先确认 Docker 构建已经完成（仓库的 **Actions** 标签页）再更新，否则拉取到的会是上一个版本。
+
+### 3. 更新 <a id="3-update"></a>
+
+```sh
+cd /opt/gramps-connect && git pull       # 更新后的 deploy/ 配置
+cd deploy
+docker compose pull app                  # 新镜像
+docker compose up -d                     # 重新创建有变化的部分
+```
+
+只有 `app` 和 `worker` 会被重新创建。`postgres`、`redis` 和 `caddy` 保持运行，所有数据都保留在 Docker 卷中。除非您确实想删除一切，否则永远不要给 `docker compose down` 加上 `-v`（见[备注](#notes)）。
+
+**如果 `git pull` 因本地修改而拒绝执行**：使用真实域名的主机有一个编辑过的 `deploy/Caddyfile`（见 [TLS](#tls)），它从不会被提交，所以一次修改了仓库中该文件的更新会与它冲突。用以下命令保留您的修改：
+
+```sh
+git stash && git pull && git stash pop    # 然后解决 deploy/Caddyfile 中的冲突
+```
+
+`deploy/.env` 已被 gitignore，所以永远不会受影响。
+
+### 4. 检查新增设置 <a id="4-check-for-new-settings"></a>
+
+```sh
+diff .env.example .env
+```
+
+把 `.env.example` 中新增的设置复制到 `.env`，如果有改动，再运行一次 `docker compose up -d`。
+
+### 5. 验证 <a id="5-verify"></a>
+
+```sh
+docker compose ps                  # app 和 worker 刚刚创建，状态为 "Up"
+docker compose logs --tail 50 app  # gunicorn 的 "Booting worker" 行，没有 traceback
+```
+
+然后打开站点并登录。每个 gunicorn worker 出现一行 `Gtk-CRITICAL ... gtk_icon_theme_get_for_screen` 是正常且无害的：服务器装了 GTK，但没有显示器。
+
+### 回滚 <a id="rolling-back"></a>
+
+每个镜像还会打上构建它的提交的标签，即 `ghcr.io/dsblank/gramps-connect:<commit-sha>`（列表见仓库的 **Packages** 页面）。要回滚，把 `deploy/docker-compose.yml` 顶部 `x-app-image` 下的 `image:` 行改为那个标签，然后运行：
+
+```sh
+docker compose up -d
+```
+
+如果较新的版本迁移过数据库，还要恢复第 1 步中的备份。
+
+### 运行您自己的分支 <a id="running-your-own-fork"></a>
+
+分支（fork）会发布它自己的镜像。在您的分支中运行 `build-docker.yml`（推送 `ghcr.io/<your-user>/gramps-connect`），并把上面的 `image:` 行设为它；或者用 `docker compose up -d --build` 在服务器上构建。在服务器上构建需要比上面 2 GB 的 droplet 更多的磁盘和内存，因为仅基础镜像就约有 4 GB。
 
 ## Docker 命令 <a id="docker-commands"></a>
 
