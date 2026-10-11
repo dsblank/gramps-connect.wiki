@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4f19138eacbf -->
+<!-- translated-from-sha: 85deb9c1dc16 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Español](Roadmap.es) · [Français](Roadmap.fr) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -60,8 +60,8 @@ unterstützt (das stattdessen clientseitig zusammenführt) — siehe
 
 ## Funktionsideen und Rückstand <a id="feature-ideas-and-backlog"></a>
 
-- Gramplets erlauben, Objekte zu bearbeiten oder anzulegen, nicht nur
-  zu lesen (derzeit nur lesend über `filter()`/`get_object()`).
+- Gramplets erlauben, Objekte anzulegen. Datensätze ändern und löschen
+  funktioniert bereits (siehe [Gramplets](Gramplets.de#changing-data)).
 - Mehr Gramps-Add-on-Typen über Gramplets hinaus unterstützen —
   Werkzeuge, Berichte.
 - PDF-Formulare erzeugen (würde einen PDF-Importer brauchen).

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4f19138eacbf -->
+<!-- translated-from-sha: 85deb9c1dc16 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [Français](Roadmap.fr)*
 <!-- wiki-i18n:available-in:end -->
@@ -23,7 +23,7 @@ Gramps Connect 正在积极开发中。本页如实说明哪些功能尚未实�
 
 ## 功能设想与待办 <a id="feature-ideas-and-backlog"></a>
 
-- 让 Gramplet 能够编辑或创建对象，而不仅仅是读取（目前通过 `filter()`/`get_object()` 只读）。
+- 让 Gramplet 能够创建对象。修改和删除记录已经可以实现（见 [Gramplets](Gramplets.zh_CN#changing-data)）。
 - 支持 Gramplet 之外更多类型的 Gramps 插件——工具、报告。
 - 生成 PDF 表单（需要一个 PDF 导入器）。
 - 把项目迁移到 GitHub 上的 `gramps-project` 组织之下——除其他好处外，这可能为通过 Gramps 现有的 Weblate 基础设施进行翻译打开大门。

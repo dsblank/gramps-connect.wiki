@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4f19138eacbf -->
+<!-- translated-from-sha: 85deb9c1dc16 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -60,9 +60,8 @@ sauf Étiquette (qui fusionne côté client à la place) — voir
 
 ## Idées de fonctionnalités et arriéré <a id="feature-ideas-and-backlog"></a>
 
-- Permettre aux Gramplets de modifier ou créer des objets, pas
-  seulement de les lire (en lecture seule actuellement via
-  `filter()`/`get_object()`).
+- Permettre aux Gramplets de créer des objets. Modifier et supprimer des
+  enregistrements fonctionne déjà (voir [Gramplets](Gramplets.fr#changing-data)).
 - Prendre en charge plus de types d'add-ons Gramps au-delà des
   Gramplets — outils, rapports.
 - Générer des formulaires PDF (nécessiterait un importateur PDF).

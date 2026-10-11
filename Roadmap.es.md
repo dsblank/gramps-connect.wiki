@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4f19138eacbf -->
+<!-- translated-from-sha: 85deb9c1dc16 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Français](Roadmap.fr) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -57,8 +57,8 @@ excepto Etiqueta (que se fusiona en el cliente); véase
 
 ## Ideas de funciones y pendientes <a id="feature-ideas-and-backlog"></a>
 
-- Permitir que los Gramplets editen o creen objetos, no solo que los lean
-  (actualmente son de solo lectura mediante `filter()`/`get_object()`).
+- Permitir que los Gramplets creen objetos. Modificar y eliminar registros
+  ya funciona (ver [Gramplets](Gramplets.es#changing-data)).
 - Admitir más tipos de complementos de Gramps además de los Gramplets:
   herramientas, informes.
 - Generar formularios PDF (necesitaría un importador de PDF).
