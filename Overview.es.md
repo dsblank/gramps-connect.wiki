@@ -1,4 +1,4 @@
-<!-- translated-from-sha: b810abc85395 -->
+<!-- translated-from-sha: 98fd5c8b8729 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Deutsch](Overview.de) · [Français](Overview.fr) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -92,6 +92,90 @@ interfaz es la misma: la única diferencia es si hay alguien más en el
   con una pestaña «Mi árbol» que cubre el nombre del árbol y su uso
   frente a las cuotas de personas/multimedia configuradas, y al lado una
   pestaña «Usuarios» para gestionar las cuentas de ese árbol.
+  Los ajustes de todo el servidor (correo/SMTP, `BASE_URL`,
+  `FRONTEND_URL`) no se editan en la aplicación: se definen en las
+  variables de entorno o en el archivo de configuración del servidor
+  (véase [Instalación](Installing.es) y [Despliegue](Deploying.es)).
+  gramps-web-api está retirando gradualmente los ajustes guardados en su
+  base de datos; si aún queda alguno, Ayuda → Información del sistema
+  los enumera con una advertencia.
+- **Preferencias del árbol.** Administración → Preferencias define cómo
+  se escriben las fechas, los nombres y los lugares de este árbol, para
+  todos los que lo usan en Gramps Connect: un formato de fecha, un
+  formato de nombre (los estándar de Gramps más cualquier formato
+  personalizado guardado en el árbol) y los formatos de lugar de Gramps:
+  títulos de lugar automáticos activados o no, qué formato usar y una
+  lista de formatos ampliable, en la que cada uno elige qué niveles de la
+  jerarquía de lugares mostrar, un idioma, cómo se une un número de
+  portal a su calle y si se invierte el orden, con un ejemplo de cada uno
+  sobre un lugar de su árbol. Solo el propietario del árbol (o un
+  administrador del sitio) puede cambiarlas. Se aplican en toda la
+  aplicación: fechas en tablas, detalles, la cronología, historias,
+  resultados de búsqueda y los diagramas de árbol, abanico y familia;
+  títulos de lugar en las tablas de lugares y eventos, detalles, mapa,
+  cronología, historias y resultados de búsqueda, con el lugar de un
+  evento nombrado como se llamaba en la fecha del evento (los nombres de
+  lugar con fecha y los lugares contenedores de Gramps); y nombres en los
+  detalles. Los campos de fecha de los diálogos de edición muestran y
+  aceptan el mismo formato de fecha. Las fechas se escriben en el idioma
+  de su interfaz, como las escribe Gramps de escritorio en ese idioma:
+  sus nombres de mes, sus palabras para «hacia», «entre … y» y similares,
+  y sus propias disposiciones (alemán «12. März 1854», francés «12 mars
+  1854», inglés británico 12/3/1854). Los campos de fecha también aceptan
+  fechas escritas en ese idioma. La lista de formatos de fecha es la
+  propia lista de Gramps para su idioma, con un ejemplo de cada uno, como
+  en las Preferencias de Gramps de escritorio. La mayoría de los formatos
+  existen en todos los idiomas («Día Mes Año» y similares), y elegir uno
+  lo establece para todos, cada uno en su propio idioma. Un formato que
+  solo tiene su idioma (alemán «Numerisch mit führenden Nullen», francés
+  «JJ/MM/AAAA») se aplica a quienes usan ese idioma; los demás mantienen
+  el compartido, que el ajuste muestra debajo. Esto abarca todos los
+  idiomas en los que Gramps escribe fechas (43), incluidos aquellos cuyos
+  nombres de mes cambian de forma según las palabras que los rodean: el
+  ruso escribe «март 1789» pero «до 4 марта 1789», y el checo, el
+  finés, el croata, el eslovaco, el esloveno y el ucraniano funcionan
+  igual. Donde el propio Gramps de escritorio escribe una fecha que luego
+  no puede volver a leer, o falla con ella, Gramps Connect la escribe
+  correctamente. Solo se descarga su propio idioma, la primera vez que se
+  necesita. Las fechas en los calendarios lunares chino, coreano y
+  vietnamita (nuevos en Gramps 6.2) también se muestran y se leen, en
+  chino, coreano y vietnamita a la manera tradicional («2024年正月1日»,
+  «2024년 정월 1일», «Năm 2024 Tháng Giêng Ngày 1», con 闰/윤 para un mes
+  intercalar). Cuando el servidor ejecuta Gramps 6.2 o posterior, el
+  editor completo de una fecha ofrece esos calendarios, con un
+  interruptor «Mes intercalar» junto al mes; un servidor más antiguo no
+  puede darles formato ni ordenarlos, así que allí solo se ofrecen para
+  una fecha que ya usa uno de ellos. Los informes nuevos empiezan con los
+  mismos formatos de fecha y de nombre. Las exportaciones, y el formato
+  de lugar de los informes, mantienen los ajustes de Gramps del propio
+  servidor. La tabla de lugares se ordena por el nombre propio de cada
+  lugar y después por su título guardado, de modo que coincide con los
+  títulos automáticos que empiezan por el nombre del lugar, como hace el
+  formato estándar «Completo». La primera vez que se muestran lugares con
+  títulos automáticos, Gramps Connect descarga una vez más la lista de
+  lugares para obtener la información adicional que necesita.
+  En **Registros nuevos**, defina el formato de ID de Gramps para cada
+  tipo de registro, como el propio `I%04d` de Gramps (I0001, I0002, ...);
+  «Usar los ID predeterminados de Gramps» rellena los nueve. Gramps
+  Connect da a un registro nuevo el siguiente número después del más alto
+  ya en uso (a diferencia de Gramps de escritorio, no vuelve atrás para
+  rellenar huecos). Si otra persona toma el mismo ID en el mismo momento,
+  simplemente lo vuelve a intentar. Un tipo que se deja vacío recibe del
+  servidor ID estándar de Gramps (I0001, F0001, ...), como antes. Estos
+  formatos se aplican a los registros creados en Gramps Connect, no a los
+  archivos importados: estos conservan los ID del archivo (el @I12@ de un
+  GEDCOM pasa a ser I0012), y solo se renumera un ID que ya está en uso.
+  **Importar desde Gramps de escritorio…** copia los mismos ajustes,
+  incluidos los formatos de ID, desde Gramps en su equipo: elija su
+  `gramps.ini` (Linux y macOS: `~/.config/gramps/gramps60/`; Windows:
+  `%APPDATA%\gramps\gramps60\`), además de `place_formats.xml` de la
+  carpeta superior si ha creado sus propios formatos de lugar. Una vista
+  previa enumera cada ajuste encontrado, en qué se convertiría y cuál es
+  ahora; los ajustes que nunca cambió en el escritorio se marcan como
+  «Predeterminado de Gramps» y quedan sin marcar. Como Gramps numera sus
+  formatos de fecha de forma distinta en cada idioma, elija el idioma en
+  que se ejecuta su Gramps de escritorio. No se guarda nada hasta que
+  pulse Guardar.
 - **Claves de API.** Menú de usuario → Claves de API… enumera las claves
   que permiten que Gramps en su equipo, u otro programa, abra su árbol
   genealógico, con la fecha de creación y de último uso de cada una. Cree
@@ -286,9 +370,18 @@ interfaz es la misma: la única diferencia es si hay alguien más en el
   en alfabeto latino, griego o cirílico siguen siendo texto real y
   seleccionable en el PDF; un diagrama con nombres en otras escrituras
   (chino, árabe, hebreo, …) se guarda en su lugar como una imagen de alta
-  resolución dentro del PDF. El diálogo recuerda sus últimas opciones. Cada sector muestra una
-  fecha de nacimiento bajo el nombre de la persona, y también una fecha
-  de defunción allí donde hay espacio suficiente para una tercera línea.
+  resolución dentro del PDF. El diálogo recuerda sus últimas opciones. Cada sector muestra el nombre de la
+  persona con sus fechas de nacimiento y defunción debajo, tanto como
+  quepa, cada línea curvada a lo largo de su anillo. Un nombre demasiado
+  largo para una línea se divide en dos (nombres de pila, luego
+  apellido); donde solo cabe una línea, se conserva el nombre de pila, ya
+  que es lo que distingue a las generaciones. En los sectores estrechos de
+  las generaciones lejanas, el texto pasa a ir del centro hacia fuera, lo
+  que permite que quepa mucho más de cada nombre. Con «Voltear
+  etiquetas» activado (la opción predeterminada), el texto que de otro
+  modo se leería al revés —en la mitad inferior del abanico, o donde sea
+  que lo haya girado— se gira para leerse del derecho (y una exportación
+  derecha de un abanico girado lo voltea para la vista derecha).
   Ctrl+arrastrar (o Cmd+arrastrar) en cualquier parte del abanico, en
   cualquiera de los dos modos de sombreado, lo hace girar libremente
   alrededor de su centro, para llevar una rama concreta arriba. Si además
@@ -483,6 +576,12 @@ escribir uno nuevo desde cero. Es un entorno Python real y funcional
 dentro de una página web, algo realmente poco común en el software de
 genealogía, donde «personalizar» suele significar esperar a que otra
 persona añada la función que usted quiere.
+
+Algunos se sitúan en un panel bajo una lista y siguen lo que usted
+selecciona allí (Gramplets de vista); otros se ejecutan desde el menú
+**Gramplets**, donde cada uno se abre en su propia ventana, muestra su
+progreso y puede seguir ejecutándose minimizado mientras usted sigue
+trabajando, varios a la vez si lo desea.
 
 ## Rapidez <a id="speed"></a>
 

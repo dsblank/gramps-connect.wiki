@@ -1,4 +1,4 @@
-<!-- translated-from-sha: b810abc85395 -->
+<!-- translated-from-sha: 98fd5c8b8729 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Español](Overview.es) · [Français](Overview.fr) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -95,6 +95,93 @@ Stammbaum ist.
   einem Reiter „Mein Stammbaum“ für Namen und Auslastung gegenüber
   eingerichteten Personen-/Medienkontingenten sowie einem Reiter
   „Benutzer“ daneben zur Kontenverwaltung für diesen Stammbaum.
+  Serverweite Einstellungen (E-Mail/SMTP, `BASE_URL`, `FRONTEND_URL`)
+  werden nicht in der App bearbeitet: Sie werden in den
+  Umgebungsvariablen oder der Konfigurationsdatei des Servers gesetzt
+  (siehe [Installation](Installing.de) und [Bereitstellung](Deploying.de)).
+  gramps-web-api stellt in seiner Datenbank gespeicherte Einstellungen
+  schrittweise ein; sind dort noch welche vorhanden, listet
+  Hilfe → Systeminformationen sie mit einer Warnung auf.
+- **Stammbaumeinstellungen.** Verwaltung → Einstellungen legt fest, wie
+  Daten, Namen und Orte dieses Stammbaums geschrieben werden, für alle,
+  die ihn in Gramps Connect nutzen: ein Datumsformat, ein Namensformat
+  (die Standardformate von Gramps plus alle im Stammbaum gespeicherten
+  eigenen Formate) und die Ortsformate von Gramps: automatische
+  Ortstitel ein oder aus, welches Format verwendet wird, und eine
+  erweiterbare Liste von Formaten, die jeweils festlegen, welche Ebenen
+  der Ortshierarchie angezeigt werden, eine Sprache, wie eine Hausnummer
+  mit ihrer Straße verbunden wird und ob die Reihenfolge umgekehrt wird,
+  jeweils mit einem Beispiel anhand eines Orts aus Ihrem Stammbaum. Nur
+  der Eigentümer des Stammbaums (oder ein Site-Admin) kann sie ändern.
+  Sie gelten in der ganzen App: Daten in Tabellen, Details, der
+  Zeitleiste, Geschichten, Suchergebnissen und den Baum-, Fächer- und
+  Familiendiagrammen; Ortstitel in den Orts- und Ereignistabellen,
+  Details, Karte, Zeitleiste, Geschichten und Suchergebnissen, wobei der
+  Ort eines Ereignisses so benannt wird, wie er zum Datum des Ereignisses
+  hieß (die datierten Ortsnamen und übergeordneten Orte von Gramps); und
+  Namen in den Details. Datumsfelder in Bearbeitungsdialogen zeigen und
+  akzeptieren dasselbe Datumsformat. Daten werden in Ihrer
+  Oberflächensprache geschrieben, so wie Gramps Desktop sie in dieser
+  Sprache schreibt: mit dessen Monatsnamen, dessen Wörtern für „um“,
+  „zwischen … und“ und dergleichen und dessen eigenen Anordnungen
+  (deutsch „12. März 1854“, französisch „12 mars 1854“, britisches
+  Englisch 12/3/1854). Datumsfelder akzeptieren auch in dieser Sprache
+  eingegebene Daten. Die Liste der Datumsformate ist die eigene
+  Gramps-Liste Ihrer Sprache, mit einem Beispiel für jedes Format, wie in
+  den Einstellungen von Gramps Desktop. Die meisten Formate gibt es in
+  jeder Sprache („Tag Monat Jahr“ und dergleichen), und die Wahl eines
+  davon legt es für alle fest, jeweils in ihrer eigenen Sprache. Ein
+  Format, das nur Ihre Sprache hat (deutsch „Numerisch mit führenden
+  Nullen“, französisch „JJ/MM/AAAA“), gilt für alle, die diese Sprache
+  verwenden; alle anderen behalten das gemeinsame Format, das die
+  Einstellung darunter anzeigt. Das umfasst jede Sprache, in der Gramps
+  Daten schreibt (43), auch solche, deren Monatsnamen ihre Form je nach
+  umgebenden Wörtern ändern: Russisch schreibt „март 1789“, aber
+  „до 4 марта 1789“, und Tschechisch, Finnisch, Kroatisch, Slowakisch,
+  Slowenisch und Ukrainisch funktionieren genauso. Wo Gramps Desktop
+  selbst ein Datum so schreibt, dass es es nicht wieder einlesen kann,
+  oder daran scheitert, schreibt Gramps Connect es stattdessen korrekt.
+  Nur Ihre eigene Sprache wird heruntergeladen, wenn sie zum ersten Mal
+  gebraucht wird. Daten im chinesischen, koreanischen und vietnamesischen
+  Mondkalender (neu in Gramps 6.2) werden ebenfalls angezeigt und
+  gelesen, auf Chinesisch, Koreanisch und Vietnamesisch in der
+  traditionellen Schreibweise („2024年正月1日“, „2024년 정월 1일“,
+  „Năm 2024 Tháng Giêng Ngày 1“, mit 闰/윤 für einen Schaltmonat). Läuft
+  auf dem Server Gramps 6.2 oder neuer, bietet der vollständige
+  Datumseditor diese Kalender an, mit einem Schalter „Schaltmonat“ neben
+  dem Monat; ein älterer Server kann sie weder formatieren noch
+  sortieren, daher werden sie dort nur für ein Datum angeboten, das
+  bereits einen davon verwendet. Neue Berichte beginnen mit denselben
+  Datums- und Namensformaten. Exporte und das Ortsformat von Berichten
+  behalten die eigenen Gramps-Einstellungen des Servers. Die Ortstabelle
+  sortiert nach dem eigenen Namen jedes Orts und dann nach seinem
+  gespeicherten Titel, sodass sie zu automatischen Titeln passt, die mit
+  dem Namen des Orts beginnen, wie beim Standardformat „Voll“. Wenn Orte
+  zum ersten Mal mit automatischen Titeln angezeigt werden, lädt Gramps
+  Connect die Ortsliste noch einmal herunter, um die zusätzlichen
+  Informationen zu holen, die es braucht.
+  Unter **Neue Datensätze** legen Sie das Gramps-ID-Format für jede Art
+  von Datensatz fest, etwa Gramps' eigenes `I%04d` (I0001, I0002, ...);
+  „Gramps-Standard-IDs verwenden“ füllt alle neun aus. Gramps Connect
+  gibt einem neuen Datensatz die nächste Nummer nach der höchsten bereits
+  verwendeten (anders als Gramps Desktop füllt es keine Lücken auf).
+  Vergibt jemand anderes im selben Moment dieselbe ID, versucht es
+  einfach erneut. Ein leer gelassener Typ erhält wie bisher Standard-IDs
+  von Gramps (I0001, F0001, ...) vom Server. Diese Formate gelten für in
+  Gramps Connect angelegte Datensätze, nicht für importierte Dateien:
+  Diese behalten die IDs aus der Datei (aus @I12@ einer GEDCOM-Datei wird
+  I0012), und nur eine bereits vergebene ID wird neu nummeriert.
+  **Aus Gramps Desktop importieren…** übernimmt dieselben Einstellungen,
+  einschließlich der ID-Formate, aus Gramps auf Ihrem Rechner: Wählen Sie
+  dessen `gramps.ini` (Linux und macOS: `~/.config/gramps/gramps60/`;
+  Windows: `%APPDATA%\gramps\gramps60\`) sowie `place_formats.xml` aus
+  dem übergeordneten Ordner, falls Sie eigene Ortsformate angelegt haben.
+  Eine Vorschau listet jede gefundene Einstellung auf, was daraus würde
+  und was sie derzeit ist; Einstellungen, die Sie am Desktop nie geändert
+  haben, sind als „Gramps-Standard“ markiert und nicht angehakt. Da
+  Gramps seine Datumsformate in jeder Sprache anders nummeriert, wählen
+  Sie die Sprache, in der Ihr Gramps Desktop läuft. Nichts wird
+  gespeichert, bevor Sie auf Speichern drücken.
 - **API-Schlüssel.** Benutzermenü → API-Schlüssel … listet die Schlüssel
   auf, mit denen Gramps auf dem eigenen Rechner oder ein anderes Programm
   den Stammbaum öffnen kann, jeweils mit Erstellungs- und letztem
@@ -293,9 +380,18 @@ Stammbaum ist.
   lateinischer, griechischer oder kyrillischer Schrift bleiben im PDF
   echter, markierbarer Text; ein Diagramm mit Namen in anderen Schriften
   (Chinesisch, Arabisch, Hebräisch, …) wird stattdessen als hochauflösendes
-  Bild im PDF gespeichert. Der Dialog merkt sich Ihre letzte Auswahl. Jedes Segment zeigt ein Geburtsdatum unter dem Namen der
-  Person an, und, wo genug Platz für eine dritte Zeile ist, auch ein
-  Sterbedatum. Strg+Ziehen (oder Cmd+Ziehen) irgendwo auf dem Fächer — in
+  Bild im PDF gespeichert. Der Dialog merkt sich Ihre letzte Auswahl. Jedes Segment zeigt den Namen der Person mit Geburts- und Sterbedatum
+  darunter, so viel hineinpasst, jede Zeile entlang ihres Rings gebogen.
+  Ein für eine Zeile zu langer Name wird auf zwei aufgeteilt (Vornamen,
+  dann Nachname); wo nur eine Zeile passt, bleibt der Vorname erhalten,
+  da er die Generationen voneinander unterscheidet. In den schmalen
+  Segmenten entfernter Generationen läuft der Text stattdessen vom
+  Mittelpunkt nach außen, sodass viel mehr von jedem Namen hineinpasst.
+  Mit „Beschriftungen drehen“ (standardmäßig an) wird Text, der sonst auf
+  dem Kopf stünde — in der unteren Hälfte des Fächers oder wohin auch
+  immer Sie ihn gedreht haben —, so gewendet, dass er richtig herum zu
+  lesen ist (und ein aufrechter Export eines gedrehten Fächers wendet ihn
+  für die aufrechte Ansicht). Strg+Ziehen (oder Cmd+Ziehen) irgendwo auf dem Fächer — in
   beiden Schattierungsmodi — dreht ihn frei um seinen eigenen Mittelpunkt,
   um einen bestimmten Zweig nach oben zu bringen. Mit zusätzlich gedrückter
   Umschalttaste dreht er sich in 15°-Schritten, und ein Ziehen, das wenige
@@ -492,6 +588,12 @@ ganz neue von Grund auf schreiben. Es ist eine echte, funktionierende
 Python-Umgebung mitten in einer Webseite — für Ahnenforschungs-Software
 ausgesprochen ungewöhnlich, wo „Anpassen“ normalerweise heißt, darauf zu
 warten, dass jemand anderes die gewünschte Funktion einbaut.
+
+Manche davon sitzen in einem Bereich unter einer Liste und folgen dem,
+was Sie dort auswählen (Ansichts-Gramplets); andere starten Sie aus dem
+Menü **Gramplets**, wo jedes in einem eigenen Fenster öffnet, seinen
+Fortschritt anzeigt und minimiert weiterlaufen kann, während Sie
+weiterarbeiten — auf Wunsch auch mehrere gleichzeitig.
 
 ## Geschwindigkeit <a id="speed"></a>
 
