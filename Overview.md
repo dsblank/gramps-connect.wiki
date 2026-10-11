@@ -78,6 +78,11 @@ only difference is whether anyone else is in the tree with you.
   dialog from the user menu, with a "My Tree" tab covering the tree's
   name and its usage against any configured people/media quotas, and a
   "Users" tab alongside it for managing accounts on that tree.
+  Server-wide settings (e-mail/SMTP, `BASE_URL`, `FRONTEND_URL`) aren't
+  edited in the app: set them in the server's environment variables or
+  config file (see [Installing](Installing) and [Deploying](Deploying)).
+  gramps-web-api is phasing out settings stored in its database; if any
+  are still there, Help → System Information lists them with a warning.
 - **Tree preferences.** Administration → Preferences sets how this tree's
   dates, names and places are written, for everyone using it in Gramps
   Connect: a date format, a name format (the
