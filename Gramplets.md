@@ -76,6 +76,7 @@ the Gramplets menu:
 | Mark Unsourced People Private | Marks everyone with no source at all as private — changes data, so opening it is a dry run that lists who would change, and **Run** saves it (see [Changing data](#changing-data)) |
 | People Without Sources | Everyone with no citation on themselves or any of their events (a whole-tree scan with a progress bar) |
 | Possible Duplicate People | Same-named people born within a few years of each other, to check and merge |
+| Tag People | Adds a tag you pick from a list to everyone in the current People filter — changes data, so it's a dry run until you click **Run** |
 
 and these View Gramplets:
 
@@ -364,7 +365,10 @@ for person in people("len(citation_list) == 0", limit=None):
 
 The Store's **Mark Unsourced People Private** is a complete example: it
 finds people cheaply with `filter()` first, then fetches and changes only
-the ones that need it, inside one named `begin_changes()` group.
+the ones that need it, inside one named `begin_changes()` group. **Tag People** shows adding to a
+list (`person.tag_list.append(tag.handle)` — records store tags as
+handles, not names) and an `st.selectbox()` you must choose from before
+anything changes.
 
 - `record.field = value` changes a field, nested ones too
   (`person.primary_name.first_name = "Chris"`). So do list edits
