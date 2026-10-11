@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f45b0134dbc7 -->
+<!-- translated-from-sha: 9be35fcf2b9a -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Gramplets) · [Deutsch](Gramplets.de) · [Français](Gramplets.fr) · [简体中文](Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -6,9 +6,12 @@
 # Gramplets y la tienda de complementos
 
 Los Gramplets son el sistema de complementos de Gramps Connect: pequeños
-programas de Python, asociados a una vista (Persona, Familia o cualquier
-otro tipo de objeto, o «Todas»), que consultan el árbol y muestran un
-resultado: una tabla, un diagrama, texto simple o HTML. Lo que los hace
+programas de Python que consultan el árbol y muestran un resultado: una
+tabla, un diagrama, texto simple o HTML. Los hay de dos clases: los
+**Gramplets**, que se ejecutan desde el menú **Gramplets** en una
+ventana propia, y los **Gramplets de vista**, que se sitúan en un panel
+bajo una lista (Persona, Familia o cualquier otro tipo de objeto) y
+siguen lo que usted selecciona allí. Lo que los hace
 poco habituales es *dónde* se ejecutan: cada uno es Python real, que se
 ejecuta directamente en la pestaña del navegador con
 [Pyodide](https://pyodide.org/) (CPython compilado a WebAssembly), sobre
@@ -23,10 +26,49 @@ cambiar) su código fuente real, no una caja negra detrás de un panel de
 configuración. Cambie el aspecto de un diagrama, ajuste lo que busca una
 consulta o escriba uno nuevo desde cero, todo sin salir de la aplicación.
 
+## Quién puede usar los Gramplets <a id="who-can-use-gramplets"></a>
+
+Cualquiera que haya iniciado sesión en el árbol puede **ejecutar** sus
+Gramplets, desde el menú Gramplets o en el panel «Gramplets de vista» de
+una lista. Solo el **propietario** del árbol o un **administrador** del
+sitio puede **escribirlos**: crear uno, editar su código o instalar,
+actualizar o quitar uno a través de la tienda de Gramplets. Para todos
+los demás, la tienda, **Nuevo Gramplet…** y los lápices de edición no
+aparecen en absoluto.
+
+| Rol | Ejecutar Gramplets | Escribir / instalar Gramplets |
+|---|---|---|
+| Invitado | ✓ (salvo los privados) | — |
+| Miembro | ✓ | — |
+| Colaborador | ✓ | — |
+| Editor | ✓ | — |
+| Propietario | ✓ | ✓ |
+| Administrador | ✓ | ✓ |
+
+Escribir un Gramplet exige más que los derechos habituales de un editor
+porque su código se ejecuta en el navegador de todos los que lo usan, así
+que cambiarlo afecta al árbol para todos, no solo a sus propias
+ediciones. Un Gramplet se guarda como un objeto multimedia normal con la
+etiqueta *Gramplet*, así que se aplican las reglas de privacidad
+habituales: si está marcado como privado, los invitados no lo verán.
+
+Lo mismo ocurre con **Permitir cambios en los datos** (véase
+[Cambiar datos](#changing-data)): solo un propietario o administrador
+puede activarlo para un Gramplet. Cualquiera puede hacer una **prueba**
+de un Gramplet así, que no guarda nada; **guardar** sus cambios exige
+derechos de **editor** o superiores (los propios permisos del servidor
+para añadir, editar y eliminar), así que para invitados, miembros y
+colaboradores el botón **Ejecutar** de la ventana está desactivado.
+
 ## Explorar e instalar <a id="browsing-and-installing"></a>
 
-La tienda de Gramplets es un catálogo navegable dentro de la aplicación.
-Instale, actualice o quite cualquier entrada con un clic. Se publica de
+La tienda de Gramplets es un catálogo navegable dentro de la aplicación;
+se abre desde **Gramplets → Tienda de Gramplets…**. Tiene dos pestañas,
+**Gramplets** y **Gramplets de vista**; instale, actualice o quite
+cualquier entrada con un clic. Un Gramplet instalado aparece de
+inmediato en el menú Gramplets (agrupado por su categoría); un Gramplet
+de vista instalado se añade a una lista con el **+** del panel «Gramplets
+de vista» de esa lista. Se publica de
 forma independiente de las versiones de Gramps Connect: el catálogo es
 contenido estático
 ([`gramplet-store/`](https://github.com/dsblank/gramps-connect/tree/main/gramplet-store)
@@ -34,9 +76,20 @@ en el repositorio) que la aplicación obtiene en tiempo de ejecución, no
 algo incluido en su compilación, así que pueden aparecer Gramplets nuevos
 en la tienda sin que nadie tenga que actualizar el propio Gramps Connect.
 
-Entre los ejemplos que ya hay en el catálogo están:
+Entre los ejemplos que ya hay en el catálogo están estos Gramplets, que
+se ejecutan desde el menú Gramplets:
 
 | Gramplet | Qué hace |
+|---|---|
+| Age at Death by Decade | Diagrama de la mediana de la edad al morir para cada década de nacimiento o defunción |
+| Mark Unsourced People Private | Marca como privadas a todas las personas sin ninguna fuente; cambia datos, así que abrirlo es una prueba que enumera quién cambiaría, y **Ejecutar** lo guarda (véase [Cambiar datos](#changing-data)) |
+| People Without Sources | Todas las personas sin ninguna cita propia ni en ninguno de sus eventos (un recorrido de todo el árbol con barra de progreso) |
+| Possible Duplicate People | Personas con el mismo nombre nacidas con pocos años de diferencia, para revisarlas y fusionarlas |
+| Tag People | Añade una etiqueta que usted elige de una lista a todas las personas del filtro de Personas actual; cambia datos, así que es una prueba hasta que pulse **Ejecutar** |
+
+y estos Gramplets de vista:
+
+| Gramplet de vista | Qué hace |
 |---|---|
 | Age-at-Death Histogram | Histograma interactivo de plotly de la edad al fallecer en todo el árbol (o en la lista filtrada actual) |
 | All Relationships | Cálculos de relaciones en todo el árbol |
@@ -53,14 +106,60 @@ Entre los ejemplos que ya hay en el catálogo están:
 | To-Do / Todo Tracker | Lleva el control de las tareas de investigación pendientes en todo el árbol |
 | Tree Statistics | Un tablero con recuentos de registros y porcentajes derivados |
 
-En cada vista de lista (Personas, Familias, Eventos, …), los Gramplets que
-ha añadido a esa vista aparecen como pestañas en un panel plegable
-**Gramplets** bajo la tabla. El panel empieza plegado, y un Gramplet solo
+En cada vista de lista (Personas, Familias, Eventos, …), los Gramplets de
+vista que ha añadido a esa vista aparecen como pestañas en un panel
+plegable **Gramplets de vista** bajo la tabla. El panel empieza plegado,
+y un Gramplet de vista solo
 se ejecuta mientras el panel está abierto: al expandirlo se ejecuta la
 pestaña seleccionada. La primera ejecución de una sesión también carga el
 entorno de Python del navegador, así que puede tardar unos segundos; las
 siguientes son rápidas. Mantener el panel plegado no cuesta nada, ya que
 no se carga Python hasta que lo abre.
+
+## Gramplets en su propia ventana <a id="gramplets-in-their-own-window"></a>
+
+Un Gramplet (a diferencia de un Gramplet de vista) no está ligado a
+ninguna lista. Elija uno en el menú **Gramplets** (agrupados en
+submenús por categoría cuando hay más de una categoría) y se abre en
+una ventana flotante:
+
+- **Se ejecuta al abrirse.** Un Gramplet que necesita datos primero (un
+  apellido, un número de generaciones) dibuja sus propios campos y un
+  botón **Ejecutar**, con los mismos widgets que usan los Gramplets de
+  vista.
+- **Los Gramplets que cambian datos** (marcados con ✎ en el menú) hacen
+  una prueba al abrirse y tienen botones **Prueba** / **Ejecutar** y
+  **Deshacer**; véase [Cambiar datos](#changing-data).
+- **Ve la lista que hay detrás.** Si hay una lista abierta en la vista
+  principal, el Gramplet ve su registro seleccionado y su filtro actual,
+  tal como estaban al empezar la ejecución; navegar a otro sitio después
+  no cambia una ejecución en curso.
+- **Progreso y Cancelar.** Un Gramplet más largo muestra una barra de
+  progreso mientras trabaja; **Cancelar** lo detiene de inmediato y
+  conserva lo que hubiera producido hasta entonces.
+- **Siga trabajando mientras tanto.** Minimice una ventana (▾) y se
+  convierte en una pequeña ficha en la parte inferior de la pantalla que
+  muestra cuánto lleva; la ejecución continúa. Cuando un Gramplet
+  minimizado termina, recibe una notificación con un botón **Mostrar**.
+  Pueden ejecutarse varios Gramplets a la vez (hasta cinco ventanas),
+  cada uno de forma independiente, y siguen abiertos mientras pasa de
+  una vista a otra.
+- **Mover, redimensionar, maximizar.** Arrastre una ventana por su barra
+  de título, cambie su tamaño desde la esquina o maximícela (⤢, o doble
+  clic en el título). Cada Gramplet recuerda el tamaño y la posición de
+  su ventana en su navegador.
+- **Edición.** Para el propietario del árbol o un administrador del
+  sitio (véase [Quién puede usar los Gramplets](#who-can-use-gramplets)),
+  la barra de título de la ventana tiene un lápiz (✎) que abre el editor
+  de Gramplets; al guardar, la ventana se reinicia con sus cambios.
+- **Cerrar.** Para volver a ejecutar un Gramplet desde el principio,
+  cierre su ventana y elíjalo de nuevo en el menú. Cerrar una ventana
+  que todavía se está ejecutando pide confirmación antes, y lo mismo
+  ocurre al salir de la página o recargarla; cerrar la pestaña del
+  navegador detiene todas las ejecuciones.
+
+Los resultados solo se muestran en la ventana; todavía no se guardan en
+ningún sitio.
 
 ## Escribir un Gramplet <a id="writing-a-gramplet"></a>
 
@@ -233,6 +332,42 @@ por columna. Todo lo que se escriba dentro de `with col:`
 `st.columns()` anidado) va a esa columna en lugar de al nivel superior;
 `col.write(x)` funciona igual sin un bloque `with`.
 
+### Un Gramplet en su propia ventana <a id="a-gramplet-in-its-own-window"></a>
+
+**Gramplets → Nuevo Gramplet…** abre el editor de Gramplets preparado
+para esta clase (en uno existente, ponga **Clase** en *Gramplet — se
+abre en una ventana desde el menú Gramplets*). En lugar de los ajustes
+de Gramplet de vista hay un campo **Categoría**, que lo agrupa con
+otros en el menú Gramplets (p. ej. `chart`); si se deja en blanco, va a
+*Otros*.
+
+El código se ejecuta en cuanto se abre la ventana. Para pedir datos
+primero, dibújelos con los widgets `st.*` y haga el trabajo real detrás
+de un `st.button`. Siguen los nombres y argumentos de
+[Streamlit](https://docs.streamlit.io/develop/api-reference):
+`st.button`, `st.text_input`, `st.number_input`, `st.checkbox`,
+`st.selectbox`, `st.radio`, `st.columns`, `st.progress`, los cuadros de
+mensaje `st.info` / `st.success` / `st.warning` / `st.error`, y
+`st.session_state`. Funcionan igual en los Gramplets de vista. Para un
+Gramplet de larga duración, muestre una barra con
+`st.progress(value, text)`, como en Streamlit: `value` va de 0 a 100 (o
+de 0.0 a 1.0), y el `.progress(...)` de la barra devuelta la mueve en
+su sitio y `.empty()` la quita; es lo bastante barato como para llamarlo
+una vez por fila. También funciona en los Gramplets de vista.
+`people(..., limit=None)` (y las demás funciones de lista) devuelven
+todas las coincidencias en lugar de las 50 primeras:
+
+```python
+surname = st.text_input("Surname", "Smith")
+if st.button("Run"):
+    everyone = people(f"primary_name.surname_list[0].surname == '{surname}'", limit=None)
+    bar = st.progress(0, text="Checking people...")
+    for i, person in enumerate(everyone):
+        bar.progress((i + 1) / len(everyone))
+        ...
+    bar.empty()
+```
+
 ### Instalar un paquete de terceros <a id="installing-a-third-party-package"></a>
 
 ```python
@@ -248,6 +383,79 @@ funciona con paquetes **puramente de Python**, sin código compilado ni
 extensiones en C; pygal/matplotlib/plotly no lo necesitan porque vienen
 incluidos, pero la mayoría de las pequeñas utilidades puramente de Python
 de PyPI se instalan bien así.
+
+### Cambiar datos <a id="changing-data"></a>
+
+Un Gramplet (no un Gramplet de vista: esos nunca cambian datos) puede
+cambiar y eliminar registros una vez que se activa **Permitir cambios en
+los datos** en el editor de Gramplets. La API es la que usa Gram.py
+Script en Gramps de escritorio: cambie un registro como cambiaría
+cualquier objeto de Python.
+
+```python
+for person in people("len(citation_list) == 0", limit=None):
+    person.private = True
+```
+
+**Mark Unsourced People Private**, de la tienda, es un ejemplo completo:
+primero encuentra a las personas de forma barata con `filter()` y
+después obtiene y cambia solo las que lo necesitan, dentro de un grupo
+`begin_changes()` con nombre. **Tag People** muestra cómo añadir a una
+lista (`person.tag_list.append(tag.handle)`: los registros guardan las
+etiquetas como handles, no como nombres) y un `st.selectbox()` en el que
+debe elegir antes de que cambie nada.
+
+- `record.field = value` cambia un campo, también los anidados
+  (`person.primary_name.first_name = "Chris"`). Lo mismo hacen las
+  ediciones de listas (`.append()`, `.pop()`, ...) y cualquier método
+  `set_*()`, p. ej. `person.set_privacy(True)`.
+- `delete(record)` elimina un registro. No quita las referencias a él
+  desde otros registros.
+- `begin_changes("message")` / `end_changes()` agrupan los cambios
+  intermedios bajo ese mensaje. Es opcional: sin ellos, toda la
+  ejecución es un grupo, con el nombre del Gramplet.
+
+Se pueden cambiar los registros de `people()` y las demás funciones en
+plural, `get_raw_object()`, `get_object()`, `get_selected()` y `db.*`.
+Los resultados de `filter()` no, ya que solo contienen algunos campos
+del registro. Pedir el mismo registro dos veces en una ejecución
+devuelve el mismo objeto, con sus cambios incluidos.
+
+**Primero, una prueba.** En el editor de Gramplets toda ejecución es una
+prueba, y abrir la ventana del Gramplet desde el menú Gramplets también
+hace una prueba. No se guarda nada; bajo la salida, un cuadro amarillo
+**Prueba** enumera cada registro que cambiaría, con el valor antiguo y
+el nuevo de cada campo cambiado, y cada registro que se eliminaría, con
+cuántos otros registros todavía hacen referencia a él. Cada registro
+cambiado se comprueba primero contra su esquema de Gramps, la misma
+comprobación que hace el servidor; un valor no válido detiene la
+ejecución e indica el campo. Una forma en que una prueba puede diferir
+de la ejecución real: las búsquedas (`filter()`, `count()`, `where=`) se
+ejecutan en el servidor, así que siguen viendo el árbol tal como era
+antes de los cambios de la ejecución.
+
+**Después, Ejecutar.** La ventana del Gramplet tiene botones **Prueba**
+y **Ejecutar** (el menú marca esos Gramplets con ✎). **Ejecutar** guarda
+cada grupo de cambios cuando el código lo cierra (en `end_changes()` o
+al terminar la ejecución) como una única transacción, de modo que
+aparece como una sola entrada en el historial del árbol. Mientras se
+muestra el resultado de una ejecución real, la barra de título dice
+**Guardando cambios**, y el cuadro bajo la salida se vuelve verde y
+marca cada grupo como *guardado*. Si el servidor rechaza un grupo
+(probablemente porque otra persona cambió uno de sus registros después
+de que el Gramplet lo leyera), no se guarda nada de ese grupo, la
+ejecución se detiene con un error y los grupos guardados antes siguen
+guardados. Los widgets de la salida (`st.button("Apply")`, etc.) vuelven
+a ejecutar el código en el mismo modo del que procede el resultado
+actual, así que un Gramplet puede mostrar lo que cambiaría en una prueba
+y aplicarlo tras Ejecutar.
+
+**Deshacer.** Tras una ejecución real, la ventana muestra cuántos grupos
+guardó y un botón **Deshacer**, que los revierte, empezando por el
+último. Deshacer rechaza un grupo cuyos registros alguien haya cambiado
+desde entonces, en lugar de sobrescribir esas ediciones. Solo se ofrece
+para el resultado actual de la ventana: volver a ejecutar el Gramplet, o
+cerrar su ventana, lo da por terminado.
 
 ## Publicar en la tienda <a id="publishing-to-the-store"></a>
 
@@ -277,6 +485,8 @@ Campos de `manifest.json`:
 | `views` | no | A qué vistas de tipo de objeto (`"person"`, `"family"`, ...) se puede añadir este Gramplet. Omítalo para «todos los tipos». |
 | `listensToSelection` | no | Si este Gramplet debe volver a ejecutarse cuando cambie el registro seleccionado. |
 | `listensToFilter` | no | Si este Gramplet debe volver a ejecutarse cuando cambie el filtro activo (cuadro de búsqueda o selector Filtros). |
+| `kind` | no | `"view"` (el valor predeterminado) para un Gramplet de vista; `"window"` para un Gramplet que se ejecuta desde el menú Gramplets. `views`/`listensTo*` solo se aplican a los Gramplets de vista. |
+| `allowChanges` | no | `true` para instalarlo con **Permitir cambios en los datos** activado (la tienda muestra una insignia *Cambia sus datos*). Solo se permite con `"kind": "window"`. |
 
 Después de añadir o editar una entrada, regenere `catalog.json`, el único
 archivo que la aplicación obtiene realmente:
@@ -286,13 +496,14 @@ npm --prefix app run build:gramplet-catalog
 ```
 
 Esto valida cada entrada (campos obligatorios presentes, `id` igual a su
-carpeta, `version` con aspecto de semver, `code.py` no vacío) y falla de
+carpeta, `version` con aspecto de semver, `code.py` no vacío, `kind` válido) y falla de
 forma ruidosa en el primer problema en lugar de publicar un catálogo roto.
 
 ## Lo que los Gramplets todavía no pueden hacer <a id="what-gramplets-cant-do-yet"></a>
 
-Hoy los Gramplets son de solo lectura sobre el árbol: pueden consultar
-(`filter()`/`get_object()`) pero no editar ni crear objetos. Tampoco hay
+Los Gramplets pueden cambiar y eliminar registros (véase
+[Cambiar datos](#changing-data)), pero todavía no pueden crear otros
+nuevos. Tampoco hay
 todavía un equivalente para otros tipos de complementos de Gramps
 (herramientas, informes). Consulte
 [Hoja de ruta y limitaciones conocidas](Roadmap.es) para ver en qué punto

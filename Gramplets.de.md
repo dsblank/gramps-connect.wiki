@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f45b0134dbc7 -->
+<!-- translated-from-sha: 9be35fcf2b9a -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Gramplets) · [Español](Gramplets.es) · [Français](Gramplets.fr) · [简体中文](Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -6,10 +6,13 @@
 # Gramplets und der Add-on-Store
 
 Gramplets sind das Add-on-System von Gramps Connect: kleine
-Python-Programme, an eine Ansicht angehängt (Person, Familie oder jeder
-andere Objekttyp — oder „Alle“), die den Stammbaum abfragen und ein
-Ergebnis darstellen — eine Tabelle, ein Diagramm, reinen Text oder HTML.
-Was sie ungewöhnlich macht, ist *wo* sie laufen: jedes ist echtes Python,
+Python-Programme, die den Stammbaum abfragen und ein Ergebnis darstellen
+— eine Tabelle, ein Diagramm, reinen Text oder HTML. Es gibt sie in zwei
+Arten: **Gramplets**, die Sie aus dem Menü **Gramplets** in einem
+eigenen Fenster ausführen, und **Ansichts-Gramplets**, die in einem
+Bereich unter einer Liste sitzen (Person, Familie oder jeder andere
+Objekttyp) und dem folgen, was Sie dort auswählen. Was sie ungewöhnlich
+macht, ist *wo* sie laufen: jedes ist echtes Python,
 das direkt im eigenen Browser-Tab unter [Pyodide](https://pyodide.org/)
 ausgeführt wird (nach WebAssembly kompiliertes CPython), gegen lokal
 gebaute Wheels von Gramps' eigenem Datenmodell `gramps.gen.lib`. Nichts
@@ -24,20 +27,71 @@ Einstellungsbereich. Wie ein Diagramm aussieht ändern, wonach eine
 Abfrage sucht anpassen, oder eine ganz neue von Grund auf schreiben,
 alles ohne die App zu verlassen.
 
+## Wer Gramplets verwenden kann <a id="who-can-use-gramplets"></a>
+
+Jeder, der im Stammbaum angemeldet ist, kann dessen Gramplets
+**ausführen**, aus dem Gramplets-Menü oder im Bereich
+„Ansichts-Gramplets“ einer Liste. Nur der **Eigentümer** des Stammbaums
+oder ein Site-**Admin** kann sie **schreiben**: eines anlegen, den Code
+eines bearbeiten oder eines über den Gramplet-Store installieren,
+aktualisieren oder entfernen. Für alle anderen erscheinen der Store,
+**Neues Gramplet…** und die Bearbeiten-Stifte gar nicht.
+
+| Rolle | Gramplets ausführen | Gramplets schreiben / installieren |
+|---|---|---|
+| Gast | ✓ (außer private) | — |
+| Mitglied | ✓ | — |
+| Mitwirkender | ✓ | — |
+| Bearbeiter | ✓ | — |
+| Eigentümer | ✓ | ✓ |
+| Admin | ✓ | ✓ |
+
+Ein Gramplet zu schreiben erfordert mehr als die üblichen Rechte eines
+Bearbeiters, weil sein Code im Browser aller läuft, die es verwenden —
+eine Änderung daran wirkt sich also für alle auf den Stammbaum aus,
+nicht nur auf die eigenen Bearbeitungen. Ein Gramplet wird als
+gewöhnliches Medienobjekt mit dem Tag *Gramplet* gespeichert, daher
+gelten die üblichen Datenschutzregeln: Ist es als privat markiert, sehen
+Gäste es nicht.
+
+Dasselbe gilt für **Datenänderungen erlauben** (siehe
+[Daten ändern](#changing-data)): Nur ein Eigentümer oder Admin kann es
+für ein Gramplet einschalten. Jeder kann einen **Probelauf** eines
+solchen Gramplets machen, der nichts speichert; das **Speichern** seiner
+Änderungen erfordert **Bearbeiter**-Rechte oder höher (die eigenen
+Hinzufügen-, Bearbeiten- und Löschrechte des Servers), daher ist die
+Schaltfläche **Ausführen** des Fensters für Gäste, Mitglieder und
+Mitwirkende deaktiviert.
+
 ## Durchsuchen und installieren <a id="browsing-and-installing"></a>
 
-Der Gramplet-Store ist ein durchsuchbarer Katalog innerhalb der App.
-Jeden Eintrag mit einem Klick installieren, aktualisieren oder
-entfernen. Er wird unabhängig von den eigenen Releases von Gramps
+Der Gramplet-Store ist ein durchsuchbarer Katalog innerhalb der App —
+geöffnet über **Gramplets → Gramplet-Store…**. Er hat zwei Reiter,
+**Gramplets** und **Ansichts-Gramplets**; jeden Eintrag mit einem Klick
+installieren, aktualisieren oder entfernen. Ein installiertes Gramplet
+erscheint sofort im Gramplets-Menü (nach seiner Kategorie gruppiert);
+ein installiertes Ansichts-Gramplet wird einer Liste über das **+** im
+Bereich „Ansichts-Gramplets“ dieser Liste hinzugefügt. Er wird unabhängig von den eigenen Releases von Gramps
 Connect veröffentlicht — der Katalog ist statischer Inhalt
 ([`gramplet-store/`](https://github.com/dsblank/gramps-connect/tree/main/gramplet-store)
 im Repository), zur Laufzeit von der laufenden App abgerufen, nicht in
 den App-Build eingebunden, sodass neue Gramplets im Store erscheinen
 können, ohne dass jemand Gramps Connect selbst aktualisiert.
 
-Beispiele, die bereits im Katalog stehen:
+Beispiele, die bereits im Katalog stehen, sind diese Gramplets, die aus
+dem Gramplets-Menü laufen:
 
 | Gramplet | Was es tut |
+|---|---|
+| Age at Death by Decade | Diagramm des mittleren Sterbealters (Median) für jedes Jahrzehnt der Geburt oder des Todes |
+| Mark Unsourced People Private | Markiert alle Personen ganz ohne Quelle als privat — ändert Daten, daher ist das Öffnen ein Probelauf, der auflistet, wer sich ändern würde, und **Ausführen** speichert es (siehe [Daten ändern](#changing-data)) |
+| People Without Sources | Alle ohne Zitat an sich selbst oder an einem ihrer Ereignisse (ein Durchlauf über den ganzen Stammbaum mit Fortschrittsbalken) |
+| Possible Duplicate People | Gleichnamige Personen, die innerhalb weniger Jahre voneinander geboren sind, zum Prüfen und Zusammenführen |
+| Tag People | Fügt allen im aktuellen Personenfilter ein Tag hinzu, das Sie aus einer Liste wählen — ändert Daten, daher ist es ein Probelauf, bis Sie auf **Ausführen** klicken |
+
+und diese Ansichts-Gramplets:
+
+| Ansichts-Gramplet | Was es tut |
 |---|---|
 | Age-at-Death Histogram | Interaktives Plotly-Histogramm des Sterbealters über den Stammbaum (oder die aktuell gefilterte Liste) |
 | All Relationships | Verwandtschaftsberechnungen über den ganzen Stammbaum |
@@ -55,14 +109,60 @@ Beispiele, die bereits im Katalog stehen:
 | Tree Statistics | Ein Dashboard mit Datensatzzahlen und abgeleiteten Prozentwerten |
 
 In jeder Listenansicht (Personen, Familien, Ereignisse, …) erscheinen die
-Gramplets, die Sie dieser Ansicht hinzugefügt haben, als Reiter in einem
-einklappbaren **Gramplets**-Bereich unter der Tabelle. Der Bereich ist
-anfangs eingeklappt, und ein Gramplet läuft nur, solange er geöffnet ist:
+Ansichts-Gramplets, die Sie dieser Ansicht hinzugefügt haben, als Reiter
+in einem einklappbaren Bereich **Ansichts-Gramplets** unter der Tabelle.
+Der Bereich ist anfangs eingeklappt, und ein Ansichts-Gramplet läuft nur, solange er geöffnet ist:
 Beim Ausklappen wird der ausgewählte Reiter ausgeführt. Der erste Lauf in
 einer Sitzung lädt außerdem die Python-Laufzeitumgebung im Browser und kann
 deshalb ein paar Sekunden dauern; spätere Läufe sind schnell. Ein
 eingeklappter Bereich kostet nichts, da Python erst beim Öffnen geladen
 wird.
+
+## Gramplets in einem eigenen Fenster <a id="gramplets-in-their-own-window"></a>
+
+Ein Gramplet ist (anders als ein Ansichts-Gramplet) an keine Liste
+gebunden. Wählen Sie eines aus dem Menü **Gramplets** — nach Kategorien
+in Untermenüs gruppiert, sobald es mehr als eine Kategorie gibt —, und
+es öffnet sich in einem schwebenden Fenster:
+
+- **Es läuft beim Öffnen.** Ein Gramplet, das zuerst eine Eingabe
+  braucht — einen Nachnamen, eine Anzahl von Generationen —, zeichnet
+  seine eigenen Felder und eine Schaltfläche **Ausführen**, mit
+  denselben Widgets, die Ansichts-Gramplets verwenden.
+- **Gramplets, die Daten ändern** (im Menü mit ✎ markiert), machen beim
+  Öffnen einen Probelauf und haben die Schaltflächen **Probelauf** /
+  **Ausführen** sowie **Rückgängig** — siehe
+  [Daten ändern](#changing-data).
+- **Es sieht die Liste dahinter.** Ist in der Hauptansicht eine Liste
+  geöffnet, sieht das Gramplet deren ausgewählten Datensatz und deren
+  aktuellen Filter, so wie sie beim Start des Laufs waren; wechselt man
+  danach woandershin, ändert das einen laufenden Lauf nicht.
+- **Fortschritt und Abbrechen.** Ein längeres Gramplet zeigt einen
+  Fortschrittsbalken, während es arbeitet; **Abbrechen** hält es sofort
+  an und behält, was es bis dahin erzeugt hat.
+- **Währenddessen weiterarbeiten.** Ein minimiertes Fenster (▾) wird zu
+  einem kleinen Chip am unteren Bildschirmrand, der anzeigt, wie weit es
+  ist; der Lauf geht weiter. Wenn ein minimiertes Gramplet fertig ist,
+  erhalten Sie eine Benachrichtigung mit einer Schaltfläche **Anzeigen**.
+  Mehrere Gramplets können gleichzeitig laufen (bis zu fünf Fenster),
+  jedes unabhängig, und sie bleiben offen, während Sie zwischen Ansichten
+  wechseln.
+- **Verschieben, Größe ändern, maximieren.** Ein Fenster an seiner
+  Titelleiste ziehen, die Größe an seiner Ecke ändern oder es maximieren
+  (⤢ oder Doppelklick auf den Titel). Jedes Gramplet merkt sich Größe und
+  Position seines Fensters in Ihrem Browser.
+- **Bearbeiten.** Für den Eigentümer des Stammbaums oder einen Site-Admin
+  (siehe [Wer Gramplets verwenden kann](#who-can-use-gramplets)) hat die
+  Titelleiste des Fensters einen Stift (✎), der den Gramplet-Editor
+  öffnet; Speichern startet das Fenster mit Ihren Änderungen neu.
+- **Schließen.** Um ein Gramplet noch einmal von vorn auszuführen, sein
+  Fenster schließen und es erneut aus dem Menü wählen. Das Schließen
+  eines noch laufenden Fensters fragt zuerst nach, ebenso das Verlassen
+  oder Neuladen der Seite — das Schließen des Browser-Tabs beendet jeden
+  Lauf.
+
+Ergebnisse werden nur im Fenster angezeigt; sie werden noch nirgends
+gespeichert.
 
 ## Ein Gramplet schreiben <a id="writing-a-gramplet"></a>
 
@@ -241,6 +341,43 @@ geschrieben wird (`row()`/`html()`/`print()`, oder ein anderer
 landet in dieser Spalte statt auf oberster Ebene; `col.write(x)`
 funktioniert genauso, ohne einen `with`-Block.
 
+### Ein Gramplet in einem eigenen Fenster <a id="a-gramplet-in-its-own-window"></a>
+
+**Gramplets → Neues Gramplet…** öffnet den Gramplet-Editor, bereit für
+diese Art (bei einem bestehenden **Art** auf *Gramplet — öffnet sich in
+einem Fenster aus dem Gramplets-Menü* setzen). Anstelle der
+Einstellungen für Ansichts-Gramplets gibt es ein Feld **Kategorie**, das
+es im Gramplets-Menü mit anderen gruppiert (z. B. `chart`); leer landet
+es unter *Sonstige*.
+
+Der Code läuft, sobald sich das Fenster öffnet. Um zuerst nach einer
+Eingabe zu fragen, zeichnen Sie sie mit den `st.*`-Widgets und erledigen
+die eigentliche Arbeit hinter einem `st.button`. Sie folgen den Namen
+und Argumenten von
+[Streamlit](https://docs.streamlit.io/develop/api-reference):
+`st.button`, `st.text_input`, `st.number_input`, `st.checkbox`,
+`st.selectbox`, `st.radio`, `st.columns`, `st.progress`, die
+Meldungsboxen `st.info` / `st.success` / `st.warning` / `st.error` und
+`st.session_state`. In Ansichts-Gramplets funktionieren sie genauso.
+Für ein lang laufendes Gramplet zeigen Sie mit
+`st.progress(value, text)` einen Balken an, wie in Streamlit: `value`
+ist 0–100 (oder 0.0–1.0), und `.progress(...)` des zurückgegebenen
+Balkens bewegt ihn an Ort und Stelle, `.empty()` entfernt ihn — günstig
+genug, um es einmal pro Zeile aufzurufen. Das funktioniert auch in
+Ansichts-Gramplets. `people(..., limit=None)` (und die anderen
+Listenfunktionen) liefern jeden Treffer statt der ersten 50:
+
+```python
+surname = st.text_input("Surname", "Smith")
+if st.button("Run"):
+    everyone = people(f"primary_name.surname_list[0].surname == '{surname}'", limit=None)
+    bar = st.progress(0, text="Checking people...")
+    for i, person in enumerate(everyone):
+        bar.progress((i + 1) / len(everyone))
+        ...
+    bar.empty()
+```
+
 ### Ein Fremdpaket installieren <a id="installing-a-third-party-package"></a>
 
 ```python
@@ -257,6 +394,82 @@ ohne kompilierten Code/C-Erweiterungen; pygal/matplotlib/plotly
 brauchen es nicht, da sie vorgebündelt sind, aber die meisten kleinen,
 reinen Python-Hilfspakete auf PyPI installieren sich auf diese Weise
 problemlos.
+
+### Daten ändern <a id="changing-data"></a>
+
+Ein Gramplet (kein Ansichts-Gramplet — diese ändern nie Daten) kann
+Datensätze ändern und löschen, sobald im Gramplet-Editor
+**Datenänderungen erlauben** eingeschaltet ist. Die API ist dieselbe,
+die Gram.py Script in Gramps Desktop verwendet: Einen Datensatz ändert
+man so, wie man jedes Python-Objekt ändern würde.
+
+```python
+for person in people("len(citation_list) == 0", limit=None):
+    person.private = True
+```
+
+**Mark Unsourced People Private** aus dem Store ist ein vollständiges
+Beispiel: Es findet Personen zuerst günstig mit `filter()`, holt dann
+nur diejenigen, die es braucht, und ändert sie, innerhalb einer
+benannten `begin_changes()`-Gruppe. **Tag People** zeigt das Hinzufügen
+zu einer Liste (`person.tag_list.append(tag.handle)` — Datensätze
+speichern Tags als Handles, nicht als Namen) und eine `st.selectbox()`,
+in der Sie eine Auswahl treffen müssen, bevor sich etwas ändert.
+
+- `record.field = value` ändert ein Feld, auch verschachtelte
+  (`person.primary_name.first_name = "Chris"`). Ebenso Listenänderungen
+  (`.append()`, `.pop()`, ...) und jede `set_*()`-Methode, z. B.
+  `person.set_privacy(True)`.
+- `delete(record)` löscht einen Datensatz. Verweise darauf aus anderen
+  Datensätzen werden dabei nicht entfernt.
+- `begin_changes("message")` / `end_changes()` fassen die Änderungen
+  dazwischen unter dieser Nachricht zusammen. Optional: Ohne sie ist der
+  ganze Lauf eine Gruppe, benannt nach dem Gramplet.
+
+Datensätze aus `people()` und den anderen Pluralfunktionen,
+`get_raw_object()`, `get_object()`, `get_selected()` und `db.*` können
+geändert werden. Ergebnisse von `filter()` nicht, da sie nur einige
+Felder eines Datensatzes enthalten. Fragt man in einem Lauf zweimal nach
+demselben Datensatz, erhält man dasselbe Objekt zurück, mit den eigenen
+Änderungen darin.
+
+**Zuerst ein Probelauf.** Im Gramplet-Editor ist jeder Lauf ein
+Probelauf, und auch das Öffnen des Gramplet-Fensters aus dem
+Gramplets-Menü macht einen Probelauf. Nichts wird gespeichert; unter der
+Ausgabe listet ein gelber Kasten **Probelauf** jeden Datensatz auf, der
+sich ändern würde, mit dem alten und neuen Wert jedes geänderten Felds,
+sowie jeden Datensatz, der gelöscht würde, mit der Anzahl der anderen
+Datensätze, die noch auf ihn verweisen. Jeder geänderte Datensatz wird
+zuerst gegen sein Gramps-Schema geprüft, dieselbe Prüfung, die der
+Server macht; ein ungültiger Wert stoppt den Lauf und nennt das Feld.
+Ein Punkt, in dem sich ein Probelauf vom echten Lauf unterscheiden kann:
+Suchen (`filter()`, `count()`, `where=`) laufen auf dem Server und sehen
+daher den Stammbaum noch so, wie er vor den Änderungen des Laufs war.
+
+**Dann Ausführen.** Das Fenster des Gramplets hat die Schaltflächen
+**Probelauf** und **Ausführen** (das Menü markiert solche Gramplets mit
+✎). **Ausführen** speichert jede Gruppe von Änderungen, sobald der Code
+sie schließt — bei `end_changes()` oder am Ende des Laufs — als eine
+Transaktion, sodass sie als ein Eintrag im Verlauf des Stammbaums
+erscheint. Solange das Ergebnis eines echten Laufs angezeigt wird, steht
+in der Titelleiste **Änderungen werden gespeichert**, und der Kasten
+unter der Ausgabe wird grün und markiert jede Gruppe als *gespeichert*.
+Lehnt der Server eine Gruppe ab — höchstwahrscheinlich, weil jemand
+anderes einen ihrer Datensätze geändert hat, nachdem das Gramplet ihn
+gelesen hat —, wird nichts von dieser Gruppe gespeichert, der Lauf
+stoppt mit einem Fehler, und zuvor gespeicherte Gruppen bleiben
+gespeichert. Widgets in der Ausgabe (`st.button("Apply")` usw.) führen
+den Code in dem Modus erneut aus, aus dem das aktuelle Ergebnis stammt,
+sodass ein Gramplet in einem Probelauf zeigen kann, was es ändern würde,
+und es nach Ausführen anwenden kann.
+
+**Rückgängig.** Nach einem echten Lauf zeigt das Fenster, wie viele
+Gruppen es gespeichert hat, und eine Schaltfläche **Rückgängig**, die
+sie zurücknimmt, die letzte zuerst. Rückgängig verweigert eine Gruppe,
+deren Datensätze inzwischen jemand geändert hat, statt diese
+Bearbeitungen zu überschreiben. Es wird nur für das aktuelle Ergebnis
+des Fensters angeboten: Ein erneuter Lauf des Gramplets oder das
+Schließen seines Fensters beendet es.
 
 ## Im Store veröffentlichen <a id="publishing-to-the-store"></a>
 
@@ -286,6 +499,8 @@ Felder von `manifest.json`:
 | `views` | nein | Zu welchen Objekttyp-Ansichten (`"person"`, `"family"`, …) dieses Gramplet hinzugefügt werden kann. Weglassen für „jeder Typ“. |
 | `listensToSelection` | nein | Ob dieses Gramplet neu ausgeführt werden soll, wenn sich der ausgewählte Datensatz ändert. |
 | `listensToFilter` | nein | Ob dieses Gramplet neu ausgeführt werden soll, wenn sich der aktive Filter ändert (Suchfeld oder Filter-Auswahl). |
+| `kind` | nein | `"view"` (Standard) für ein Ansichts-Gramplet; `"window"` für ein Gramplet, das aus dem Gramplets-Menü läuft. `views`/`listensTo*` gelten nur für Ansichts-Gramplets. |
+| `allowChanges` | nein | `true`, um es mit eingeschaltetem **Datenänderungen erlauben** zu installieren (der Store zeigt ein Abzeichen *Ändert Ihre Daten*). Nur mit `"kind": "window"` erlaubt. |
 
 Nach dem Hinzufügen oder Bearbeiten eines Eintrags `catalog.json` neu
 erzeugen — die einzige Datei, die die App tatsächlich abruft:
@@ -296,14 +511,13 @@ npm --prefix app run build:gramplet-catalog
 
 Das validiert jeden Eintrag (erforderliche Felder vorhanden, `id`
 passt zu seinem Ordner, `version` sieht wie Semver aus, `code.py` nicht
-leer) und schlägt beim ersten Problem laut fehl, statt einen defekten
+leer, `kind` gültig) und schlägt beim ersten Problem laut fehl, statt einen defekten
 Katalog zu veröffentlichen.
 
 ## Was Gramplets noch nicht können <a id="what-gramplets-cant-do-yet"></a>
 
-Gramplets sind gegenüber dem Stammbaum heute nur lesend — sie können
-abfragen (`filter()`/`get_object()`), aber keine Objekte bearbeiten
-oder anlegen. Es gibt auch noch kein Äquivalent für andere
+Gramplets können Datensätze ändern und löschen (siehe
+[Daten ändern](#changing-data)), aber noch keine neuen anlegen. Es gibt auch noch kein Äquivalent für andere
 Gramps-Add-on-Typen (Werkzeuge, Berichte). Siehe
 [Roadmap und bekannte Einschränkungen](Roadmap.de) für den aktuellen Stand
 dazu.
