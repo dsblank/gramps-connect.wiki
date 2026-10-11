@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 103fab6fb4a0 -->
+<!-- translated-from-sha: 70c5e562026c -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -94,23 +94,25 @@ navigateur d'historique côté utilisateur — voir
   `layer3-sync/api-fixture`) et à quoi chacune sert.
 - **`packages/gramps-date/`** — un portage TypeScript du propre modèle
   `Date` de Gramps, de la conversion de calendrier, et de l'affichage
-  de date sensible à la locale, utilisé par `app/` pour pouvoir rendre
-  ou construire une structure `Date` de Gramps sans un aller-retour
-  réseau lent par objet via le propre afficheur de date Python de
-  Gramps pour chaque ligne d'un tableau. Il gère la conversion de
-  calendrier pour cinq calendriers (grégorien, julien, révolutionnaire
-  français, islamique, suédois — hébreu et persan s'affichent
-  correctement mais ne peuvent pas encore être validés à la saisie,
-  puisque leur conversion SDN a besoin de plus de machinerie), la
-  saisie et la validation de date structurée, et l'affichage
-  connectable par locale (`registerLocale()` ; seul l'anglais est
-  fourni aujourd'hui). C'est une traduction des propres
-  `gramps/gen/lib/date.py`/`gcalendar.py`/`_datedisplay.py` du cœur de
-  Gramps, de Python vers TypeScript, vérifiée par recoupement avec la
-  véritable implémentation Python dans sa propre suite de tests — voir
-  son propre README pour l'histoire complète de provenance et de
-  licence (c'est du code GPL-2.0-or-later intégré dans ce projet
-  AGPL-3.0-or-later, de la même façon que le propre portage
+  de date sensible à la locale, utilisé par `app/` pour pouvoir rendre,
+  analyser ou construire une structure `Date` de Gramps sans un
+  aller-retour réseau lent par objet via le propre afficheur de date
+  Python de Gramps pour chaque ligne d'un tableau. Il couvre les dix
+  calendriers de Gramps (y compris les calendriers lunaires chinois,
+  coréen et vietnamien de Gramps 6.2), la saisie et la validation de
+  date structurée, ainsi que l'affichage et l'analyse des dates de
+  Gramps dans les 43 langues de date de Gramps (l'anglais intégré, les
+  autres chargées à la demande), leurs chaînes étant générées à partir
+  d'un Gramps réel par son `scripts/generate_gramps_locales.py`. C'est
+  une traduction des propres
+  `gramps/gen/lib/date.py`/`gcalendar.py`/`_datedisplay.py`/
+  `_dateparser.py` du cœur de Gramps, de Python vers TypeScript, vérifiée
+  dans sa suite de tests par recoupement avec la sortie de Gramps
+  lui-même et les jeux de dates de ses tests unitaires ; les bogues de
+  Gramps qu'il corrige au lieu de les recopier sont listés dans son
+  `GRAMPS_BUGS.md`. Voir son propre README pour l'histoire complète de
+  provenance et de licence (c'est du code GPL-2.0-or-later intégré dans
+  ce projet AGPL-3.0-or-later, de la même façon que le propre portage
   `gcalendar.js` de gramps-web le fait déjà).
 - **`standalone/`** — le build basé sur PyInstaller de
   gramps-connect-desktop : un lanceur Python (`launcher.py`) qui

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 103fab6fb4a0 -->
+<!-- translated-from-sha: 70c5e562026c -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es) · [Français](Architecture.fr)*
 <!-- wiki-i18n:available-in:end -->
@@ -29,7 +29,7 @@ Gramps Connect 是一个 React 前端（`app/`），通过 REST API 与 `gramps-
 
 - **`app/`**——生产环境的 React 客户端：全部十种对象类型视图（成员、家庭、事件、地点、文库、来源、引用、媒体、摘录、标签——见[数据模型与编辑](Data-Model-and-Editing.zh_CN)）、`where_expr`/GOQL 筛选、持久化到 OPFS 的 WASM SQLite 缓存，以及实时同步，底层是基于 `useSyncExternalStore` 的存储层（`app/src/store/`），并使用 `@tanstack/react-virtual` 实现滚动。
 - **`dev-fixtures/`**——在本地运行 `app/` 所需的真实 `gramps-web-api` 后端；它们不属于发布的产品，只是让本地开发无需手动配置服务器。三种变体（`layer2-local-cache/api-fixture`、`api-fixture-example` 和 `layer3-sync/api-fixture`）及各自用途见[开发](Development.zh_CN#dev-fixtures)。
-- **`packages/gramps-date/`**——Gramps `Date` 模型、历法转换和按区域设置显示日期功能的 TypeScript 移植版，供 `app/` 使用，这样它就能渲染或构建 Gramps `Date` 结构，而无需为表格中的每一行都缓慢地往返调用 Gramps 自己的 Python 日期显示器。它支持五种历法的转换（公历、儒略历、法国共和历、伊斯兰历、瑞典历——希伯来历和波斯历可以正确显示，但输入时还无法校验，因为它们的 SDN 转换需要更多机制）、结构化的日期输入与校验，以及可插拔区域设置的显示（`registerLocale()`；目前只提供英语）。它是把 Gramps 核心自己的 `gramps/gen/lib/date.py`/`gcalendar.py`/`_datedisplay.py` 从 Python 翻译成 TypeScript，并在自己的测试套件中与真正的 Python 实现交叉核对——完整的来源和许可说明见它自己的 README（它是并入这个 AGPL-3.0-or-later 项目的 GPL-2.0-or-later 代码，与 gramps-web 自己的 `gcalendar.js` 移植做法相同）。
+- **`packages/gramps-date/`**——Gramps `Date` 模型、历法转换和按区域设置显示日期功能的 TypeScript 移植版，供 `app/` 使用，这样它就能渲染、解析或构建 Gramps `Date` 结构，而无需为表格中的每一行都缓慢地往返调用 Gramps 自己的 Python 日期显示器。它涵盖 Gramps 的全部十种历法（包括 Gramps 6.2 的中国、韩国和越南农历）、结构化的日期输入与校验，以及 Gramps 全部 43 种日期语言的日期显示与解析（英语内置，其余按需加载），这些语言的字符串由它的 `scripts/generate_gramps_locales.py` 从一个实际运行的 Gramps 生成。它是把 Gramps 核心自己的 `gramps/gen/lib/date.py`/`gcalendar.py`/`_datedisplay.py`/`_dateparser.py` 从 Python 翻译成 TypeScript，并在自己的测试套件中与 Gramps 自身的输出及其单元测试日期集交叉核对；它修复而非照搬的 Gramps 缺陷列在它的 `GRAMPS_BUGS.md` 中。完整的来源和许可说明见它自己的 README（它是并入这个 AGPL-3.0-or-later 项目的 GPL-2.0-or-later 代码，与 gramps-web 自己的 `gcalendar.js` 移植做法相同）。
 - **`standalone/`**——基于 PyInstaller 的 gramps-connect-desktop 构建：一个 Python 启动器（`launcher.py`），把 `app/` 构建好的前端与 `gramps-web-api` 和 SQLite 打包成一个原生窗口（或回退到浏览器）应用。见[安装](Installing.zh_CN)。
 - **`deploy/`**——容器化的多用户部署（`app/` + `gramps-web-api` + Postgres + Caddy + Redis/Celery）。见[部署](Deploying.zh_CN)。
 - **`gramplet_examples/`** 和 **`gramplet-store/`**——示例 Gramplet，以及应用内 Gramplet 商店目录的源内容。见 [Gramplet](Gramplets.zh_CN)。
