@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 70c5e562026c -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Architecture) · [Español](Architecture.es) · [Français](Architecture.fr) · [简体中文](Architecture.zh_CN)*
+🌐 *[English](Architecture) · [Español](Architecture.es) · [Français](Architecture.fr) · [Nederlands](Architecture.nl) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Architektur

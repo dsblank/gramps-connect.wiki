@@ -1,6 +1,6 @@
 <!-- translated-from-sha: dbbd994cc1b0 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [简体中文](Data-Model-and-Editing.zh_CN)*
+🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Modèle de données et édition

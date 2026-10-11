@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 0a3c32fb69e5 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [Français](Deploying.fr)*
+🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [Français](Deploying.fr) · [Nederlands](Deploying.nl)*
 <!-- wiki-i18n:available-in:end -->
 
 # 部署

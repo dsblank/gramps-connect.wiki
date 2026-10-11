@@ -1,6 +1,6 @@
-<!-- translated-from-sha: 98fd5c8b8729 -->
+<!-- translated-from-sha: b9b8ef5eb833 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Overview) · [Deutsch](Overview.de) · [Español](Overview.es) · [Français](Overview.fr)*
+🌐 *[English](Overview) · [Deutsch](Overview.de) · [Español](Overview.es) · [Français](Overview.fr) · [Nederlands](Overview.nl)*
 <!-- wiki-i18n:available-in:end -->
 
 # 概览
@@ -23,7 +23,7 @@ Gramps Connect 是一种基于 HTML 的方式，用来编辑由 [Gramps](https:/
 - **调查者信息。** 帮助 → 调查者 会显示家谱调查者的联系信息（姓名、地址、电话、电子邮件）——即 GEDCOM 导出头部按惯例会携带的信息。家谱中的任何人都可以查看；用于修改它的“编辑”按钮只对家谱所有者显示。
 - **用于问题报告的系统信息。** 帮助 → 系统信息 会显示所涉及的所有组件的版本（Gramps、Gramps Web API、Gramps Connect、Gramps Object Query Language），以及影响您所见内容的服务器功能，例如是否配置了电子邮件、哪些文件会生成缩略图，并附有一个“复制”按钮，方便粘贴到报告中。站点管理员，或单家谱服务器的所有者，还会看到一个“警告”部分，列出所有已弃用的服务器设置以及应改用的设置。
 - **无需离开应用即可查看本 wiki。** 帮助 → 文档 会在应用内部打开本 wiki 的页面——包括侧边栏导航、页面之间的应用内链接和图片——而不是切换到一个浏览器标签页。对话框中的“在 GitHub 上打开”链接仍然可以到达真正的 wiki 页面，供想要编辑或评论的人使用。应用自己的“阅读概览”链接（帮助 → 关于）仍然会直接在新标签页中打开本 wiki。
-- **已有翻译时显示翻译页面。** 如果某个页面有应用当前语言的译文——作为一个普通的同级 wiki 页面存储，例如 `Home.de.md`——“文档”就会显示译文，对于尚未翻译的页面则会悄悄回退到英文。侧边栏导航也以同样的方式翻译。目前整个 wiki 已有完整的德语、法语、西班牙语和简体中文翻译；更多语言正在计划中。
+- **已有翻译时显示翻译页面。** 如果某个页面有应用当前语言的译文——作为一个普通的同级 wiki 页面存储，例如 `Home.de.md`——“文档”就会显示译文，对于尚未翻译的页面则会悄悄回退到英文。侧边栏导航也以同样的方式翻译。目前整个 wiki 已有完整的德语、法语、西班牙语、荷兰语和简体中文翻译；更多语言正在计划中。
 
 ## 讲述故事 <a id="telling-the-story"></a>
 

@@ -1,6 +1,6 @@
 <!-- translated-from-sha: ba9dd59445f6 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](GOQL) · [Deutsch](GOQL.de) · [Français](GOQL.fr) · [简体中文](GOQL.zh_CN)*
+🌐 *[English](GOQL) · [Deutsch](GOQL.de) · [Français](GOQL.fr) · [Nederlands](GOQL.nl) · [简体中文](GOQL.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # GOQL

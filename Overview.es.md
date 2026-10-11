@@ -1,6 +1,6 @@
-<!-- translated-from-sha: 98fd5c8b8729 -->
+<!-- translated-from-sha: b9b8ef5eb833 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Overview) · [Deutsch](Overview.de) · [Français](Overview.fr) · [简体中文](Overview.zh_CN)*
+🌐 *[English](Overview) · [Deutsch](Overview.de) · [Français](Overview.fr) · [Nederlands](Overview.nl) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Descripción general
@@ -217,7 +217,7 @@ interfaz es la misma: la única diferencia es si hay alguien más en el
   esa en su lugar, y recurre sin avisar al inglés en cualquier página que
   aún no esté traducida. La navegación de la barra lateral se traduce de
   la misma forma. Todo este wiki tiene ya traducciones completas al
-  alemán, al francés, al español y al chino simplificado; hay más
+  alemán, al francés, al español, al neerlandés y al chino simplificado; hay más
   idiomas previstos.
 
 ## Contar la historia <a id="telling-the-story"></a>

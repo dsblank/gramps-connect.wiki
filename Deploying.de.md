@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 0a3c32fb69e5 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Deploying) · [Español](Deploying.es) · [Français](Deploying.fr) · [简体中文](Deploying.zh_CN)*
+🌐 *[English](Deploying) · [Español](Deploying.es) · [Français](Deploying.fr) · [Nederlands](Deploying.nl) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Bereitstellung

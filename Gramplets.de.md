@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 9be35fcf2b9a -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Gramplets) · [Español](Gramplets.es) · [Français](Gramplets.fr) · [简体中文](Gramplets.zh_CN)*
+🌐 *[English](Gramplets) · [Español](Gramplets.es) · [Français](Gramplets.fr) · [Nederlands](Gramplets.nl) · [简体中文](Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Gramplets und der Add-on-Store

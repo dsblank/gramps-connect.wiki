@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 9be35fcf2b9a -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Gramplets) · [Deutsch](Gramplets.de) · [Español](Gramplets.es) · [简体中文](Gramplets.zh_CN)*
+🌐 *[English](Gramplets) · [Deutsch](Gramplets.de) · [Español](Gramplets.es) · [Nederlands](Gramplets.nl) · [简体中文](Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Gramplets et la boutique d'extensions

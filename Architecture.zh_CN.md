@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 70c5e562026c -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es) · [Français](Architecture.fr)*
+🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es) · [Français](Architecture.fr) · [Nederlands](Architecture.nl)*
 <!-- wiki-i18n:available-in:end -->
 
 # 架构

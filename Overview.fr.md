@@ -1,6 +1,6 @@
-<!-- translated-from-sha: 98fd5c8b8729 -->
+<!-- translated-from-sha: b9b8ef5eb833 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Overview) · [Deutsch](Overview.de) · [Español](Overview.es) · [简体中文](Overview.zh_CN)*
+🌐 *[English](Overview) · [Deutsch](Overview.de) · [Español](Overview.es) · [Nederlands](Overview.nl) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Aperçu
@@ -232,8 +232,8 @@ l'arbre avec vous.
   affiche celle-ci à la place, et revient silencieusement à l'anglais
   pour toute page pas encore traduite. La navigation de la barre
   latérale est traduite de la même façon. Ce wiki entier a désormais des
-  traductions complètes en allemand, en français, en espagnol et en
-  chinois simplifié ; d'autres langues sont prévues.
+  traductions complètes en allemand, en français, en espagnol, en
+  néerlandais et en chinois simplifié ; d'autres langues sont prévues.
 
 ## Raconter l'histoire <a id="telling-the-story"></a>
 
