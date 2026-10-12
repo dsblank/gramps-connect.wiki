@@ -98,8 +98,7 @@ en deze Weergave-Gramplets:
 | Crossing Relationships | Vindt relaties die op ongewone manieren generaties kruisen |
 | GOQL Query | Typ een ruwe GOQL-where-clausule en kies veldexpressies als kolommen |
 | Hello Table | Het minimale startvoorbeeld |
-| Interactive Search | Een Gramplet die live zoekt terwijl u typt |
-| People Explorer | Een uitgebreidere Gramplet om door personen te bladeren |
+| People Search | Een Gramplet die live zoekt terwijl u typt |
 | Phonebook Surname Sort | Sorteren op achternaam zonder onderscheid in accenten (bijv. "Müller" komt naast "Muller") |
 | Relationship / Relationships | Hoe twee geselecteerde personen verwant zijn |
 | Selected Record | Reageert op het record dat op dat moment open is |

@@ -51,8 +51,7 @@ Gramplet 商店是应用内一个可浏览的目录——从 **Gramplets → Gra
 | Crossing Relationships | 找出以不寻常方式跨越世代的关系 |
 | GOQL Query | 输入原始的 GOQL where 子句，并选择字段表达式作为列 |
 | Hello Table | 最简单的入门示例 |
-| Interactive Search | 边输入边搜索的实时搜索 Gramplet |
-| People Explorer | 功能更丰富的成员浏览 Gramplet |
+| People Search | 边输入边搜索的实时搜索 Gramplet |
 | Phonebook Surname Sort | 忽略重音的姓氏排序（例如“Müller”排在“Muller”旁边） |
 | Relationship / Relationships | 两个选中的人是什么亲属关系 |
 | Selected Record | 对当前打开的记录做出响应 |

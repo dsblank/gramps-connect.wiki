@@ -98,8 +98,7 @@ y estos Gramplets de vista:
 | Crossing Relationships | Encuentra relaciones que cruzan generaciones de formas poco habituales |
 | GOQL Query | Escriba una cláusula where de GOQL en bruto y elija expresiones de campo como columnas |
 | Hello Table | El ejemplo inicial mínimo |
-| Interactive Search | Un Gramplet de búsqueda en vivo, mientras escribe |
-| People Explorer | Un Gramplet más completo para explorar personas |
+| People Search | Un Gramplet de búsqueda en vivo, mientras escribe |
 | Phonebook Surname Sort | Ordenación de apellidos que ignora los acentos (p. ej. «Müller» se ordena junto a «Muller») |
 | Relationship / Relationships | Cómo están emparentadas dos personas seleccionadas |
 | Selected Record | Reacciona al registro que esté abierto en ese momento |

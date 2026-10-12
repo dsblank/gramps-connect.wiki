@@ -89,8 +89,7 @@ and these View Gramplets:
 | Crossing Relationships | Finds relationships that cross generations in unusual ways |
 | GOQL Query | Type a raw GOQL where clause, and pick field expressions as columns |
 | Hello Table | The minimal starting example |
-| Interactive Search | A live, as-you-type search Gramplet |
-| People Explorer | A richer people-browsing Gramplet |
+| People Search | A live, as-you-type search of People by name, gender and death date |
 | Phonebook Surname Sort | Accent-folding surname sort (e.g. "Müller" sorts next to "Muller") |
 | Relationship / Relationships | How two selected people are related |
 | Selected Record | Reacts to whichever record is currently open |
@@ -183,6 +182,10 @@ for person in matches:
   renders it as a clickable link that already shows its full name/title
   and Gramps ID — clicking it opens a popup to view that record in List,
   Map, Graph, or Timeline.
+- **`name_of(person)`** is a person's name as text — given name, then
+  surnames ("Root Ancestor"), the way `row()` labels them — for a heading
+  or a sentence. It also takes one of their names, e.g.
+  `name_of(person.alternate_names[0])`.
 
 Every record returned by `people()`/`families()`/etc. is a Gramps
 "DataDict" — a plain dict of the object's fields, but with dot access on
