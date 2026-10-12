@@ -452,6 +452,9 @@ only difference is whether anyone else is in the tree with you.
   Overlays panel's list, instead of showing up as an untitled region.
 - **A home person.** Set a particular person as your own point of reference
   in the tree, which the Home page and some community add-ons build on.
+  Opening the People list for the first time in a session starts with the
+  home person selected (instead of the first row), unless you arrived
+  with a specific person already chosen.
 
 ## Editing
 
