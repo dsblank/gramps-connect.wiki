@@ -166,8 +166,9 @@ for person in matches:
     row(person)
 ```
 
-- **`people(where=None, order=None, limit=50)`** fetches People matching a
-  query, as full records, in one call — and there's a
+- **`people(where=None, what=None, order=None, limit=50)`** fetches People
+  matching a query, as full records, in one call — or, with
+  `what=["gramps_id", "primary_name"]`, just those fields — and there's a
   `families()`/`events()`/`places()`/`repositories()`/`sources()`/
   `citations()`/`media()`/`notes()`/`tags()` for every other object type,
   same signature, just a different table.
@@ -191,6 +192,11 @@ to *compute* something from a field or show one `row()`'s own rendering
 doesn't surface. `row()`, `html()`, and `print()` can each be called as
 many times as you like, in any order — everything shows up in the order
 you added it.
+
+Printing a record never fails: `print(person)` or `f"{person}"` shows a
+whole record the way `row()` labels it ("Root Ancestor [I0001]"), a date
+as a date, and anything else — a `filter()` result, `person.primary_name`
+— as its plain fields.
 
 ### Cheap counting without downloading the tree
 
@@ -280,10 +286,9 @@ no `%pip install` needed. `print(fig)` on a plotly Figure, an SVG string
 from pygal, or a matplotlib figure is recognized automatically and
 rendered as a chart — no manual `to_html()`/embedding required.
 
-For chart data, prefer `filter(object_type, what=[...], where=..., limit=...)`
-over `people()`/`families()`/etc. when you only need one or two fields —
-`people()` means a full-object network fetch per record, which is wasteful
-for a chart that only plots, say, age at death.
+For chart data, pass `what=[...]` when you only need one or two fields —
+`people()` on its own downloads every field of every record, which is
+wasteful for a chart that only plots, say, age at death.
 
 ### Side-by-side layout
 
