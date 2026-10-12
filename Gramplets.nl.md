@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 9be35fcf2b9a -->
+<!-- translated-from-sha: 4621bf7d8b3e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Gramplets) · [Deutsch](Gramplets.de) · [Español](Gramplets.es) · [Français](Gramplets.fr) · [简体中文](Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -98,7 +98,7 @@ en deze Weergave-Gramplets:
 | Crossing Relationships | Vindt relaties die op ongewone manieren generaties kruisen |
 | GOQL Query | Typ een ruwe GOQL-where-clausule en kies veldexpressies als kolommen |
 | Hello Table | Het minimale startvoorbeeld |
-| People Search | Een Gramplet die live zoekt terwijl u typt |
+| People Search | Live zoeken naar Personen terwijl u typt, op naam, geslacht en overlijdensdatum |
 | Phonebook Surname Sort | Sorteren op achternaam zonder onderscheid in accenten (bijv. "Müller" komt naast "Muller") |
 | Relationship / Relationships | Hoe twee geselecteerde personen verwant zijn |
 | Selected Record | Reageert op het record dat op dat moment open is |
@@ -183,8 +183,10 @@ for person in matches:
     row(person)
 ```
 
-- **`people(where=None, order=None, limit=50)`** haalt in één aanroep de
-  Personen op die aan een query voldoen, als volledige records — en er is
+- **`people(where=None, what=None, order=None, limit=50)`** haalt in één
+  aanroep de Personen op die aan een query voldoen, als volledige records
+  — of, met `what=["gramps_id", "primary_name"]`, alleen die velden — en
+  er is
   een `families()`/`events()`/`places()`/`repositories()`/`sources()`/
   `citations()`/`media()`/`notes()`/`tags()` voor elk ander objecttype,
   met dezelfde signatuur, alleen een andere tabel.
@@ -200,6 +202,10 @@ for person in matches:
   al de volledige naam/titel en de Gramps-ID toont — erop klikken opent
   een pop-up om dat record te bekijken in Lijst, Kaart, Grafiek of
   Tijdlijn.
+- **`name_of(person)`** is de naam van een persoon als tekst — voornaam,
+  dan achternamen ("Root Ancestor"), zoals `row()` ze labelt — voor een
+  kop of een zin. Accepteert ook een van hun namen, bijv.
+  `name_of(person.alternate_names[0])`.
 
 Elk record dat `people()`/`families()`/enz. teruggeeft, is een Gramps-
 "DataDict" — een gewone dict met de velden van het object, maar met
@@ -209,6 +215,11 @@ wanneer u iets uit een veld wilt *berekenen* of een veld wilt tonen dat de
 eigen weergave van `row()` niet laat zien. `row()`, `html()` en `print()`
 kunnen elk zo vaak worden aangeroepen als u wilt, in elke volgorde — alles
 verschijnt in de volgorde waarin u het hebt toegevoegd.
+
+Een record afdrukken mislukt nooit: `print(person)` of `f"{person}"`
+toont een heel record zoals `row()` het labelt ("Root Ancestor
+[I0001]"), een datum als datum, en al het andere — een
+`filter()`-resultaat, `person.primary_name` — als de kale velden.
 
 ### Goedkoop tellen zonder de stamboom te downloaden <a id="cheap-counting-without-downloading-the-tree"></a>
 
@@ -304,12 +315,10 @@ een SVG-tekenreeks van pygal of een matplotlib-figuur wordt automatisch
 herkend en als grafiek weergegeven — geen handmatige
 `to_html()`/inbedding nodig.
 
-Gebruik voor grafiekgegevens liever
-`filter(object_type, what=[...], where=..., limit=...)` dan
-`people()`/`families()`/enz. als u maar een of twee velden nodig hebt —
-`people()` betekent een netwerkaanroep voor het volledige object per
-record, wat verspilling is voor een grafiek die bijvoorbeeld alleen de
-leeftijd bij overlijden uitzet.
+Geef voor grafiekgegevens `what=[...]` mee als u maar een of twee velden
+nodig hebt — `people()` alleen downloadt elk veld van elk record, wat
+verspilling is voor een grafiek die bijvoorbeeld alleen de leeftijd bij
+overlijden uitzet.
 
 ### Naast elkaar plaatsen <a id="side-by-side-layout"></a>
 

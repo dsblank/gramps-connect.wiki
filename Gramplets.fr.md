@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 9be35fcf2b9a -->
+<!-- translated-from-sha: 4621bf7d8b3e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Gramplets) · [Deutsch](Gramplets.de) · [Español](Gramplets.es) · [Nederlands](Gramplets.nl) · [简体中文](Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -101,7 +101,7 @@ et ces Gramplets de vue :
 | Crossing Relationships | Trouve les relations qui croisent les générations de façon inhabituelle |
 | GOQL Query | Taper une clause where GOQL brute, et choisir des expressions de champs comme colonnes |
 | Hello Table | L'exemple de départ minimal |
-| People Search | Un Gramplet de recherche en direct, au fil de la frappe |
+| People Search | Une recherche d'Individus en direct, au fil de la frappe, par nom, sexe et date de décès |
 | Phonebook Surname Sort | Tri des noms de famille insensible aux accents (par ex. « Müller » se trie à côté de « Muller ») |
 | Relationship / Relationships | Comment deux personnes sélectionnées sont apparentées |
 | Selected Record | Réagit à la fiche actuellement ouverte |
@@ -189,9 +189,10 @@ for person in matches:
     row(person)
 ```
 
-- **`people(where=None, order=None, limit=50)`** récupère les Individus
-  correspondant à une requête, comme fiches complètes, en un seul
-  appel — et il existe un `families()`/`events()`/`places()`/
+- **`people(where=None, what=None, order=None, limit=50)`** récupère les
+  Individus correspondant à une requête, comme fiches complètes, en un
+  seul appel — ou, avec `what=["gramps_id", "primary_name"]`, seulement
+  ces champs — et il existe un `families()`/`events()`/`places()`/
   `repositories()`/`sources()`/`citations()`/`media()`/`notes()`/
   `tags()` pour chaque autre type d'objet, même signature, juste une
   table différente.
@@ -206,6 +207,10 @@ for person in matches:
   représente comme un lien cliquable qui montre déjà son nom/titre
   complet et son ID Gramps — cliquer dessus ouvre une fenêtre pour voir
   cette fiche en Liste, Carte, Graphe, ou Chronologie.
+- **`name_of(person)`** est le nom d'un individu sous forme de texte —
+  prénom, puis noms de famille (« Root Ancestor »), comme `row()` les
+  étiquette — pour un titre ou une phrase. Accepte aussi l'un de ses
+  noms, p. ex. `name_of(person.alternate_names[0])`.
 
 Chaque fiche renvoyée par `people()`/`families()`/etc. est un
 « DataDict » Gramps — un dict ordinaire des champs de l'objet, mais
@@ -216,6 +221,11 @@ montrer quelque chose que la propre représentation de `row()` ne fait
 pas apparaître. `row()`, `html()`, et `print()` peuvent chacun être
 appelés autant de fois que voulu, dans n'importe quel ordre — tout
 apparaît dans l'ordre où cela a été ajouté.
+
+Afficher une fiche n'échoue jamais : `print(person)` ou `f"{person}"`
+montre une fiche entière comme `row()` l'étiquette (« Root Ancestor
+[I0001] »), une date comme une date, et tout le reste — un résultat de
+`filter()`, `person.primary_name` — comme ses champs bruts.
 
 ### Compter à moindre coût sans télécharger l'arbre <a id="cheap-counting-without-downloading-the-tree"></a>
 
@@ -313,11 +323,10 @@ sur une Figure plotly, une chaîne SVG de pygal, ou une figure
 matplotlib est reconnu automatiquement et rendu comme un diagramme —
 aucun `to_html()`/intégration manuel nécessaire.
 
-Pour les données de diagramme, préférer `filter(object_type,
-what=[...], where=..., limit=...)` à `people()`/`families()`/etc.
-quand seuls un ou deux champs sont nécessaires — `people()` signifie un
-appel réseau d'objet complet par fiche, ce qui est gaspillé pour un
-diagramme qui ne trace, disons, que l'âge au décès.
+Pour les données de diagramme, passer `what=[...]` quand seuls un ou
+deux champs sont nécessaires — `people()` seul télécharge chaque champ
+de chaque fiche, ce qui est gaspillé pour un diagramme qui ne trace,
+disons, que l'âge au décès.
 
 ### Disposition côte à côte <a id="side-by-side-layout"></a>
 

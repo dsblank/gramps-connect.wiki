@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 9be35fcf2b9a -->
+<!-- translated-from-sha: 4621bf7d8b3e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Gramplets) · [Deutsch](Gramplets.de) · [Español](Gramplets.es) · [Français](Gramplets.fr) · [Nederlands](Gramplets.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -51,7 +51,7 @@ Gramplet 商店是应用内一个可浏览的目录——从 **Gramplets → Gra
 | Crossing Relationships | 找出以不寻常方式跨越世代的关系 |
 | GOQL Query | 输入原始的 GOQL where 子句，并选择字段表达式作为列 |
 | Hello Table | 最简单的入门示例 |
-| People Search | 边输入边搜索的实时搜索 Gramplet |
+| People Search | 边输入边搜索成员的实时搜索，可按姓名、性别和去世日期筛选 |
 | Phonebook Surname Sort | 忽略重音的姓氏排序（例如“Müller”排在“Muller”旁边） |
 | Relationship / Relationships | 两个选中的人是什么亲属关系 |
 | Selected Record | 对当前打开的记录做出响应 |
@@ -92,12 +92,15 @@ for person in matches:
     row(person)
 ```
 
-- **`people(where=None, order=None, limit=50)`** 一次调用即可获取匹配查询的成员完整记录——其他每种对象类型也都有对应的 `families()`/`events()`/`places()`/`repositories()`/`sources()`/`citations()`/`media()`/`notes()`/`tags()`，签名相同，只是表不同。
+- **`people(where=None, what=None, order=None, limit=50)`** 一次调用即可获取匹配查询的成员完整记录（或者用 `what=["gramps_id", "primary_name"]` 只获取这些字段）——其他每种对象类型也都有对应的 `families()`/`events()`/`places()`/`repositories()`/`sources()`/`citations()`/`media()`/`notes()`/`tags()`，签名相同，只是表不同。
 - `where=` 用 [GOQL](GOQL.zh_CN) 编写——与任何列表视图搜索框*完全相同*的语法，包括跨越关系（`birth.date.sortval`），即使您用来筛选的字段并不是您要显示的字段。
 - 虽然底层是一次真正的网络调用，但不需要写 `await`——它会自动为您插入。
 - **`row(*values)`** 向表格添加一行。传入一个完整的成员/事件/地点/……对象（而不是手动挑出的某个字段）时，它会被渲染为一个可点击的链接，已经显示其完整的姓名/标题和 Gramps ID——点击它会弹出一个窗口，可以在列表、地图、图表或年谱中查看该记录。
+- **`name_of(person)`** 以文本形式给出一个人的姓名——先名后姓（“Root Ancestor”），与 `row()` 的标注方式相同——可用于标题或句子。它也接受此人的某个姓名，例如 `name_of(person.alternate_names[0])`。
 
 `people()`/`families()` 等返回的每条记录都是 Gramps 的“DataDict”——一个包含对象字段的普通 dict，但额外支持点号访问：`person.primary_name.first_name` 与 `person["primary_name"]["first_name"]` 是同一个值。每当您想根据某个字段*计算*些什么，或者显示 `row()` 自身的渲染不会呈现的字段时，就可以用它。`row()`、`html()` 和 `print()` 都可以按任意顺序调用任意多次——所有内容都会按您添加的顺序显示。
+
+打印记录永远不会出错：`print(person)` 或 `f"{person}"` 会像 `row()` 标注的那样显示整条记录（“Root Ancestor [I0001]”），日期显示为日期，其他任何内容——`filter()` 的结果、`person.primary_name`——则显示为其原始字段。
 
 ### 无需下载家谱的低成本计数 <a id="cheap-counting-without-downloading-the-tree"></a>
 
@@ -153,7 +156,7 @@ rows = filter(
 
 pygal、matplotlib 和 plotly 都已预先打包——直接 `import`（对于 plotly 则是 `from plotly.subplots import make_subplots`）即可离线使用，不需要 `%pip install`。对 plotly Figure、来自 pygal 的 SVG 字符串或 matplotlib 图形调用 `print(fig)`，会被自动识别并渲染为图表——不需要手动 `to_html()` 或嵌入。
 
-对于图表数据，如果只需要一两个字段，优先使用 `filter(object_type, what=[...], where=..., limit=...)` 而不是 `people()`/`families()` 等——`people()` 意味着对每条记录都进行一次完整对象的网络获取，这对于一个只绘制（比如）去世年龄的图表来说是一种浪费。
+对于图表数据，如果只需要一两个字段，请传入 `what=[...]`——单独使用 `people()` 会下载每条记录的所有字段，这对于一个只绘制（比如）去世年龄的图表来说是一种浪费。
 
 ### 并排布局 <a id="side-by-side-layout"></a>
 

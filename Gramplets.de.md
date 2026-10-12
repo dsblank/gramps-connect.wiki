@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 9be35fcf2b9a -->
+<!-- translated-from-sha: 4621bf7d8b3e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Gramplets) · [Español](Gramplets.es) · [Français](Gramplets.fr) · [Nederlands](Gramplets.nl) · [简体中文](Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -100,7 +100,7 @@ und diese Ansichts-Gramplets:
 | Crossing Relationships | Findet Verwandtschaften, die Generationen auf ungewöhnliche Weise kreuzen |
 | GOQL Query | Eine rohe GOQL-where-Bedingung eintippen und Feldausdrücke als Spalten wählen |
 | Hello Table | Das minimale Einstiegsbeispiel |
-| People Search | Ein live, während der Eingabe suchendes Gramplet |
+| People Search | Eine Live-Suche nach Personen während der Eingabe, nach Name, Geschlecht und Sterbedatum |
 | Phonebook Surname Sort | Akzent-unabhängige Nachnamensortierung (z. B. sortiert „Müller“ neben „Muller“) |
 | Relationship / Relationships | Wie zwei ausgewählte Personen verwandt sind |
 | Selected Record | Reagiert auf den gerade geöffneten Datensatz |
@@ -187,9 +187,10 @@ for person in matches:
     row(person)
 ```
 
-- **`people(where=None, order=None, limit=50)`** ruft Personen ab, die
-  auf eine Abfrage passen, als vollständige Datensätze, in einem Aufruf
-  — und es gibt `families()`/`events()`/`places()`/`repositories()`/
+- **`people(where=None, what=None, order=None, limit=50)`** ruft Personen
+  ab, die auf eine Abfrage passen, als vollständige Datensätze, in einem
+  Aufruf — oder, mit `what=["gramps_id", "primary_name"]`, nur diese
+  Felder — und es gibt `families()`/`events()`/`places()`/`repositories()`/
   `sources()`/`citations()`/`media()`/`notes()`/`tags()` für jeden
   anderen Objekttyp, dieselbe Signatur, nur eine andere Tabelle.
 - `where=` wird in [GOQL](GOQL.de) geschrieben — *exakt derselben* Syntax
@@ -204,6 +205,10 @@ for person in matches:
   bereits den vollen Namen/Titel und die Gramps-ID zeigt — ein Klick
   darauf öffnet ein Popup, um diesen Datensatz in Liste, Karte, Diagramm
   oder Zeitleiste anzusehen.
+- **`name_of(person)`** ist der Name einer Person als Text — Vorname,
+  dann Nachnamen („Root Ancestor“), so wie `row()` sie beschriftet — für
+  eine Überschrift oder einen Satz. Nimmt auch einen ihrer Namen an,
+  z. B. `name_of(person.alternate_names[0])`.
 
 Jeder von `people()`/`families()`/usw. zurückgegebene Datensatz ist ein
 Gramps-„DataDict“ — ein schlichtes Dict der Felder des Objekts, aber mit
@@ -214,6 +219,12 @@ gezeigt werden soll, das die eigene Darstellung von `row()` nicht
 zeigt. `row()`, `html()` und `print()` lassen sich jeweils beliebig oft
 aufrufen, in beliebiger Reihenfolge — alles erscheint in der
 Reihenfolge, in der es hinzugefügt wurde.
+
+Einen Datensatz auszugeben schlägt nie fehl: `print(person)` oder
+`f"{person}"` zeigt einen ganzen Datensatz so, wie `row()` ihn
+beschriftet („Root Ancestor [I0001]“), ein Datum als Datum und alles
+andere — ein `filter()`-Ergebnis, `person.primary_name` — als seine
+schlichten Felder.
 
 ### Günstiges Zählen, ohne den Stammbaum herunterzuladen <a id="cheap-counting-without-downloading-the-tree"></a>
 
@@ -315,11 +326,10 @@ make_subplots`) funktioniert offline, kein `%pip install` nötig.
 eine matplotlib-Figure wird automatisch erkannt und als Diagramm
 gerendert — kein manuelles `to_html()`/Einbetten nötig.
 
-Für Diagrammdaten `filter(object_type, what=[...], where=...,
-limit=...)` gegenüber `people()`/`families()`/usw. bevorzugen, wenn nur
-ein oder zwei Felder gebraucht werden — `people()` bedeutet einen
-vollständigen Objekt-Netzwerkabruf pro Datensatz, was für ein Diagramm
-verschwenderisch ist, das nur, sagen wir, das Sterbealter plottet.
+Für Diagrammdaten `what=[...]` übergeben, wenn nur ein oder zwei Felder
+gebraucht werden — `people()` allein lädt jedes Feld jedes Datensatzes
+herunter, was für ein Diagramm verschwenderisch ist, das nur, sagen wir,
+das Sterbealter plottet.
 
 ### Nebeneinander-Layout <a id="side-by-side-layout"></a>
 
