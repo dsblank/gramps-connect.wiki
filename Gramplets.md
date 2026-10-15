@@ -344,6 +344,12 @@ if st.button("Run"):
     bar.empty()
 ```
 
+A Gramplet can run for as long as it needs, and a page left open for
+hours can still run them: every request a Gramplet makes uses your
+current sign-in, renewed in the background like the rest of the app. Only
+if the sign-in itself has ended does a run stop, with *Your session has
+expired. Sign in again, then rerun this Gramplet.*
+
 ### Installing a third-party package
 
 ```python
