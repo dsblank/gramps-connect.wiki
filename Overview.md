@@ -387,9 +387,12 @@ only difference is whether anyone else is in the tree with you.
   more than one, say) — it just can't be attached to the same place twice.
   Besides the KML files the editor saves, a GeoJSON or GPX file works as an
   overlay too — a GPS track of a walk to a family grave, or a parish
-  boundary downloaded from a mapping site: upload it as media (Gramps Web
-  API 3.24 or later recognizes the file type; older servers store it as a
-  plain file) and attach it from the place's "Map overlays" section. Its
+  boundary downloaded from a mapping site: in the place's "Map overlays"
+  section, "+" → **Upload map file** picks one or more `.kml`, `.geojson`
+  or `.gpx` files and attaches them straight to that place (or upload it
+  as ordinary media and attach it from the same "+" afterwards). This
+  needs Gramps Web API 3.24 or later to recognize the file type — an
+  older server stores it as a plain file, and you're told it won't draw. Its
   lines, shapes and named points draw in the file's own colours where it
   sets any. Such a file is shown, not edited — the drawing editor only
   opens KML overlays, so the original file is never overwritten.
