@@ -477,6 +477,13 @@ new place, and so on) sits right next to that record's own Edit/Delete
 buttons, rather than in a separate spot above the list — so adding one and
 acting on the one you're already looking at are both in the same place.
 
+Media works the same way, except that a new media item always starts from a
+file: the Media list's "Add media" button, or Add → Add media… from
+anywhere, opens your computer's file picker, and each file you choose (you
+can pick several at once) becomes its own new media item. You can also drop
+files anywhere on the app: they attach to the record you have open or
+selected, or simply join the Media list if there isn't one.
+
 For smaller, everyday changes, the "+" and "−" buttons are a shortcut:
 attach an existing citation, photo, or person without opening a full form,
 or remove one that's already linked. They only change what a record is
