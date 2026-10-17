@@ -385,17 +385,21 @@ only difference is whether anyone else is in the tree with you.
   brand new item and attaching an already-existing overlay here too. An
   overlay can span several places at once (a boundary or route that covers
   more than one, say) — it just can't be attached to the same place twice.
-  Besides the KML files the editor saves, a GeoJSON or GPX file works as an
-  overlay too — a GPS track of a walk to a family grave, or a parish
-  boundary downloaded from a mapping site: in the place's "Map overlays"
-  section, "+" → **Upload map file** picks one or more `.kml`, `.geojson`
-  or `.gpx` files and attaches them straight to that place (or upload it
-  as ordinary media and attach it from the same "+" afterwards). This
-  needs Gramps Web API 3.24 or later to recognize the file type — an
-  older server stores it as a plain file, and you're told it won't draw. Its
-  lines, shapes and named points draw in the file's own colours where it
-  sets any. Such a file is shown, not edited — the drawing editor only
-  opens KML overlays, so the original file is never overwritten.
+  You can also start from a map file — a GPS track of a walk to a family
+  grave, or a parish boundary downloaded from a mapping site: in the
+  place's "Map overlays" section, "+" → **Upload map file** picks one or
+  more `.kml`, `.geojson` or `.gpx` files. Each file is kept exactly as you
+  uploaded it, in the place's ordinary Media list, and a map overlay is
+  made from it alongside — the overlay is what draws on the map and what
+  you edit. A map file that's already in your tree (uploaded as ordinary
+  media, or attached in Gramps desktop) has a **Make map overlay** button
+  instead, which adds the new overlay to every place the file is attached
+  to. Overlays keep everything the file had: names, descriptions, a GPS
+  track's times, multi-part shapes, and the file's own colours where it
+  sets any (elevations aren't kept). This needs Gramps Web API 3.24 or
+  later to recognize the file types. A shape the editor can't change — a
+  region with a hole in it, or one whose outline crosses itself — is shown
+  dashed and saved exactly as it was.
   The drawing editor itself lets you place lines, shapes, and images,
   dragging an image's four corners independently (free-transform warping)
   to line it up with the real terrain, and set each image overlay's own
