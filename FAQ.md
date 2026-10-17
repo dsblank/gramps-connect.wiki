@@ -49,7 +49,13 @@ often GEDCOM lines it doesn't understand), shows that report — with the
 offending file line numbers and a Copy button — before you commit to
 importing. If the real import reports problems too, the dialog shows them
 before reloading instead of reloading straight away. (The report needs a
-gramps-web-api server from v3.23.0 on; older servers just skip it.) Just
+gramps-web-api server from v3.23.0 on; older servers just skip it.) On a
+server with a task queue, Gramps Web API 3.24 or later finishes the import
+before updating the search index, so after the reload a notice says the
+index is still updating — search may miss the new records until it says
+it's done. Only one import, restore or Check and Repair can run on a tree
+at a time: starting another while one runs tells you what's already
+running and who started it, so you can try again once it finishes. Just
 don't treat it as your only copy — keep a backup regardless, the way you
 should for any tool still under active development.
 
