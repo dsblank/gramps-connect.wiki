@@ -385,6 +385,14 @@ only difference is whether anyone else is in the tree with you.
   brand new item and attaching an already-existing overlay here too. An
   overlay can span several places at once (a boundary or route that covers
   more than one, say) — it just can't be attached to the same place twice.
+  Besides the KML files the editor saves, a GeoJSON or GPX file works as an
+  overlay too — a GPS track of a walk to a family grave, or a parish
+  boundary downloaded from a mapping site: upload it as media (Gramps Web
+  API 3.24 or later recognizes the file type; older servers store it as a
+  plain file) and attach it from the place's "Map overlays" section. Its
+  lines, shapes and named points draw in the file's own colours where it
+  sets any. Such a file is shown, not edited — the drawing editor only
+  opens KML overlays, so the original file is never overwritten.
   The drawing editor itself lets you place lines, shapes, and images,
   dragging an image's four corners independently (free-transform warping)
   to line it up with the real terrain, and set each image overlay's own
@@ -392,7 +400,8 @@ only difference is whether anyone else is in the tree with you.
   like an old county map layered under a more detailed township survey) —
   a description is required before it can be saved, same as the place
   attachment. Once saved, a live panel on the map itself lists every
-  overlay and drawn region on the currently open place *and* on whatever
+  overlay, drawn region and line (a route, or a GPS track) on the
+  currently open place *and* on whatever
   it encloses — opening a state shows its own overlay alongside each of
   its counties', not just its own. If the next level down has none of its
   own (say a country whose regions carry no outline but whose smaller
