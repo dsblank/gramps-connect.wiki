@@ -86,7 +86,8 @@ only difference is whether anyone else is in the tree with you.
 - **Tree preferences.** Administration → Preferences sets how this tree's
   dates, names and places are written, for everyone using it in Gramps
   Connect: a date format, a name format (the
-  standard Gramps ones plus any custom formats saved in the tree), and
+  standard Gramps ones plus any custom formats saved in the tree; Default
+  is "Surname, Given Suffix", as in Gramps desktop), and
   Gramps' place formats: automatic place titles on or off, which format
   to use, and a list of formats you can add to, each choosing which levels
   of the place hierarchy to show, a language, how a house number joins its
@@ -96,8 +97,14 @@ only difference is whether anyone else is in the tree with you.
   stories, search results and the Tree, Fan and Family charts; place
   titles in the Places and Events tables, details, Map, Timeline, stories
   and search results, with an event's place named as it was on the event's
-  date (Gramps' dated place names and enclosing places); and names in
-  details. Date fields in edit dialogs show and accept the same date
+  date (Gramps' dated place names and enclosing places); and names
+  everywhere they're listed: the People list's Name column, a family's
+  father and mother, details, pickers, Home, search results and the
+  Map/Timeline subject. Names follow Gramps desktop's rules exactly,
+  including dropping a comma or brackets next to a missing part. The
+  People list sorts by surname, then given name, whatever the format, as
+  Gramps desktop does. The Tree, Fan and Family charts and story text keep
+  their own given-name-first layout. Date fields in edit dialogs show and accept the same date
   format. Dates are written in your interface language, the way Gramps
   desktop writes them in that language: its month names, its words for
   "about", "between … and" and the like, and its own layouts (German
