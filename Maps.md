@@ -144,6 +144,20 @@ coordinates and creates or links its whole enclosing hierarchy at once
 (city, county, state, country), each with its own coordinates, instead of
 you creating and connecting every level by hand.
 
+### Names and titles from Wikidata
+
+Each place gets just its own name ("Indianapolis"), never the whole
+hierarchy, so automatic place titles show it correctly in any place format
+under **Preferences**. Its stored title is written in the active place
+format, so it reads the same when automatic titles are turned off.
+
+Names come in the active place format's language, or the interface
+language when that format has none. Every other language your place formats
+use is added as an alternative name, when Wikidata has a different name in
+that language, so switching to a German format shows "München" rather than
+"Munich". Search also runs in that first language. A language Wikidata has
+no name for falls back to a language-neutral or English one.
+
 ### Outlines from Wikidata
 
 A checkbox on the confirmation screen (on by default) also fetches an
