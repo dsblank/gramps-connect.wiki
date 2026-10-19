@@ -228,6 +228,18 @@ matches stay highlighted until you follow a link or go back. Search ignores case
 finds "Einträge", and Chinese, Japanese and Korean phrases are matched as
 written. Press Esc to clear it.
 
+### Help before signing in
+
+The sign-in page has three links under the form: **Documentation**,
+**Discussion Forum** and **About**. They open the same things as their
+Help menu entries, so someone who hasn't signed in yet, or can't, can
+still read this wiki, ask on the forum, or see what this site is and which
+server it talks to.
+
+They show on every server, self-hosted ones included, and are kept
+deliberately small: the sign-in page is your server's front door, not a
+homepage for the project.
+
 ### Translated pages
 
 If a page has a translation for the app's current language, Documentation
