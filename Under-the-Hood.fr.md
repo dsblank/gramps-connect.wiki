@@ -1,4 +1,4 @@
-<!-- translated-from-sha: a0e9ef288eeb -->
+<!-- translated-from-sha: 3da8f907082a -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Under-the-Hood) · [Deutsch](Under-the-Hood.de) · [Español](Under-the-Hood.es) · [Nederlands](Under-the-Hood.nl) · [简体中文](Under-the-Hood.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -22,10 +22,21 @@ Connect répartit son stockage côté client entre les deux API exactement
 selon cette ligne :
 
 **`sessionStorage`** (`app/src/auth/auth.ts`) contient le jeton
-d'accès, le jeton de rafraîchissement, et le nom d'utilisateur.
-`logout()` efface explicitement les trois, et `sessionStorage`
-lui-même ne survit pas à un onglet fermé — une nouvelle connexion
-démarre donc toujours propre, et rien ici ne fuit entre utilisateurs.
+d'accès, le jeton de rafraîchissement, le nom d'utilisateur et l'écart
+entre l'horloge du serveur et celle du navigateur. `logout()` efface
+explicitement les quatre, et `sessionStorage` lui-même ne survit pas à un
+onglet fermé — une nouvelle connexion démarre donc toujours propre, et
+rien ici ne fuit entre utilisateurs.
+
+Les jetons d'accès durent 15 minutes. L'application en renouvelle un peu
+avant son expiration, en jugeant l'expiration selon l'horloge du serveur
+(mesurée à chaque nouveau jeton), pour qu'un navigateur dont l'horloge est
+décalée n'envoie pas de jetons expirés. Une requête qui part malgré tout
+avec un jeton expiré — typiquement une requête lancée juste avant la mise
+en veille de l'ordinateur — est renvoyée une fois avec un jeton renouvelé
+(`apiFetch()`), et une image qui ne se charge pas réessaie avec le jeton
+actuel, si bien qu'au réveil de l'ordinateur aucune partie de la page ne
+reste en échec.
 
 **`localStorage`** contient les préférences d'interface, et —
 contrairement aux jetons d'authentification — **rien de tout cela

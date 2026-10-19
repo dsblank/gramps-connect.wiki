@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 10c6350067e3 -->
+<!-- translated-from-sha: b2de3a13457e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Español](FAQ.es) · [Français](FAQ.fr) · [Nederlands](FAQ.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -21,7 +21,7 @@ gramps-connect-desktop 是独立版本（见[安装](Installing.zh_CN)）。一�
 
 ## 我可以把自己真实的家谱导入 gramps-connect-desktop 吗？ <a id="can-i-import-my-real-family-tree-into-gramps-connect-desktop"></a>
 
-可以——家谱 → 导入... 接受 Gramps XML（`.gramps`）或 GEDCOM（`.ged`）文件，与真正的部署相同。它的预览步骤会列出文件包含的内容；如果导入器对其中某些内容处理有困难（最常见的是它不理解的 GEDCOM 行），还会在您确认导入之前显示这份报告——附有出问题的文件行号和一个复制按钮。如果实际导入同样报告了问题，对话框会在重新加载之前显示它们，而不是直接重新加载。（这份报告需要 v3.23.0 或更高版本的 gramps-web-api 服务器；较旧的服务器会直接跳过。）只是不要把它当作您唯一的副本——无论如何都要保留备份，对任何仍在积极开发中的工具都应如此。
+可以——家谱 → 导入... 接受 Gramps XML（`.gramps`）或 GEDCOM（`.ged`）文件，与真正的部署相同。它的预览步骤会列出文件包含的内容；如果导入器对其中某些内容处理有困难（最常见的是它不理解的 GEDCOM 行），还会在您确认导入之前显示这份报告——附有出问题的文件行号和一个复制按钮。如果实际导入同样报告了问题，对话框会在重新加载之前显示它们，而不是直接重新加载。（这份报告需要 v3.23.0 或更高版本的 gramps-web-api 服务器；较旧的服务器会直接跳过。）在带有任务队列的服务器上，Gramps Web API 3.24 或更高版本会先完成导入再更新搜索索引，因此重新加载后会有提示说明索引仍在更新——在它提示完成之前，搜索可能找不到新记录。同一棵家谱同一时间只能运行一个导入、恢复或“检查与修复”：在一个任务运行时再启动另一个，会告诉您正在运行的是什么以及由谁启动，以便您在它完成后重试。只是不要把它当作您唯一的副本——无论如何都要保留备份，对任何仍在积极开发中的工具都应如此。
 
 ## 升级 gramps-connect-desktop 会清除我的数据吗？ <a id="does-upgrading-gramps-connect-desktop-wipe-my-data"></a>
 

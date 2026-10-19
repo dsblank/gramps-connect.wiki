@@ -1,4 +1,4 @@
-<!-- translated-from-sha: a0e9ef288eeb -->
+<!-- translated-from-sha: 3da8f907082a -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Under-the-Hood) · [Deutsch](Under-the-Hood.de) · [Français](Under-the-Hood.fr) · [Nederlands](Under-the-Hood.nl) · [简体中文](Under-the-Hood.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -22,10 +22,21 @@ almacenamiento del lado del cliente entre las dos API exactamente según
 esa línea:
 
 **`sessionStorage`** (`app/src/auth/auth.ts`) guarda el token de acceso,
-el token de actualización y el nombre de usuario. `logout()` borra
-explícitamente los tres, y `sessionStorage` no sobrevive al cierre de la
-pestaña, así que un nuevo inicio de sesión siempre empieza limpio y aquí
-no se filtra nada entre usuarios.
+el token de actualización, el nombre de usuario y la diferencia entre el
+reloj del servidor y el del navegador. `logout()` borra explícitamente los
+cuatro, y `sessionStorage` no sobrevive al cierre de la pestaña, así que
+un nuevo inicio de sesión siempre empieza limpio y aquí no se filtra nada
+entre usuarios.
+
+Los tokens de acceso duran 15 minutos. La aplicación renueva uno poco
+antes de que caduque, juzgando la caducidad según el reloj del servidor
+(medido a partir de cada token nuevo), para que un navegador con el reloj
+desajustado no envíe tokens caducados. Una petición que aun así sale con
+un token caducado —normalmente una iniciada justo antes de que el
+ordenador entrara en suspensión— se vuelve a enviar una vez con un token
+renovado (`apiFetch()`), y una imagen que no carga lo reintenta con el
+token actual, de modo que al despertar el ordenador no quedan partes de la
+página con error.
 
 **`localStorage`** guarda las preferencias de la interfaz y, a diferencia
 de los tokens de autenticación, **nada de ello se borra al cerrar

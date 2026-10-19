@@ -1,4 +1,4 @@
-<!-- translated-from-sha: a0e9ef288eeb -->
+<!-- translated-from-sha: 3da8f907082a -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Under-the-Hood) · [Deutsch](Under-the-Hood.de) · [Español](Under-the-Hood.es) · [Français](Under-the-Hood.fr) · [Nederlands](Under-the-Hood.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -11,7 +11,9 @@
 
 两者的作用范围都是**浏览器配置文件 + 源（origin）**，而不是当前登录的用户。如果用户 A 退出登录、用户 B 在同一个浏览器上登录（同一台电脑、同一个浏览器配置文件），用户 B 的标签页会从该源的存储中已有的内容开始——除非应用显式地清除它或为它加上命名空间。Gramps Connect 正是沿着这条界线，把客户端存储分到这两个 API 中：
 
-**`sessionStorage`**（`app/src/auth/auth.ts`）保存访问令牌、刷新令牌和用户名。`logout()` 会显式清除这三项，而且 `sessionStorage` 本身在标签页关闭后不会保留——因此新的登录总是从干净的状态开始，这里不会在用户之间泄露任何东西。
+**`sessionStorage`**（`app/src/auth/auth.ts`）保存访问令牌、刷新令牌、用户名，以及服务器时钟与浏览器时钟之间的偏差。`logout()` 会显式清除这四项，而且 `sessionStorage` 本身在标签页关闭后不会保留——因此新的登录总是从干净的状态开始，这里不会在用户之间泄露任何东西。
+
+访问令牌的有效期为 15 分钟。应用会在令牌过期前不久续期，并按服务器的时钟（根据每个新令牌测得）判断是否过期，这样时钟不准的浏览器也不会发送过期的令牌。仍然带着过期令牌发出的请求——通常是在电脑进入睡眠前刚刚发起的请求——会用续期后的令牌重新发送一次（`apiFetch()`），加载失败的图片也会用当前令牌重试，因此电脑唤醒后页面不会留下加载失败的部分。
 
 **`localStorage`** 保存界面偏好设置，而且——与认证令牌不同——**退出登录时都不会清除**：
 

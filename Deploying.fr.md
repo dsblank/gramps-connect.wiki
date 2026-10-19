@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 0a3c32fb69e5 -->
+<!-- translated-from-sha: f713252fde5e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [Nederlands](Deploying.nl) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -132,8 +132,9 @@ droplet lui-même.
 ### 5. Activer HTTPS <a id="5-turn-on-https"></a>
 
 Modifiez `deploy/Caddyfile` comme décrit dans [TLS](#tls) : remplacez le
-bloc `:443 { tls internal ... }` par `votre.domaine { reverse_proxy app:5000 }`
-et supprimez le bloc `:80`, puis relancez `docker compose up -d`. Caddy
+bloc `:443 { tls internal ... }` par un bloc `votre.domaine { ... }`
+contenant `import ratelimit.caddy` et `reverse_proxy app:5000` (un par
+ligne) et supprimez le bloc `:80`, puis relancez `docker compose up -d`. Caddy
 demande et renouvelle tout seul un certificat Let's Encrypt.
 
 ### 6. Créer le premier arbre <a id="6-create-the-first-tree"></a>
@@ -195,13 +196,16 @@ téléchargerez la version précédente.
 ```sh
 cd /opt/gramps-connect && git pull       # configuration deploy/ mise à jour
 cd deploy
-docker compose pull app                  # la nouvelle image
+docker compose pull app caddy            # les nouvelles images
 docker compose up -d                     # recrée ce qui a changé
+docker compose restart caddy             # seulement si deploy/ratelimit.caddy a changé
 ```
 
-Seuls `app` et `worker` sont recréés. `postgres`, `redis` et `caddy`
-continuent de tourner, et toutes les données restent dans des volumes
-Docker. N'ajoutez jamais `-v` à `docker compose down` sauf si vous
+En général, seuls `app` et `worker` sont recréés (`caddy` aussi quand son
+image a changé). `postgres` et `redis` continuent de tourner, et toutes
+les données restent dans des volumes Docker. Caddy ne remarque pas tout
+seul les modifications de ses fichiers de configuration, d'où le
+redémarrage. N'ajoutez jamais `-v` à `docker compose down` sauf si vous
 voulez tout supprimer (voir [Remarques](#notes)).
 
 **Si `git pull` refuse** à cause de modifications locales : un hôte avec
@@ -444,13 +448,54 @@ vrai domaine). Le port 80 redirige vers le 443.
 
 **Une fois qu'un vrai domaine pointe vers ce serveur**, modifier
 `deploy/Caddyfile` : remplacer le bloc `:443 { tls internal ... }` par
-`example.com { reverse_proxy app:5000 }` et supprimer le bloc `:80` —
+un bloc `example.com { ... }` de deux lignes, `import ratelimit.caddy` et
+`reverse_proxy app:5000`, et supprimer le bloc `:80` —
 Caddy gère l'émission ACME, le renouvellement et la redirection du
 port 80 automatiquement pour un vrai domaine, aucune directive `tls`
 nécessaire. Mettre aussi à jour `PUBLIC_URL` dans `deploy/.env` avec le
 vrai domaine `https://`, puis
 `docker compose -f deploy/docker-compose.yml up -d` pour prendre en
 compte les deux changements.
+
+## Limitation de débit <a id="rate-limiting"></a>
+
+`caddy` limite le nombre de requêtes `/api/*` qu'une même IP cliente peut
+faire (`deploy/ratelimit.caddy`), pour qu'un seul onglet, script ou
+utilisateur qui se comporte mal ne puisse pas saturer le serveur et
+ralentir tout le monde. Les requêtes au-delà de la limite reçoivent
+`429 Too Many Requests` avec un en-tête `Retry-After` ; les fichiers
+statiques du frontend ne sont jamais limités. Gramps Connect lui-même
+attend et réessaie automatiquement après un 429 (et garde au plus 6
+requêtes API en cours à la fois), si bien qu'un utilisateur qui atteint
+une limite voit les choses ralentir plutôt que des erreurs.
+
+| Zone | S'applique à | Limite par IP |
+|---|---|---|
+| `api_burst` / `api_sustained` | `/api/*` sauf les images | 100 par 10 s / 600 par 2 min |
+| `images_burst` / `images_sustained` | miniatures, recadrages et tuiles de zoom des médias | 400 par 10 s / 2000 par 2 min |
+
+Un usage normal reste bien en dessous. Pour les modifier, éditez
+`deploy/ratelimit.caddy`, puis `docker compose restart caddy`.
+
+**Derrière un autre proxy ou CDN** (Cloudflare, un répartiteur de charge
+cloud, Traefik devant Caddy, ...), chaque requête arrive à Caddy depuis
+les propres adresses du proxy, si bien que tous les utilisateurs
+partageraient une même limite et que le site serait bridé presque
+aussitôt. Dites à Caddy de faire confiance à ce proxy en ajoutant
+`servers { trusted_proxies static <ses plages d'adresses> }` au bloc
+d'options globales en haut de `deploy/Caddyfile` (un exemple commenté s'y
+trouve) ; les limites s'appliquent alors par vrai client, lu depuis
+`X-Forwarded-For`. Ne le définissez pas quand Caddy est directement
+exposé à Internet : les clients pourraient alors falsifier cet en-tête
+pour contourner les limites.
+
+L'image Caddy standard n'inclut pas la limitation de débit, donc `caddy`
+exécute `ghcr.io/<owner>/gramps-connect-caddy`, construite à partir de
+`deploy/Dockerfile.caddy` par le même workflow `build-docker.yml` que
+l'image de l'application. Si vous remplacez `deploy/Caddyfile` par le
+vôtre (un vrai domaine, voir [TLS](#tls)), gardez la ligne
+`import ratelimit.caddy` dans chaque bloc de site, sinon les limites
+cessent de s'appliquer sans prévenir.
 
 ## Exécuter gramps-web à côté de Gramps Connect <a id="running-gramps-web-alongside-gramps-connect"></a>
 

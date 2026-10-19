@@ -1,4 +1,4 @@
-<!-- translated-from-sha: a0e9ef288eeb -->
+<!-- translated-from-sha: 3da8f907082a -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Under-the-Hood) · [Español](Under-the-Hood.es) · [Français](Under-the-Hood.fr) · [Nederlands](Under-the-Hood.nl) · [简体中文](Under-the-Hood.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -21,10 +21,21 @@ versieht. Gramps Connect teilt seinen clientseitigen Speicher genau
 entlang dieser Linie auf die beiden APIs auf:
 
 **`sessionStorage`** (`app/src/auth/auth.ts`) hält Zugriffstoken,
-Refresh-Token und Benutzername. `logout()` leert ausdrücklich alle
-drei, und `sessionStorage` selbst übersteht einen geschlossenen Tab
-ohnehin nicht — eine frische Anmeldung startet also immer sauber, und
-hier läuft nichts zwischen Benutzern durch.
+Refresh-Token, Benutzername und die Abweichung der Server-Uhr von der Uhr
+des Browsers. `logout()` leert ausdrücklich alle vier, und
+`sessionStorage` selbst übersteht einen geschlossenen Tab ohnehin nicht —
+eine frische Anmeldung startet also immer sauber, und hier läuft nichts
+zwischen Benutzern durch.
+
+Zugriffstoken gelten 15 Minuten. Die App erneuert eines kurz vor dem
+Ablauf und beurteilt den Ablauf nach der Uhr des Servers (gemessen an
+jedem neuen Token), damit ein Browser mit falsch gehender Uhr keine
+abgelaufenen Token sendet. Eine Anfrage, die trotzdem mit einem
+abgelaufenen Token rausgeht — typischerweise eine, die kurz vor dem
+Ruhezustand des Rechners gestartet wurde —, wird einmal mit einem
+erneuerten Token erneut gesendet (`apiFetch()`), und ein Bild, das nicht
+lädt, versucht es mit dem aktuellen Token noch einmal, sodass nach dem
+Aufwachen des Rechners keine Teile der Seite fehlgeschlagen bleiben.
 
 **`localStorage`** hält Oberflächen-Einstellungen, und — anders als die
 Auth-Token — **nichts davon wird bei der Abmeldung gelöscht**:

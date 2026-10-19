@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 10c6350067e3 -->
+<!-- translated-from-sha: b2de3a13457e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Français](FAQ.fr) · [Nederlands](FAQ.nl) · [简体中文](FAQ.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -55,7 +55,15 @@ botón Copiar, antes de que se comprometa a importar. Si la importación
 real también informa de problemas, el diálogo los muestra antes de
 recargar en lugar de recargar directamente. (El informe necesita un
 servidor gramps-web-api v3.23.0 o posterior; los servidores más antiguos
-simplemente lo omiten.) Eso sí, no lo trate como su única copia: mantenga
+simplemente lo omiten.) En un servidor con cola de tareas, Gramps Web
+API 3.24 o posterior termina la importación antes de actualizar el índice
+de búsqueda, así que tras recargar un aviso indica que el índice aún se
+está actualizando: puede que la búsqueda no encuentre los registros nuevos
+hasta que diga que ha terminado. Solo puede ejecutarse a la vez una
+importación, restauración o Comprobación y reparación por árbol: si inicia
+otra mientras una está en curso, se le indica qué se está ejecutando ya y
+quién lo inició, para que pueda volver a intentarlo cuando termine. Eso
+sí, no lo trate como su única copia: mantenga
 una copia de seguridad de todos modos, como debería hacer con cualquier
 herramienta que siga en desarrollo activo.
 

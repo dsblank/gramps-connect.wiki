@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 10c6350067e3 -->
+<!-- translated-from-sha: b2de3a13457e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Español](FAQ.es) · [Français](FAQ.fr) · [Nederlands](FAQ.nl) · [简体中文](FAQ.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -57,7 +57,15 @@ betroffenen Zeilennummern der Datei und einer Kopieren-Schaltfläche,
 bevor man sich auf den Import festlegt. Meldet auch der eigentliche
 Import Probleme, zeigt der Dialog sie an, bevor neu geladen wird, statt
 sofort neu zu laden. (Der Bericht braucht einen gramps-web-api-Server ab
-v3.23.0; ältere Server lassen ihn einfach weg.) Nur nicht als einzige
+v3.23.0; ältere Server lassen ihn einfach weg.) Auf einem Server mit
+Aufgabenwarteschlange schließt Gramps Web API ab 3.24 den Import ab, bevor
+es den Suchindex aktualisiert; nach dem Neuladen weist daher ein Hinweis
+darauf hin, dass der Index noch aktualisiert wird — die Suche findet die
+neuen Datensätze womöglich erst, wenn er meldet, dass er fertig ist. Pro
+Stammbaum kann immer nur ein Import, eine Wiederherstellung oder eine
+Prüfung und Reparatur gleichzeitig laufen: Wer einen weiteren startet,
+während einer läuft, erfährt, was bereits läuft und wer es gestartet hat,
+und kann es erneut versuchen, sobald es fertig ist. Nur nicht als einzige
 Kopie behandeln — trotzdem ein Backup aufbewahren, wie man es bei jedem
 Werkzeug tun sollte, das noch aktiv weiterentwickelt wird.
 

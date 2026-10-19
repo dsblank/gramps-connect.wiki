@@ -1,4 +1,4 @@
-<!-- translated-from-sha: a0e9ef288eeb -->
+<!-- translated-from-sha: 3da8f907082a -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Under-the-Hood) · [Deutsch](Under-the-Hood.de) · [Español](Under-the-Hood.es) · [Français](Under-the-Hood.fr) · [简体中文](Under-the-Hood.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -21,10 +21,20 @@ Connect verdeelt zijn opslag aan de clientzijde precies langs die lijn
 over de twee API's:
 
 **`sessionStorage`** (`app/src/auth/auth.ts`) bevat het toegangstoken,
-het refresh-token en de gebruikersnaam. `logout()` wist alle drie
-expliciet, en `sessionStorage` zelf overleeft een gesloten tabblad niet
-— dus een nieuwe login begint altijd schoon, en hier lekt niets tussen
-gebruikers.
+het refresh-token, de gebruikersnaam en hoeveel de klok van de server
+afwijkt van die van de browser. `logout()` wist alle vier expliciet, en
+`sessionStorage` zelf overleeft een gesloten tabblad niet — dus een nieuwe
+login begint altijd schoon, en hier lekt niets tussen gebruikers.
+
+Toegangstokens zijn 15 minuten geldig. De app vernieuwt er een kort
+voordat het verloopt, en beoordeelt het verlopen aan de hand van de klok
+van de server (gemeten bij elk nieuw token), zodat een browser met een
+verkeerd lopende klok geen verlopen tokens verstuurt. Een verzoek dat toch
+met een verlopen token vertrekt — meestal een dat net voor de slaapstand
+van de computer begon — wordt één keer opnieuw verstuurd met een vernieuwd
+token (`apiFetch()`), en een afbeelding die niet laadt, probeert het
+opnieuw met het huidige token, zodat na het ontwaken van de computer geen
+delen van de pagina mislukt blijven.
 
 **`localStorage`** bevat UI-voorkeuren, en — anders dan de
 authenticatietokens — **wordt niets daarvan gewist bij uitloggen**:

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 10c6350067e3 -->
+<!-- translated-from-sha: b2de3a13457e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Español](FAQ.es) · [Français](FAQ.fr) · [简体中文](FAQ.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -55,7 +55,14 @@ voordat u de import definitief uitvoert. Als de echte import ook
 problemen meldt, toont het dialoogvenster die voordat het opnieuw laadt
 in plaats van meteen opnieuw te laden. (Het rapport vereist een
 gramps-web-api-server vanaf v3.23.0; oudere servers slaan het gewoon
-over.) Beschouw het alleen niet als uw enige kopie — maak hoe dan ook een
+over.) Op een server met een takenwachtrij rondt Gramps Web API 3.24 of
+later de import af voordat de zoekindex wordt bijgewerkt, dus na het
+herladen meldt een bericht dat de index nog wordt bijgewerkt — zoeken kan
+de nieuwe records missen tot het meldt dat het klaar is. Er kan per
+stamboom maar één import, herstel of Controleren en repareren tegelijk
+draaien: start u er nog een terwijl er een loopt, dan hoort u wat er al
+loopt en wie het heeft gestart, zodat u het opnieuw kunt proberen zodra
+het klaar is. Beschouw het alleen niet als uw enige kopie — maak hoe dan ook een
 back-up, zoals u dat bij elk hulpmiddel dat nog actief wordt ontwikkeld
 zou moeten doen.
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 0a3c32fb69e5 -->
+<!-- translated-from-sha: f713252fde5e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [Français](Deploying.fr) · [Nederlands](Deploying.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -78,7 +78,7 @@ docker compose up -d
 
 ### 5. 启用 HTTPS <a id="5-turn-on-https"></a>
 
-按照 [TLS](#tls) 中的说明编辑 `deploy/Caddyfile`：把 `:443 { tls internal ... }` 块替换为 `your.domain { reverse_proxy app:5000 }`，并删除 `:80` 块，然后再次运行 `docker compose up -d`。Caddy 会自行申请并续期 Let's Encrypt 证书。
+按照 [TLS](#tls) 中的说明编辑 `deploy/Caddyfile`：把 `:443 { tls internal ... }` 块替换为一个 `your.domain { ... }` 块，其中包含 `import ratelimit.caddy` 和 `reverse_proxy app:5000`（各占一行），并删除 `:80` 块，然后再次运行 `docker compose up -d`。Caddy 会自行申请并续期 Let's Encrypt 证书。
 
 ### 6. 创建第一棵家谱 <a id="6-create-the-first-tree"></a>
 
@@ -120,11 +120,12 @@ docker compose cp app:/app/media  ./backup-media-$(date +%F)
 ```sh
 cd /opt/gramps-connect && git pull       # 更新后的 deploy/ 配置
 cd deploy
-docker compose pull app                  # 新镜像
+docker compose pull app caddy            # 新镜像
 docker compose up -d                     # 重新创建有变化的部分
+docker compose restart caddy             # 仅当 deploy/ratelimit.caddy 有变化时
 ```
 
-只有 `app` 和 `worker` 会被重新创建。`postgres`、`redis` 和 `caddy` 保持运行，所有数据都保留在 Docker 卷中。除非您确实想删除一切，否则永远不要给 `docker compose down` 加上 `-v`（见[备注](#notes)）。
+通常只有 `app` 和 `worker` 会被重新创建（`caddy` 的镜像有变化时它也会被重新创建）。`postgres` 和 `redis` 保持运行，所有数据都保留在 Docker 卷中。Caddy 不会自行察觉其配置文件的修改，所以需要重启。除非您确实想删除一切，否则永远不要给 `docker compose down` 加上 `-v`（见[备注](#notes)）。
 
 **如果 `git pull` 因本地修改而拒绝执行**：使用真实域名的主机有一个编辑过的 `deploy/Caddyfile`（见 [TLS](#tls)），它从不会被提交，所以一次修改了仓库中该文件的更新会与它冲突。用以下命令保留您的修改：
 
@@ -292,7 +293,22 @@ docker compose -f deploy/docker-compose.yml exec app mkdir -p /app/media/<tree_i
 
 `caddy` 是唯一公开了端口（80/443）的服务，并在 `app` 前面终止 TLS。在没有配置域名的情况下，它会自动生成并持久化自己的本地 CA，并由它签发一个自签名证书（`deploy/Caddyfile` 中的 `tls internal`）——浏览器第一次会显示信任警告；接受即可继续（如果希望在没有真实域名的情况下消除警告，也可以把生成的 CA 加入系统/浏览器的信任存储）。80 端口会重定向到 443。
 
-**一旦有真实域名指向这台服务器**，就编辑 `deploy/Caddyfile`：把 `:443 { tls internal ... }` 块替换为 `example.com { reverse_proxy app:5000 }`，并删除 `:80` 块——对于真实域名，Caddy 会自动处理 ACME 证书签发、续期和 80 端口重定向，不需要 `tls` 指令。同时把 `deploy/.env` 中的 `PUBLIC_URL` 更新为真实的 `https://` 域名，然后运行 `docker compose -f deploy/docker-compose.yml up -d` 使这两项更改生效。
+**一旦有真实域名指向这台服务器**，就编辑 `deploy/Caddyfile`：把 `:443 { tls internal ... }` 块替换为一个 `example.com { ... }` 块，其中包含两行：`import ratelimit.caddy` 和 `reverse_proxy app:5000`，并删除 `:80` 块——对于真实域名，Caddy 会自动处理 ACME 证书签发、续期和 80 端口重定向，不需要 `tls` 指令。同时把 `deploy/.env` 中的 `PUBLIC_URL` 更新为真实的 `https://` 域名，然后运行 `docker compose -f deploy/docker-compose.yml up -d` 使这两项更改生效。
+
+## 请求限速 <a id="rate-limiting"></a>
+
+`caddy` 会限制单个客户端 IP 可以发出多少 `/api/*` 请求（`deploy/ratelimit.caddy`），这样一个出问题的浏览器标签页、脚本或用户就无法占满服务器、拖慢其他所有人。超出限制的请求会收到带有 `Retry-After` 头的 `429 Too Many Requests`；前端静态文件从不受限。Gramps Connect 自身遇到 429 时会自动等待并重试（并且同时最多只保持 6 个进行中的 API 请求），因此达到限制的用户看到的是速度变慢，而不是报错。
+
+| 区域 | 适用于 | 每个 IP 的限制 |
+|---|---|---|
+| `api_burst` / `api_sustained` | 除图片外的 `/api/*` | 每 10 秒 100 次 / 每 2 分钟 600 次 |
+| `images_burst` / `images_sustained` | 媒体缩略图、裁剪图和缩放瓦片 | 每 10 秒 400 次 / 每 2 分钟 2000 次 |
+
+正常使用远低于这些限制。要修改它们，请编辑 `deploy/ratelimit.caddy`，然后运行 `docker compose restart caddy`。
+
+**位于另一个代理或 CDN 之后时**（Cloudflare、云负载均衡器、Caddy 前面的 Traefik 等），每个请求到达 Caddy 时都来自该代理自己的地址，于是所有用户会共用同一个限制，网站几乎马上就会被限速。请在 `deploy/Caddyfile` 顶部的全局选项块中加入 `servers { trusted_proxies static <其地址范围> }`，让 Caddy 信任该代理（文件中有一个被注释掉的示例）；这样限制就会按真实客户端（从 `X-Forwarded-For` 读取）分别生效。当 Caddy 直接面向互联网时不要设置它：否则客户端可以伪造该请求头来绕过限制。
+
+标准 Caddy 镜像不包含限速功能，因此 `caddy` 运行的是 `ghcr.io/<owner>/gramps-connect-caddy`，它由与应用镜像相同的 `build-docker.yml` 工作流从 `deploy/Dockerfile.caddy` 构建。如果您用自己的文件替换 `deploy/Caddyfile`（例如使用真实域名，见 [TLS](#tls)），请在每个站点块中保留 `import ratelimit.caddy` 这一行，否则限制会在不知不觉中失效。
 
 ## 与 Gramps Connect 并行运行 gramps-web <a id="running-gramps-web-alongside-gramps-connect"></a>
 

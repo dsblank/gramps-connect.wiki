@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 10c6350067e3 -->
+<!-- translated-from-sha: b2de3a13457e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Español](FAQ.es) · [Nederlands](FAQ.nl) · [简体中文](FAQ.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -58,7 +58,16 @@ fichier et un bouton Copier — avant que vous ne vous engagiez à
 importer. Si l'import réel signale lui aussi des problèmes, la boîte de
 dialogue les affiche avant de recharger au lieu de recharger
 directement. (Le rapport nécessite un serveur gramps-web-api v3.23.0 ou
-ultérieur ; les serveurs plus anciens l'omettent simplement.) Simplement
+ultérieur ; les serveurs plus anciens l'omettent simplement.) Sur un serveur doté
+d'une file de tâches, Gramps Web API 3.24 ou ultérieur termine l'import
+avant de mettre à jour l'index de recherche ; après le rechargement, un
+avis indique donc que l'index est encore en cours de mise à jour — la
+recherche peut manquer les nouveaux enregistrements jusqu'à ce qu'il
+annonce avoir fini. Un seul import, une seule restauration ou une seule
+Vérification et réparation peut tourner à la fois sur un arbre : en lancer
+un autre pendant qu'un premier tourne vous indique ce qui tourne déjà et
+qui l'a lancé, pour que vous puissiez réessayer une fois qu'il est fini.
+Simplement
 ne pas le traiter comme votre seule copie — garder une sauvegarde dans
 tous les cas, comme il se doit pour tout outil encore en développement
 actif.
