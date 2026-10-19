@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4ae7d0aff9c5 -->
+<!-- translated-from-sha: 8c3aa87b3142 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -56,7 +56,7 @@ Gramps Connect 使用与 Gramps 本身相同的对象模型。共有十种记录
 
 #### 查询所得地点的标题 <a id="titles-for-looked-up-places"></a>
 
-查询创建的每一级都会得到一个包含其已确认上级的描述性标题（例如“Marion County, Indiana, United States”），而不只是它自己的名称。其底层的名称字段仍然只是名称本身，这样以后的查询仍能把它识别为同一个地点。
+查询创建的每一级都会获得自己的名称，以及按家谱当前地点格式书写的标题。名称、标题及其语言如何选择，见[地图](Maps.zh_CN#names-and-titles-from-wikidata)。
 
 #### 添加新地点 <a id="adding-a-new-place"></a>
 

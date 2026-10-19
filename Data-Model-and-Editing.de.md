@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4ae7d0aff9c5 -->
+<!-- translated-from-sha: 8c3aa87b3142 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -91,11 +91,10 @@ damit Sie ihn von Hand ausfüllen.
 
 #### Titel nachgeschlagener Orte <a id="titles-for-looked-up-places"></a>
 
-Jede Ebene, die die Suche anlegt, bekommt einen beschreibenden Titel mit
-ihren bestätigten übergeordneten Orten (z. B. „Marion County, Indiana,
-United States“), nicht nur ihren bloßen Namen. Das eigentliche Namensfeld
-bleibt der bloße Name, sodass eine spätere Suche den Ort noch als
-denselben erkennt.
+Jede Ebene, die die Suche anlegt, bekommt ihren eigenen Namen und einen
+Titel im aktiven Ortsformat des Stammbaums. Wie Namen, Titel und ihre
+Sprachen gewählt werden, steht unter
+[Karten](Maps.de#names-and-titles-from-wikidata).
 
 #### Einen neuen Ort hinzufügen <a id="adding-a-new-place"></a>
 

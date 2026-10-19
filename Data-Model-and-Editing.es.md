@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4ae7d0aff9c5 -->
+<!-- translated-from-sha: 8c3aa87b3142 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -86,11 +86,10 @@ pantalla de confirmación para que lo rellene a mano.
 
 #### Títulos de los lugares buscados <a id="titles-for-looked-up-places"></a>
 
-Cada nivel que crea la búsqueda recibe un título descriptivo que incluye
-sus contenedores confirmados (por ejemplo «Marion County, Indiana, United
-States»), no solo su nombre. Su campo de nombre subyacente sigue siendo el
-nombre solo, para que una búsqueda posterior pueda reconocerlo como el
-mismo lugar.
+Cada nivel que crea la búsqueda recibe su propio nombre y un título
+escrito en el formato de lugar activo del árbol. Vea
+[Mapas](Maps.es#names-and-titles-from-wikidata) para saber cómo se eligen los
+nombres, los títulos y sus idiomas.
 
 #### Añadir un lugar nuevo <a id="adding-a-new-place"></a>
 

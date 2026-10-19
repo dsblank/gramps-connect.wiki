@@ -84,10 +84,10 @@ fill in by hand.
 
 #### Titles for looked-up places
 
-Every level the lookup creates gets a descriptive title that includes its
-confirmed ancestors (e.g. "Marion County, Indiana, United States"), not
-just its own bare name. Its underlying name field stays the bare name, so
-a later lookup can still recognize it as the same place.
+Each level the lookup creates gets its own name and a title written in
+the tree's active place format. See
+[Maps](Maps#names-and-titles-from-wikidata) for how names, titles and
+their languages are chosen.
 
 #### Adding a new place
 

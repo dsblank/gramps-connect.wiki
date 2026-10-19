@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4ae7d0aff9c5 -->
+<!-- translated-from-sha: 8c3aa87b3142 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -86,11 +86,10 @@ bevestigingsscherm, zodat u het met de hand invult.
 
 #### Titels van opgezochte plaatsen <a id="titles-for-looked-up-places"></a>
 
-Elk niveau dat de zoekopdracht maakt, krijgt een beschrijvende titel met
-de bevestigde omvattende plaatsen erin (bijvoorbeeld "Marion County,
-Indiana, United States"), niet alleen de kale naam. Het onderliggende
-naamveld blijft de kale naam, zodat een latere zoekopdracht de plaats nog
-als dezelfde herkent.
+Elk niveau dat de zoekopdracht maakt, krijgt een eigen naam en een titel
+in de actieve plaatsnotatie van de stamboom. Zie
+[Kaarten](Maps.nl#names-and-titles-from-wikidata) voor hoe namen, titels en
+hun talen worden gekozen.
 
 #### Een nieuwe plaats toevoegen <a id="adding-a-new-place"></a>
 
