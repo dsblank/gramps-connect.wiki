@@ -19,9 +19,19 @@ namespaces it. Gramps Connect splits its client-side storage across the
 two APIs along exactly that line:
 
 **`sessionStorage`** (`app/src/auth/auth.ts`) holds the access token,
-refresh token, and username. `logout()` explicitly clears all three, and
-`sessionStorage` itself doesn't survive a closed tab — so a fresh login
-always starts clean, and nothing here leaks between users.
+refresh token, username, and how far the server's clock is from the
+browser's. `logout()` explicitly clears all four, and `sessionStorage`
+itself doesn't survive a closed tab — so a fresh login always starts
+clean, and nothing here leaks between users.
+
+Access tokens last 15 minutes. The app renews one shortly before it
+expires, judging expiry by the server's clock (measured from each new
+token) so a browser whose clock is off doesn't send expired tokens. A
+request that still goes out with an expired token — typically one
+started just before the computer went to sleep — is sent again once with
+a renewed token (`apiFetch()`), and an image that fails to load retries
+with the current token, so waking the computer doesn't leave parts of
+the page failed.
 
 **`localStorage`** holds UI preferences, and — unlike the auth tokens —
 **none of it is cleared on logout**:
