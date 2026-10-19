@@ -130,9 +130,10 @@ only difference is whether anyone else is in the tree with you.
   a date's full editor offers those calendars, with a "Leap month" switch
   beside the month; an older server can't format or sort them, so there
   they're only offered for a date that already uses one. New reports
-  start out with the same date and name formats.
-  Exports, and the report's place format, keep the server's own Gramps
-  settings. The Places table sorts by each place's own name, then by its
+  start out with the same date and name formats, and with the "Full"
+  place format when that's the one in use; a custom place format can't
+  be passed to a report, which then uses the server's own. Exports keep
+  the server's own Gramps settings. The Places table sorts by each place's own name, then by its
   stored title, so it lines up with automatic titles that start with the
   place's name, as the standard "Full" format does.
   The first time places are shown with automatic titles, Gramps Connect
