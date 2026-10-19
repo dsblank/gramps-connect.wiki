@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3bfd0750726e -->
+<!-- translated-from-sha: 4ae7d0aff9c5 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -39,133 +39,196 @@ hoe diep u ook gaat (zie [Zoeken en filters](Search-and-Filters.nl#drilling-down
 
 ## Bewerken <a id="editing"></a>
 
-Een klik op de bewerkknop van een record opent het volledige
-bewerkformulier voor de eigen details van dat record (een naam, een
-datum, een beschrijving) of voor zijn verbindingen met andere records —
-bijvoorbeeld precies hoe een kind zich tot zijn ouders verhoudt.
+### Volledige bewerkformulieren <a id="full-editing-forms"></a>
+
+Klikken op de bewerkknop van een record opent het volledige
+bewerkformulier, voor de eigen gegevens van het record (een naam, een
+datum, een beschrijving) of de verbindingen met andere records:
+bijvoorbeeld hoe een kind precies aan de ouders verwant is.
+
+### Snelle koppelingen met "+" en "−" <a id="quick-links-with--and-"></a>
 
 Voor kleinere, alledaagse wijzigingen zijn de knoppen "+" en "−" een
-snelkoppeling: koppel een bestaand citaat, een foto of een persoon zonder
-een volledig formulier te openen, of verwijder er een die al gekoppeld
-is. Ze veranderen alleen waarmee een record verbonden is, niet de eigen
-details van het record. De "+" van elke sectie staat direct naast de
-kop (beweeg erover om te zien wat hij toevoegt, bijv. "Een kind
-toevoegen"), zodat een record met grotendeels lege secties compact
-blijft. Labels worden ook op de regel van hun kop getoond, naast hun
-eigen "+".
+snelkoppeling: koppel een bestaand citaat, een foto of persoon zonder een
+volledig formulier te openen, of verwijder er een die al gekoppeld is. Ze
+wijzigen alleen waarmee een record verbonden is, niet de eigen gegevens.
+
+De "+" van elke sectie staat direct naast de kop (beweeg erover om te zien
+wat die toevoegt, bijvoorbeeld "Een kind toevoegen"), zodat een record met
+vooral lege secties compact blijft. Labels staan ook op de regel van hun
+kop, naast hun eigen "+".
 
 ## Wat vandaag volledig bewerkbaar is <a id="whats-fully-editable-today"></a>
 
-Records van **Persoon** en **Gezin** zijn het meest compleet, met één
-opvallende uitzondering: LDS-verordeningen zijn volledig alleen-lezen —
-niet bewerken, toevoegen of loskoppelen.
+**Persoon**- en **Gezin**-records zijn het volledigst, met één opvallende
+uitzondering: LDS-verordeningen zijn volledig alleen-lezen, zonder
+bewerken, toevoegen of loskoppelen.
 
 ## Wat gedeeltelijk bewerkbaar is, per type <a id="whats-partially-editable-by-type"></a>
 
-- **Plaats** — de omvattende/bovenliggende hiërarchie van een plaats kan
-  nu worden ingevuld via een opzoeking in Wikidata (zoek op naam,
-  bevestig een overeenkomst, en de keten stad/gemeente/provincie/land
-  wordt aangemaakt of gekoppeld, met de eigen coördinaten van elk
-  niveau); er is nog steeds geen manier om los van Wikidata met de hand
-  een omvattende plaats toe te voegen, te verwijderen of opnieuw te
-  ordenen. Het veld Type van elk niveau wordt ook uit Wikidata afgeleid,
-  op basis van een tabel met ~2700 klassen van bestuurlijke indelingen en
-  nederzettingen in de meeste landen (niet alleen het Amerikaanse model
-  city/county/state/country); een onbekende klasse laat Type op het
-  bevestigingsscherm nog steeds leeg, zodat u het met de hand kunt
-  invullen. Elk niveau dat de opzoeking aanmaakt, krijgt een beschrijvende
-  titel met zijn bevestigde voorouders erin (bijv. "Marion County,
-  Indiana, United States"), niet alleen zijn eigen kale naam — het
-  onderliggende naamveld blijft de kale naam, zodat een latere opzoeking
-  het nog als dezelfde plaats kan herkennen. De editor van een gloednieuwe
-  plaats vraagt vooraf of u die handmatig of vanuit Wikidata wilt
-  toevoegen, in plaats van de opzoeking als gewoon een extra veld naast de
-  handmatige te tonen; bij een al opgeslagen plaats die opnieuw wordt
-  bewerkt, blijft de opzoeking een gewone knop om gegevens aan te vullen.
-  Dezelfde opzoeking kan optioneel ook een omtrek uit Wikidata ophalen
-  (een vinkje op het bevestigingsscherm, standaard aan) — voor elk nieuw
-  aangemaakt niveau *en* voor de plaats die zelf wordt toegevoegd — zodat
-  de kaart de werkelijke grens toont in plaats van alleen een speld op de
-  coördinaten; die wordt op dezelfde manier gekoppeld als een met de hand
-  getekende kaartvorm, zodat hij daarna net als elke andere bijlage vanuit
-  de weergave Media kan worden bewerkt/verwijderd, en gekleurd op basis
-  van het type en de Wikidata-ID van de plaats, zodat verschillende
-  plaatsen niet allemaal dezelfde vulling krijgen. Bestaande/hergebruikte
-  niveaus in de hiërarchie krijgen er achteraf geen. De eigen (primaire)
-  naam van een plaats kan nu een datum en taal hebben, met dezelfde
-  datumeditor als voor gebeurtenissen en citaten — dit is wat de
-  datumafhankelijke zichtbaarheid van kaartoverlays leest (zie
-  [Kaarten](Maps.nl#when-an-overlay-appears)). Nog ontbrekend: alternatieve
-  namen (toevoegen/bewerken/verwijderen — de lijst `alt_names` van een
-  plaats wordt alleen-lezen getoond maar heeft geen editor; elk item is een
-  eigen naam met een eigen datum/taal, bijv. om een oudere naam vast te
-  leggen en de periode waarin die gold), historische locaties en code.
-- **Notitie** — ontbrekend: tekstopmaak/links (notities zijn alleen
-  platte tekst) en de opmaakvlag (Doorlopend/Opgemaakt).
-- **Media** — beschrijving, datum en privacy zijn bewerkbaar via een knop
-  Bewerken; het bestand zelf, het type en de controlesom blijven door de
-  server afgeleid uit de upload. Attributen, citaten, notities en labels
-  zijn al bewerkbaar via dezelfde secties met gerelateerde records die elk
-  ander recordtype gebruikt. Foto's openen bij een klik al op volledige
-  grootte; een Media- (of Uitvoer-)item waarvan het bestand een PDF,
-  video, audiofragment, SVG of tekstachtig formaat is (HTML, JSON, platte
-  tekst, CSV, GEDCOM, KML/XML, ...) krijgt in plaats daarvan een knop
-  Bekijken ernaast, die hetzelfde bestand in de browser opent in plaats
-  van een download te vereisen. HTML-voorbeelden worden afgeschermd
-  weergegeven (geen scripts), zodat de opmaak van een gegenereerd rapport
-  zichtbaar is zonder dat er ooit iets in wordt uitgevoerd (al wordt een
-  bestand waarnaar het via een relatief pad linkt niet geladen, omdat
-  alleen dat ene bestand beschikbaar is, geen map met bestanden ernaast).
+### Plaats <a id="place"></a>
+
+#### Omvattende plaatsen uit Wikidata <a id="enclosing-places-from-wikidata"></a>
+
+De hiërarchie van omvattende plaatsen van een plaats kan worden ingevuld
+met een zoekopdracht in Wikidata: zoek op naam, bevestig een treffer, en
+de keten stad/county/staat/land wordt gemaakt of gekoppeld, elk niveau met
+eigen coördinaten. Er is nog geen manier om een omvattende plaats los van
+Wikidata met de hand toe te voegen, te verwijderen of te herschikken.
+
+#### Plaatstypen <a id="place-types"></a>
+
+Het veld Type van elk niveau wordt ook uit Wikidata afgeleid, op basis van
+een tabel met zo'n 2700 klassen van bestuurlijke indelingen en
+nederzettingen uit de meeste landen (niet alleen de Amerikaanse indeling
+stad/county/staat/land). Een onbekende klasse laat Type leeg op het
+bevestigingsscherm, zodat u het met de hand invult.
+
+#### Titels van opgezochte plaatsen <a id="titles-for-looked-up-places"></a>
+
+Elk niveau dat de zoekopdracht maakt, krijgt een beschrijvende titel met
+de bevestigde omvattende plaatsen erin (bijvoorbeeld "Marion County,
+Indiana, United States"), niet alleen de kale naam. Het onderliggende
+naamveld blijft de kale naam, zodat een latere zoekopdracht de plaats nog
+als dezelfde herkent.
+
+#### Een nieuwe plaats toevoegen <a id="adding-a-new-place"></a>
+
+De editor van een gloednieuwe plaats vraagt eerst of u die handmatig of
+uit Wikidata wilt toevoegen, in plaats van de zoekfunctie als zomaar een
+veld tussen de handmatige velden te tonen. Een opgeslagen plaats die
+opnieuw wordt bewerkt, houdt de zoekfunctie als gewone knop om gegevens
+aan te vullen.
+
+#### Omtrekken uit Wikidata <a id="outlines-from-wikidata"></a>
+
+Dezelfde zoekopdracht kan ook een omtrek uit Wikidata ophalen (een
+selectievakje op het bevestigingsscherm, standaard aan), voor elk nieuw
+gemaakt niveau *en* voor de plaats die wordt toegevoegd. De kaart toont
+dan de echte grens van de plaats in plaats van alleen een speld op de
+coördinaten.
+
+De omtrek wordt op dezelfde manier gekoppeld als een met de hand
+getekende kaartvorm, dus u kunt hem daarna in de weergave Media bewerken
+of verwijderen zoals elke andere bijlage. Hij krijgt een kleur op basis
+van het plaatstype en de Wikidata-ID, zodat niet alle plaatsen dezelfde
+vulling krijgen. Niveaus van de hiërarchie die al bestonden, of opnieuw
+zijn gebruikt, krijgen er achteraf geen.
+
+#### Gedateerde plaatsnamen <a id="dated-place-names"></a>
+
+De eigen (primaire) naam van een plaats kan een datum en een taal hebben,
+met dezelfde datumeditor als gebeurtenissen en citaten. Dat is wat de
+zichtbaarheid op datum van kaartoverlays leest (zie
+[Kaarten](Maps.nl#when-an-overlay-appears)).
+
+#### Wat nog ontbreekt <a id="still-missing"></a>
+
+- Alternatieve namen: de lijst `alt_names` van een plaats wordt alleen-
+  lezen getoond, zonder manier om items toe te voegen, te bewerken of te
+  verwijderen. Elk item is een naam met een eigen datum en taal,
+  bijvoorbeeld om een oudere naam en de periode waarin die gold vast te
+  leggen.
+- Historische locaties.
+- Code.
+
+### Notitie <a id="note"></a>
+
+Ontbreekt: tekstopmaak en links (notities zijn alleen platte tekst), en de
+opmaakvlag (Doorlopend/Opgemaakt).
+
+### Media
+
+#### Wat u kunt bewerken <a id="what-you-can-edit"></a>
+
+Beschrijving, datum en privacy zijn te bewerken met een knop Bewerken. Het
+bestand zelf, het type en de controlesom blijven zoals de server ze bij
+het uploaden heeft bepaald. Attributen, citaten, notities en labels zijn te
+bewerken via dezelfde secties voor gerelateerde records als bij elk ander
+soort record.
+
+#### Bestanden in de browser bekijken <a id="viewing-files-in-the-browser"></a>
+
+Foto's openen op volle grootte als u erop klikt. Een Media- (of Uitvoer-)
+item waarvan het bestand een PDF, video, audio, SVG of tekstachtig formaat
+is (HTML, JSON, platte tekst, CSV, GEDCOM, KML/XML, ...) krijgt in plaats
+daarvan een knop Bekijken, die het bestand in de browser opent in plaats
+van een download te vereisen.
+
+HTML-voorbeelden worden afgeschermd weergegeven (zonder scripts), zodat de
+opmaak van een gemaakt rapport zichtbaar is zonder dat er ooit iets in
+wordt uitgevoerd. Bronnen die via een relatief pad zijn gekoppeld, laden
+echter niet, omdat alleen dat ene bestand beschikbaar is, geen map met
+bestanden ernaast.
 
 ## Dubbele records samenvoegen <a id="merging-duplicate-records"></a>
 
-Elk recordtype behalve Label kan worden samengevoegd: selecteer twee
-records van hetzelfde type (ctrl/cmd+klik in een lijst) en kies dan
-Samenvoegen. Kies welk record blijft bestaan — zijn eigen bepalende
-velden (naam, titel, datum enz., afhankelijk van het type) blijven
-behouden en die van het andere vervallen, terwijl lijstachtige zaken zoals
-notities, citaten, media en attributen van beide worden gecombineerd.
-Elke andere verwijzing naar het record dat niet blijft bestaan, wordt
-naar het overblijvende record omgezet voordat het wordt verwijderd. Gezin
-is het enige type waarbij de twee samen te voegen records het over een
-ouder oneens kunnen zijn; als dat gebeurt, wordt u per rol (vader/moeder)
-gevraagd welke kant u wilt houden. Labels hebben in Gramps zelf geen
-samenvoegroute, dus het samenvoegen van twee labels gebeurt in plaats
-daarvan aan de clientzijde — alles met het vervallen label krijgt het
-overblijvende label, waarna het vervallen label wordt verwijderd.
+Elk soort record behalve Label kan worden samengevoegd: selecteer twee
+records van hetzelfde soort (ctrl/cmd+klik in een lijst) en kies daarna
+Samenvoegen.
+
+### Welk record blijft <a id="which-record-survives"></a>
+
+Kies welk record blijft. De eigen bepalende velden ervan (naam, titel,
+datum enz., afhankelijk van het soort) worden behouden en die van het
+andere vervallen, terwijl lijstachtige dingen zoals notities, citaten,
+media en attributen uit beide worden samengevoegd.
+
+### Verwijzingen naar het samengevoegde record <a id="references-to-the-merged-record"></a>
+
+Elke andere verwijzing naar het record dat niet blijft, wordt omgezet naar
+het record dat wel blijft, voordat het wordt verwijderd.
+
+### Gezinnen met verschillende ouders <a id="families-with-different-parents"></a>
+
+Gezin is het enige soort waarvan de twee records het over een ouder
+oneens kunnen zijn. Gebeurt dat, dan wordt u per rol (vader/moeder)
+gevraagd welke kant u wilt behouden.
+
+### Labels samenvoegen <a id="merging-tags"></a>
+
+Gramps zelf kan geen labels samenvoegen, dus de app doet het zelf: alles
+met het vervallen label krijgt het label dat blijft, en het vervallen
+label wordt daarna verwijderd.
 
 ## Bewerkingsgeschiedenis bekijken <a id="viewing-edit-history"></a>
 
-Elk record heeft een knop Geschiedenis naast zijn links
-Kaart/Tijdlijn/Grafiek. Die opent een logboek van de eigen wijzigingen van
-dat record — wie elke wijziging maakte, wanneer, en of het een
-toevoeging, bijwerking of verwijdering was — nieuwste eerst, een pagina
-tegelijk. Klik op een item om precies te zien wat er veranderde: een
-voor/na-vergelijking per veld, niet alleen het feit dat er iets
-veranderde. Dit is de aanvulling achteraf op live synchronisatie (zie
+Elk record heeft een knop Geschiedenis naast de links Kaart/Tijdlijn/
+Graaf. Die opent een logboek van de wijzigingen van dat record (wie elke
+wijziging deed, wanneer, en of het een toevoeging, wijziging of
+verwijdering was), nieuwste eerst, per pagina.
+
+Klik op een item om precies te zien wat er veranderde: een vergelijking
+vóór/na per veld, niet alleen het feit dat er iets veranderde.
+
+Dit is de aanvulling achteraf op live synchronisatie (zie
 [Architectuur](Architecture.nl#live-sync)), die bewerkingen alleen toont
-terwijl ze binnenkomen; beide lezen uit hetzelfde transactielogboek van
+wanneer ze binnenkomen. Beide lezen uit hetzelfde transactielogboek van
 `gramps-web-api`.
 
-Ongedaan maken bestaat nog niet — een wijziging terugdraaien betekent het
-record met de hand terug bewerken. Zie
-[Roadmap en bekende beperkingen](Roadmap.nl) voor de stand van zaken.
+### Nog geen ongedaan maken <a id="no-undo-yet"></a>
 
-## Overkoepelende hiaten <a id="cross-cutting-gaps"></a>
+Een wijziging terugdraaien betekent het record met de hand terug bewerken.
+Zie [Roadmap en bekende beperkingen](Roadmap.nl) voor hoe het daarmee staat.
 
-- **GrampsType-velden zijn meestal vrije tekst.** Het relatietype van een
-  Gezin, en het eigen `type` van Attribuut/Url, hebben een echte
-  keuzelijst met automatisch aanvullen op basis van de bekende lijst met
-  waarden van Gramps. Andere GrampsType-velden zijn functioneel bewerkbaar
-  als platte tekst, alleen nog zonder dat automatisch aanvullen of die
-  validatie.
-- **Gelijktijdige bewerkingen worden opgevangen, niet samengevoegd.** Als
-  een record op de server is gewijzigd nadat u het bewerkformulier
-  opende — door iemand anders, of in een ander tabblad van uzelf — wordt
-  het opslaan geweigerd met een foutmelding in plaats van hun wijziging
-  ongemerkt te overschrijven. Er is nog geen manier om te zien wat er
-  veranderde of de twee bewerkingen samen te voegen; u moet het record
-  gewoon opnieuw openen en uw wijziging opnieuw doen.
+## Algemene tekortkomingen <a id="cross-cutting-gaps"></a>
 
-Zie [Roadmap en bekende beperkingen](Roadmap.nl) voor de stand van deze
-punten wat betreft actief werk.
+### GrampsType-velden zijn meestal vrije tekst <a id="grampstype-fields-are-mostly-free-text"></a>
+
+Het relatietype van een gezin, en het eigen `type` van Attribuut/URL,
+hebben een echte keuzelijst met automatisch aanvullen op basis van de
+bekende waarden van Gramps. Andere GrampsType-velden zijn als platte
+tekst te bewerken, alleen nog zonder dat automatisch aanvullen of die
+controle.
+
+### Gelijktijdige bewerkingen worden opgemerkt, niet samengevoegd <a id="concurrent-edits-are-caught-not-merged"></a>
+
+Als een record op de server is gewijzigd nadat u het bewerkformulier
+opende (door iemand anders, of in een ander tabblad van uzelf), wordt
+opslaan met een fout geweigerd in plaats van de andere wijziging
+ongemerkt te overschrijven. Er is nog geen manier om te zien wat er
+veranderde of de twee bewerkingen samen te voegen; u moet het formulier
+opnieuw openen en uw wijziging opnieuw doen.
+
+Zie [Roadmap en bekende beperkingen](Roadmap.nl) voor hoe ver het werk
+hieraan is.

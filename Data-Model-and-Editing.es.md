@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3bfd0750726e -->
+<!-- translated-from-sha: 4ae7d0aff9c5 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -39,132 +39,192 @@ profundice (véase [Búsqueda y filtros](Search-and-Filters.es#drilling-down-wit
 
 ## Edición <a id="editing"></a>
 
-Al hacer clic en el botón de edición de cualquier registro se abre su
-formulario de edición completo, tanto para los datos propios de ese
-registro (un nombre, una fecha, una descripción) como para sus conexiones
-con otros registros: por ejemplo, exactamente cómo se relaciona un hijo
-con sus padres.
+### Formularios de edición completos <a id="full-editing-forms"></a>
 
-Para cambios más pequeños del día a día, los botones «+» y «−» son un
-atajo: asociar una cita, una foto o una persona existente sin abrir un
-formulario completo, o quitar una que ya esté vinculada. Solo cambian
-aquello con lo que está conectado un registro, no sus datos propios. El
-«+» de cada sección está justo al lado de su encabezado (pase el cursor
-por encima para ver qué añade, p. ej. «Añadir un hijo»), así que un
+Al hacer clic en el botón de edición de cualquier registro se abre su
+formulario de edición completo, para los datos propios del registro (un
+nombre, una fecha, una descripción) o sus conexiones con otros registros:
+por ejemplo, la relación exacta de un hijo con sus padres.
+
+### Vínculos rápidos con «+» y «−» <a id="quick-links-with--and-"></a>
+
+Para cambios más pequeños y cotidianos, los botones «+» y «−» son un
+atajo: adjunte una cita, foto o persona existente sin abrir un formulario
+completo, o quite una ya vinculada. Solo cambian aquello con lo que está
+conectado un registro, no sus propios datos.
+
+El «+» de cada sección está justo al lado de su encabezado (pase el ratón
+por encima para ver qué añade, por ejemplo «Añadir un hijo»), así que un
 registro con secciones casi vacías sigue siendo compacto. Las etiquetas
 también se muestran en la línea de su encabezado, junto a su propio «+».
 
 ## Lo que hoy es totalmente editable <a id="whats-fully-editable-today"></a>
 
 Los registros de **Persona** y **Familia** son los más completos, con una
-excepción notable: las ordenanzas SUD son totalmente de solo lectura (no
-se pueden editar, añadir ni desvincular).
+excepción notable: las ordenanzas SUD son totalmente de solo lectura, sin
+editar, añadir ni desvincular.
 
 ## Lo que es parcialmente editable, por tipo <a id="whats-partially-editable-by-type"></a>
 
-- **Lugar**: la jerarquía de lugares contenedores/superiores de un lugar
-  ahora se puede completar mediante una búsqueda en Wikidata (buscar por
-  nombre, confirmar una coincidencia, y se crea o se vincula la cadena
-  ciudad/condado/estado/país con las coordenadas propias de cada nivel);
-  todavía no hay forma de añadir, quitar o reordenar a mano un lugar
-  contenedor, independientemente de Wikidata. El campo Tipo de cada nivel
-  también se deduce de Wikidata, a partir de una tabla que cubre unas 2700
-  clases de divisiones administrativas y asentamientos en la mayoría de
-  los países (no solo la forma estadounidense ciudad/condado/estado/país);
-  una clase no reconocida sigue dejando Tipo en blanco en la pantalla de
-  confirmación para que lo complete a mano. Cada nivel que crea la
-  búsqueda recibe un título descriptivo que incluye sus ancestros
-  confirmados (p. ej. «Marion County, Indiana, United States»), no solo su
-  nombre a secas; su campo de nombre subyacente sigue siendo el nombre a
-  secas, para que una búsqueda posterior pueda reconocerlo como el mismo
-  lugar. El editor de un lugar completamente nuevo pregunta de entrada si
-  añadirlo a mano o desde Wikidata, en lugar de mostrar la búsqueda como
-  un campo más junto a los manuales; un lugar ya guardado que se vuelve a
-  editar mantiene la búsqueda como un simple botón de enriquecimiento. Esa
-  misma búsqueda también puede obtener opcionalmente un contorno de
-  Wikidata (una casilla en la pantalla de confirmación, activada por
-  defecto), para cada nivel recién creado *y* para el propio lugar que se
-  añade, de modo que el mapa muestre su límite real y no solo un marcador
-  en sus coordenadas; se asocia igual que una forma de mapa dibujada a
-  mano, así que después se puede editar o quitar desde la vista Objetos
-  como cualquier otro adjunto, y se colorea según el tipo de lugar y su ID
-  de Wikidata para que lugares distintos no tengan todos el mismo relleno
-  por defecto. A los niveles existentes/reutilizados de la jerarquía no se
-  les añade uno a posteriori. El nombre propio (principal) de un lugar
-  ahora puede llevar una fecha y un idioma, con el mismo editor de fechas
-  que se usa para eventos y citas: es lo que lee la visibilidad por fechas
-  de la función de superposiciones del mapa (véase la
-  [Mapas](Maps.es#when-an-overlay-appears)). Todavía falta:
-  nombres alternativos (añadir/editar/quitar: la lista `alt_names` de un
-  lugar se muestra en solo lectura pero no tiene editor; cada entrada es
-  un nombre con su propia fecha/idioma, p. ej. para registrar un nombre
-  antiguo y la época en que se usó), ubicaciones históricas y código.
-- **Nota**: falta el formato de texto/enlaces (las notas son solo texto
-  simple) y el indicador de formato (Fluido/Formateado).
-- **Objeto multimedia**: la descripción, la fecha y la privacidad se
-  pueden editar con un botón Editar; el propio archivo, su tipo y su suma
-  de comprobación siguen derivándose en el servidor a partir de la
-  subida. Los atributos, citas, notas y etiquetas ya se pueden editar
-  mediante las mismas secciones de registros relacionados que usan todos
-  los demás tipos de registro. Las fotos ya se abren a tamaño completo al
-  hacer clic; un elemento de Objetos (o de Salida) cuyo archivo es un PDF,
-  vídeo, clip de audio, SVG o un formato de tipo texto (HTML, JSON, texto
-  simple, CSV, GEDCOM, KML/XML, ...) recibe en su lugar un botón Ver al
-  lado, que abre el mismo archivo en el navegador en vez de obligar a
-  descargarlo. Las vistas previas HTML se muestran en un entorno aislado
-  (sin scripts), de modo que el formato de un informe generado se ve sin
-  ejecutar nunca nada de su contenido (aunque cualquier recurso que
-  enlace por ruta relativa no se cargará, ya que solo está disponible ese
-  archivo, no una carpeta con sus archivos hermanos).
+### Lugar <a id="place"></a>
+
+#### Lugares contenedores desde Wikidata <a id="enclosing-places-from-wikidata"></a>
+
+La jerarquía de lugares contenedores de un lugar puede rellenarse con una
+búsqueda en Wikidata: busque por nombre, confirme una coincidencia, y se
+crea o vincula la cadena ciudad/condado/estado/país, cada nivel con sus
+propias coordenadas. Todavía no hay forma de añadir, quitar o reordenar a
+mano un lugar contenedor, independientemente de Wikidata.
+
+#### Tipos de lugar <a id="place-types"></a>
+
+El campo Tipo de cada nivel también se deduce de Wikidata, a partir de una
+tabla de unas 2700 clases de divisiones administrativas y asentamientos de
+la mayoría de los países (no solo la estructura estadounidense de
+ciudad/condado/estado/país). Una clase no reconocida deja Tipo vacío en la
+pantalla de confirmación para que lo rellene a mano.
+
+#### Títulos de los lugares buscados <a id="titles-for-looked-up-places"></a>
+
+Cada nivel que crea la búsqueda recibe un título descriptivo que incluye
+sus contenedores confirmados (por ejemplo «Marion County, Indiana, United
+States»), no solo su nombre. Su campo de nombre subyacente sigue siendo el
+nombre solo, para que una búsqueda posterior pueda reconocerlo como el
+mismo lugar.
+
+#### Añadir un lugar nuevo <a id="adding-a-new-place"></a>
+
+El editor de un lugar totalmente nuevo pregunta primero si añadirlo
+manualmente o desde Wikidata, en lugar de mostrar la búsqueda como un
+campo más entre los manuales. Un lugar ya guardado que se vuelve a editar
+conserva la búsqueda como un simple botón para completar datos.
+
+#### Contornos de Wikidata <a id="outlines-from-wikidata"></a>
+
+La misma búsqueda también puede obtener un contorno de Wikidata (una
+casilla en la pantalla de confirmación, activada por defecto), para cada
+nivel recién creado *y* para el lugar que se añade. El mapa muestra
+entonces el límite real del lugar en lugar de solo un alfiler en sus
+coordenadas.
+
+El contorno se adjunta igual que una forma dibujada a mano en el mapa, así
+que después puede editarse o quitarse desde la vista Multimedia como
+cualquier otro adjunto. Se colorea según el tipo de lugar y su ID de
+Wikidata, para que no todos los lugares tengan el mismo relleno. Los
+niveles de la jerarquía que ya existían, o que se reutilizaron, no reciben
+uno.
+
+#### Nombres de lugar con fecha <a id="dated-place-names"></a>
+
+El nombre propio (principal) de un lugar puede llevar una fecha y un
+idioma, con el mismo editor de fechas que los eventos y las citas. Es lo
+que lee la visibilidad por fechas de las superposiciones del mapa (véase
+[Mapas](Maps.es#when-an-overlay-appears)).
+
+#### Lo que aún falta <a id="still-missing"></a>
+
+- Nombres alternativos: la lista `alt_names` de un lugar se muestra en
+  solo lectura, sin forma de añadir, editar o quitar entradas. Cada
+  entrada es un nombre con su propia fecha e idioma, por ejemplo para
+  registrar un nombre antiguo y la época en que se usó.
+- Ubicaciones históricas.
+- Código.
+
+### Nota <a id="note"></a>
+
+Falta: el formato del texto y los enlaces (las notas son solo texto
+plano), y el indicador de formato (Fluido/Formateado).
+
+### Multimedia <a id="media"></a>
+
+#### Lo que se puede editar <a id="what-you-can-edit"></a>
+
+La descripción, la fecha y la privacidad se editan con un botón Editar. El
+archivo en sí, su tipo y su suma de comprobación siguen siendo los que el
+servidor obtuvo de la subida. Los atributos, citas, notas y etiquetas se
+editan con las mismas secciones de registros relacionados que usan los
+demás tipos de registro.
+
+#### Ver archivos en el navegador <a id="viewing-files-in-the-browser"></a>
+
+Las fotos se abren a tamaño completo al hacer clic. Un elemento de
+Multimedia (o de Salida) cuyo archivo es un PDF, vídeo, audio, SVG o un
+formato de texto (HTML, JSON, texto plano, CSV, GEDCOM, KML/XML, ...)
+tiene en su lugar un botón Ver, que abre el archivo en el navegador en
+lugar de obligar a descargarlo.
+
+Las vistas previas HTML se muestran aisladas (sin scripts), de modo que el
+formato de un informe generado se ve sin ejecutar nunca nada de su
+contenido. Eso sí, los recursos enlazados por ruta relativa no se cargan,
+ya que solo está disponible ese archivo, no una carpeta con sus vecinos.
 
 ## Fusionar registros duplicados <a id="merging-duplicate-records"></a>
 
-Todos los tipos de registro excepto Etiqueta se pueden fusionar:
-seleccione dos registros del mismo tipo (ctrl/cmd+clic en una lista) y
-luego Fusionar. Elija cuál sobrevive: se conservan sus propios campos
-definitorios (nombre, título, fecha, etc., según el tipo) y se descartan
-los del otro, mientras que los elementos con forma de lista, como notas,
-citas, objetos multimedia y atributos, se combinan a partir de ambos.
-Todas las demás referencias al registro que no sobrevivió se redirigen al
-que sí lo hizo antes de eliminarlo. Familia es el único tipo en el que
-los dos registros que se fusionan pueden discrepar en un progenitor;
-cuando ocurre, se le pregunta, por cada rol (padre/madre), qué lado
-conservar. Las etiquetas no tienen ruta de fusión en el propio Gramps,
-así que la fusión de dos etiquetas se hace en el cliente: todo lo
-etiquetado con la etiqueta descartada se vuelve a etiquetar con la
-superviviente, y después se elimina la descartada.
+Todos los tipos de registro salvo Etiqueta pueden fusionarse: seleccione
+dos registros del mismo tipo (ctrl/cmd+clic en una lista) y después
+Fusionar.
+
+### Qué registro se conserva <a id="which-record-survives"></a>
+
+Elija cuál se conserva. Se mantienen sus campos definitorios (nombre,
+título, fecha, etc., según el tipo) y se descartan los del otro, mientras
+que lo que tiene forma de lista, como notas, citas, multimedia y
+atributos, se combina de ambos.
+
+### Referencias al registro fusionado <a id="references-to-the-merged-record"></a>
+
+Todas las demás referencias al registro que no se conserva se redirigen al
+que sí se conserva, antes de eliminarlo.
+
+### Familias con padres distintos <a id="families-with-different-parents"></a>
+
+Familia es el único tipo cuyos dos registros pueden discrepar en un
+progenitor. Cuando ocurre, se le pregunta, por función (padre/madre), qué
+lado conservar.
+
+### Fusionar etiquetas <a id="merging-tags"></a>
+
+Gramps no tiene forma de fusionar etiquetas, así que la aplicación lo hace
+por su cuenta: todo lo etiquetado con la etiqueta descartada pasa a
+llevar la que se conserva, y la descartada se elimina después.
 
 ## Ver el historial de ediciones <a id="viewing-edit-history"></a>
 
-Cada registro tiene un botón Historia junto a sus enlaces
-Mapa/Cronograma/Gráfico. Abre un registro de los cambios de ese registro:
-quién hizo cada uno, cuándo y si fue una adición, una actualización o una
-eliminación, del más reciente al más antiguo, página a página. Haga clic
-en cualquier entrada para ver exactamente qué cambió: una comparación
-campo por campo del antes y el después, no solo el hecho de que algo
-cambió. Es el complemento a posteriori de la sincronización en vivo
-(véase [Arquitectura](Architecture.es#live-sync)), que solo muestra las
-ediciones a medida que llegan; ambos leen del mismo registro de
-transacciones de `gramps-web-api`.
+Cada registro tiene un botón Historial junto a sus enlaces de
+Mapa/Cronología/Grafo. Abre un registro de los cambios de ese registro
+(quién hizo cada uno, cuándo, y si fue un alta, una modificación o un
+borrado), del más reciente al más antiguo, página a página.
 
-Todavía no hay deshacer: revertir un cambio significa volver a editar el
-registro a mano. Consulte
-[Hoja de ruta y limitaciones conocidas](Roadmap.es) para ver en qué punto
-está.
+Haga clic en cualquier entrada para ver exactamente qué cambió: una
+comparación antes/después campo por campo, no solo el hecho de que algo
+cambió.
 
-## Carencias transversales <a id="cross-cutting-gaps"></a>
+Es el complemento a posteriori de la sincronización en vivo (véase
+[Arquitectura](Architecture.es#live-sync)), que solo muestra las ediciones a
+medida que llegan. Ambos leen del mismo registro de transacciones de
+`gramps-web-api`.
 
-- **Los campos GrampsType son en su mayoría texto libre.** El tipo de
-  relación de Familia, y el propio `type` de Atributo/Url, tienen un
-  desplegable real con autocompletado según la lista de valores conocidos
-  de Gramps. Los demás campos GrampsType se pueden editar como texto
-  simple, solo que todavía sin ese autocompletado ni validación.
-- **Las ediciones simultáneas se detectan, no se fusionan.** Si un
-  registro cambió en el servidor después de abrir su formulario de
-  edición (otra persona, u otra pestaña suya), el guardado se rechaza con
-  un error en lugar de sobrescribir sin avisar el cambio ajeno. Todavía no
-  hay forma de ver qué cambió ni de fusionar las dos ediciones; solo queda
-  volver a abrirlo y rehacer la suya.
+### Todavía no hay deshacer <a id="no-undo-yet"></a>
 
-Consulte [Hoja de ruta y limitaciones conocidas](Roadmap.es) para ver en qué
-punto del trabajo activo están estas carencias.
+Revertir un cambio significa volver a editar el registro a mano. Vea
+[Hoja de ruta y limitaciones conocidas](Roadmap.es) para saber cómo va.
+
+## Carencias generales <a id="cross-cutting-gaps"></a>
+
+### Los campos GrampsType son sobre todo texto libre <a id="grampstype-fields-are-mostly-free-text"></a>
+
+El tipo de relación de una familia, y el propio `type` de Atributo/URL,
+tienen una lista desplegable real con autocompletado según la lista de
+valores conocidos de Gramps. Los demás campos GrampsType se editan como
+texto plano, solo que todavía sin ese autocompletado ni validación.
+
+### Las ediciones simultáneas se detectan, no se fusionan <a id="concurrent-edits-are-caught-not-merged"></a>
+
+Si un registro cambió en el servidor después de que abriera su formulario
+de edición (otra persona, u otra pestaña suya), el guardado se rechaza con
+un error en lugar de sobrescribir sin avisar el cambio ajeno. Todavía no
+hay forma de ver qué cambió ni de fusionar las dos ediciones; tiene que
+volver a abrir el formulario y rehacer la suya.
+
+Vea [Hoja de ruta y limitaciones conocidas](Roadmap.es) para saber en qué
+punto está el trabajo sobre esto.

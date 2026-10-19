@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3bfd0750726e -->
+<!-- translated-from-sha: 4ae7d0aff9c5 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -41,142 +41,201 @@ soit la profondeur atteinte (voir
 
 ## Éditer <a id="editing"></a>
 
-Cliquer sur le bouton de modification de n'importe quelle fiche ouvre
-son formulaire d'édition complet pour les propres détails de cette
-fiche (un nom, une date, une description) ou ses connexions avec
-d'autres fiches — exactement comment un enfant est apparenté à ses
-parents, par exemple.
+### Formulaires d'édition complets <a id="full-editing-forms"></a>
 
-Pour des changements plus petits et quotidiens, les boutons « + » et
-« − » sont un raccourci : attacher une citation, une photo ou une
-personne existante sans ouvrir un formulaire complet, ou en retirer une
-déjà liée. Ils ne changent que ce à quoi une fiche est connectée, pas
-les propres détails de la fiche. Le « + » de chaque section se trouve
-juste à côté de son titre (survolez-le pour voir ce qu'il ajoute, par
-ex. « Ajouter un enfant »), de sorte qu'une fiche aux sections
-majoritairement vides reste compacte. Les étiquettes s'affichent elles
-aussi sur la ligne de leur titre, à côté de leur propre « + ».
+Cliquer sur le bouton d'édition d'un enregistrement ouvre son formulaire
+d'édition complet, pour les informations propres de l'enregistrement (un
+nom, une date, une description) ou ses liens avec d'autres
+enregistrements : par exemple la relation exacte d'un enfant avec ses
+parents.
+
+### Liens rapides avec « + » et « − » <a id="quick-links-with--and-"></a>
+
+Pour les petits changements du quotidien, les boutons « + » et « − » sont
+un raccourci : rattacher une citation, une photo ou une personne
+existante sans ouvrir de formulaire complet, ou en retirer une déjà liée.
+Ils ne changent que ce à quoi un enregistrement est relié, pas ses propres
+informations.
+
+Le « + » de chaque section se trouve juste à côté de son titre
+(survolez-le pour voir ce qu'il ajoute, par exemple « Ajouter un
+enfant »), si bien qu'un enregistrement aux sections presque vides reste
+compact. Les étiquettes sont aussi affichées sur la ligne de leur titre, à
+côté de leur propre « + ».
 
 ## Ce qui est entièrement modifiable aujourd'hui <a id="whats-fully-editable-today"></a>
 
-Les fiches **Person** et **Family** sont les plus complètes, avec une
-exception notable : les ordinances mormones (LDS) sont entièrement en
-lecture seule — aucune modification, ajout, ou détachement.
+Les enregistrements **Personne** et **Famille** sont les plus complets,
+avec une exception notable : les ordonnances SDJ sont entièrement en
+lecture seule, sans modification, ajout ni détachement.
 
 ## Ce qui est partiellement modifiable, par type <a id="whats-partially-editable-by-type"></a>
 
-- **Place** — la hiérarchie englobante/parente d'un lieu peut
-  désormais être remplie via une recherche Wikidata (rechercher par
-  nom, confirmer une correspondance, et cela crée ou lie la chaîne
-  ville/comté/région/pays avec les propres coordonnées de chaque
-  niveau) ; il n'y a toujours aucun moyen d'ajouter, retirer, ou
-  réordonner un lieu englobant à la main, indépendamment de Wikidata.
-  Le champ Type de chaque niveau est aussi deviné depuis Wikidata,
-  depuis une table couvrant environ 2700 classes de division
-  administrative et d'agglomération à travers la plupart des pays (pas
-  seulement la chaîne ville/comté/région/pays à l'américaine) ; une
-  classe non reconnue laisse quand même Type vide sur l'écran de
-  confirmation, à remplir à la main. Chaque niveau créé par la
-  recherche obtient un titre descriptif qui inclut ses ancêtres
-  confirmés (par ex. « Marion County, Indiana, United States »), pas
-  seulement son propre nom nu — son champ de nom sous-jacent reste le
-  nom nu, pour qu'une recherche ultérieure puisse encore le reconnaître
-  comme le même lieu. L'éditeur d'un tout nouveau lieu demande d'abord
-  s'il faut l'ajouter manuellement ou depuis Wikidata, plutôt que de
-  montrer la recherche comme un simple champ de plus parmi les
-  manuels ; un lieu déjà enregistré, en cours de nouvelle édition,
-  garde plutôt la recherche comme un simple bouton d'enrichissement.
-  Cette même recherche peut aussi optionnellement récupérer un contour
-  depuis Wikidata (une case à cocher sur l'écran de confirmation,
-  activée par défaut) — pour chaque niveau nouvellement créé *et* pour
-  le lieu ajouté lui-même — pour que la carte montre sa véritable
-  frontière plutôt qu'une simple épingle à ses coordonnées — attaché de
-  la même façon qu'une forme de carte dessinée à la main, donc
-  modifiable/supprimable ensuite depuis la vue Media comme toute autre
-  pièce jointe, et colorée selon le type du lieu et son identifiant
-  Wikidata pour que différents lieux n'aient pas tous le même
-  remplissage par défaut. Les niveaux existants/réutilisés dans la
-  hiérarchie n'en reçoivent pas un rétroactivement. Le propre nom
-  (principal) d'un lieu peut désormais porter une date et une langue,
-  le même éditeur de date utilisé pour les événements et les
-  citations — c'est ce que lit la visibilité basée sur la date de la
-  fonctionnalité de superposition de carte (voir
-  [Cartes](Maps.fr#when-an-overlay-appears)). Toujours manquant : les
-  noms alternatifs (ajouter/modifier/retirer — la liste `alt_names`
-  d'un lieu s'affiche en lecture seule mais n'a pas d'éditeur ; chaque
-  entrée est son propre nom avec sa propre date/langue, par ex. pour
-  enregistrer un nom plus ancien et l'époque à laquelle il s'appliquait),
-  les emplacements historiques, et le code.
-- **Note** — manquant : la mise en forme du texte/les liens (les notes
-  sont uniquement du texte brut), et l'indicateur de format
-  (Continu/Formaté).
-- **Media** — la description, la date, et la confidentialité sont
-  modifiables via un bouton Modifier ; le fichier lui-même, son type,
-  et sa somme de contrôle restent dérivés côté serveur à partir de
-  l'envoi. Les attributs, citations, notes, et étiquettes sont déjà
-  modifiables via les mêmes sections de fiches liées que tout autre
-  type de fiche utilise. Les photos s'ouvrent déjà en pleine taille au
-  clic ; un élément Media (ou Output) dont le fichier est un PDF, une
-  vidéo, un clip audio, un SVG, ou un format textuel (HTML, JSON, texte
-  brut, CSV, GEDCOM, KML/XML, …) obtient à la place un bouton Voir à
-  côté, ouvrant le même fichier dans le navigateur plutôt que d'exiger
-  un téléchargement. Les aperçus HTML s'affichent dans un bac à sable
-  (aucun script) pour que la mise en forme d'un rapport généré
-  s'affiche sans jamais rien exécuter dedans (bien qu'aucune ressource
-  qu'il lie par chemin relatif ne se charge, puisque seul ce fichier
-  est disponible, pas un dossier de fichiers frères).
+### Lieu <a id="place"></a>
 
-## Fusionner des fiches en double <a id="merging-duplicate-records"></a>
+#### Lieux englobants depuis Wikidata <a id="enclosing-places-from-wikidata"></a>
 
-Tout type de fiche sauf Étiquette peut être fusionné : sélectionner
-deux fiches du même type (ctrl/cmd-clic dans une liste), puis
-Fusionner. Choisir laquelle survit — ses propres champs définissants
-(nom, titre, date, etc., selon le type) sont conservés et ceux de
-l'autre sont abandonnés, tandis que les éléments de type liste comme
-les notes, citations, médias, et attributs sont combinés des deux. Toute
-autre référence à la fiche qui n'a pas survécu est redirigée vers celle
-qui a survécu avant sa suppression. Family est le seul type qui peut
-présenter un désaccord sur un parent entre les deux fiches fusionnées ;
-quand cela arrive, il est demandé, par rôle (père/mère), quel côté
-garder. Les Étiquettes n'ont pas de chemin de fusion dans Gramps
-lui-même, fusionner deux étiquettes est donc géré côté client à la
-place — tout ce qui portait l'étiquette abandonnée est réétiqueté avec
-la survivante, qui est ensuite supprimée.
+La hiérarchie des lieux englobants d'un lieu peut être remplie par une
+recherche sur Wikidata : cherchez par nom, confirmez une correspondance,
+et la chaîne ville/comté/État/pays est créée ou reliée, chaque niveau avec
+ses propres coordonnées. Il n'existe toujours aucun moyen d'ajouter, de
+retirer ou de réordonner à la main un lieu englobant, indépendamment de
+Wikidata.
 
-## Consulter l'historique des modifications <a id="viewing-edit-history"></a>
+#### Types de lieu <a id="place-types"></a>
 
-Chaque fiche a un bouton Historique à côté de ses liens
-Carte/Chronologie/Graphe. Il ouvre un journal des propres
-modifications de cette fiche — qui a fait chacune, quand, et si c'était
-un ajout, une mise à jour, ou une suppression — du plus récent au plus
-ancien, une page à la fois. Cliquer sur une entrée pour voir exactement
-ce qui a changé : une comparaison avant/après champ par champ, pas
-seulement le fait que quelque chose a changé. C'est le complément a
-posteriori à la synchronisation en direct (voir
-[Architecture](Architecture.fr#live-sync)), qui ne montre que les
-modifications au moment où elles arrivent ; les deux lisent le même
-journal de transactions de `gramps-web-api`.
+Le champ Type de chaque niveau est aussi déduit de Wikidata, d'après une
+table d'environ 2700 classes de divisions administratives et d'habitats
+couvrant la plupart des pays (pas seulement le schéma américain
+ville/comté/État/pays). Une classe non reconnue laisse le Type vide sur
+l'écran de confirmation, à remplir à la main.
 
-Il n'y a pas encore d'annulation — annuler une modification signifie
-rééditer la fiche à la main pour revenir en arrière. Voir
-[Feuille de route et limitations connues](Roadmap.fr) pour l'état de la
-question.
+#### Titres des lieux recherchés <a id="titles-for-looked-up-places"></a>
+
+Chaque niveau créé par la recherche reçoit un titre descriptif incluant
+ses lieux englobants confirmés (par exemple « Marion County, Indiana,
+United States »), pas seulement son nom seul. Son champ de nom sous-jacent
+reste le nom seul, pour qu'une recherche ultérieure puisse encore le
+reconnaître comme le même lieu.
+
+#### Ajouter un nouveau lieu <a id="adding-a-new-place"></a>
+
+L'éditeur d'un tout nouveau lieu demande d'abord s'il faut l'ajouter
+manuellement ou depuis Wikidata, au lieu d'afficher la recherche comme un
+champ de plus parmi les champs manuels. Un lieu déjà enregistré qu'on
+modifie à nouveau garde la recherche sous forme de simple bouton
+d'enrichissement.
+
+#### Contours depuis Wikidata <a id="outlines-from-wikidata"></a>
+
+La même recherche peut aussi récupérer un contour sur Wikidata (une case à
+cocher sur l'écran de confirmation, activée par défaut), pour chaque
+niveau nouvellement créé *et* pour le lieu ajouté. La carte montre alors
+la vraie frontière du lieu au lieu d'une simple épingle à ses coordonnées.
+
+Le contour est rattaché de la même façon qu'une forme dessinée à la main
+sur la carte, il peut donc ensuite être modifié ou retiré depuis la vue
+Médias comme n'importe quelle autre pièce jointe. Il est coloré selon le
+type du lieu et son ID Wikidata, pour que les lieux n'aient pas tous le
+même remplissage. Les niveaux de la hiérarchie qui existaient déjà, ou qui
+ont été réutilisés, n'en reçoivent pas.
+
+#### Noms de lieu datés <a id="dated-place-names"></a>
+
+Le nom propre (principal) d'un lieu peut porter une date et une langue,
+avec le même éditeur de date que les événements et les citations. C'est
+ce que lit la visibilité par date des superpositions de carte (voir
+[Cartes](Maps.fr#when-an-overlay-appears)).
+
+#### Ce qui manque encore <a id="still-missing"></a>
+
+- Noms alternatifs : la liste `alt_names` d'un lieu est affichée en
+  lecture seule, sans moyen d'ajouter, de modifier ou de retirer des
+  entrées. Chaque entrée est un nom avec sa propre date et sa propre
+  langue, par exemple pour consigner un ancien nom et l'époque où il
+  s'appliquait.
+- Emplacements historiques.
+- Code.
+
+### Note
+
+Manquent : la mise en forme du texte et les liens (les notes sont du texte
+brut uniquement), et l'indicateur de format (Fluide/Formaté).
+
+### Média <a id="media"></a>
+
+#### Ce qui est modifiable <a id="what-you-can-edit"></a>
+
+La description, la date et la confidentialité se modifient avec un bouton
+Modifier. Le fichier lui-même, son type et sa somme de contrôle restent
+tels que le serveur les a tirés du téléversement. Les attributs,
+citations, notes et étiquettes se modifient avec les mêmes sections
+d'enregistrements liés que tous les autres types d'enregistrement.
+
+#### Afficher les fichiers dans le navigateur <a id="viewing-files-in-the-browser"></a>
+
+Les photos s'ouvrent en taille réelle au clic. Un élément Médias (ou
+Sortie) dont le fichier est un PDF, une vidéo, un son, un SVG ou un format
+de type texte (HTML, JSON, texte brut, CSV, GEDCOM, KML/XML, ...) a à la
+place un bouton Afficher, qui ouvre le fichier dans le navigateur au lieu
+d'obliger à le télécharger.
+
+Les aperçus HTML sont affichés de façon isolée (sans scripts), pour que la
+mise en forme d'un rapport généré s'affiche sans jamais rien y exécuter.
+Les ressources liées par un chemin relatif ne se chargent toutefois pas,
+puisque seul ce fichier est disponible, pas un dossier de fichiers voisins.
+
+## Fusionner les enregistrements en double <a id="merging-duplicate-records"></a>
+
+Tous les types d'enregistrement sauf Étiquette peuvent être fusionnés :
+sélectionnez deux enregistrements du même type (ctrl/cmd+clic dans une
+liste), puis Fusionner.
+
+### Quel enregistrement est conservé <a id="which-record-survives"></a>
+
+Choisissez celui qui est conservé. Ses propres champs définitoires (nom,
+titre, date, etc., selon le type) sont gardés et ceux de l'autre écartés,
+tandis que ce qui a la forme d'une liste, comme les notes, citations,
+médias et attributs, est combiné à partir des deux.
+
+### Références à l'enregistrement fusionné <a id="references-to-the-merged-record"></a>
+
+Toutes les autres références à l'enregistrement qui n'est pas conservé
+sont redirigées vers celui qui l'est, avant sa suppression.
+
+### Familles aux parents différents <a id="families-with-different-parents"></a>
+
+Famille est le seul type dont les deux enregistrements peuvent diverger
+sur un parent. Dans ce cas, on vous demande, par rôle (père/mère), quel
+côté garder.
+
+### Fusionner des étiquettes <a id="merging-tags"></a>
+
+Gramps ne sait pas fusionner des étiquettes, l'application s'en charge
+donc elle-même : tout ce qui porte l'étiquette écartée reçoit celle qui
+est conservée, puis l'étiquette écartée est supprimée.
+
+## Voir l'historique des modifications <a id="viewing-edit-history"></a>
+
+Chaque enregistrement a un bouton Historique à côté de ses liens
+Carte/Chronologie/Graphe. Il ouvre le journal des modifications de cet
+enregistrement (qui a fait chacune, quand, et s'il s'agissait d'un ajout,
+d'une modification ou d'une suppression), du plus récent au plus ancien,
+page par page.
+
+Cliquez sur une entrée pour voir exactement ce qui a changé : une
+comparaison avant/après champ par champ, pas seulement le fait que
+quelque chose a changé.
+
+C'est le complément a posteriori de la synchronisation en direct (voir
+[Architecture](Architecture.fr#live-sync)), qui ne montre les modifications
+qu'à leur arrivée. Les deux lisent le même journal de transactions de
+`gramps-web-api`.
+
+### Pas encore d'annulation <a id="no-undo-yet"></a>
+
+Revenir sur un changement veut dire remodifier l'enregistrement à la main.
+Voir [Feuille de route et limitations connues](Roadmap.fr) pour l'état
+d'avancement.
 
 ## Lacunes transversales <a id="cross-cutting-gaps"></a>
 
-- **Les champs GrampsType sont surtout du texte libre.** Le type de
-  relation de Family, et le propre `type` de Attribute/Url, ont un
-  vrai menu déroulant avec autocomplétion contre la liste de valeurs
-  connues de Gramps. Les autres champs GrampsType sont fonctionnellement
-  modifiables comme texte brut, simplement sans cette autocomplétion
-  ou validation pour l'instant.
-- **Les modifications concurrentes sont détectées, pas fusionnées.**
-  Si une fiche a changé sur le serveur après l'ouverture de son
-  formulaire d'édition — par quelqu'un d'autre, ou un autre onglet
-  personnel — l'enregistrement est refusé avec une erreur plutôt que
-  d'écraser silencieusement leur modification. Il n'y a toujours aucun
-  moyen de voir ce qui a changé ou de fusionner les deux modifications ;
-  il faut simplement rouvrir et refaire la sienne.
+### Les champs GrampsType sont surtout du texte libre <a id="grampstype-fields-are-mostly-free-text"></a>
 
-Voir [Feuille de route et limitations connues](Roadmap.fr) pour l'état de
-ces points en termes de travail actif.
+Le type de relation d'une famille, et le propre `type` d'Attribut/URL, ont
+une vraie liste déroulante avec autocomplétion d'après la liste des
+valeurs connues de Gramps. Les autres champs GrampsType se modifient comme
+du texte brut, simplement sans cette autocomplétion ni validation pour
+l'instant.
+
+### Les modifications simultanées sont détectées, pas fusionnées <a id="concurrent-edits-are-caught-not-merged"></a>
+
+Si un enregistrement a changé sur le serveur après que vous avez ouvert
+son formulaire (par quelqu'un d'autre, ou dans un autre de vos onglets),
+l'enregistrement est refusé avec une erreur au lieu d'écraser en silence
+l'autre modification. Il n'existe toujours aucun moyen de voir ce qui a
+changé ou de fusionner les deux modifications ; il faut rouvrir le
+formulaire et refaire la vôtre.
+
+Voir [Feuille de route et limitations connues](Roadmap.fr) pour l'état
+d'avancement de ces points.
