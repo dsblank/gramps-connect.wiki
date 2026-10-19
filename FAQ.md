@@ -120,6 +120,6 @@ touched by two requests at once no matter how many tabs you have open.
 ## Where do I ask questions or report a problem?
 
 Discussion happens on the
-[Gramps Discourse forum](https://gramps.discourse.group/); issues and pull
+[Gramps Discourse forum](https://gramps.discourse.group/c/gramps-connect/35); issues and pull
 requests against the [gramps-connect repo](https://github.com/dsblank/gramps-connect)
 are welcome. See [Development](Development#contributing).

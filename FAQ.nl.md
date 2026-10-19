@@ -138,6 +138,6 @@ hoeveel tabbladen u ook open hebt.
 ## Waar stel ik vragen of meld ik een probleem? <a id="where-do-i-ask-questions-or-report-a-problem"></a>
 
 De discussie vindt plaats op het
-[Gramps Discourse-forum](https://gramps.discourse.group/); issues en pull
+[Gramps Discourse-forum](https://gramps.discourse.group/c/gramps-connect/35); issues en pull
 requests voor de [gramps-connect-repository](https://github.com/dsblank/gramps-connect)
 zijn welkom. Zie [Ontwikkeling](Development.nl#contributing).

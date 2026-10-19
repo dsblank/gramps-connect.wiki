@@ -148,7 +148,7 @@ d'onglets ouverts.
 ## Où puis-je poser des questions ou signaler un problème ? <a id="where-do-i-ask-questions-or-report-a-problem"></a>
 
 Les discussions ont lieu sur le
-[forum Discourse de Gramps](https://gramps.discourse.group/) ; les
+[forum Discourse de Gramps](https://gramps.discourse.group/c/gramps-connect/35) ; les
 issues et pull requests contre le
 [dépôt gramps-connect](https://github.com/dsblank/gramps-connect) sont
 les bienvenues. Voir [Développement](Development.fr#contributing).

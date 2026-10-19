@@ -137,7 +137,7 @@ peticiones a la vez, por muchas pestañas que tenga abiertas.
 ## ¿Dónde hago preguntas o informo de un problema? <a id="where-do-i-ask-questions-or-report-a-problem"></a>
 
 Las conversaciones tienen lugar en el
-[foro Discourse de Gramps](https://gramps.discourse.group/); las
+[foro Discourse de Gramps](https://gramps.discourse.group/c/gramps-connect/35); las
 incidencias y pull requests en el
 [repositorio de gramps-connect](https://github.com/dsblank/gramps-connect)
 son bienvenidas. Véase [Desarrollo](Development.es#contributing).

@@ -142,7 +142,7 @@ offen sind.
 ## Wo stelle ich Fragen oder melde ein Problem? <a id="where-do-i-ask-questions-or-report-a-problem"></a>
 
 Diskussionen finden im
-[Gramps-Discourse-Forum](https://gramps.discourse.group/) statt; Issues
+[Gramps-Discourse-Forum](https://gramps.discourse.group/c/gramps-connect/35) statt; Issues
 und Pull Requests gegen das
 [gramps-connect-Repository](https://github.com/dsblank/gramps-connect)
 sind willkommen. Siehe [Entwicklung](Development.de#contributing).

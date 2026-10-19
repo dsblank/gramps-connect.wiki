@@ -50,4 +50,4 @@ Gramps XML（`.gramps`）和 GEDCOM（`.ged`）——与 Gramps 桌面版和 gra
 
 ## 我在哪里提问或报告问题？ <a id="where-do-i-ask-questions-or-report-a-problem"></a>
 
-讨论在 [Gramps Discourse 论坛](https://gramps.discourse.group/)上进行；欢迎向 [gramps-connect 仓库](https://github.com/dsblank/gramps-connect)提交 issue 和 pull request。见[开发](Development.zh_CN#contributing)。
+讨论在 [Gramps Discourse 论坛](https://gramps.discourse.group/c/gramps-connect/35)上进行；欢迎向 [gramps-connect 仓库](https://github.com/dsblank/gramps-connect)提交 issue 和 pull request。见[开发](Development.zh_CN#contributing)。
