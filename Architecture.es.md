@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 70c5e562026c -->
+<!-- translated-from-sha: 3a0d3a4f9ab3 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Français](Architecture.fr) · [Nederlands](Architecture.nl) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -62,7 +62,7 @@ estilo WebSocket ni captura de cambios específica de Postgres, solo un
 *cualquier* backend `gramps-web-api`, no solo con uno basado en Postgres.
 Así es como funciona en realidad que «otra persona corrige una fecha y su
 pantalla se actualiza sola» (véase la
-[Descripción general](Overview.es#working-together)), y también es como los
+[Trabajar en equipo](Working-Together.es#changes-appear-as-they-happen)), y también es como los
 [entornos de prueba de desarrollo](Development.es#dev-fixtures) pueden
 ejercitar la sincronización sin necesitar una instancia real de Postgres:
 incluso los que usan SQLite simple la admiten, porque es solo un sondeo.

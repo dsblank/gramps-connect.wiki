@@ -33,7 +33,7 @@ Pick a record from a list, and everything related to it — events, family,
 photos, notes, sources — appears alongside it. Click into any of those and
 its own details open below, while the list and your original selection
 stay where they were, however deep you go (see
-[Overview](Overview#exploring-your-tree)).
+[Search and Filters](Search-and-Filters#drilling-down-without-losing-your-place)).
 
 ## Editing
 
@@ -84,7 +84,7 @@ exception: LDS ordinances are fully read-only — no edit, add, or detach.
   hierarchy don't get one retrofitted. A place's
   own (primary) name can now carry a date and language, the same date
   editor used for events and citations — this is what the map overlay
-  feature's date-based visibility reads (see [Overview](Overview#exploring-your-tree)).
+  feature's date-based visibility reads (see [Maps](Maps#when-an-overlay-appears)).
   Still missing: alternate names (add/edit/remove — a place's `alt_names`
   list is displayed read-only but has no editor; each entry is its own name
   with its own date/language, e.g. for recording an older name and the era

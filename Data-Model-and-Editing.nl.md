@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dbbd994cc1b0 -->
+<!-- translated-from-sha: 3bfd0750726e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -35,7 +35,7 @@ Kies een record uit een lijst, en alles wat ermee verband houdt —
 gebeurtenissen, gezin, foto's, notities, bronnen — verschijnt ernaast.
 Klik op een daarvan en de eigen details ervan openen zich eronder,
 terwijl de lijst en uw oorspronkelijke selectie blijven waar ze waren,
-hoe diep u ook gaat (zie [Overzicht](Overview.nl#exploring-your-tree)).
+hoe diep u ook gaat (zie [Zoeken en filters](Search-and-Filters.nl#drilling-down-without-losing-your-place)).
 
 ## Bewerken <a id="editing"></a>
 
@@ -95,7 +95,7 @@ niet bewerken, toevoegen of loskoppelen.
   naam van een plaats kan nu een datum en taal hebben, met dezelfde
   datumeditor als voor gebeurtenissen en citaten — dit is wat de
   datumafhankelijke zichtbaarheid van kaartoverlays leest (zie
-  [Overzicht](Overview.nl#exploring-your-tree)). Nog ontbrekend: alternatieve
+  [Kaarten](Maps.nl#when-an-overlay-appears)). Nog ontbrekend: alternatieve
   namen (toevoegen/bewerken/verwijderen — de lijst `alt_names` van een
   plaats wordt alleen-lezen getoond maar heeft geen editor; elk item is een
   eigen naam met een eigen datum/taal, bijv. om een oudere naam vast te

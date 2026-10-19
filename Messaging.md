@@ -120,7 +120,7 @@ username with no resolvable name just displays as-is.
 A discussion is an ordinary Gramps `Note`, marked with a custom note type
 ("topic" — the name in the underlying data, from before "Discussion"
 became the name shown in the app) so it can be told apart from a regular
-note or an auto-generated [life story](Overview#telling-the-story) — the
+note or an auto-generated [life story](Stories-and-Photos#life-stories) — the
 same trick used to keep those two out of each other's way. Its title and
 description live in the note's own text as a small JSON object rather
 than free text, the same way a generated story's text holds its own

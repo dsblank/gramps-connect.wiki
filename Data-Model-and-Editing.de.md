@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dbbd994cc1b0 -->
+<!-- translated-from-sha: 3bfd0750726e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -36,7 +36,7 @@ Einen Datensatz aus einer Liste auswählen, und alles Zugehörige —
 Ereignisse, Familie, Fotos, Notizen, Quellen — erscheint daneben. In
 eines davon klicken, öffnet dessen eigene Details darunter, während die
 Liste und die ursprüngliche Auswahl dort bleiben, wo sie waren, egal wie
-tief man geht (siehe [Übersicht](Overview.de#exploring-your-tree)).
+tief man geht (siehe [Suche und Filter](Search-and-Filters.de#drilling-down-without-losing-your-place)).
 
 ## Bearbeiten <a id="editing"></a>
 
@@ -100,7 +100,7 @@ schreibgeschützt — kein Bearbeiten, Hinzufügen oder Loslösen.
   tragen, mit demselben Datumseditor, den Ereignisse und Fundstellen
   verwenden — das ist es, was die datumsbasierte Sichtbarkeit der
   Kartenüberlagerungs-Funktion ausliest (siehe
-  [Übersicht](Overview.de#exploring-your-tree)). Weiterhin fehlend:
+  [Karten](Maps.de#when-an-overlay-appears)). Weiterhin fehlend:
   alternative Namen (Hinzufügen/Bearbeiten/Entfernen — die eigene
   `alt_names`-Liste eines Orts wird schreibgeschützt angezeigt, hat aber
   keinen Editor; jeder Eintrag ist ein eigener Name mit eigenem

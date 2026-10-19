@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 70c5e562026c -->
+<!-- translated-from-sha: 3a0d3a4f9ab3 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es) · [Français](Architecture.fr) · [Nederlands](Architecture.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -21,7 +21,7 @@ Gramps Connect 是一个 React 前端（`app/`），通过 REST API 与 `gramps-
 
 客户端以较短的间隔轮询 `gramps-web-api` 已有的 `GET /api/transactions/history/` 端点（它本来就提供的对象编辑审计/撤销日志，并非为此新增）。对于该端点报告为已更改的每个对象，Gramps Connect 都会重新获取，并只修补本地缓存中的那一行。
 
-这刻意保持简单：不需要 WebSocket 式的持久连接，也不需要 Postgres 特有的变更数据捕获，只需一个定时执行的普通带认证 `GET`——因此它适用于*任何* `gramps-web-api` 后端，而不仅仅是基于 Postgres 的后端。“别人更正了一个日期，您的屏幕会自动更新”（见[概览](Overview.zh_CN#working-together)）正是这样实现的；这也是[开发测试环境](Development.zh_CN#dev-fixtures)无需真正的 Postgres 实例就能测试同步的原因——即使是纯 SQLite 的环境也支持，因为这只是一次轮询。
+这刻意保持简单：不需要 WebSocket 式的持久连接，也不需要 Postgres 特有的变更数据捕获，只需一个定时执行的普通带认证 `GET`——因此它适用于*任何* `gramps-web-api` 后端，而不仅仅是基于 Postgres 的后端。“别人更正了一个日期，您的屏幕会自动更新”（见[协作](Working-Together.zh_CN#changes-appear-as-they-happen)）正是这样实现的；这也是[开发测试环境](Development.zh_CN#dev-fixtures)无需真正的 Postgres 实例就能测试同步的原因——即使是纯 SQLite 的环境也支持，因为这只是一次轮询。
 
 实时同步*尚未*实现的功能：没有在线状态层（谁正在查看或编辑什么），也没有面向用户的历史浏览器——见[路线图与已知限制](Roadmap.zh_CN)。
 

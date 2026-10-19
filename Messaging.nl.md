@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f0e3cca9489d -->
+<!-- translated-from-sha: c14a151d9ae9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Messaging) · [Deutsch](Messaging.de) · [Español](Messaging.es) · [Français](Messaging.fr) · [简体中文](Messaging.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -138,7 +138,7 @@ Een discussie is een gewone Gramps-`Note`, gemarkeerd met een aangepast
 notitietype ("topic" — de naam in de onderliggende gegevens, van voordat
 "Discussie" de naam werd die in de app wordt getoond), zodat hij kan
 worden onderscheiden van een gewone notitie of een automatisch
-gegenereerd [levensverhaal](Overview.nl#telling-the-story) — dezelfde truc
+gegenereerd [levensverhaal](Stories-and-Photos.nl#life-stories) — dezelfde truc
 die wordt gebruikt om die twee uit elkaars vaarwater te houden. De titel
 en beschrijving staan in de eigen tekst van de notitie als een klein
 JSON-object in plaats van vrije tekst, op dezelfde manier als de tekst

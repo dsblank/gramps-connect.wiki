@@ -55,7 +55,7 @@ no Postgres-specific change-data-capture is required, just a plain
 authenticated `GET` on a timer — so it works against *any* `gramps-web-api`
 backend, not only a Postgres-backed one. It's how "someone else corrects a
 date and your screen updates on its own" (see
-[Overview](Overview#working-together)) actually works, and it's also how
+[Working Together](Working-Together#changes-appear-as-they-happen)) actually works, and it's also how
 the [dev fixtures](Development#dev-fixtures) can exercise sync without
 needing a real Postgres instance — even the plain-SQLite ones support it,
 since it's just a poll.

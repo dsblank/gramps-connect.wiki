@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dbbd994cc1b0 -->
+<!-- translated-from-sha: 3bfd0750726e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -37,7 +37,7 @@ Choisir une fiche dans une liste, et tout ce qui s'y rapporte —
 sur l'un d'eux ouvre ses propres détails en dessous, tandis que la
 liste et la sélection d'origine restent où elles étaient, quelle que
 soit la profondeur atteinte (voir
-[Aperçu](Overview.fr#exploring-your-tree)).
+[Recherche et filtres](Search-and-Filters.fr#drilling-down-without-losing-your-place)).
 
 ## Éditer <a id="editing"></a>
 
@@ -101,7 +101,7 @@ lecture seule — aucune modification, ajout, ou détachement.
   le même éditeur de date utilisé pour les événements et les
   citations — c'est ce que lit la visibilité basée sur la date de la
   fonctionnalité de superposition de carte (voir
-  [Aperçu](Overview.fr#exploring-your-tree)). Toujours manquant : les
+  [Cartes](Maps.fr#when-an-overlay-appears)). Toujours manquant : les
   noms alternatifs (ajouter/modifier/retirer — la liste `alt_names`
   d'un lieu s'affiche en lecture seule mais n'a pas d'éditeur ; chaque
   entrée est son propre nom avec sa propre date/langue, par ex. pour

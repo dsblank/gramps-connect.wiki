@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f0e3cca9489d -->
+<!-- translated-from-sha: c14a151d9ae9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Messaging) · [Español](Messaging.es) · [Français](Messaging.fr) · [Nederlands](Messaging.nl) · [简体中文](Messaging.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -144,7 +144,7 @@ Eine Diskussion ist eine gewöhnliche Gramps-`Note`, markiert mit einem
 eigenen Notiztyp („topic“ — der Name in den zugrunde liegenden Daten,
 von bevor „Diskussion“ zum in der App angezeigten Namen wurde), damit sie
 sich von einer gewöhnlichen Notiz oder einer automatisch erzeugten
-[Lebensgeschichte](Overview.de#telling-the-story) unterscheiden lässt —
+[Lebensgeschichte](Stories-and-Photos.de#life-stories) unterscheiden lässt —
 derselbe Trick, mit dem sich diese beiden gegenseitig aus dem Weg
 gehen. Titel und Beschreibung stehen im eigenen Text der Notiz als
 kleines JSON-Objekt statt als Freitext, genau wie der Text einer

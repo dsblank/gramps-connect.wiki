@@ -1,20 +1,29 @@
-<!-- translated-from-sha: 59a92b4f4646 -->
+<!-- translated-from-sha: 2d86c42d0624 -->
 **[Startseite](Home)**
 
-**Die App nutzen**
+**Erste Schritte**
 - [Übersicht](Overview)
 - [Installation](Installing)
 - [Bereitstellung](Deploying)
-- [Nachrichten](Messaging)
-- [GOQL (erweiterte Suche)](GOQL)
-- [Gramplets & Add-on-Store](Gramplets)
-- [Datenmodell & Bearbeitung](Data-Model-and-Editing)
 - [FAQ](FAQ)
+
+**Die App nutzen**
+- [Gemeinsam arbeiten](Working-Together)
+- [Nachrichten](Messaging)
+- [Suche & Filter](Search-and-Filters)
+- [GOQL (erweiterte Suche)](GOQL)
+- [Diagramme](Charts)
+- [Karten](Maps)
+- [Geschichten & Fotos](Stories-and-Photos)
+- [Datenmodell & Bearbeitung](Data-Model-and-Editing)
+- [Gramplets & Add-on-Store](Gramplets)
+- [Verwaltung & Einstellungen](Administration-and-Settings)
 
 **Mitwirken & Entwicklung**
 - [Architektur](Architecture)
 - [Unter der Haube](Under-the-Hood)
 - [Entwicklung](Development)
+- [Gramplets schreiben](Writing-Gramplets)
 - [Roadmap & Einschränkungen](Roadmap)
 
 ---

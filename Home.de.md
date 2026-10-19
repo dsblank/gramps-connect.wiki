@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c17617055bba -->
+<!-- translated-from-sha: bf55ecbdf44b -->
 <!-- Diese Seite ist eine deutsche Übersetzung von Home.md. Wenn sie
      veraltet aussieht, vergleiche mit der englischen Originalseite. -->
 <!-- wiki-i18n:available-in:start -->
@@ -27,10 +27,21 @@ man sie betreibt oder weiterentwickelt.
 
 ## Die App nutzen <a id="using-the-app"></a>
 
-- **[Übersicht](Overview.de)** — ein Rundgang durch das, was Gramps Connect
-  tatsächlich bietet: Live-Zusammenarbeit, automatisch generierte
-  Lebensgeschichten, Foto-Verschlagwortung, Suche, Diagramme, Karten,
-  Bearbeitung und den Add-on-Katalog.
+- **[Übersicht](Overview.de)** — ein kurzer Rundgang durch das, was Gramps
+  Connect bietet, mit Links zu den Seiten unten.
+- **[Gemeinsam arbeiten](Working-Together.de)** — Live-Änderungen,
+  Bearbeitungsverlauf, Diskussionen sowie geteilte Berichte und Exporte.
+- **[Suche und Filter](Search-and-Filters.de)** — Datensätze finden, den
+  ganzen Stammbaum durchsuchen und Filter ohne Abfragesprache erstellen.
+- **[Diagramme](Charts.de)** — Vorfahren-, Nachkommen-, Fächer- und
+  Generationen-Diagramme und ihr Export.
+- **[Karten](Maps.de)** — Ereignisse auf der Karte, historische Karten,
+  Überlagerungen und die Ortssuche bei Wikidata.
+- **[Geschichten und Fotos](Stories-and-Photos.de)** — Lebensgeschichten, das
+  Familienblog, Fotovergleiche und Foto-Verschlagwortung.
+- **[Verwaltung und Einstellungen](Administration-and-Settings.de)** —
+  Stammbaumeinstellungen für Daten, Namen, Orte und IDs, API-Schlüssel und
+  das Hilfe-Menü.
 - **[Installation (gramps-connect-desktop)](Installing.de)** — den
   Einzelbenutzer-Desktop-Build unter Windows, macOS oder Linux
   herunterladen und ausführen.
@@ -63,6 +74,8 @@ man sie betreibt oder weiterentwickelt.
   abgegrenzt ist.
 - **[Entwicklung](Development.de)** — eine Entwicklungsumgebung einrichten,
   testen und Übersetzungen.
+- **[Gramplets schreiben](Writing-Gramplets.de)** — die Gramplet-API und
+  das Veröffentlichen im Store.
 - **[Roadmap und bekannte Einschränkungen](Roadmap.de)** — was noch fehlt und
   woran aktiv gearbeitet wird.
 

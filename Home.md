@@ -22,9 +22,20 @@ or develop it.
 
 ## Using the app
 
-- **[Overview](Overview)** — a tour of what Gramps Connect actually does:
-  live collaboration, automatically generated life stories, photo tagging,
-  search, charts, maps, editing, and the add-on catalog.
+- **[Overview](Overview)** — a short tour of what Gramps Connect does,
+  with links to the pages below.
+- **[Working Together](Working-Together)** — live changes, edit history,
+  discussions, and shared reports and exports.
+- **[Search and Filters](Search-and-Filters)** — finding records, searching
+  the whole tree, and building filters without a query language.
+- **[Charts](Charts)** — ancestor, descendant, fan and Generations charts,
+  and exporting them.
+- **[Maps](Maps)** — events on the map, historical maps, overlays, and
+  Wikidata place lookup.
+- **[Stories and Photos](Stories-and-Photos)** — life stories, the family
+  blog, photo comparisons and photo tagging.
+- **[Administration and Settings](Administration-and-Settings)** — tree
+  preferences for dates, names, places and IDs, API keys, and the Help menu.
 - **[Installing (gramps-connect-desktop)](Installing)** — download and run
   the single-user desktop build on Windows, macOS, or Linux.
 - **[Deploying](Deploying)** — run the real multi-user, server-hosted
@@ -51,6 +62,8 @@ or develop it.
   gotchas, like what's stored in the browser and how it's scoped.
 - **[Development](Development)** — getting a dev environment running,
   testing, and translations.
+- **[Writing Gramplets](Writing-Gramplets)** — the Gramplet API, and
+  publishing to the Store.
 - **[Roadmap and Known Limitations](Roadmap)** — what's still missing and
   what's actively being worked on.
 

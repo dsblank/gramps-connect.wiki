@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 70c5e562026c -->
+<!-- translated-from-sha: 3a0d3a4f9ab3 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Español](Architecture.es) · [Français](Architecture.fr) · [Nederlands](Architecture.nl) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -66,7 +66,7 @@ funktioniert also gegen *jedes* `gramps-web-api`-Backend, nicht nur
 eines mit Postgres dahinter. So funktioniert tatsächlich „jemand
 anderes korrigiert ein Datum und der eigene Bildschirm aktualisiert
 sich von selbst“ (siehe
-[Übersicht](Overview.de#working-together)), und so können auch die
+[Gemeinsam arbeiten](Working-Together.de#changes-appear-as-they-happen)), und so können auch die
 [Dev-Fixtures](Development.de#dev-fixtures) Synchronisierung ausüben, ohne
 eine echte Postgres-Instanz zu brauchen — sogar die reinen
 SQLite-Varianten unterstützen es, da es nur eine Abfrage ist.

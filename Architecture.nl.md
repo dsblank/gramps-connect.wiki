@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 70c5e562026c -->
+<!-- translated-from-sha: 3a0d3a4f9ab3 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es) · [Français](Architecture.fr) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -61,7 +61,7 @@ WebSocket-stijl en geen Postgres-specifieke change-data-capture nodig,
 alleen een gewone geauthenticeerde `GET` op een timer — dus het werkt met
 *elke* `gramps-web-api`-backend, niet alleen een met Postgres. Zo werkt
 "iemand anders corrigeert een datum en uw scherm werkt zichzelf bij"
-(zie [Overzicht](Overview.nl#working-together)) echt, en zo kunnen de
+(zie [Samenwerken](Working-Together.nl#changes-appear-as-they-happen)) echt, en zo kunnen de
 [dev-fixtures](Development.nl#dev-fixtures) synchronisatie oefenen zonder
 een echte Postgres-instantie — zelfs de gewone SQLite-fixtures
 ondersteunen het, omdat het gewoon een poll is.

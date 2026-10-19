@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f0e3cca9489d -->
+<!-- translated-from-sha: c14a151d9ae9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Messaging) · [Deutsch](Messaging.de) · [Français](Messaging.fr) · [Nederlands](Messaging.nl) · [简体中文](Messaging.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -134,7 +134,7 @@ Una discusión es una `Note` normal de Gramps, marcada con un tipo de nota
 personalizado («topic», el nombre en los datos subyacentes, de antes de
 que «Discusión» pasara a ser el nombre mostrado en la aplicación) para
 poder distinguirla de una nota normal o de una
-[historia de vida](Overview.es#telling-the-story) generada automáticamente:
+[historia de vida](Stories-and-Photos.es#life-stories) generada automáticamente:
 el mismo truco que se usa para que esas dos no se estorben. Su título y
 su descripción están en el propio texto de la nota como un pequeño objeto
 JSON en lugar de texto libre, igual que el texto de una historia generada

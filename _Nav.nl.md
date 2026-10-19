@@ -1,20 +1,29 @@
-<!-- translated-from-sha: 59a92b4f4646 -->
+<!-- translated-from-sha: 2d86c42d0624 -->
 **[Startpagina](Home)**
 
-**De app gebruiken**
+**Aan de slag**
 - [Overzicht](Overview)
 - [Installeren](Installing)
 - [Implementeren](Deploying)
-- [Berichten](Messaging)
-- [GOQL (geavanceerd zoeken)](GOQL)
-- [Gramplets & add-onwinkel](Gramplets)
-- [Datamodel & bewerken](Data-Model-and-Editing)
 - [FAQ](FAQ)
+
+**De app gebruiken**
+- [Samenwerken](Working-Together)
+- [Berichten](Messaging)
+- [Zoeken & filters](Search-and-Filters)
+- [GOQL (geavanceerd zoeken)](GOQL)
+- [Grafieken](Charts)
+- [Kaarten](Maps)
+- [Verhalen & foto's](Stories-and-Photos)
+- [Datamodel & bewerken](Data-Model-and-Editing)
+- [Gramplets & add-onwinkel](Gramplets)
+- [Beheer & instellingen](Administration-and-Settings)
 
 **Bouwen & bijdragen**
 - [Architectuur](Architecture)
 - [Onder de motorkap](Under-the-Hood)
 - [Ontwikkeling](Development)
+- [Gramplets schrijven](Writing-Gramplets)
 - [Roadmap & beperkingen](Roadmap)
 
 ---

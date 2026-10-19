@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c17617055bba -->
+<!-- translated-from-sha: bf55ecbdf44b -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Home) · [Deutsch](Home.de) · [Español](Home.es) · [Français](Home.fr) · [简体中文](Home.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -24,10 +24,21 @@ draait of eraan ontwikkelt.
 
 ## De app gebruiken <a id="using-the-app"></a>
 
-- **[Overzicht](Overview.nl)** — een rondleiding langs wat Gramps Connect
-  werkelijk doet: live samenwerken, automatisch gegenereerde
-  levensverhalen, foto's taggen, zoeken, grafieken, kaarten, bewerken en de
-  catalogus met add-ons.
+- **[Overzicht](Overview.nl)** — een korte rondleiding langs wat Gramps
+  Connect doet, met links naar de pagina's hieronder.
+- **[Samenwerken](Working-Together.nl)** — live wijzigingen,
+  bewerkingsgeschiedenis, discussies en gedeelde rapporten en exports.
+- **[Zoeken en filters](Search-and-Filters.nl)** — records vinden, de hele
+  stamboom doorzoeken en filters maken zonder zoektaal.
+- **[Grafieken](Charts.nl)** — voorouder-, nakomelingen-, waaier- en
+  Generaties-grafieken, en ze exporteren.
+- **[Kaarten](Maps.nl)** — gebeurtenissen op de kaart, historische kaarten,
+  overlays en plaatsen opzoeken in Wikidata.
+- **[Verhalen en foto's](Stories-and-Photos.nl)** — levensverhalen, het
+  familieblog, foto's vergelijken en taggen.
+- **[Beheer en instellingen](Administration-and-Settings.nl)** — voorkeuren
+  van de stamboom voor datums, namen, plaatsen en ID's, API-sleutels en
+  het Help-menu.
 - **[Installeren (gramps-connect-desktop)](Installing.nl)** — de
   desktopversie voor één gebruiker downloaden en draaien op Windows, macOS
   of Linux.
@@ -58,6 +69,8 @@ draait of eraan ontwikkelt.
   opgeslagen en hoe dat wordt afgebakend.
 - **[Ontwikkeling](Development.nl)** — een ontwikkelomgeving aan de praat
   krijgen, testen en vertalingen.
+- **[Gramplets schrijven](Writing-Gramplets.nl)** — de Gramplet-API en
+  publiceren in de winkel.
 - **[Roadmap en bekende beperkingen](Roadmap.nl)** — wat er nog ontbreekt en
   waar actief aan wordt gewerkt.
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 70c5e562026c -->
+<!-- translated-from-sha: 3a0d3a4f9ab3 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es) · [Nederlands](Architecture.nl) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -63,7 +63,7 @@ n'est requise, juste un simple `GET` authentifié sur une minuterie —
 cela fonctionne donc contre *n'importe quel* backend `gramps-web-api`,
 pas seulement un avec Postgres derrière. C'est ainsi que « quelqu'un
 d'autre corrige une date et votre écran se met à jour tout seul »
-(voir [Aperçu](Overview.fr#working-together)) fonctionne réellement, et
+(voir [Travailler ensemble](Working-Together.fr#changes-appear-as-they-happen)) fonctionne réellement, et
 c'est aussi ainsi que les
 [fixtures de développement](Development.fr#dev-fixtures) peuvent exercer
 la synchronisation sans avoir besoin d'une véritable instance

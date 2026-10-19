@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dbbd994cc1b0 -->
+<!-- translated-from-sha: 3bfd0750726e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -35,7 +35,7 @@ Elija un registro de una lista y todo lo relacionado con él (eventos,
 familia, fotos, notas, fuentes) aparece a su lado. Haga clic en
 cualquiera de ellos y sus propios detalles se abren debajo, mientras la
 lista y su selección original permanecen donde estaban, por mucho que
-profundice (véase la [Descripción general](Overview.es#exploring-your-tree)).
+profundice (véase [Búsqueda y filtros](Search-and-Filters.es#drilling-down-without-losing-your-place)).
 
 ## Edición <a id="editing"></a>
 
@@ -94,7 +94,7 @@ se pueden editar, añadir ni desvincular).
   ahora puede llevar una fecha y un idioma, con el mismo editor de fechas
   que se usa para eventos y citas: es lo que lee la visibilidad por fechas
   de la función de superposiciones del mapa (véase la
-  [Descripción general](Overview.es#exploring-your-tree)). Todavía falta:
+  [Mapas](Maps.es#when-an-overlay-appears)). Todavía falta:
   nombres alternativos (añadir/editar/quitar: la lista `alt_names` de un
   lugar se muestra en solo lectura pero no tiene editor; cada entrada es
   un nombre con su propia fecha/idioma, p. ej. para registrar un nombre

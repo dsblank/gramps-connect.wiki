@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c17617055bba -->
+<!-- translated-from-sha: bf55ecbdf44b -->
 <!-- Cette page est une traduction française de Home.md. Si elle semble
      obsolète, comparez-la avec la page originale en anglais. -->
 <!-- wiki-i18n:available-in:start -->
@@ -29,10 +29,22 @@ et comment l'exécuter ou la développer.
 
 ## Utiliser l'application <a id="using-the-app"></a>
 
-- **[Aperçu](Overview.fr)** — un tour de ce que fait réellement Gramps
-  Connect : collaboration en direct, récits de vie générés
-  automatiquement, étiquetage de photos, recherche, diagrammes, cartes,
-  édition, et le catalogue d'extensions.
+- **[Aperçu](Overview.fr)** — un tour rapide de ce que fait Gramps Connect,
+  avec des liens vers les pages ci-dessous.
+- **[Travailler ensemble](Working-Together.fr)** — changements en direct,
+  historique des modifications, discussions, rapports et exports partagés.
+- **[Recherche et filtres](Search-and-Filters.fr)** — trouver des
+  enregistrements, chercher dans tout l'arbre et créer des filtres sans
+  langage de requête.
+- **[Diagrammes](Charts.fr)** — diagrammes d'ascendants, de descendants, en
+  éventail et Générations, et leur export.
+- **[Cartes](Maps.fr)** — événements sur la carte, cartes historiques,
+  superpositions et recherche de lieux sur Wikidata.
+- **[Récits et photos](Stories-and-Photos.fr)** — récits de vie, blog
+  familial, comparaison et étiquetage de photos.
+- **[Administration et paramètres](Administration-and-Settings.fr)** —
+  préférences de l'arbre pour les dates, noms, lieux et ID, clés d'API et
+  menu Aide.
 - **[Installation (gramps-connect-desktop)](Installing.fr)** — télécharger
   et exécuter la version autonome mono-utilisateur sous Windows, macOS
   ou Linux.
@@ -66,6 +78,8 @@ et comment l'exécuter ou la développer.
   comment c'est délimité.
 - **[Développement](Development.fr)** — mettre en place un environnement
   de développement, les tests, et les traductions.
+- **[Écrire des Gramplets](Writing-Gramplets.fr)** — l'API des Gramplets et
+  la publication dans la boutique.
 - **[Feuille de route et limitations connues](Roadmap.fr)** — ce qui manque
   encore et ce sur quoi on travaille activement.
 

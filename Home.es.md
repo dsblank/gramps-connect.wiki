@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c17617055bba -->
+<!-- translated-from-sha: bf55ecbdf44b -->
 <!-- Esta página es una traducción al español de Home.md. Si parece
      desactualizada, compárela con la página original en inglés. -->
 <!-- wiki-i18n:available-in:start -->
@@ -26,10 +26,21 @@ ejecutarla o desarrollarla.
 
 ## Usar la aplicación <a id="using-the-app"></a>
 
-- **[Descripción general](Overview.es)**: un recorrido por lo que realmente
-  hace Gramps Connect: colaboración en vivo, historias de vida generadas
-  automáticamente, etiquetado de fotos, búsqueda, diagramas, mapas,
-  edición y el catálogo de complementos.
+- **[Descripción general](Overview.es)**: un recorrido breve por lo que hace
+  Gramps Connect, con enlaces a las páginas siguientes.
+- **[Trabajar en equipo](Working-Together.es)**: cambios en vivo, historial de
+  ediciones, discusiones e informes y exportaciones compartidos.
+- **[Búsqueda y filtros](Search-and-Filters.es)**: encontrar registros, buscar
+  en todo el árbol y crear filtros sin lenguaje de consulta.
+- **[Diagramas](Charts.es)**: diagramas de ascendientes, descendientes, abanico
+  y Generaciones, y cómo exportarlos.
+- **[Mapas](Maps.es)**: eventos en el mapa, mapas históricos, superposiciones y
+  búsqueda de lugares en Wikidata.
+- **[Historias y fotos](Stories-and-Photos.es)**: historias de vida, el blog
+  familiar, comparación de fotos y etiquetado de fotos.
+- **[Administración y ajustes](Administration-and-Settings.es)**: preferencias
+  del árbol para fechas, nombres, lugares e ID, claves de API y el menú
+  Ayuda.
 - **[Instalación (gramps-connect-desktop)](Installing.es)**: descargar y
   ejecutar la versión de escritorio para un solo usuario en Windows,
   macOS o Linux.
@@ -63,6 +74,8 @@ ejecutarla o desarrollarla.
   delimita.
 - **[Desarrollo](Development.es)**: poner en marcha un entorno de
   desarrollo, las pruebas y las traducciones.
+- **[Escribir Gramplets](Writing-Gramplets.es)**: la API de Gramplets y la
+  publicación en la tienda.
 - **[Hoja de ruta y limitaciones conocidas](Roadmap.es)**: lo que aún falta
   y en qué se está trabajando activamente.
 
