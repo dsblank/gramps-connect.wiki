@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 94807f1b1df3 -->
+<!-- translated-from-sha: ee56e768107f -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Deutsch](Overview.de) · [Français](Overview.fr) · [Nederlands](Overview.nl) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -46,7 +46,7 @@ Vea [Historias y fotos](Stories-and-Photos.es).
 
 - **Navegar y buscar.** Profundice desde una lista en todo lo relacionado
   con un registro sin perder su sitio, busque en todo el árbol a la vez y
-  cree filtros marcando reglas en lugar de escribir consultas. Vea
+  cree filtros eligiendo reglas de una lista en lugar de escribir consultas. Vea
   [Búsqueda y filtros](Search-and-Filters.es), y [GOQL](GOQL.es) para el
   lenguaje de consulta que hay detrás.
 - **Diagramas.** Diagramas de ascendientes y descendientes, un diagrama en

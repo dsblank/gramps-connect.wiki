@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 94807f1b1df3 -->
+<!-- translated-from-sha: ee56e768107f -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Deutsch](Overview.de) · [Español](Overview.es) · [Français](Overview.fr) · [Nederlands](Overview.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -23,7 +23,7 @@ Gramps Connect 是一种基于 HTML 的方式，用来编辑由 [Gramps](https:/
 
 ## 探索您的家谱 <a id="exploring-your-tree"></a>
 
-- **浏览与搜索。** 从列表深入查看与某条记录相关的一切而不迷失位置，一次搜索整棵家谱，并通过勾选规则而不是编写查询来构建筛选器。见[搜索与筛选](Search-and-Filters.zh_CN)，以及背后的查询语言 [GOQL](GOQL.zh_CN)。
+- **浏览与搜索。** 从列表深入查看与某条记录相关的一切而不迷失位置，一次搜索整棵家谱，并通过从列表中选择规则而不是编写查询来构建筛选器。见[搜索与筛选](Search-and-Filters.zh_CN)，以及背后的查询语言 [GOQL](GOQL.zh_CN)。
 - **图表。** 祖先图和后代图、可按寿命着色并可旋转的扇形图，以及显示完整兄弟姐妹行的世代图。任何图表都可导出为 PNG、JPEG、SVG 或 PDF。见[图表](Charts.zh_CN)。
 - **地图。** 查看事件发生的地点，切换到历史地图，绘制边界和路线，把旧地图叠加到地形上，并在 Wikidata 上查询地点。见[地图](Maps.zh_CN)。
 

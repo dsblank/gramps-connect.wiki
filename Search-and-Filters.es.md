@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 303abf7208d4 -->
+<!-- translated-from-sha: 685a64539450 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Search-and-Filters) · [Deutsch](Search-and-Filters.de) · [Français](Search-and-Filters.fr) · [Nederlands](Search-and-Filters.nl) · [简体中文](Search-and-Filters.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -70,8 +70,8 @@ un editor de reglas.
 
 #### Reglas integradas <a id="built-in-rules"></a>
 
-**+ Añadir regla** abre una lista de reglas cotidianas como casillas
-agrupadas por categoría. Cuando el filtro está vacío la lista ya está
+**+ Añadir regla** abre una lista con búsqueda de reglas cotidianas
+agrupadas por categoría; haga clic en una regla para añadirla. Cuando el filtro está vacío la lista ya está
 abierta, así que aplicar una sola regla no requiere ningún clic extra.
 Ejemplos:
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 303abf7208d4 -->
+<!-- translated-from-sha: 685a64539450 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Search-and-Filters) · [Español](Search-and-Filters.es) · [Français](Search-and-Filters.fr) · [Nederlands](Search-and-Filters.nl) · [简体中文](Search-and-Filters.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -72,8 +72,9 @@ Regeleditor.
 
 #### Eingebaute Regeln <a id="built-in-rules"></a>
 
-**+ Regel hinzufügen** öffnet eine Liste alltäglicher Regeln als nach
-Kategorie gruppierte Kontrollkästchen. Ist der Filter leer, ist die Liste
+**+ Regel hinzufügen** öffnet eine durchsuchbare, nach Kategorie
+gruppierte Liste alltäglicher Regeln; ein Klick auf eine Regel fügt sie
+hinzu. Ist der Filter leer, ist die Liste
 bereits aufgeklappt, sodass das Anwenden einer einzelnen Regel keinen
 zusätzlichen Klick braucht. Beispiele:
 

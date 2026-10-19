@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 303abf7208d4 -->
+<!-- translated-from-sha: 685a64539450 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Search-and-Filters) · [Deutsch](Search-and-Filters.de) · [Español](Search-and-Filters.es) · [Français](Search-and-Filters.fr) · [简体中文](Search-and-Filters.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -69,8 +69,9 @@ regels** en, onder een klein kopje "Filterbouwer", een regeleditor.
 
 #### Ingebouwde regels <a id="built-in-rules"></a>
 
-**+ Regel toevoegen** opent een lijst met alledaagse regels als
-selectievakjes, gegroepeerd per categorie. Als het filter leeg is, staat
+**+ Regel toevoegen** opent een doorzoekbare lijst met alledaagse
+regels, gegroepeerd per categorie; klik op een regel om hem toe te
+voegen. Als het filter leeg is, staat
 de lijst al open, zodat één regel toepassen geen extra klik kost.
 Voorbeelden:
 

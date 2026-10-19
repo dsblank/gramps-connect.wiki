@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 94807f1b1df3 -->
+<!-- translated-from-sha: ee56e768107f -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Deutsch](Overview.de) · [Español](Overview.es) · [Français](Overview.fr) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -46,8 +46,8 @@ Zie [Verhalen en foto's](Stories-and-Photos.nl).
 
 - **Bladeren en zoeken.** Zoom vanuit een lijst in op alles wat bij een
   record hoort zonder uw plek kwijt te raken, doorzoek de hele stamboom in
-  één keer en maak filters door regels aan te vinken in plaats van
-  zoekopdrachten te schrijven. Zie [Zoeken en filters](Search-and-Filters.nl),
+  één keer en maak filters door regels uit een lijst te kiezen in plaats
+  van zoekopdrachten te schrijven. Zie [Zoeken en filters](Search-and-Filters.nl),
   en [GOQL](GOQL.nl) voor de zoektaal erachter.
 - **Grafieken.** Voorouder- en nakomelingengrafieken, een waaiergrafiek die
   u naar levensduur kunt kleuren en kunt draaien, en een

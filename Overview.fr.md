@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 94807f1b1df3 -->
+<!-- translated-from-sha: ee56e768107f -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Deutsch](Overview.de) · [Español](Overview.es) · [Nederlands](Overview.nl) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -48,8 +48,8 @@ Voir [Récits et photos](Stories-and-Photos.fr).
 
 - **Parcourir et rechercher.** Partez d'une liste vers tout ce qui se
   rapporte à un enregistrement sans perdre votre place, cherchez dans tout
-  l'arbre à la fois, et créez des filtres en cochant des règles au lieu
-  d'écrire des requêtes. Voir [Recherche et filtres](Search-and-Filters.fr),
+  l'arbre à la fois, et créez des filtres en choisissant des règles dans
+  une liste au lieu d'écrire des requêtes. Voir [Recherche et filtres](Search-and-Filters.fr),
   et [GOQL](GOQL.fr) pour le langage de requête qui est derrière.
 - **Diagrammes.** Diagrammes d'ascendants et de descendants, un diagramme
   en éventail que l'on peut colorer selon la durée de vie et faire

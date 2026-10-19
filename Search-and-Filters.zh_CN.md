@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 303abf7208d4 -->
+<!-- translated-from-sha: 685a64539450 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Search-and-Filters) · [Deutsch](Search-and-Filters.de) · [Español](Search-and-Filters.es) · [Français](Search-and-Filters.fr) · [Nederlands](Search-and-Filters.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -47,7 +47,7 @@
 
 #### 内置规则 <a id="built-in-rules"></a>
 
-**+ 添加规则** 会打开一份按类别分组的常用规则复选框列表。筛选器为空时列表已经展开，因此只应用一条规则无需多点一次。例如：
+**+ 添加规则** 会打开一份可搜索、按类别分组的常用规则列表，点击某条规则即可添加。筛选器为空时列表已经展开，因此只应用一条规则无需多点一次。例如：
 
 - 女性 / 男性
 - 没有记录出生日期

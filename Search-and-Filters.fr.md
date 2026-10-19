@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 303abf7208d4 -->
+<!-- translated-from-sha: 685a64539450 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Search-and-Filters) · [Deutsch](Search-and-Filters.de) · [Español](Search-and-Filters.es) · [Nederlands](Search-and-Filters.nl) · [简体中文](Search-and-Filters.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -73,8 +73,9 @@ personnalisées** et, sous un petit titre « Constructeur de filtre », un
 
 #### Règles intégrées <a id="built-in-rules"></a>
 
-**+ Ajouter une règle** ouvre une liste de règles courantes sous forme de
-cases à cocher regroupées par catégorie. Quand le filtre est vide, la liste
+**+ Ajouter une règle** ouvre une liste de règles courantes, avec
+recherche, regroupées par catégorie ; cliquez sur une règle pour
+l'ajouter. Quand le filtre est vide, la liste
 est déjà ouverte, si bien qu'appliquer une seule règle ne demande aucun
 clic de plus. Exemples :
 

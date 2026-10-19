@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 94807f1b1df3 -->
+<!-- translated-from-sha: ee56e768107f -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Español](Overview.es) · [Français](Overview.fr) · [Nederlands](Overview.nl) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -48,8 +48,8 @@ Siehe [Geschichten und Fotos](Stories-and-Photos.de).
 
 - **Durchstöbern und suchen.** Von einer Liste in alles hineingehen, was zu
   einem Datensatz gehört, ohne den Überblick zu verlieren, den ganzen
-  Stammbaum auf einmal durchsuchen und Filter durch Ankreuzen von Regeln
-  statt durch Schreiben von Abfragen erstellen. Siehe
+  Stammbaum auf einmal durchsuchen und Filter durch Auswählen von Regeln
+  aus einer Liste statt durch Schreiben von Abfragen erstellen. Siehe
   [Suche und Filter](Search-and-Filters.de) und [GOQL](GOQL.de) für die
   Abfragesprache dahinter.
 - **Diagramme.** Vorfahren- und Nachkommendiagramme, ein Fächerdiagramm,

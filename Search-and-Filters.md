@@ -67,8 +67,8 @@ small "Filter Builder" heading, a rule editor.
 
 #### Built-in rules
 
-**+ Add rule** opens a list of everyday rules as checkboxes grouped by
-category. When the filter is empty the list is already open, so applying a
+**+ Add rule** opens a searchable list of everyday rules grouped by
+category; click a rule to add it. When the filter is empty the list is already open, so applying a
 single rule needs no extra click. Examples:
 
 - Females / Males

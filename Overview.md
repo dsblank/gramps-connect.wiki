@@ -41,7 +41,7 @@ See [Stories and Photos](Stories-and-Photos).
 
 - **Browse and search.** Drill down from a list into everything related to
   a record without losing your place, search the whole tree at once, and
-  build filters by ticking rules instead of writing queries. See
+  build filters by picking rules from a list instead of writing queries. See
   [Search and Filters](Search-and-Filters), and [GOQL](GOQL) for the query
   language behind them.
 - **Charts.** Ancestor and descendant charts, a fan chart you can shade by
