@@ -203,6 +203,13 @@ into a bug report.
 A site admin, or the owner of a single-tree server, also sees a Warnings
 section listing any deprecated server settings and what to use instead.
 
+### Discussion forum
+
+**Help → Discussion Forum** opens the gramps-connect category on the
+[Gramps Discourse forum](https://gramps.discourse.group/c/gramps-connect/35)
+in a new browser tab. That's the place to ask questions, share tips, or
+talk over a problem before filing a bug report.
+
 ### This wiki, inside the app
 
 **Help → Documentation** opens this wiki's pages inside the app, with
