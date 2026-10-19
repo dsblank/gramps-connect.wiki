@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2f1c4329b837 -->
+<!-- translated-from-sha: 98fbec8ea588 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -230,6 +230,17 @@ plaats van naar een browsertabblad te gaan. Een link "Openen op GitHub"
 leidt nog steeds naar de echte wikipagina voor wie die wil bewerken of
 becommentariëren. De link "Het overzicht lezen" onder Help → Over opent
 deze wiki direct in een nieuw tabblad.
+
+### De wiki doorzoeken <a id="searching-the-wiki"></a>
+
+Het zoekvak bovenaan de zijbalk van Documentatie doorzoekt elke pagina van
+deze wiki, in de taal waarin u hem leest. De resultaten tonen de pagina en
+de sectie met de gevonden woorden gemarkeerd; klik op een resultaat om
+direct naar die sectie te gaan, waar de treffers gemarkeerd blijven tot u
+een link volgt of teruggaat. Hoofdletters en accenten maken niet uit,
+dus "eintrage" vindt ook "Einträge", en Chinese, Japanse en Koreaanse
+zinnen worden gezocht zoals ze geschreven zijn. Druk op Esc om het vak te
+legen.
 
 ### Vertaalde pagina's <a id="translated-pages"></a>
 

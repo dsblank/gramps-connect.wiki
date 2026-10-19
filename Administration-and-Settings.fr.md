@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2f1c4329b837 -->
+<!-- translated-from-sha: 98fbec8ea588 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Español](Administration-and-Settings.es) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -234,6 +234,18 @@ lieu de passer à un onglet du navigateur. Un lien « Ouvrir sur GitHub »
 mène toujours à la vraie page du wiki pour qui veut la modifier ou la
 commenter. Le lien « Lire l'aperçu » d'Aide → À propos ouvre ce wiki
 directement dans un nouvel onglet.
+
+### Rechercher dans le wiki <a id="searching-the-wiki"></a>
+
+Le champ de recherche en haut de la barre latérale de Documentation
+cherche dans toutes les pages de ce wiki, dans la langue dans laquelle vous
+le lisez. Les résultats indiquent la page et la section, avec les mots
+trouvés surlignés ; cliquez sur l'un d'eux pour aller directement à cette
+section, où les mots trouvés restent surlignés jusqu'à ce que vous suiviez
+un lien ou reveniez en arrière. La recherche ignore la casse et les accents, si bien que
+« eventail » trouve « éventail », et les expressions en chinois, japonais
+et coréen sont recherchées telles qu'elles sont écrites. Appuyez sur Échap
+pour le vider.
 
 ### Pages traduites <a id="translated-pages"></a>
 

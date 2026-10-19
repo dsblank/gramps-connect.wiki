@@ -211,6 +211,16 @@ to a browser tab. An "Open on GitHub" link still reaches the real wiki page
 for anyone who wants to edit or comment. Help → About's "Read the overview"
 link opens this wiki directly in a new tab.
 
+### Searching the wiki
+
+The search box at the top of Documentation's sidebar searches every page
+of this wiki, in the language you're reading it in. Results show the page
+and section with the matching words highlighted; click one to jump
+straight to that section, where the
+matches stay highlighted until you follow a link or go back. Search ignores case and accents, so "eintrage"
+finds "Einträge", and Chinese, Japanese and Korean phrases are matched as
+written. Press Esc to clear it.
+
 ### Translated pages
 
 If a page has a translation for the app's current language, Documentation

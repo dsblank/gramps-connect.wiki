@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2f1c4329b837 -->
+<!-- translated-from-sha: 98fbec8ea588 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -230,6 +230,17 @@ lugar de cambiar a una pestaña del navegador. Un enlace «Abrir en GitHub»
 sigue llevando a la página real del wiki para quien quiera editarla o
 comentarla. El enlace «Leer la descripción general» de Ayuda → Acerca de
 abre este wiki directamente en una pestaña nueva.
+
+### Buscar en el wiki <a id="searching-the-wiki"></a>
+
+El cuadro de búsqueda de la parte superior de la barra lateral de
+Documentación busca en todas las páginas de este wiki, en el idioma en que
+lo está leyendo. Los resultados muestran la página y la sección con las
+palabras coincidentes resaltadas; haga clic en uno para ir directamente a
+esa sección, donde las coincidencias siguen resaltadas hasta que siga un
+enlace o vuelva atrás. La búsqueda no distingue mayúsculas ni acentos, así que
+«eintrage» encuentra «Einträge», y las frases en chino, japonés y coreano
+se buscan tal como están escritas. Pulse Esc para vaciarlo.
 
 ### Páginas traducidas <a id="translated-pages"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2f1c4329b837 -->
+<!-- translated-from-sha: 98fbec8ea588 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -233,6 +233,18 @@ statt in einen Browser-Tab zu wechseln. Ein Link „Auf GitHub öffnen“
 erreicht weiterhin die echte Wiki-Seite für alle, die sie bearbeiten oder
 kommentieren möchten. Der Link „Übersicht lesen“ unter Hilfe → Über öffnet
 dieses Wiki direkt in einem neuen Tab.
+
+### Das Wiki durchsuchen <a id="searching-the-wiki"></a>
+
+Das Suchfeld oben in der Seitenleiste der Dokumentation durchsucht jede
+Seite dieses Wikis, in der Sprache, in der Sie es lesen. Die Ergebnisse
+zeigen Seite und Abschnitt mit hervorgehobenen Treffern; ein Klick springt
+direkt zu diesem Abschnitt, wo die
+Treffer hervorgehoben bleiben, bis Sie einem Link folgen oder zurückgehen.
+Groß- und Kleinschreibung und Akzente spielen
+keine Rolle, sodass „eintrage“ auch „Einträge“ findet, und chinesische,
+japanische und koreanische Ausdrücke werden so gefunden, wie sie
+geschrieben sind. Esc leert das Feld.
 
 ### Übersetzte Seiten <a id="translated-pages"></a>
 

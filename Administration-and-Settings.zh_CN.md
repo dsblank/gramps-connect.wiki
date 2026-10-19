@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2f1c4329b837 -->
+<!-- translated-from-sha: 98fbec8ea588 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -131,6 +131,10 @@ Gramps Connect 会给新记录分配当前已用最大编号之后的下一个�
 ### 应用内的本 wiki <a id="this-wiki-inside-the-app"></a>
 
 **帮助 → 文档** 在应用内打开本 wiki 的页面，带有侧边栏导航、页面间链接和图片，而不必切换到浏览器标签页。“在 GitHub 上打开”链接仍会打开真正的 wiki 页面，供想要编辑或评论的人使用。帮助 → 关于 中的“阅读概览”链接会直接在新标签页中打开本 wiki。
+
+### 搜索本 wiki <a id="searching-the-wiki"></a>
+
+“文档”侧边栏顶部的搜索框会以您当前阅读的语言搜索本 wiki 的所有页面。结果会显示页面和章节，并高亮匹配的词语；点击某个结果即可直接跳转到该章节，匹配的词语会保持高亮，直到您点击链接或返回。搜索不区分大小写和重音符号，因此“eintrage”也能找到“Einträge”；中文、日文和韩文的词句按原样匹配。按 Esc 可清空搜索框。
 
 ### 翻译页面 <a id="translated-pages"></a>
 
