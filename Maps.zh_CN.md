@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f8f59c2ef89f -->
+<!-- translated-from-sha: 3671fcbb0223 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Deutsch](Maps.de) · [Español](Maps.es) · [Français](Maps.fr) · [Nederlands](Maps.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -90,6 +90,12 @@
 ### 查询会填写什么 <a id="what-a-lookup-fills-in"></a>
 
 按名称搜索并确认匹配项。Gramps Connect 会填写该地点的坐标，并一次性创建或关联其整个上级层级（城市、县、州、国家），每一级都有自己的坐标，而不必由您手动创建并连接每一级。
+
+### 来自 Wikidata 的名称和标题 <a id="names-and-titles-from-wikidata"></a>
+
+每个地点只获得它自己的名称（“Indianapolis”），从不包含整个层级，因此在 **首选项** 中的任何地点格式下，自动地点标题都能正确显示它。其存储的标题以当前地点格式书写，因此关闭自动标题时显示也一样。
+
+名称使用当前地点格式的语言；如果该格式没有指定语言，则使用界面语言。您的地点格式用到的其他每种语言，只要 Wikidata 在该语言中有不同的名称，都会被添加为备用名称，因此切换到德语格式时会显示“München”而不是“Munich”。搜索也以这第一种语言进行。Wikidata 没有某种语言的名称时，会退回到与语言无关的名称或英文名称。
 
 ### 来自 Wikidata 的轮廓 <a id="outlines-from-wikidata"></a>
 

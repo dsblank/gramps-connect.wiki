@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f8f59c2ef89f -->
+<!-- translated-from-sha: 3671fcbb0223 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Deutsch](Maps.de) · [Français](Maps.fr) · [Nederlands](Maps.nl) · [简体中文](Maps.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -156,6 +156,22 @@ coordenadas del lugar y crea o vincula de una vez toda su jerarquía de
 lugares contenedores (ciudad, condado, estado, país), cada uno con sus
 propias coordenadas, en lugar de que usted cree y conecte cada nivel a
 mano.
+
+### Nombres y títulos de Wikidata <a id="names-and-titles-from-wikidata"></a>
+
+Cada lugar recibe solo su propio nombre («Indianapolis»), nunca toda la
+jerarquía, de modo que los títulos de lugar automáticos lo muestran
+correctamente en cualquier formato de lugar de **Preferencias**. Su título
+guardado se escribe en el formato de lugar activo, así que se lee igual
+cuando los títulos automáticos están desactivados.
+
+Los nombres se obtienen en el idioma del formato de lugar activo, o en el
+idioma de la interfaz cuando ese formato no tiene ninguno. Cada uno de los
+demás idiomas que usan sus formatos de lugar se añade como nombre
+alternativo, cuando Wikidata tiene un nombre distinto en ese idioma, así
+que al cambiar a un formato en alemán se muestra «München» en lugar de
+«Munich». La búsqueda también se hace en ese primer idioma. Un idioma para
+el que Wikidata no tiene nombre recurre a uno neutro o en inglés.
 
 ### Contornos de Wikidata <a id="outlines-from-wikidata"></a>
 

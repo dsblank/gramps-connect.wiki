@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f8f59c2ef89f -->
+<!-- translated-from-sha: 3671fcbb0223 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Deutsch](Maps.de) · [Español](Maps.es) · [Nederlands](Maps.nl) · [简体中文](Maps.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -158,6 +158,22 @@ Cherchez par nom et confirmez une correspondance. Gramps Connect remplit
 les coordonnées du lieu et crée ou relie d'un coup toute sa hiérarchie de
 lieux englobants (ville, comté, État, pays), chacun avec ses propres
 coordonnées, au lieu que vous créiez et reliiez chaque niveau à la main.
+
+### Noms et titres depuis Wikidata <a id="names-and-titles-from-wikidata"></a>
+
+Chaque lieu reçoit seulement son propre nom (« Indianapolis »), jamais
+toute la hiérarchie, pour que les titres de lieu automatiques l'affichent
+correctement dans n'importe quel format de lieu des **Préférences**. Son
+titre enregistré est écrit dans le format de lieu actif, il se lit donc de
+la même façon quand les titres automatiques sont désactivés.
+
+Les noms sont pris dans la langue du format de lieu actif, ou dans la
+langue de l'interface quand ce format n'en a pas. Chaque autre langue
+utilisée par vos formats de lieu est ajoutée comme nom alternatif, quand
+Wikidata a un nom différent dans cette langue, si bien que passer à un
+format allemand affiche « München » plutôt que « Munich ». La recherche se
+fait aussi dans cette première langue. Une langue pour laquelle Wikidata
+n'a pas de nom se rabat sur un nom neutre ou anglais.
 
 ### Contours depuis Wikidata <a id="outlines-from-wikidata"></a>
 

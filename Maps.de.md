@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f8f59c2ef89f -->
+<!-- translated-from-sha: 3671fcbb0223 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Español](Maps.es) · [Français](Maps.fr) · [Nederlands](Maps.nl) · [简体中文](Maps.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -159,6 +159,22 @@ trägt die Koordinaten des Orts ein und legt seine gesamte übergeordnete
 Hierarchie auf einmal an oder verknüpft sie (Stadt, Kreis, Bundesland,
 Land), jeweils mit eigenen Koordinaten, statt dass Sie jede Ebene von Hand
 anlegen und verbinden.
+
+### Namen und Titel aus Wikidata <a id="names-and-titles-from-wikidata"></a>
+
+Jeder Ort bekommt nur seinen eigenen Namen („Indianapolis“), nie die ganze
+Hierarchie, sodass automatische Ortstitel ihn in jedem Ortsformat unter
+**Einstellungen** richtig zeigen. Sein gespeicherter Titel wird im aktiven
+Ortsformat geschrieben, sodass er auch bei ausgeschalteten automatischen
+Titeln gleich aussieht.
+
+Namen kommen in der Sprache des aktiven Ortsformats, oder in der
+Oberflächensprache, wenn das Format keine hat. Jede weitere Sprache, die
+Ihre Ortsformate verwenden, wird als alternativer Name hinzugefügt, wenn
+Wikidata in dieser Sprache einen anderen Namen hat, sodass ein deutsches
+Format „München“ statt „Munich“ zeigt. Auch die Suche läuft in dieser
+ersten Sprache. Für eine Sprache, in der Wikidata keinen Namen hat, wird
+ein sprachneutraler oder englischer Name verwendet.
 
 ### Umrisse aus Wikidata <a id="outlines-from-wikidata"></a>
 

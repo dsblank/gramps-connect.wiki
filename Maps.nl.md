@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f8f59c2ef89f -->
+<!-- translated-from-sha: 3671fcbb0223 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Deutsch](Maps.de) · [Español](Maps.es) · [Français](Maps.fr) · [简体中文](Maps.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -153,6 +153,22 @@ Zoek op naam en bevestig een treffer. Gramps Connect vult de coördinaten
 van de plaats in en maakt of koppelt in één keer de hele omvattende
 hiërarchie (stad, county, staat, land), elk met eigen coördinaten, in
 plaats van dat u elk niveau met de hand maakt en verbindt.
+
+### Namen en titels uit Wikidata <a id="names-and-titles-from-wikidata"></a>
+
+Elke plaats krijgt alleen de eigen naam ("Indianapolis"), nooit de hele
+hiërarchie, zodat automatische plaatstitels hem in elke plaatsnotatie
+onder **Voorkeuren** goed tonen. De opgeslagen titel wordt in de actieve
+plaatsnotatie geschreven, zodat die er hetzelfde uitziet als automatische
+titels uit staan.
+
+Namen komen in de taal van de actieve plaatsnotatie, of in de taal van de
+interface als die notatie er geen heeft. Elke andere taal die uw
+plaatsnotaties gebruiken, wordt als alternatieve naam toegevoegd als
+Wikidata in die taal een andere naam heeft, zodat overschakelen naar een
+Duitse notatie "München" toont in plaats van "Munich". Ook het zoeken
+gebeurt in die eerste taal. Voor een taal waarin Wikidata geen naam heeft,
+wordt een taalneutrale of Engelse naam gebruikt.
 
 ### Omtrekken uit Wikidata <a id="outlines-from-wikidata"></a>
 
