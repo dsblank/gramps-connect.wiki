@@ -98,6 +98,10 @@ A few things keep their own layout:
   as Gramps desktop does.
 - The Tree, Fan and Family charts and story text keep their given-name-first
   layout.
+- A family's parents, spouses and event participants in search results and
+  in Home's Recently changed list use the server's own name format, since
+  the server's search can't be asked for another one. The people themselves
+  still follow your format.
 
 ### Places
 
