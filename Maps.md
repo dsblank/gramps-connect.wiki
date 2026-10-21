@@ -19,8 +19,12 @@ seconds (`42° 41′ 55″ N`, `N42º41'55"`), decimal minutes (`42°41.92'N`),
 or colon notation (`42:41:55`). Each is placed exactly where Gramps puts
 it, including the south and west signs.
 
-A west longitude may also be written with `O` (ouest, oeste, ovest), as
-Gramps does in French, Spanish, Italian and Portuguese.
+The direction letters can also be your interface language's own, just as
+Gramps desktop reads them in its language: `O` for west in French, `O`
+for east in German, `С`/`Ю`/`В`/`З` in Russian, `北纬`/`东经` in Chinese,
+and so on. Because the same letter can mean different things in different
+languages, these are read in the language Gramps Connect is currently set
+to. The English N, S, E and W always work, in every language.
 
 ## Historical maps
 
