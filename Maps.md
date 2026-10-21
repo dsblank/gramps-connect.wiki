@@ -11,6 +11,17 @@ real terrain.
 
 The map shows where the events in your tree took place.
 
+### Coordinates in any Gramps format
+
+A place's latitude and longitude can be written in any of the forms
+Gramps desktop accepts: decimal degrees (`42.6986`), degrees, minutes and
+seconds (`42° 41′ 55″ N`, `N42º41'55"`), decimal minutes (`42°41.92'N`),
+or colon notation (`42:41:55`). Each is placed exactly where Gramps puts
+it, including the south and west signs.
+
+A west longitude may also be written with `O` (ouest, oeste, ovest), as
+Gramps does in French, Spanish, Italian and Portuguese.
+
 ## Historical maps
 
 Switch the map's appearance to look the way the area did during a
