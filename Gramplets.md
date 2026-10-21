@@ -102,18 +102,38 @@ These sit under a list:
 | View Gramplet | What it does |
 |---|---|
 | Age-at-Death Histogram | Interactive plotly histogram of age at death across the tree (or the current filtered list) |
-| All Relationships | Relationship calculations across the tree |
+| All Relationships to Home Person | Every way the selected person is related to your Home person, with the common ancestors each one goes through |
 | Attributes / Backlinks / Children / Citations / Coordinates / Events / Gallery / Notes | Desktop-Gramplet-style detail panels for the selected record |
 | Born In | Lookup by birthplace |
-| Crossing Relationships | Finds relationships that cross generations in unusual ways |
+| Crossing Relationships | Queries that reach across records: people born and died in the same place, well-sourced people with no notes, families with more than 4 children |
 | GOQL Query | Type a raw GOQL where clause, and pick field expressions as columns |
 | Hello Table | The minimal starting example |
 | People Search | A live, as-you-type search of People by name, gender and death date |
 | Phonebook Surname Sort | Accent-folding surname sort (e.g. "Müller" sorts next to "Muller") |
-| Relationship / Relationships | How two selected people are related |
+| Relationship to Home Person | How the selected person is related to your Home person, with a chart of the people in between (see below) |
 | Selected Record | Reacts to whichever record is currently open |
 | To-Do / Todo Tracker | Tracks research to-do items across the tree |
 | Tree Statistics | A dashboard of record counts and derived percentages |
+
+### The relationship chart
+
+**Relationship to Home Person** says how the selected person is related to
+your Home person, in the same words Gramps Desktop's status bar uses
+("second cousin once removed"). Below that it draws the people the
+relationship goes through.
+
+The chart is the usual genealogy "inverted V". The common ancestor is at the
+top, or the ancestor couple side by side. Your Home person's line runs down
+the left and the selected person's down the right, one row per generation.
+In a "removed" relationship one side is simply a row longer. Each card shows
+the person's name, years and how they're related to your Home person. Click
+a card to select that person; the chart then redraws for them.
+
+A spouse shows as two cards joined side by side, and a direct ancestor or
+descendant is a single column.
+
+Gramplet authors get the same path from `db.get_relationship_paths()` (see
+the editor's **Writing a Gramplet** help).
 
 ## The View Gramplets panel
 
