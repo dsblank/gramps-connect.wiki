@@ -115,6 +115,29 @@ A place's own (primary) name can carry a date and a language, using the
 same date editor as events and citations. This is what the map overlays'
 date-based visibility reads (see [Maps](Maps#when-an-overlay-appears)).
 
+#### Checking coordinates as you type
+
+The Latitude and Longitude boxes are checked as you type, the same way
+the map reads them (see
+[Maps](Maps#coordinates-in-any-gramps-format)). Under a value it can read,
+a small line shows it as a decimal, such as `= 42.698611° N`. The letter
+there is always the English one, so a direction letter typed in the wrong
+language shows up straight away, e.g. a German `O` (east) previews as `E`.
+
+A value it can't read is marked in red with a few example formats, and
+filling in just one of the two boxes notes that the place needs both to
+appear on the map. As in Gramps desktop, a red value can still be saved,
+so fixing some other field on a place with broken imported coordinates
+isn't blocked.
+
+#### Pasting coordinates from a map site
+
+Pasting a "latitude, longitude" pair, as Google Maps or OpenStreetMap
+copy it (`42.69861, 2.89556`), into either box fills in both. Anything
+that isn't a pair pastes normally. A single value with a decimal comma
+like `42,5` is left alone rather than split into latitude 42 and
+longitude 5.
+
 #### Still missing
 
 - Alternate names: a place's `alt_names` list is shown read-only, with no

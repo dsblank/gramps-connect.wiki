@@ -26,6 +26,10 @@ and so on. Because the same letter can mean different things in different
 languages, these are read in the language Gramps Connect is currently set
 to. The English N, S, E and W always work, in every language.
 
+The place editor previews each value as a decimal while you type, so you
+can check it before saving (see
+[Data Model and Editing](Data-Model-and-Editing#checking-coordinates-as-you-type)).
+
 ## Historical maps
 
 Switch the map's appearance to look the way the area did during a
