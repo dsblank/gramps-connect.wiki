@@ -134,6 +134,19 @@ People, or show them on the Map, Timeline or Tree.
 A spouse shows as two cards joined side by side, and a direct ancestor or
 descendant is a single column.
 
+### In-laws
+
+Gramps' own relationship calculator, which gramps-connect asks for the
+wording, only knows blood relatives (including step and half relations) and
+spouses. Gramps Desktop's status bar shows nothing for your wife's father,
+for example.
+
+When there's no blood relationship, the chart also looks through a
+marriage: your spouse's relatives ("wife's father"), and your relatives'
+spouses ("brother's wife"). The person who married in sits beside their
+spouse, joined by rings, and the cards beyond the marriage say how they're
+related through it.
+
 ### Relationship charts in your own Gramplets
 
 The chart is part of the app, not drawn by the Gramplet, so any Gramplet can
