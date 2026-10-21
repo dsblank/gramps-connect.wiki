@@ -136,16 +136,17 @@ descendant is a single column.
 
 ### In-laws
 
-Gramps' own relationship calculator, which gramps-connect asks for the
-wording, only knows blood relatives (including step and half relations) and
-spouses. Gramps Desktop's status bar shows nothing for your wife's father,
-for example.
+Gramps' relationship calculator, which gramps-connect asks for the wording,
+only gives blood relatives (including step and half relations) and spouses,
+so Gramps Desktop's status bar shows nothing for your wife's father. Gramps
+Desktop finds in-laws only in its **All Relations** quick view.
 
-When there's no blood relationship, the chart also looks through a
-marriage: your spouse's relatives ("wife's father"), and your relatives'
-spouses ("brother's wife"). The person who married in sits beside their
-spouse, joined by rings, and the cards beyond the marriage say how they're
-related through it.
+The chart finds them the same way: when there's no blood relationship, it
+looks through a marriage at either end or both. That covers your spouse's
+relatives ("wife's father"), your relatives' spouses ("brother's wife"), and
+your spouse's relatives' spouses ("wife's brother's wife"). Each person who
+married in sits beside their spouse, joined by rings, and the cards beyond a
+marriage say how they're related through it.
 
 ### Relationship charts in your own Gramplets
 
