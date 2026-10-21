@@ -126,14 +126,22 @@ The chart is the usual genealogy "inverted V". The common ancestor is at the
 top, or the ancestor couple side by side. Your Home person's line runs down
 the left and the selected person's down the right, one row per generation.
 In a "removed" relationship one side is simply a row longer. Each card shows
-the person's name, years and how they're related to your Home person. Click
-a card to select that person; the chart then redraws for them.
+the person's name (in your tree's name format), their years and how they're
+related to your Home person; hover over a card for their full dates. Click
+a card for the same choices as a person in a Gramplet table: open them in
+People, or show them on the Map, Timeline or Tree.
 
 A spouse shows as two cards joined side by side, and a direct ancestor or
 descendant is a single column.
 
-Gramplet authors get the same path from `db.get_relationship_paths()` (see
-the editor's **Writing a Gramplet** help).
+### Relationship charts in your own Gramplets
+
+The chart is part of the app, not drawn by the Gramplet, so any Gramplet can
+show one. `db.get_relationship_paths()` finds the people between two people,
+each labelled with their relationship to the first, and
+`relationship_chart(path)` draws one of those paths. A path is plain data,
+so a Gramplet can change any card's label first, or build a path of its own.
+See the editor's **Writing a Gramplet** help.
 
 ## The View Gramplets panel
 
