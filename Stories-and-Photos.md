@@ -22,6 +22,14 @@ Generating a story offers a couple of options first:
   children, parents, siblings), not just their own events.
 - **For a family:** which members' own births and deaths to include.
 
+### Formatting a slide's text
+
+A slide's text can use **bold** and *italic* (the buttons above the text
+field, or `**bold**` and `*italic*` typed directly). Line breaks you type
+are kept when presenting, and a blank line starts a new paragraph.
+Nothing else is treated as formatting, so the text looks the same in a
+downloaded story as it does here.
+
 ### Downloading a story
 
 **Download**, next to **Present** on a story, saves it as a single
