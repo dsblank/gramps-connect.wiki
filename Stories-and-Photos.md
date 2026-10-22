@@ -69,6 +69,20 @@ never changed, so check it doesn't mention anyone you're leaving out. A
 story that's itself about a living or private person can't be downloaded
 until you turn the matching switch on.
 
+### Sharing a downloaded story
+
+A downloaded `.story.zip` is a single file you can email, put on a USB
+stick, or share through any file-sharing service. Whoever gets it can
+open it in the [Gramps Connect Story Viewer](https://dsblank.github.io/gramps-connect-stories/),
+a free web page that plays it exactly as **Present** does: pick or drop
+the file, then use the arrow keys or swipe between slides. The story is
+never uploaded; it stays on their computer.
+
+If you keep the file on a website, you can share a link that opens it
+directly: add `?src=` and the file's address to the viewer's address. The
+other website has to allow this. To show a story on a blog or family
+website, the Story Viewer page has a short snippet to paste in.
+
 ## A family blog
 
 Write your own posts, with a title, author, free-text body and photos.
