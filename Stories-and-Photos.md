@@ -22,6 +22,18 @@ Generating a story offers a couple of options first:
   children, parents, siblings), not just their own events.
 - **For a family:** which members' own births and deaths to include.
 
+### Presenting a story
+
+**Present** plays a story full screen, one slide at a time. Use the
+arrow keys or swipe to move between slides. When the story has places,
+a map fills the background and moves to each slide's place, framing a
+shape or historical map overlay if the place has one.
+
+The opening slide shows where the whole story happens: the map takes in
+all of its places at once, with a dot on each. From the first moment on,
+a pin marks the current slide's place, and a slide without a place
+leaves the map where it was, with the pin dimmed.
+
 ### Formatting a slide's text
 
 A slide's text can use **bold** and *italic* (the buttons above the text
