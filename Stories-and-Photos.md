@@ -27,7 +27,9 @@ Generating a story offers a couple of options first:
 **Present** plays a story full screen, one slide at a time. Use the
 arrow keys or swipe to move between slides. When the story has places,
 a map fills the background and moves to each slide's place, framing a
-shape or historical map overlay if the place has one.
+shape or historical map overlay if the place has one. Shapes keep the
+color and fill opacity they were given in the map overlay editor, as on
+the Map view.
 
 The opening slide shows where the whole story happens: the map takes in
 all of its places at once, with a dot on each. From the first moment on,
