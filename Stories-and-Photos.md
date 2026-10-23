@@ -97,6 +97,27 @@ directly: add `?src=` and the file's address to the viewer's address. The
 other website has to allow this. To show a story on a blog or family
 website, the Story Viewer page has a short snippet to paste in.
 
+### Changing a downloaded story
+
+A downloaded story can be changed without Gramps Connect, in the
+[Story Editor](https://dsblank.github.io/gramps-connect-stories/edit.html),
+or with **Edit** while a story is open in the Story Viewer. You can
+change titles, dates and text, add or swap photos, set or move each
+slide's place on a map, draw shapes and lay scans of old maps over it,
+and add, remove or reorder slides. The preview beside the form shows
+each slide as readers will see it.
+
+**Save** writes the changes back into the file you opened in Chrome and
+Edge; other browsers download a new copy. Unsaved work is kept in the
+browser, so closing the tab doesn't lose it. Like the viewer, the editor
+works entirely in your browser: the story is never uploaded. The one
+exception is **Find on Wikidata**, which sends a place's name to Wikidata
+when you click it.
+
+Changes made there stay in that file and never go back to your tree.
+Downloading the story again makes a new file from your tree as it is
+then, without them.
+
 ## A family blog
 
 Write your own posts, with a title, author, free-text body and photos.
