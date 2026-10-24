@@ -33,7 +33,7 @@ are stacked instead.
 Each row in the list shows the slide's first photo, and its title, or its
 event when it has no title of its own. Click a slide to edit it, and
 drag a slide up or down the list to move it. **Story**, at the top of
-the list, is where the story's own title is changed.
+the list, holds the story's own settings (see below).
 
 A slide has a title, an event, its text and its photos. The event decides
 the slide's date and place, and those come from the tree each time the
@@ -41,6 +41,24 @@ story is shown. Beside the slide's heading, ↑ and ↓ move it,
 **Duplicate** makes a copy right after it, and **Delete** removes it.
 **Add slide**, under the list, puts a new, empty slide right after the
 one you're editing.
+
+### Story settings
+
+**Story**, at the top of the slide list, has the story's title and two
+settings:
+
+- **Language**: the language the story is written in, as a short code
+  such as `en`, `de` or `fr-CA`. A downloaded story records it, so the
+  viewer's buttons are in that language where it has them.
+  Left empty, a download uses the language Gramps Connect is set to.
+- **Map**: how the map starts when the story plays. **Viewer's choice**
+  (the default) and **Today's map** start on the present-day map,
+  **Historical maps for each slide's year** starts on the map of each
+  slide's era, and **No map** plays the story without one. Readers can
+  still switch between today's and historical maps while watching.
+
+Both apply to Present, to the preview beside the editor, and to
+downloads.
 
 ### Several photos on a slide
 
