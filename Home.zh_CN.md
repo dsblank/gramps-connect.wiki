@@ -1,4 +1,4 @@
-<!-- translated-from-sha: bf55ecbdf44b -->
+<!-- translated-from-sha: bfac47527170 -->
 <!-- 本页是 Home.md 的简体中文译文。如果内容看起来已经过时，请与英文原文对照。 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Home) · [Deutsch](Home.de) · [Español](Home.es) · [Français](Home.fr) · [Nederlands](Home.nl)*
@@ -9,6 +9,8 @@
 Gramps Connect 是 [Gramps](https://gramps-project.org/)（自由的家谱软件）的一个更快、支持实时协作的网页前端，基于 [gramps-web-api](https://github.com/gramps-project/gramps-web-api) 服务器构建。它沿用 Gramps 本身的布局和术语，即使面对非常庞大的家谱也能保持快速，并且专为多人同时编辑同一棵家谱而设计。
 
 它有两种形式：一个今天就能在自己电脑上运行的独立桌面版（**gramps-connect-desktop**），以及一个容器化的多用户部署，用于托管一棵全家人都能登录并共享的家谱。两种形式的界面完全相同——唯一的区别在于家谱里是否还有其他人和您一起工作。
+
+![Gramps Connect 简短导览：从主页到某人的详细信息、家谱树和扇形图、生平地点地图，以及播放其生平故事](images/home-tour.gif)
 
 本 wiki 介绍这个应用能做什么、它是如何构建的，以及如何运行或开发它。
 

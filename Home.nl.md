@@ -1,4 +1,4 @@
-<!-- translated-from-sha: bf55ecbdf44b -->
+<!-- translated-from-sha: bfac47527170 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Home) · [Deutsch](Home.de) · [Español](Home.es) · [Français](Home.fr) · [简体中文](Home.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -18,6 +18,8 @@ gecontaineriseerde installatie voor meerdere gebruikers, om een stamboom te
 hosten waarop een hele familie inlogt en die zij samen delen. De
 interface is in beide gevallen identiek — het enige verschil is of er nog
 iemand anders met u in de stamboom werkt.
+
+![Een korte rondleiding door Gramps Connect: van de startpagina naar de gegevens van een persoon, de stamboom en waaiergrafiek, een kaart van de plaatsen uit het leven en het afspelen van het levensverhaal](images/home-tour.gif)
 
 Deze wiki beschrijft wat de app doet, hoe hij in elkaar zit en hoe u hem
 draait of eraan ontwikkelt.

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: bf55ecbdf44b -->
+<!-- translated-from-sha: bfac47527170 -->
 <!-- Esta página es una traducción al español de Home.md. Si parece
      desactualizada, compárela con la página original en inglés. -->
 <!-- wiki-i18n:available-in:start -->
@@ -20,6 +20,8 @@ ejecutar hoy mismo en su propio equipo (**gramps-connect-desktop**), y un
 despliegue multiusuario en contenedores para alojar un árbol al que toda
 una familia se conecta y comparte. La interfaz es idéntica en ambos casos:
 la única diferencia es si hay alguien más en el árbol con usted.
+
+![Un breve recorrido por Gramps Connect: de la página de inicio a los datos de una persona, su árbol familiar y su diagrama en abanico, un mapa de los lugares de su vida y la reproducción de su historia](images/home-tour.gif)
 
 Este wiki explica qué hace la aplicación, cómo está construida y cómo
 ejecutarla o desarrollarla.

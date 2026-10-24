@@ -1,4 +1,4 @@
-<!-- translated-from-sha: bf55ecbdf44b -->
+<!-- translated-from-sha: bfac47527170 -->
 <!-- Cette page est une traduction française de Home.md. Si elle semble
      obsolète, comparez-la avec la page originale en anglais. -->
 <!-- wiki-i18n:available-in:start -->
@@ -23,6 +23,8 @@ multi-utilisateur pour héberger un arbre auquel toute une famille se
 connecte et qu'elle partage. L'interface est identique dans les deux
 cas — la seule différence est de savoir si quelqu'un d'autre se trouve
 en même temps dans l'arbre.
+
+![Une courte visite de Gramps Connect : de la page d'accueil à la fiche d'une personne, son arbre familial et son diagramme en éventail, une carte des lieux de sa vie, puis la lecture de son histoire](images/home-tour.gif)
 
 Ce wiki couvre ce que fait l'application, comment elle est construite,
 et comment l'exécuter ou la développer.

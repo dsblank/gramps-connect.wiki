@@ -1,4 +1,4 @@
-<!-- translated-from-sha: bf55ecbdf44b -->
+<!-- translated-from-sha: bfac47527170 -->
 <!-- Diese Seite ist eine deutsche Übersetzung von Home.md. Wenn sie
      veraltet aussieht, vergleiche mit der englischen Originalseite. -->
 <!-- wiki-i18n:available-in:start -->
@@ -21,6 +21,8 @@ und ein containerisiertes Mehrbenutzer-Deployment zum Hosten eines
 Stammbaums, in den sich eine ganze Familie einloggt und ihn gemeinsam
 nutzt. Die Oberfläche ist in beiden Fällen identisch — der einzige
 Unterschied ist, ob noch jemand anderes gleichzeitig im Stammbaum ist.
+
+![Eine kurze Tour durch Gramps Connect: von der Startseite zu den Angaben einer Person, ihrem Stammbaum und Fächerdiagramm, einer Karte ihrer Lebensorte und dem Abspielen ihrer Lebensgeschichte](images/home-tour.gif)
 
 Dieses Wiki beschreibt, was die App tut, wie sie aufgebaut ist, und wie
 man sie betreibt oder weiterentwickelt.

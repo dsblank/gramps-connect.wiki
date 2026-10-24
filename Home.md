@@ -17,6 +17,8 @@ multi-user deployment for hosting a tree a whole family logs into and
 shares. The interface is identical either way — the only difference is
 whether anyone else is in the tree with you.
 
+![A short tour of Gramps Connect: from the home page to a person's details, their family tree and fan chart, a map of where they lived, and their life story playing](images/home-tour.gif)
+
 This wiki covers what the app does, how it's put together, and how to run
 or develop it.
 
