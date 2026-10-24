@@ -22,6 +22,40 @@ Generating a story offers a couple of options first:
   children, parents, siblings), not just their own events.
 - **For a family:** which members' own births and deaths to include.
 
+### What a generated story says
+
+Each slide starts with one sentence, which you can then rewrite. People
+are named the way you'd say them, given names first ("George V
+Windsor"), with no ID. A suffix such as "Jr" or "III" is kept, but a
+title that a GEDCOM import stored as a suffix ("King of England") is
+left out.
+
+When a moment belongs to a relative, the sentence says who they are:
+"His father, George V Windsor, was born…", "Her parents, … were
+married…", "Their daughter, … died…". The opening slide counts the
+moments and gives the person's years, for example "13 moments from the
+life of George VI Windsor (1895–1952)."
+
+Places in the sentences leave out empty parts of the place's name, codes
+such as postcodes, and a part that only repeats the one before it, so
+", Florence, , Florence, Italy" reads "Florence, Italy". An event's own
+description is added after the sentence, without the footnote markers
+("[124]") that text copied from Wikipedia carries, and cut to its first
+sentence when it's long.
+
+Record-keeping that a GEDCOM import leaves behind as events, such as
+"_UPD" (when the record was last changed), an ancestor number, or a
+"Reference Number" with no date or place, doesn't get a slide.
+
+### Photos on a generated story
+
+A slide shows the event's own photo if it has one. Otherwise it shows
+the portrait of whoever the moment is about, and for a couple's event,
+such as a marriage, both spouses' portraits. Failing that, it shows a
+photo of the place. The person's own events don't repeat their
+portrait on every slide: like any slide left with no photo, they show
+the opening slide's photo.
+
 ### Editing a story
 
 Editing a story is laid out like the editor for downloaded stories (see
@@ -211,14 +245,28 @@ then, without them.
 
 ### Photo captions and credits
 
-In the Story Editor, each photo on a slide can have a caption and a
-credit. When the story plays, both appear under the photo, joined by a
-dot, and the credit is shown exactly as you typed it. Write the credit
-the way the photo's licence asks: for example "Jane Smith · CC BY-SA
-4.0 · Wikimedia Commons" for a freely licensed photo, or "© Jane Smith"
-for one you have permission to use. Earlier versions put a "©" in front
-of every credit, which was wrong for public-domain and freely licensed
-photos.
+When a story plays, each photo's caption and credit appear under it,
+joined by a dot, and the credit is shown exactly as written. Earlier
+versions put a "©" in front of every credit, which was wrong for
+public-domain and freely licensed photos.
+
+In Gramps Connect, both come from the photo's Media record, each time
+the story is shown or downloaded:
+
+- **Caption:** the media's description. One that's really a file name,
+  like `York_Cottage.jpg`, is tidied to "York Cottage"; a camera's file
+  name, like `IMG_2041`, gives no caption.
+- **Credit:** Gramps has no field for this, so it's read from the
+  media's attributes by name. A **Credit** attribute is used as it's
+  written. Otherwise the credit is built from **Author**,
+  **Photographer**, **Creator**, **Artist** or **Copyright**, then
+  **License**, then **Source**, for example "John Fielding · CC BY 2.0 ·
+  Wikimedia Commons".
+
+In the Story Editor, you can type each photo's caption and credit
+yourself. Write the credit the way the photo's licence asks: for example
+"Jane Smith · CC BY-SA 4.0 · Wikimedia Commons" for a freely licensed
+photo, or "© Jane Smith" for one you have permission to use.
 
 ## A family blog
 
