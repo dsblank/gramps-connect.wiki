@@ -42,6 +42,20 @@ story is shown. Beside the slide's heading, ↑ and ↓ move it,
 **Add slide**, under the list, puts a new, empty slide right after the
 one you're editing.
 
+### The story editor in your language
+
+The story editor, Present's controls and the map overlay editor's
+drawing tools and help are in Gramps Connect's own language when it's
+German, Spanish, French or Dutch, the languages the story viewer has.
+The map overlay editor's other buttons follow the rest of the app. In
+any other language, all of these use the translations the rest of the
+app has, which for now are few.
+
+This is the language of the buttons and labels only. A story's own text
+stays as it was written, and its **Language** setting (below) is
+separate: it's what the story is written in, not the language you edit
+it in.
+
 ### Story settings
 
 **Story**, at the top of the slide list, has the story's title and two
@@ -177,6 +191,9 @@ change titles, dates and text, add or swap photos, set or move each
 slide's place on a map, draw shapes and lay scans of old maps over it,
 and add, remove or reorder slides. The preview beside the form shows
 each slide as readers will see it.
+
+The Story Editor is in your browser's language when it's German,
+Spanish, French or Dutch, and in English otherwise.
 
 **Save** writes the changes back into the file you opened in Chrome and
 Edge; other browsers download a new copy. Unsaved work is kept in the
