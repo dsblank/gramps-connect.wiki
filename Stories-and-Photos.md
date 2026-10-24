@@ -158,6 +158,14 @@ all of its places at once, with a dot on each. From the first moment on,
 a pin marks the current slide's place, and a slide without a place
 leaves the map where it was, with the pin dimmed.
 
+### The map switch on a small screen
+
+While a story plays, the **Auto**, **Standard** and **Historical** map
+switch sits in the middle of the bar along the top. When the window is
+too narrow for it to fit between the story's title and the buttons on
+the right, as on a phone, it moves to a row of its own just under the
+bar, and the slide moves down to make room, so nothing overlaps.
+
 ### Formatting a slide's text
 
 A slide's text can use **bold** and *italic* (the buttons above the text
@@ -214,10 +222,26 @@ a free web page that plays it exactly as **Present** does: pick or drop
 the file, then use the arrow keys or swipe between slides. The story is
 never uploaded; it stays on their computer.
 
-If you keep the file on a website, you can share a link that opens it
-directly: add `?src=` and the file's address to the viewer's address. The
-other website has to allow this. To show a story on a blog or family
-website, the Story Viewer page has a short snippet to paste in.
+To show a story on a blog or family website, the Story Viewer page has a
+short snippet to paste in.
+
+### Sharing a story by link
+
+If you keep the file on a website, the Story Viewer can open it from
+there. Paste the file's address into **or paste a link to a .story.zip**
+under **Open a story…** and choose **Open link**. The story opens, and
+the page's own address becomes a link straight to it: the viewer's
+address with `?src=` and the file's address added.
+
+While a story opened this way is playing, **Copy link** in the bar along
+the top copies that link, including the slide you're on, so whoever
+opens it starts there. A story opened from a file on your computer has
+no link to share, so the button isn't shown.
+
+The website holding the file has to allow other sites to fetch it.
+GitHub and GitHub Pages do; share links from Dropbox, Google Drive and
+OneDrive usually don't, because they lead to a preview page rather than
+the file. If it can't be fetched, the viewer says so.
 
 ### Changing a downloaded story
 
