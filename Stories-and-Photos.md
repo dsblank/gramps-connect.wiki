@@ -22,6 +22,30 @@ Generating a story offers a couple of options first:
   children, parents, siblings), not just their own events.
 - **For a family:** which members' own births and deaths to include.
 
+### Editing a story
+
+Editing a story shows its slides as a list on the left and the chosen
+slide's fields on the right: its event, its photo, its title and its
+text. Click a slide in the list to edit it, and drag a slide up or down
+the list to move it (the ↑ and ↓ buttons beside the slide's heading do
+the same). **Add slide** puts a new, empty slide right after the one
+you're editing.
+
+Each row in the list shows the slide's title, or its event when it has
+no title of its own, with its photo or the start of its text below.
+This is the same slide list as the editor for downloaded stories (see
+[Changing a downloaded story](#changing-a-downloaded-story)).
+
+### Undo and redo while editing a story
+
+**Undo** (↶) and **Redo** (↷), beside the story's title, step back and
+forward through the changes made since you opened the story for
+editing, including added, removed and moved slides. Ctrl+Z and
+Ctrl+Shift+Z (or Ctrl+Y) do the same, except while you're typing in a
+field, where they undo your typing as usual. Typing in one field counts
+as a single step. **Cancel** still throws away everything you've
+changed.
+
 ### Presenting a story
 
 **Present** plays a story full screen, one slide at a time. Use the
