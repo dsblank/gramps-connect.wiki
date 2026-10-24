@@ -209,6 +209,17 @@ Changes made there stay in that file and never go back to your tree.
 Downloading the story again makes a new file from your tree as it is
 then, without them.
 
+### Photo captions and credits
+
+In the Story Editor, each photo on a slide can have a caption and a
+credit. When the story plays, both appear under the photo, joined by a
+dot, and the credit is shown exactly as you typed it. Write the credit
+the way the photo's licence asks: for example "Jane Smith · CC BY-SA
+4.0 · Wikimedia Commons" for a freely licensed photo, or "© Jane Smith"
+for one you have permission to use. Earlier versions put a "©" in front
+of every credit, which was wrong for public-domain and freely licensed
+photos.
+
 ## A family blog
 
 Write your own posts, with a title, author, free-text body and photos.
