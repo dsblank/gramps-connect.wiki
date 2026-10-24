@@ -30,23 +30,38 @@ slides as a list on the left, the chosen slide's fields in the middle,
 and the story itself playing on the right. On a narrow screen the three
 are stacked instead.
 
-Each row in the list shows the slide's photo, and its title, or its
+Each row in the list shows the slide's first photo, and its title, or its
 event when it has no title of its own. Click a slide to edit it, and
 drag a slide up or down the list to move it. **Story**, at the top of
 the list, is where the story's own title is changed.
 
-A slide has a title, an event, its text and a photo. The event decides
+A slide has a title, an event, its text and its photos. The event decides
 the slide's date and place, and those come from the tree each time the
 story is shown. Beside the slide's heading, ↑ and ↓ move it,
 **Duplicate** makes a copy right after it, and **Delete** removes it.
 **Add slide**, under the list, puts a new, empty slide right after the
 one you're editing.
 
+### Several photos on a slide
+
+A slide can show several photos. **Select existing…** picks one from
+your tree's media, and **Upload photo** adds new ones from your
+computer (they become media in your tree straight away, even if you
+then cancel the story). ↑ and ↓ put them in order and **Remove** takes
+one off the slide, leaving it in your tree.
+
+When the story plays, the slide shows its first photo, with a small
+thumbnail of each photo underneath: click one to show it instead. Downloaded stories
+keep every photo, except any left out by the privacy options, which
+are checked photo by photo. Only images appear on a slide: a PDF or
+other file can be added but isn't shown. A slide with no photos of its
+own shows the opening slide's first photo, as before.
+
 ### Seeing a story as you edit it
 
 The right side of the editor plays the story at the slide you're
 editing, and catches up a moment after each change: new text, a
-different event or photo, or slides added and moved. Its arrows move
+different event or photos, or slides added and moved. Its arrows move
 through the slides, and the editor follows along. **Present**, at the
 top, plays the story full screen from the slide you're editing.
 

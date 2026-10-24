@@ -75,6 +75,11 @@ Overlays keep everything the file had: names, descriptions, a GPS track's
 times, multi-part shapes, and the file's own colours where it sets any.
 Elevations aren't kept.
 
+A shape the file gave no colour stays without one when you save in the
+map overlay editor, so it's always drawn in the map's own colour (which
+changes with light and dark mode) until you pick one for it. The editor
+shows it in that colour too.
+
 A shape the editor can't change, such as a region with a hole in it or one
 whose outline crosses itself, is shown dashed and saved exactly as it was.
 
