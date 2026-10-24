@@ -111,8 +111,11 @@ changed.
 
 **Present** plays a story full screen, one slide at a time. Use the
 arrow keys or swipe to move between slides. When the story has places,
-a map fills the background and moves to each slide's place, framing a
-shape or historical map overlay if the place has one. Shapes keep the
+a map fills the background and moves to each slide's place. A place
+with only a point is shown with its region around it (Le Havre with
+Paris and London in view), so you can tell where it is. A place with a
+shape or historical map overlay is framed around it, but never closer
+than the town it's in. Shapes keep the
 color and fill opacity they were given in the map overlay editor, as on
 the Map view.
 
