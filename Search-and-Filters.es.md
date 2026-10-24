@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 685a64539450 -->
+<!-- translated-from-sha: bad6ad0bceb2 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Search-and-Filters) · [Deutsch](Search-and-Filters.de) · [Français](Search-and-Filters.fr) · [Nederlands](Search-and-Filters.nl) · [简体中文](Search-and-Filters.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -52,6 +52,8 @@ Un botón **Filtros** junto al título de cada lista principal (Personas,
 Familias, Eventos, Lugares, Repositorios, Fuentes, Citas, Multimedia,
 Notas; todas las listas salvo Etiquetas) abre un diálogo para elegir un
 filtro guardado o crear el suyo.
+
+![Crear un filtro en la lista de Personas con dos reglas, «Females» y «People with media»: al aplicarlo, la lista se reduce a 34 personas y el encabezado indica el filtro; al quitarlo, vuelve la lista completa](images/filters.gif)
 
 ### Elegir un filtro guardado <a id="picking-a-saved-filter"></a>
 

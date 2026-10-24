@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 685a64539450 -->
+<!-- translated-from-sha: bad6ad0bceb2 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Search-and-Filters) · [Deutsch](Search-and-Filters.de) · [Español](Search-and-Filters.es) · [Français](Search-and-Filters.fr) · [Nederlands](Search-and-Filters.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -34,6 +34,8 @@
 ## 筛选器 <a id="filters"></a>
 
 每个主列表（人物、家庭、事件、地点、存储库、来源、引用、媒体、笔记；除标签外的所有列表）标题旁的 **筛选器** 按钮会打开一个对话框，用于选择已保存的筛选器或构建自己的筛选器。
+
+![在人物列表上用两条规则（“Females”和“People with media”）构建筛选器：应用后列表缩小到 34 人，标题处显示该筛选器；清除后完整列表恢复](images/filters.gif)
 
 ### 选择已保存的筛选器 <a id="picking-a-saved-filter"></a>
 

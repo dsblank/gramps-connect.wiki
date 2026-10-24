@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 46dffd432d64 -->
+<!-- translated-from-sha: e2a95e9ac4ed -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Stories-and-Photos) · [Deutsch](Stories-and-Photos.de) · [Español](Stories-and-Photos.es) · [Français](Stories-and-Photos.fr) · [简体中文](Stories-and-Photos.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -15,6 +15,8 @@ Voor elke persoon of elk gezin stelt de app een verhalende diavoorstelling
 van hun leven samen: hun gebeurtenissen, de plaatsen waar die
 plaatsvonden en bijbehorende foto's, met een korte beschrijving bij elk
 moment. Deze zijn te bewerken, niet vast.
+
+![Het verhaal van George VI bewerken: de dia over zijn geboorte kiezen, een zin aan de tekst toevoegen en hem dan schermvullend afspelen met ‘Present’, waar de nieuwe zin onder de foto van York Cottage staat](images/stories.gif)
 
 ### Opties bij het maken van een verhaal <a id="options-when-generating-a-story"></a>
 

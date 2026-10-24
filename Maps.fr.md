@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3671fcbb0223 -->
+<!-- translated-from-sha: 6a5850a3d65d -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Deutsch](Maps.de) · [Español](Maps.es) · [Nederlands](Maps.nl) · [简体中文](Maps.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -7,6 +7,8 @@
 
 Voyez où les événements ont eu lieu, dessinez sur la carte, et posez
 d'anciennes cartes sur le terrain réel.
+
+![Les lieux de George VI sur la carte, puis « In context » ajoute ceux de tous les autres, zoom arrière sur l’Europe, passage à « Historical » et glissement de 1952 à 1553, où les frontières montrent le royaume de France et la Couronne de Pologne](images/maps.gif)
 
 ## Les événements sur la carte <a id="events-on-the-map"></a>
 

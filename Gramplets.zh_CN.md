@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 07df290b77dc -->
+<!-- translated-from-sha: cc9ab0f05462 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Gramplets) · [Deutsch](Gramplets.de) · [Español](Gramplets.es) · [Français](Gramplets.fr) · [Nederlands](Gramplets.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -6,6 +6,8 @@
 # Gramplet 与插件商店
 
 Gramplet 是 Gramps Connect 的插件：查询家谱并显示结果的小型 Python 程序，结果可以是表格、图表、纯文本或 HTML。要编写自己的 Gramplet，见[编写 Gramplet](Writing-Gramplets.zh_CN)。
+
+![从“Gramplet Store”安装“Age at Death by Decade”Gramplet，然后从“Gramplets”菜单运行它：它在自己的窗口中打开并绘制图表](images/gramplets.gif)
 
 ## 两种 Gramplet <a id="two-kinds-of-gramplet"></a>
 

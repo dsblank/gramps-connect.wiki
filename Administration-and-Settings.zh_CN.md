@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 98fbec8ea588 -->
+<!-- translated-from-sha: e992eddec430 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -28,6 +28,8 @@ gramps-web-api 正在逐步淘汰存储在其数据库中的设置。如果仍�
 ## 家谱首选项 <a id="tree-preferences"></a>
 
 **管理 → 首选项** 设置这棵家谱的日期、姓名和地点如何书写，对所有在 Gramps Connect 中使用它的人生效。只有家谱所有者（或站点管理员）可以更改。
+
+![从用户菜单打开“Administration”，在“Preferences”中选择完整拼写的日期和名在前的姓名格式并保存：乔治六世的页面现在显示为“George VI Windsor”，出生于“December 14, 1895”](images/preferences.gif)
 
 ### 日期 <a id="dates"></a>
 

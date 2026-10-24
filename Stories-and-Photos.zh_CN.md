@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 46dffd432d64 -->
+<!-- translated-from-sha: e2a95e9ac4ed -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Stories-and-Photos) · [Deutsch](Stories-and-Photos.de) · [Español](Stories-and-Photos.es) · [Français](Stories-and-Photos.fr) · [Nederlands](Stories-and-Photos.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -10,6 +10,8 @@
 ## 人生故事 <a id="life-stories"></a>
 
 对于任何人物或家庭，应用都会把他们的一生编成一段叙事幻灯片：他们的事件、事件发生的地点和相关照片，每个时刻配有一段简短的文字描述。这些内容可以编辑，并非固定不变。
+
+![编辑乔治六世的故事：选中他出生的那张幻灯片，在文字中加一句话，然后用“Present”全屏播放，新加的句子显示在约克小屋的照片下方](images/stories.gif)
 
 ### 生成故事时的选项 <a id="options-when-generating-a-story"></a>
 

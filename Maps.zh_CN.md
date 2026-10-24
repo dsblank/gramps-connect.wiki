@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3671fcbb0223 -->
+<!-- translated-from-sha: 6a5850a3d65d -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Deutsch](Maps.de) · [Español](Maps.es) · [Français](Maps.fr) · [Nederlands](Maps.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -6,6 +6,8 @@
 # 地图
 
 查看事件发生的地点、在地图上绘制，并把旧地图叠加到真实地形上。
+
+![地图上乔治六世的地点，然后用“In context”加入其他所有人的地点，缩小到欧洲，切换到“Historical”，并把年份从 1952 拖回到 1553，这时边界显示出法兰西王国和波兰王国](images/maps.gif)
 
 ## 地图上的事件 <a id="events-on-the-map"></a>
 

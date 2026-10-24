@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 98fbec8ea588 -->
+<!-- translated-from-sha: e992eddec430 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -40,6 +40,8 @@ advertencia.
 nombres y los lugares de este árbol, para todos los que lo usan en Gramps
 Connect. Solo el propietario del árbol (o un administrador del sitio)
 puede cambiarlas.
+
+![Abrir «Administration» en el menú de usuario y, en «Preferences», elegir fechas escritas y nombres con el nombre de pila primero, y guardar: la página de Jorge VI muestra ahora «George VI Windsor», nacido el «December 14, 1895»](images/preferences.gif)
 
 ### Fechas <a id="dates"></a>
 

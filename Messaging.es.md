@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c14a151d9ae9 -->
+<!-- translated-from-sha: 385c148624de -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Messaging) · [Deutsch](Messaging.de) · [Français](Messaging.fr) · [Nederlands](Messaging.nl) · [简体中文](Messaging.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,6 +13,8 @@ opcionalmente, puede vincularse a cualquier número de registros: un
 objetivo de investigación que reúne las Personas, Fuentes, Citas y
 Repositorios en los que se basa, o simplemente una conversación informal
 sobre un registro, o sobre nada en particular.
+
+![Iniciar una discusión sobre Jorge VI desde su botón «Discuss»: se abre como una ventana flotante, se publica una pregunta y la respuesta de otra persona llega en directo](images/messaging.gif)
 
 ## Una ventana flotante, no una página <a id="a-floating-window-not-a-page"></a>
 

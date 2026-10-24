@@ -1,4 +1,4 @@
-<!-- translated-from-sha: ba9dd59445f6 -->
+<!-- translated-from-sha: 4490afeec50e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](GOQL) · [Deutsch](GOQL.de) · [Español](GOQL.es) · [Nederlands](GOQL.nl) · [简体中文](GOQL.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -25,6 +25,8 @@ et le père partagent un nom de famille »), et même remonter à travers
 elles en sens inverse (« chaque note vers laquelle plus rien ne
 pointe »). Cette page s'adresse à quiconque veut écrire une de ces
 conditions — aucune expérience de programmation nécessaire.
+
+![Activer GOQL dans la zone de recherche de la liste des Personnes et saisir 'London' in birth.place.title, qui va de chaque personne au lieu de son événement de naissance : la liste se réduit aux 18 personnes nées à Londres](images/goql.gif)
 
 GOQL est aussi ce qui fait fonctionner les appels
 `filter()`/`db.get_number_of()` des [Gramplets](Gramplets.fr) et

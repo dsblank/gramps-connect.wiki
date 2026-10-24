@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 46dffd432d64 -->
+<!-- translated-from-sha: e2a95e9ac4ed -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Stories-and-Photos) · [Deutsch](Stories-and-Photos.de) · [Español](Stories-and-Photos.es) · [Nederlands](Stories-and-Photos.nl) · [简体中文](Stories-and-Photos.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -14,6 +14,8 @@ Pour toute personne ou famille, l'application compose un diaporama
 narratif de leur vie : leurs événements, les lieux où ils se sont
 produits, et les photos associées, avec une courte description écrite pour
 chaque moment. Ces récits sont modifiables, pas figés.
+
+![Modifier l’histoire de George VI : choisir la diapositive de sa naissance, ajouter une phrase à son texte, puis la lire en plein écran avec « Present », où la nouvelle phrase apparaît sous la photo de York Cottage](images/stories.gif)
 
 ### Options à la génération d'un récit <a id="options-when-generating-a-story"></a>
 

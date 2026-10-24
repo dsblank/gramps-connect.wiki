@@ -1,4 +1,4 @@
-<!-- translated-from-sha: ba9dd59445f6 -->
+<!-- translated-from-sha: 4490afeec50e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](GOQL) · [Español](GOQL.es) · [Français](GOQL.fr) · [Nederlands](GOQL.nl) · [简体中文](GOQL.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -24,6 +24,8 @@ und Vater denselben Nachnamen tragen“), und sogar rückwärts über sie
 hinweg reichen („jede Notiz, auf die nichts mehr verweist“). Diese Seite
 richtet sich an alle, die eine solche Bedingung schreiben möchten — keine
 Programmiererfahrung nötig.
+
+![GOQL im Suchfeld der Personenliste einschalten und 'London' in birth.place.title eingeben, was von jeder Person zum Ort ihres Geburtsereignisses reicht: die Liste schrumpft auf die 18 in London geborenen Personen](images/goql.gif)
 
 GOQL treibt außerdem die Aufrufe `filter()`/`db.get_number_of()` von
 [Gramplets](Gramplets.de) sowie das Argument `where=` von

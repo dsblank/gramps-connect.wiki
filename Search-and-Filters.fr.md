@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 685a64539450 -->
+<!-- translated-from-sha: bad6ad0bceb2 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Search-and-Filters) · [Deutsch](Search-and-Filters.de) · [Español](Search-and-Filters.es) · [Nederlands](Search-and-Filters.nl) · [简体中文](Search-and-Filters.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -55,6 +55,8 @@ Un bouton **Filtres** à côté du titre de chaque liste principale
 (Personnes, Familles, Événements, Lieux, Dépôts, Sources, Citations,
 Médias, Notes ; toutes les listes sauf Étiquettes) ouvre une boîte de
 dialogue pour choisir un filtre enregistré ou créer le vôtre.
+
+![Construire un filtre sur la liste des Personnes à partir de deux règles, « Females » et « People with media » : appliqué, il réduit la liste à 34 personnes et l’en-tête nomme le filtre ; une fois retiré, la liste complète revient](images/filters.gif)
 
 ### Choisir un filtre enregistré <a id="picking-a-saved-filter"></a>
 

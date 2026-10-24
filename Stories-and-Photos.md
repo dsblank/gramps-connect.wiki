@@ -14,6 +14,8 @@ their lives: their events, the places they happened, and any related
 photos, with a short written description for each moment. These are
 editable, not fixed.
 
+![Editing George VI's story: picking the slide for his birth, adding a sentence to its text, then playing it full screen with Present, where the new sentence shows under the photo of York Cottage](images/stories.gif)
+
 ### Options when generating a story
 
 Generating a story offers a couple of options first:

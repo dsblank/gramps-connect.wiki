@@ -1,4 +1,4 @@
-<!-- translated-from-sha: ba9dd59445f6 -->
+<!-- translated-from-sha: 4490afeec50e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](GOQL) · [Deutsch](GOQL.de) · [Español](GOQL.es) · [Français](GOQL.fr) · [简体中文](GOQL.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -23,6 +23,8 @@ vader dezelfde achternaam hebben"), en ze zelfs achterwaarts volgen
 ("elke notitie waar niets meer naar verwijst"). Deze pagina is voor
 iedereen die zo'n voorwaarde wil schrijven — geen
 programmeerervaring nodig.
+
+![GOQL inschakelen in het zoekvak van de lijst Personen en 'London' in birth.place.title typen, wat van elke persoon naar de plaats van diens geboortegebeurtenis reikt: de lijst slinkt tot de 18 personen die in Londen geboren zijn](images/goql.gif)
 
 GOQL drijft ook de aanroepen `filter()`/`db.get_number_of()` van
 [Gramplets](Gramplets.nl) aan en het argument `where=` van `people()`/

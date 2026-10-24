@@ -21,6 +21,8 @@ and even reaching backward across them ("every note nothing points to
 any more"). This page is for anyone who wants to write one of those
 conditions — no programming experience needed.
 
+![Turning on GOQL in the People list's search box and typing 'London' in birth.place.title, which reaches from each person to their birth event's place: the list narrows to the 18 people born in London](images/goql.gif)
+
 GOQL is also what powers [Gramplets](Gramplets)' `filter()`/`db.
 get_number_of()` calls and the `where=` argument to `people()`/
 `families()`/etc. — the same syntax you'd type into the search box with

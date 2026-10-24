@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 6f6a267478a5 -->
+<!-- translated-from-sha: c1345ba27095 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Charts) · [Deutsch](Charts.de) · [Español](Charts.es) · [Nederlands](Charts.nl) · [简体中文](Charts.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -8,6 +8,8 @@
 Gramps Connect dessine trois sortes de diagrammes généalogiques : des
 diagrammes d'ascendants et de descendants, un diagramme circulaire en
 éventail, et un diagramme Générations qui montre des fratries entières.
+
+![George VI dans les trois graphiques : l’arbre déplacé jusqu’à ses ancêtres, l’éventail coloré selon l’âge au décès et élargi d’une génération, et le graphique Générations révélant ses parents avec son bouton +](images/charts.gif)
 
 ## Diagrammes d'ascendants et de descendants <a id="ancestor-and-descendant-charts"></a>
 

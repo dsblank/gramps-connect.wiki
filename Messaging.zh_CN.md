@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c14a151d9ae9 -->
+<!-- translated-from-sha: 385c148624de -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Messaging) · [Deutsch](Messaging.de) · [Español](Messaging.es) · [Français](Messaging.fr) · [Nederlands](Messaging.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -6,6 +6,8 @@
 # 消息
 
 Gramps Connect 内置了一种方式，让您与一起编辑家谱的其他人讨论家谱，而无需离开应用，也无需在打印稿上贴便利贴。一切都是一个**讨论**：一个任何人都可以发言的带标题讨论串，可以选择关联任意数量的记录——一个汇集其所依据的成员、来源、引用和文库的研究目标，或者只是关于某条记录的随意交谈，或者不针对任何特定内容。
+
+![通过乔治六世的“Discuss”按钮发起一个关于他的讨论：它以浮动窗口打开，发布一个问题后，另一个人的回复实时出现在窗口中](images/messaging.gif)
 
 ## 浮动窗口，而不是页面 <a id="a-floating-window-not-a-page"></a>
 

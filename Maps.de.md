@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3671fcbb0223 -->
+<!-- translated-from-sha: 6a5850a3d65d -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Español](Maps.es) · [Français](Maps.fr) · [Nederlands](Maps.nl) · [简体中文](Maps.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -7,6 +7,8 @@
 
 Sehen Sie, wo Ereignisse stattfanden, zeichnen Sie auf der Karte und legen
 Sie alte Karten über das echte Gelände.
+
+![Die Orte von George VI auf der Karte, dann „In context“ mit den Orten aller anderen, herausgezoomt auf Europa, auf „Historical“ umgeschaltet und von 1952 auf 1553 zurückgezogen, als die Grenzen das Königreich Frankreich und die polnische Krone zeigen](images/maps.gif)
 
 ## Ereignisse auf der Karte <a id="events-on-the-map"></a>
 

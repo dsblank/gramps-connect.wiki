@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 8c3aa87b3142 -->
+<!-- translated-from-sha: 3d7d9790f5b9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -40,6 +40,8 @@ soit la profondeur atteinte (voir
 [Recherche et filtres](Search-and-Filters.fr#drilling-down-without-losing-your-place)).
 
 ## Éditer <a id="editing"></a>
+
+![Modifier George VI dans son formulaire complet : ouvrir « Details », ajouter un lien web vers Wikipédia et enregistrer, puis ouvrir « History », où l’entrée la plus récente montre le lien ajouté](images/editing.gif)
 
 ### Formulaires d'édition complets <a id="full-editing-forms"></a>
 

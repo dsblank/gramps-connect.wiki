@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 8c3aa87b3142 -->
+<!-- translated-from-sha: 3d7d9790f5b9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -38,6 +38,8 @@ lista y su selección original permanecen donde estaban, por mucho que
 profundice (véase [Búsqueda y filtros](Search-and-Filters.es#drilling-down-without-losing-your-place)).
 
 ## Edición <a id="editing"></a>
+
+![Editar a Jorge VI en su formulario completo: abrir «Details», añadir un enlace web a Wikipedia y guardar; luego abrir «History», donde la entrada más reciente muestra el enlace añadido](images/editing.gif)
 
 ### Formularios de edición completos <a id="full-editing-forms"></a>
 

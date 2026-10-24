@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 98fbec8ea588 -->
+<!-- translated-from-sha: e992eddec430 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -40,6 +40,8 @@ een waarschuwing.
 deze stamboom worden geschreven, voor iedereen die hem in Gramps Connect
 gebruikt. Alleen de eigenaar van de stamboom (of een sitebeheerder) kan ze
 wijzigen.
+
+![‘Administration’ openen via het gebruikersmenu en onder ‘Preferences’ uitgeschreven datums en namen met de voornaam eerst kiezen, dan opslaan: de pagina van George VI toont nu ‘George VI Windsor’, geboren ‘December 14, 1895’](images/preferences.gif)
 
 ### Datums <a id="dates"></a>
 

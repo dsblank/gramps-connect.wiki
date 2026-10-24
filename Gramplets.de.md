@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 07df290b77dc -->
+<!-- translated-from-sha: cc9ab0f05462 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Gramplets) · [Español](Gramplets.es) · [Français](Gramplets.fr) · [Nederlands](Gramplets.nl) · [简体中文](Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -9,6 +9,8 @@ Gramplets sind die Add-ons von Gramps Connect: kleine Python-Programme, die
 den Stammbaum abfragen und ein Ergebnis zeigen, etwa eine Tabelle, ein
 Diagramm, reinen Text oder HTML. Wie Sie eigene schreiben, steht unter
 [Gramplets schreiben](Writing-Gramplets.de).
+
+![Das Gramplet „Age at Death by Decade“ aus dem Gramplet Store installieren und dann über das Menü „Gramplets“ ausführen: es öffnet sich in einem eigenen Fenster und zeichnet sein Diagramm](images/gramplets.gif)
 
 ## Zwei Arten von Gramplets <a id="two-kinds-of-gramplet"></a>
 

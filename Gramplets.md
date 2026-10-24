@@ -8,6 +8,8 @@ Gramplets are Gramps Connect's add-ons: small Python programs that query
 the tree and show a result, such as a table, a chart, plain text or HTML.
 To write your own, see [Writing Gramplets](Writing-Gramplets).
 
+![Installing the Age at Death by Decade Gramplet from the Gramplet Store, then running it from the Gramplets menu: it opens in a window of its own and draws its chart](images/gramplets.gif)
+
 ## Two kinds of Gramplet
 
 - **Gramplets** run from the **Gramplets** menu, in a window of their own.

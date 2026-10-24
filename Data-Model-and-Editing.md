@@ -37,6 +37,8 @@ stay where they were, however deep you go (see
 
 ## Editing
 
+![Editing George VI in his full form: opening Details, adding a Wikipedia web link and saving, then opening History, where the newest entry shows the link that was added](images/editing.gif)
+
 ### Full editing forms
 
 Clicking the edit button on any record opens its full editing form, for

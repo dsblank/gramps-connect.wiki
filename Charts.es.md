@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 6f6a267478a5 -->
+<!-- translated-from-sha: c1345ba27095 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Charts) · [Deutsch](Charts.de) · [Français](Charts.fr) · [Nederlands](Charts.nl) · [简体中文](Charts.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -8,6 +8,8 @@
 Gramps Connect dibuja tres tipos de diagrama de árbol genealógico:
 diagramas de ascendientes y descendientes, un diagrama circular en abanico
 y un diagrama de Generaciones que muestra filas completas de hermanos.
+
+![Jorge VI en los tres gráficos: el árbol arrastrado hasta sus antepasados, el abanico sombreado por edad al morir y ampliado una generación, y el gráfico de Generaciones mostrando a sus padres con su botón +](images/charts.gif)
 
 ## Diagramas de ascendientes y descendientes <a id="ancestor-and-descendant-charts"></a>
 

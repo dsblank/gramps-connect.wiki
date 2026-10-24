@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 685a64539450 -->
+<!-- translated-from-sha: bad6ad0bceb2 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Search-and-Filters) · [Deutsch](Search-and-Filters.de) · [Español](Search-and-Filters.es) · [Français](Search-and-Filters.fr) · [简体中文](Search-and-Filters.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -52,6 +52,8 @@ Een knop **Filters** naast de titel van elke hoofdlijst (Personen,
 Gezinnen, Gebeurtenissen, Plaatsen, Bewaarplaatsen, Bronnen, Citaten,
 Media, Notities; elke lijst behalve Labels) opent een venster om een
 opgeslagen filter te kiezen of een eigen filter te maken.
+
+![Een filter op de lijst Personen maken uit twee regels, ‘Females’ en ‘People with media’: toegepast brengt het de lijst terug tot 34 personen en de kop noemt het filter; na wissen is de hele lijst terug](images/filters.gif)
 
 ### Een opgeslagen filter kiezen <a id="picking-a-saved-filter"></a>
 

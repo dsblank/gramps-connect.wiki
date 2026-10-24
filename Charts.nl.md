@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 6f6a267478a5 -->
+<!-- translated-from-sha: c1345ba27095 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Charts) · [Deutsch](Charts.de) · [Español](Charts.es) · [Français](Charts.fr) · [简体中文](Charts.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -8,6 +8,8 @@
 Gramps Connect tekent drie soorten stamboomgrafieken: voorouder- en
 nakomelingengrafieken, een ronde waaiergrafiek en een Generaties-grafiek
 die hele rijen broers en zussen toont.
+
+![George VI in alle drie de grafieken: de boom versleept naar zijn voorouders, de waaier gekleurd naar leeftijd bij overlijden en een generatie verder, en de Generaties-grafiek die met de knop + zijn ouders laat zien](images/charts.gif)
 
 ## Voorouder- en nakomelingengrafieken <a id="ancestor-and-descendant-charts"></a>
 

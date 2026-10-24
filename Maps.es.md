@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3671fcbb0223 -->
+<!-- translated-from-sha: 6a5850a3d65d -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Deutsch](Maps.de) · [Français](Maps.fr) · [Nederlands](Maps.nl) · [简体中文](Maps.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -7,6 +7,8 @@
 
 Vea dónde ocurrieron los eventos, dibuje en el mapa y superponga mapas
 antiguos al terreno real.
+
+![Los lugares de Jorge VI en el mapa; luego «In context» añade los de todos los demás, se aleja hasta Europa, se cambia a «Historical» y se arrastra de 1952 a 1553, cuando las fronteras muestran el Reino de Francia y la Corona polaca](images/maps.gif)
 
 ## Eventos en el mapa <a id="events-on-the-map"></a>
 

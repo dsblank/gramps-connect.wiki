@@ -35,6 +35,8 @@ still there, Help → System Information lists them with a warning.
 places are written, for everyone using it in Gramps Connect. Only the
 tree's owner (or a site admin) can change them.
 
+![Opening Administration from the user menu and, under Preferences, choosing written-out dates and given-name-first names, then saving: George VI's page now reads George VI Windsor, born December 14, 1895](images/preferences.gif)
+
 ### Dates
 
 Choose a date format. Dates follow it across the app: tables, details, the

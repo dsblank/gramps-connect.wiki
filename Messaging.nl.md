@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c14a151d9ae9 -->
+<!-- translated-from-sha: 385c148624de -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Messaging) · [Deutsch](Messaging.de) · [Español](Messaging.es) · [Français](Messaging.fr) · [简体中文](Messaging.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,6 +13,8 @@ worden gekoppeld aan een willekeurig aantal records — een
 onderzoeksdoel dat de Personen, Bronnen, Citaten en Bibliotheken
 bijeenbrengt waarop het steunt, of gewoon een informeel gesprek over één
 record, of over niets in het bijzonder.
+
+![Een discussie over George VI starten met zijn knop ‘Discuss’: die opent als zwevend venster, er wordt een vraag geplaatst, en het antwoord van iemand anders verschijnt er live in](images/messaging.gif)
 
 ## Een zwevend venster, geen pagina <a id="a-floating-window-not-a-page"></a>
 

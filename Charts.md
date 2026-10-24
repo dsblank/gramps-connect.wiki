@@ -8,6 +8,8 @@ Gramps Connect draws three kinds of family tree chart: ancestor and
 descendant charts, a circular fan chart, and a Generations chart that shows
 whole sibling rows.
 
+![George VI in all three charts: the tree dragged along to his ancestors, the fan shaded by age at death and widened by a generation, and the Generations chart revealing his parents with its + button](images/charts.gif)
+
 ## Ancestor and descendant charts
 
 The classic tree layout, going up through a person's ancestors or down

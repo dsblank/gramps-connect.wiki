@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 07df290b77dc -->
+<!-- translated-from-sha: cc9ab0f05462 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Gramplets) · [Deutsch](Gramplets.de) · [Español](Gramplets.es) · [Nederlands](Gramplets.nl) · [简体中文](Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -9,6 +9,8 @@ Les Gramplets sont les extensions de Gramps Connect : de petits programmes
 Python qui interrogent l'arbre et affichent un résultat, comme un tableau,
 un diagramme, du texte brut ou du HTML. Pour écrire les vôtres, voir
 [Écrire des Gramplets](Writing-Gramplets.fr).
+
+![Installer le Gramplet « Age at Death by Decade » depuis le « Gramplet Store », puis le lancer depuis le menu « Gramplets » : il s’ouvre dans sa propre fenêtre et dessine son graphique](images/gramplets.gif)
 
 ## Deux sortes de Gramplets <a id="two-kinds-of-gramplet"></a>
 

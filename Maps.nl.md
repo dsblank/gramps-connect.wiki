@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3671fcbb0223 -->
+<!-- translated-from-sha: 6a5850a3d65d -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Deutsch](Maps.de) · [Español](Maps.es) · [Français](Maps.fr) · [简体中文](Maps.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -7,6 +7,8 @@
 
 Zie waar gebeurtenissen plaatsvonden, teken op de kaart en leg oude kaarten
 over het echte terrein.
+
+![De plaatsen van George VI op de kaart, daarna ‘In context’ met die van alle anderen, uitgezoomd naar Europa, overgeschakeld naar ‘Historical’ en teruggesleept van 1952 naar 1553, waarin de grenzen het Koninkrijk Frankrijk en de Poolse Kroon tonen](images/maps.gif)
 
 ## Gebeurtenissen op de kaart <a id="events-on-the-map"></a>
 

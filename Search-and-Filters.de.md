@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 685a64539450 -->
+<!-- translated-from-sha: bad6ad0bceb2 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Search-and-Filters) · [Español](Search-and-Filters.es) · [Français](Search-and-Filters.fr) · [Nederlands](Search-and-Filters.nl) · [简体中文](Search-and-Filters.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -53,6 +53,8 @@ Eine Schaltfläche **Filter** neben dem Titel jeder Hauptliste (Personen,
 Familien, Ereignisse, Orte, Aufbewahrungsorte, Quellen, Fundstellen,
 Medien, Notizen; jede Liste außer Etiketten) öffnet einen Dialog zum
 Auswählen eines gespeicherten Filters oder zum Erstellen eines eigenen.
+
+![Einen Filter für die Personenliste aus zwei Regeln bauen, „Females“ und „People with media“: angewendet verkleinert er die Liste auf 34 Personen und die Kopfzeile nennt den Filter; nach dem Entfernen ist die ganze Liste wieder da](images/filters.gif)
 
 ### Einen gespeicherten Filter auswählen <a id="picking-a-saved-filter"></a>
 

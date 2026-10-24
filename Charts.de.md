@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 6f6a267478a5 -->
+<!-- translated-from-sha: c1345ba27095 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Charts) · [Español](Charts.es) · [Français](Charts.fr) · [Nederlands](Charts.nl) · [简体中文](Charts.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -8,6 +8,8 @@
 Gramps Connect zeichnet drei Arten von Stammbaumdiagrammen:
 Vorfahren- und Nachkommendiagramme, ein kreisförmiges Fächerdiagramm und
 ein Generationen-Diagramm, das ganze Geschwisterreihen zeigt.
+
+![George VI in allen drei Diagrammen: der Baum zu seinen Vorfahren gezogen, der Fächer nach Sterbealter eingefärbt und um eine Generation erweitert, und das Generationen-Diagramm, das mit seiner +-Schaltfläche seine Eltern aufdeckt](images/charts.gif)
 
 ## Vorfahren- und Nachkommendiagramme <a id="ancestor-and-descendant-charts"></a>
 

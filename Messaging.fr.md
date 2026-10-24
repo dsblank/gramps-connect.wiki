@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c14a151d9ae9 -->
+<!-- translated-from-sha: 385c148624de -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Messaging) · [Deutsch](Messaging.de) · [Español](Messaging.es) · [Nederlands](Messaging.nl) · [简体中文](Messaging.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,6 +13,8 @@ peut poster, et qui peut optionnellement être lié à n'importe quel
 nombre de fiches — un objectif de recherche rassemblant les Individus,
 Sources, Citations et Dépôts sur lesquels il s'appuie, ou simplement une
 conversation informelle sur une fiche, ou sur rien de particulier.
+
+![Lancer une discussion sur George VI depuis son bouton « Discuss » : elle s'ouvre dans une fenêtre flottante, une question est publiée, et la réponse d'une autre personne y arrive en direct](images/messaging.gif)
 
 ## Une fenêtre flottante, pas une page <a id="a-floating-window-not-a-page"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 46dffd432d64 -->
+<!-- translated-from-sha: e2a95e9ac4ed -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Stories-and-Photos) · [Español](Stories-and-Photos.es) · [Français](Stories-and-Photos.fr) · [Nederlands](Stories-and-Photos.nl) · [简体中文](Stories-and-Photos.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -15,6 +15,8 @@ Für jede Person oder Familie stellt die App eine erzählende Diaschau ihres
 Lebens zusammen: ihre Ereignisse, die Orte, an denen sie stattfanden, und
 dazugehörige Fotos, mit einer kurzen schriftlichen Beschreibung zu jedem
 Moment. Diese sind bearbeitbar, nicht fest vorgegeben.
+
+![Die Geschichte von George VI bearbeiten: die Folie zu seiner Geburt wählen, ihrem Text einen Satz hinzufügen und sie dann mit „Present“ im Vollbild abspielen, wo der neue Satz unter dem Foto von York Cottage steht](images/stories.gif)
 
 ### Optionen beim Erzeugen einer Geschichte <a id="options-when-generating-a-story"></a>
 

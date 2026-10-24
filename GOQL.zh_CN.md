@@ -1,4 +1,4 @@
-<!-- translated-from-sha: ba9dd59445f6 -->
+<!-- translated-from-sha: 4490afeec50e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](GOQL) · [Deutsch](GOQL.de) · [Español](GOQL.es) · [Français](GOQL.fr) · [Nederlands](GOQL.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -8,6 +8,8 @@
 Gramps Connect 中的每个列表视图——成员、家庭、活动等等——都有一个搜索框。默认情况下，在其中输入内容会对该视图的几个常用字段做一次快速的纯文本匹配（成员视图：Gramps ID 和姓名；地点视图：ID、标题和地名；依此类推）——足以应付大多数日常搜索，之所以作为默认，是因为它比查询语言更简单。
 
 搜索框旁边有一个复选框：**“Use Gramps Object Query Language”（使用 Gramps 对象查询语言）。** 勾选它后，同一个搜索框就改为接受一个完整的 GOQL（gramps-object-query-language）条件——这是一种专门为查询 Gramps 记录而构建的小型语言，能做到纯文本匹配完全无法企及的事情：跨越关系进行查询（用数据库术语说就是连接——“父母同姓的所有家庭”），甚至可以反向跨越关系（“不再被任何东西指向的所有摘录”）。本页写给任何想要编写这类条件的人——不需要编程经验。
+
+![在人物列表的搜索框中开启 GOQL，输入 'London' in birth.place.title，从每个人跨到其出生事件的地点：列表缩小为在伦敦出生的 18 人](images/goql.gif)
 
 GOQL 也是 [Gramplet](Gramplets.zh_CN) 中 `filter()`/`db.get_number_of()` 调用以及 `people()`/`families()` 等函数的 `where=` 参数背后的机制——勾选复选框后在搜索框中输入的语法，同样可以在插件的 Python 代码中使用。（`db.get_number_of()` 和较旧的单独 `count()` 是 Gramplet API 中用于统计匹配记录数量的函数，而不是下文介绍的 GOQL 自己的 `any`/`len`——名字相近，用途不同。）
 

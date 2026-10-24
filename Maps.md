@@ -7,6 +7,8 @@
 See where events took place, draw on the map, and lay old maps over the
 real terrain.
 
+![George VI's places on the map, then In context adding everyone else's, zoomed out to Europe, switched to Historical and dragged back from 1952 to 1553, when the borders show the Kingdom of France and the Polish Crown](images/maps.gif)
+
 ## Events on the map
 
 The map shows where the events in your tree took place.

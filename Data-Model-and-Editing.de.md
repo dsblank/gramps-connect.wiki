@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 8c3aa87b3142 -->
+<!-- translated-from-sha: 3d7d9790f5b9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -39,6 +39,8 @@ Liste und die ursprüngliche Auswahl dort bleiben, wo sie waren, egal wie
 tief man geht (siehe [Suche und Filter](Search-and-Filters.de#drilling-down-without-losing-your-place)).
 
 ## Bearbeiten <a id="editing"></a>
+
+![George VI in seinem vollständigen Formular bearbeiten: „Details“ öffnen, einen Wikipedia-Weblink hinzufügen und speichern, dann „History“ öffnen, wo der neueste Eintrag den hinzugefügten Link zeigt](images/editing.gif)
 
 ### Vollständige Bearbeitungsformulare <a id="full-editing-forms"></a>
 

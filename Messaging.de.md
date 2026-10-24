@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c14a151d9ae9 -->
+<!-- translated-from-sha: 385c148624de -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Messaging) · [Español](Messaging.es) · [Français](Messaging.fr) · [Nederlands](Messaging.nl) · [简体中文](Messaging.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -14,6 +14,8 @@ werden kann — ein Forschungsziel, das die Personen, Quellen, Fundstellen
 und Aufbewahrungsorte sammelt, auf denen es aufbaut, oder einfach ein
 beiläufiges Gespräch über einen Datensatz, oder über gar nichts
 Bestimmtes.
+
+![Eine Diskussion über George VI über seine Schaltfläche „Discuss“ beginnen: sie öffnet sich als schwebendes Fenster, eine Frage wird gestellt, und die Antwort einer anderen Person erscheint darin live](images/messaging.gif)
 
 ## Ein schwebendes Fenster, keine Seite <a id="a-floating-window-not-a-page"></a>
 

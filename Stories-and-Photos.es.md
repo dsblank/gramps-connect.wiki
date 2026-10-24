@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 46dffd432d64 -->
+<!-- translated-from-sha: e2a95e9ac4ed -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Stories-and-Photos) · [Deutsch](Stories-and-Photos.de) · [Français](Stories-and-Photos.fr) · [Nederlands](Stories-and-Photos.nl) · [简体中文](Stories-and-Photos.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -14,6 +14,8 @@ Para cualquier persona o familia, la aplicación compone una presentación
 narrativa de sus vidas: sus eventos, los lugares donde ocurrieron y las
 fotos relacionadas, con una breve descripción escrita para cada momento.
 Son editables, no fijas.
+
+![Editar la historia de Jorge VI: elegir la diapositiva de su nacimiento, añadir una frase a su texto y reproducirla a pantalla completa con «Present», donde la nueva frase aparece bajo la foto de York Cottage](images/stories.gif)
 
 ### Opciones al generar una historia <a id="options-when-generating-a-story"></a>
 

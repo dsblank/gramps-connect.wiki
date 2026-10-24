@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 8c3aa87b3142 -->
+<!-- translated-from-sha: 3d7d9790f5b9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -27,6 +27,8 @@ Gramps Connect 使用与 Gramps 本身相同的对象模型。共有十种记录
 从列表中选择一条记录，与它相关的一切——事件、家庭、照片、摘录、来源——都会出现在旁边。点击其中任何一项，它自己的详情会在下方打开，而列表和您最初的选择都留在原处，无论您深入多少层（见[搜索与筛选](Search-and-Filters.zh_CN#drilling-down-without-losing-your-place)）。
 
 ## 编辑 <a id="editing"></a>
+
+![在完整表单中编辑乔治六世：打开“Details”，添加一个维基百科网页链接并保存，然后打开“History”，最新一条记录显示所添加的链接](images/editing.gif)
 
 ### 完整的编辑表单 <a id="full-editing-forms"></a>
 

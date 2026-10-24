@@ -51,6 +51,8 @@ Events, Places, Repositories, Sources, Citations, Media, Notes; every list
 except Tags) opens a dialog for picking a saved filter or building your
 own.
 
+![Building a filter on the People list from two rules, Females and People with media: applying it narrows the list to 34 people and the header names the filter, and clearing it brings the whole list back](images/filters.gif)
+
 ### Picking a saved filter
 
 **Load a saved filter…** reloads a named filter you saved before. Its empty

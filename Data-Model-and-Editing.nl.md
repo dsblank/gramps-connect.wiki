@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 8c3aa87b3142 -->
+<!-- translated-from-sha: 3d7d9790f5b9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -38,6 +38,8 @@ terwijl de lijst en uw oorspronkelijke selectie blijven waar ze waren,
 hoe diep u ook gaat (zie [Zoeken en filters](Search-and-Filters.nl#drilling-down-without-losing-your-place)).
 
 ## Bewerken <a id="editing"></a>
+
+![George VI bewerken in zijn volledige formulier: ‘Details’ openen, een weblink naar Wikipedia toevoegen en opslaan, en dan ‘History’ openen, waar de nieuwste regel de toegevoegde link toont](images/editing.gif)
 
 ### Volledige bewerkformulieren <a id="full-editing-forms"></a>
 

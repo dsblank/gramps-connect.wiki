@@ -12,6 +12,8 @@ number of records — a research goal gathering the People, Sources,
 Citations and Repositories it's built on, or just a casual conversation
 about one record, or nothing in particular.
 
+![Starting a discussion about George VI from his Discuss button: it opens as a floating window, a question is posted, and another person's reply arrives in it live](images/messaging.gif)
+
 ## A floating window, not a page
 
 A discussion opens as a small floating window — a chat head anchored to
