@@ -24,6 +24,8 @@ Anyone who's changed something in the last few minutes shows up as an
 avatar next to the user menu, so you can see who else is actively working
 in the tree with you.
 
+![Someone else tags George VI while you're looking at him: the tag appears on your screen without reloading, and their avatar shows up beside the user menu](images/working-together.gif)
+
 ## Looking back: edit history
 
 Every record has a History button. Open it for a log of that record's own

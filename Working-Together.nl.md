@@ -1,4 +1,4 @@
-<!-- translated-from-sha: a2b041d4e2de -->
+<!-- translated-from-sha: 57ffe8c1afb2 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Deutsch](Working-Together.de) · [Español](Working-Together.es) · [Français](Working-Together.fr) · [简体中文](Working-Together.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -26,6 +26,8 @@ werkt.
 Wie de afgelopen minuten iets heeft gewijzigd, verschijnt als avatar naast
 het gebruikersmenu, zodat u ziet wie er nog meer actief in de stamboom
 werkt.
+
+![Iemand anders geeft George VI een label terwijl u naar hem kijkt: het label verschijnt zonder herladen op uw scherm, en de avatar van die persoon verschijnt naast het gebruikersmenu](images/working-together.gif)
 
 ## Terugkijken: bewerkingsgeschiedenis <a id="looking-back-edit-history"></a>
 

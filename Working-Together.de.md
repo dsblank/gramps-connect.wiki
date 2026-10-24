@@ -1,4 +1,4 @@
-<!-- translated-from-sha: a2b041d4e2de -->
+<!-- translated-from-sha: 57ffe8c1afb2 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Español](Working-Together.es) · [Français](Working-Together.fr) · [Nederlands](Working-Together.nl) · [简体中文](Working-Together.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -26,6 +26,8 @@ technisch funktioniert.
 Wer in den letzten Minuten etwas geändert hat, erscheint als Avatar neben
 dem Benutzermenü, sodass Sie sehen, wer sonst noch gerade aktiv am
 Stammbaum arbeitet.
+
+![Jemand anderes versieht George VI mit einem Etikett, während Sie ihn ansehen: das Etikett erscheint ohne Neuladen auf Ihrem Bildschirm, und der Avatar dieser Person erscheint neben dem Benutzermenü](images/working-together.gif)
 
 ## Der Blick zurück: Bearbeitungsverlauf <a id="looking-back-edit-history"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: a2b041d4e2de -->
+<!-- translated-from-sha: 57ffe8c1afb2 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Deutsch](Working-Together.de) · [Español](Working-Together.es) · [Français](Working-Together.fr) · [Nederlands](Working-Together.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -16,6 +16,8 @@ Gramps Connect 的设计初衷就是让多人同时编辑同一棵家谱。本�
 ### 谁正在工作 <a id="whos-working-right-now"></a>
 
 最近几分钟内修改过内容的人会以头像形式显示在用户菜单旁，让您知道还有谁正在家谱中积极工作。
+
+![别人在您查看乔治六世时为他添加了一个标签：标签无需重新加载就出现在您的屏幕上，此人的头像也出现在用户菜单旁](images/working-together.gif)
 
 ## 回顾：编辑历史 <a id="looking-back-edit-history"></a>
 

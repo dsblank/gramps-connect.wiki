@@ -1,4 +1,4 @@
-<!-- translated-from-sha: a2b041d4e2de -->
+<!-- translated-from-sha: 57ffe8c1afb2 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Deutsch](Working-Together.de) · [Español](Working-Together.es) · [Nederlands](Working-Together.nl) · [简体中文](Working-Together.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -25,6 +25,8 @@ travailler sur une copie de l'arbre déjà périmée. Voir
 Toute personne ayant modifié quelque chose ces dernières minutes apparaît
 sous forme d'avatar à côté du menu utilisateur, pour que vous voyiez qui
 d'autre travaille activement dans l'arbre.
+
+![Quelqu'un d'autre ajoute une étiquette à George VI pendant que vous le consultez : l'étiquette apparaît sur votre écran sans recharger, et son avatar apparaît à côté du menu utilisateur](images/working-together.gif)
 
 ## Revenir en arrière : l'historique des modifications <a id="looking-back-edit-history"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: a2b041d4e2de -->
+<!-- translated-from-sha: 57ffe8c1afb2 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Deutsch](Working-Together.de) · [Français](Working-Together.fr) · [Nederlands](Working-Together.nl) · [简体中文](Working-Together.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -25,6 +25,8 @@ copia del árbol que ya ha quedado desfasada. Vea
 Quien haya cambiado algo en los últimos minutos aparece como un avatar
 junto al menú de usuario, así que puede ver quién más está trabajando
 activamente en el árbol.
+
+![Otra persona pone una etiqueta a Jorge VI mientras usted lo está viendo: la etiqueta aparece en su pantalla sin recargar, y su avatar aparece junto al menú de usuario](images/working-together.gif)
 
 ## Mirar atrás: historial de ediciones <a id="looking-back-edit-history"></a>
 
