@@ -24,21 +24,35 @@ Generating a story offers a couple of options first:
 
 ### Editing a story
 
-Editing a story shows its slides as a list on the left and the chosen
-slide's fields on the right: its event, its photo, its title and its
-text. Click a slide in the list to edit it, and drag a slide up or down
-the list to move it (the ↑ and ↓ buttons beside the slide's heading do
-the same). **Add slide** puts a new, empty slide right after the one
-you're editing.
+Editing a story is laid out like the editor for downloaded stories (see
+[Changing a downloaded story](#changing-a-downloaded-story)): the
+slides as a list on the left, the chosen slide's fields in the middle,
+and the story itself playing on the right. On a narrow screen the three
+are stacked instead.
 
-Each row in the list shows the slide's title, or its event when it has
-no title of its own, with its photo or the start of its text below.
-This is the same slide list as the editor for downloaded stories (see
-[Changing a downloaded story](#changing-a-downloaded-story)).
+Each row in the list shows the slide's photo, and its title, or its
+event when it has no title of its own. Click a slide to edit it, and
+drag a slide up or down the list to move it. **Story**, at the top of
+the list, is where the story's own title is changed.
+
+A slide has a title, an event, its text and a photo. The event decides
+the slide's date and place, and those come from the tree each time the
+story is shown. Beside the slide's heading, ↑ and ↓ move it,
+**Duplicate** makes a copy right after it, and **Delete** removes it.
+**Add slide**, under the list, puts a new, empty slide right after the
+one you're editing.
+
+### Seeing a story as you edit it
+
+The right side of the editor plays the story at the slide you're
+editing, and catches up a moment after each change: new text, a
+different event or photo, or slides added and moved. Its arrows move
+through the slides, and the editor follows along. **Present**, at the
+top, plays the story full screen from the slide you're editing.
 
 ### Undo and redo while editing a story
 
-**Undo** (↶) and **Redo** (↷), beside the story's title, step back and
+**Undo** (↶) and **Redo** (↷), at the top of the editor, step back and
 forward through the changes made since you opened the story for
 editing, including added, removed and moved slides. Ctrl+Z and
 Ctrl+Shift+Z (or Ctrl+Y) do the same, except while you're typing in a
