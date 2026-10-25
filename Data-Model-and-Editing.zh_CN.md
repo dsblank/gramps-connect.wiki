@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c2f411176b56 -->
+<!-- translated-from-sha: 7390e6de6388 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -39,6 +39,12 @@ Gramps Connect 使用与 Gramps 本身相同的对象模型。共有十种记录
 对于日常的小改动，“+”和“−”按钮是一种捷径：无需打开完整表单即可附加已有的引用、照片或人物，或移除已关联的项。它们只改变记录与什么相关联，而不改变记录本身的信息。
 
 每个部分的“+”就在其标题旁边（悬停可查看它添加什么，例如“添加孩子”），因此大部分部分为空的记录依然紧凑。标签也显示在其标题行上，旁边是它自己的“+”。
+
+### 网页链接类型 <a id="web-link-types"></a>
+
+网页链接的“类型”框会提示 Gramps 内置的链接类型：“E-mail”、“Web Home”、“Web Search”和“FTP”。点击空框可看到全部类型，开始输入则会缩小范围。
+
+你仍然可以输入自己的标签，它会保存为自定义类型。如果框留空，链接会保存为“Unknown”，即 Gramps 自身的默认值。
 
 ## 目前完全可编辑的内容 <a id="whats-fully-editable-today"></a>
 
@@ -138,7 +144,7 @@ Gramps 本身无法合并标签，因此由应用自行处理：所有带有被�
 
 ### GrampsType 字段大多是自由文本 <a id="grampstype-fields-are-mostly-free-text"></a>
 
-家庭的关系类型，以及属性/网址自己的 `type`，有真正的下拉列表，并根据 Gramps 已知的取值列表自动补全。其他 GrampsType 字段可以作为纯文本编辑，只是还没有这种自动补全或校验。
+家庭的关系类型以及姓名的类型和来源有一个 Gramps 内置取值的下拉列表；网页链接的类型会提示其内置类型，同时仍可输入自己的标签（见[网页链接类型](#web-link-types)）。其他 GrampsType 字段（包括属性的类型）是纯文本，还没有提示或校验。
 
 ### 并发编辑会被发现，但不会被合并 <a id="concurrent-edits-are-caught-not-merged"></a>
 

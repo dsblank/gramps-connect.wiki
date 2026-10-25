@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c2f411176b56 -->
+<!-- translated-from-sha: 7390e6de6388 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -59,6 +59,16 @@ El «+» de cada sección está justo al lado de su encabezado (pase el ratón
 por encima para ver qué añade, por ejemplo «Añadir un hijo»), así que un
 registro con secciones casi vacías sigue siendo compacto. Las etiquetas
 también se muestran en la línea de su encabezado, junto a su propio «+».
+
+### Tipos de enlace web <a id="web-link-types"></a>
+
+La casilla Tipo de un enlace web sugiere los tipos de enlace integrados de
+Gramps: "E-mail", "Web Home", "Web Search" y "FTP". Haga clic en la casilla
+vacía para verlos todos, o empiece a escribir para acotarlos.
+
+Puede seguir escribiendo su propia etiqueta, que se guarda como tipo
+personalizado. Si deja la casilla vacía, el enlace se guarda como
+"Unknown", el valor predeterminado del propio Gramps.
 
 ## Lo que hoy es totalmente editable <a id="whats-fully-editable-today"></a>
 
@@ -224,10 +234,12 @@ Revertir un cambio significa volver a editar el registro a mano. Vea
 
 ### Los campos GrampsType son sobre todo texto libre <a id="grampstype-fields-are-mostly-free-text"></a>
 
-El tipo de relación de una familia, y el propio `type` de Atributo/URL,
-tienen una lista desplegable real con autocompletado según la lista de
-valores conocidos de Gramps. Los demás campos GrampsType se editan como
-texto plano, solo que todavía sin ese autocompletado ni validación.
+El tipo de relación de una familia y el tipo y el origen de un nombre
+tienen una lista desplegable con los valores integrados de Gramps, y el
+tipo de un enlace web sugiere sus tipos integrados sin dejar de aceptar
+una etiqueta propia (véase [Tipos de enlace web](#web-link-types)). Los
+demás campos GrampsType, entre ellos el tipo de un atributo, son texto
+plano, todavía sin sugerencias ni validación.
 
 ### Las ediciones simultáneas se detectan, no se fusionan <a id="concurrent-edits-are-caught-not-merged"></a>
 

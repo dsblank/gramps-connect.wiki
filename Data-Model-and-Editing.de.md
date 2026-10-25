@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c2f411176b56 -->
+<!-- translated-from-sha: 7390e6de6388 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -63,6 +63,16 @@ Maus darüber sehen Sie, was es hinzufügt, z. B. „Kind hinzufügen“), sodas
 ein Datensatz mit überwiegend leeren Abschnitten kompakt bleibt. Etiketten
 werden ebenfalls in der Zeile ihrer Überschrift gezeigt, neben ihrem
 eigenen „+“.
+
+### Weblink-Typen <a id="web-link-types"></a>
+
+Das Feld „Typ“ eines Weblinks schlägt die eingebauten Linktypen von Gramps
+vor: „E-mail“, „Web Home“, „Web Search“ und „FTP“. Ein Klick in das leere
+Feld zeigt alle, Tippen grenzt sie ein.
+
+Sie können stattdessen weiterhin eine eigene Bezeichnung eingeben, die als
+benutzerdefinierter Typ gespeichert wird. Bleibt das Feld leer, wird der
+Link als „Unknown“ gespeichert, dem Standard von Gramps selbst.
 
 ## Was heute vollständig bearbeitbar ist <a id="whats-fully-editable-today"></a>
 
@@ -233,10 +243,12 @@ Stand dazu.
 
 ### GrampsType-Felder sind meist freier Text <a id="grampstype-fields-are-mostly-free-text"></a>
 
-Der Beziehungstyp einer Familie und der eigene `type` von Attribut/URL
-haben eine echte Auswahlliste mit Autovervollständigung gegen Gramps'
-bekannte Werteliste. Andere GrampsType-Felder lassen sich als reiner Text
-bearbeiten, nur noch ohne diese Autovervollständigung oder Prüfung.
+Der Beziehungstyp einer Familie sowie Typ und Herkunft eines Namens
+haben eine Auswahlliste der eingebauten Werte von Gramps, und der Typ
+eines Weblinks schlägt seine eingebauten Typen vor, nimmt aber weiterhin
+eine eigene Bezeichnung an (siehe [Weblink-Typen](#web-link-types)).
+Andere GrampsType-Felder, darunter der Typ eines Attributs, sind reiner
+Text, noch ohne Vorschläge oder Prüfung.
 
 ### Gleichzeitige Bearbeitungen werden erkannt, nicht zusammengeführt <a id="concurrent-edits-are-caught-not-merged"></a>
 

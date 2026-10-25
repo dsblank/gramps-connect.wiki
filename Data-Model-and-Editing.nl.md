@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c2f411176b56 -->
+<!-- translated-from-sha: 7390e6de6388 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -59,6 +59,16 @@ De "+" van elke sectie staat direct naast de kop (beweeg erover om te zien
 wat die toevoegt, bijvoorbeeld "Een kind toevoegen"), zodat een record met
 vooral lege secties compact blijft. Labels staan ook op de regel van hun
 kop, naast hun eigen "+".
+
+### Typen weblinks <a id="web-link-types"></a>
+
+Het vak Type van een weblink stelt de ingebouwde linktypen van Gramps voor:
+"E-mail", "Web Home", "Web Search" en "FTP". Klik in het lege vak om ze
+allemaal te zien, of begin te typen om ze te beperken.
+
+U kunt nog steeds een eigen label typen, dat als aangepast type wordt
+opgeslagen. Blijft het vak leeg, dan wordt de link opgeslagen als
+"Unknown", de standaard van Gramps zelf.
 
 ## Wat vandaag volledig bewerkbaar is <a id="whats-fully-editable-today"></a>
 
@@ -226,11 +236,12 @@ Zie [Roadmap en bekende beperkingen](Roadmap.nl) voor hoe het daarmee staat.
 
 ### GrampsType-velden zijn meestal vrije tekst <a id="grampstype-fields-are-mostly-free-text"></a>
 
-Het relatietype van een gezin, en het eigen `type` van Attribuut/URL,
-hebben een echte keuzelijst met automatisch aanvullen op basis van de
-bekende waarden van Gramps. Andere GrampsType-velden zijn als platte
-tekst te bewerken, alleen nog zonder dat automatisch aanvullen of die
-controle.
+Het relatietype van een gezin en het type en de herkomst van een naam
+hebben een keuzelijst met de ingebouwde waarden van Gramps, en het type
+van een weblink stelt de ingebouwde typen voor maar neemt ook een eigen
+label aan (zie [Typen weblinks](#web-link-types)). Andere
+GrampsType-velden, waaronder het type van een attribuut, zijn platte
+tekst, nog zonder suggesties of controle.
 
 ### Gelijktijdige bewerkingen worden opgemerkt, niet samengevoegd <a id="concurrent-edits-are-caught-not-merged"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c2f411176b56 -->
+<!-- translated-from-sha: 7390e6de6388 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -64,6 +64,16 @@ Le « + » de chaque section se trouve juste à côté de son titre
 enfant »), si bien qu'un enregistrement aux sections presque vides reste
 compact. Les étiquettes sont aussi affichées sur la ligne de leur titre, à
 côté de leur propre « + ».
+
+### Types de lien web <a id="web-link-types"></a>
+
+La case Type d'un lien web propose les types de lien intégrés de Gramps :
+« E-mail », « Web Home », « Web Search » et « FTP ». Cliquez dans la case
+vide pour les voir tous, ou commencez à taper pour les filtrer.
+
+Vous pouvez toujours saisir votre propre libellé, enregistré comme type
+personnalisé. Si la case reste vide, le lien est enregistré comme
+« Unknown », la valeur par défaut de Gramps lui-même.
 
 ## Ce qui est entièrement modifiable aujourd'hui <a id="whats-fully-editable-today"></a>
 
@@ -233,11 +243,12 @@ d'avancement.
 
 ### Les champs GrampsType sont surtout du texte libre <a id="grampstype-fields-are-mostly-free-text"></a>
 
-Le type de relation d'une famille, et le propre `type` d'Attribut/URL, ont
-une vraie liste déroulante avec autocomplétion d'après la liste des
-valeurs connues de Gramps. Les autres champs GrampsType se modifient comme
-du texte brut, simplement sans cette autocomplétion ni validation pour
-l'instant.
+Le type de relation d'une famille ainsi que le type et l'origine d'un
+nom ont une liste déroulante des valeurs intégrées de Gramps, et le type
+d'un lien web propose ses types intégrés tout en acceptant votre propre
+libellé (voir [Types de lien web](#web-link-types)). Les autres champs
+GrampsType, dont le type d'un attribut, sont du texte brut, encore sans
+suggestions ni validation.
 
 ### Les modifications simultanées sont détectées, pas fusionnées <a id="concurrent-edits-are-caught-not-merged"></a>
 

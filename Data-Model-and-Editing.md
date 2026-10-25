@@ -58,6 +58,15 @@ adds, e.g. "Add a child"), so a record with mostly empty sections stays
 compact. Tags are shown on their heading's line too, next to their own
 "+".
 
+### Web link types
+
+A web link's Type box suggests Gramps' built-in link types: E-mail, Web
+Home, Web Search and FTP. Click the empty box to see them all, or start
+typing to narrow them down.
+
+You can still type your own label instead, which is saved as a custom
+type. Leaving the box empty saves the link as Unknown, Gramps' own default.
+
 ## What's fully editable today
 
 **Person** and **Family** records are the most complete, with one notable
@@ -234,10 +243,12 @@ Reverting a change means editing the record back by hand. See
 
 ### GrampsType fields are mostly free text
 
-Family's relationship type, and Attribute/Url's own `type`, have a real
-dropdown with autocomplete against Gramps' known list of values. Other
-GrampsType fields are editable as plain text, just without that
-autocomplete or validation yet.
+Family's relationship type and a name's type and origin have a dropdown
+of Gramps' built-in values, and a web link's type suggests its built-in
+types while still taking your own label (see
+[Web link types](#web-link-types)). Other GrampsType fields, an
+attribute's type among them, are plain text, without suggestions or
+validation yet.
 
 ### Concurrent edits are caught, not merged
 
