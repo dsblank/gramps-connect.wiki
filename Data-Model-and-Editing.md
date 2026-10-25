@@ -216,6 +216,15 @@ This is the after-the-fact complement to live sync (see
 [Architecture](Architecture#live-sync)), which only shows edits as they
 arrive. Both read from the same `gramps-web-api` transaction log.
 
+### Added and removed items
+
+When an edit adds a whole item to a list or removes one (a web link, an
+attribute, an address, an event reference), the diff shows that item on one
+line by its filled-in fields, for example `path: https://en.wikipedia.org/wiki/George_VI, desc: Wikipedia`.
+
+Empty fields are left out, types and dates are shown by name, and a private
+item is marked Private.
+
 ### No undo yet
 
 Reverting a change means editing the record back by hand. See

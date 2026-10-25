@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3d7d9790f5b9 -->
+<!-- translated-from-sha: c2f411176b56 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -212,6 +212,16 @@ C'est le complément a posteriori de la synchronisation en direct (voir
 [Architecture](Architecture.fr#live-sync)), qui ne montre les modifications
 qu'à leur arrivée. Les deux lisent le même journal de transactions de
 `gramps-web-api`.
+
+### Éléments ajoutés et supprimés <a id="added-and-removed-items"></a>
+
+Quand une modification ajoute un élément entier à une liste ou en supprime
+un (un lien web, un attribut, une adresse, une référence d'événement), la
+comparaison montre cet élément sur une seule ligne avec ses champs remplis,
+par exemple `path: https://en.wikipedia.org/wiki/George_VI, desc: Wikipedia`.
+
+Les champs vides sont omis, les types et les dates sont affichés par leur
+nom, et un élément privé est marqué comme privé.
 
 ### Pas encore d'annulation <a id="no-undo-yet"></a>
 

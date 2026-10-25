@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3d7d9790f5b9 -->
+<!-- translated-from-sha: c2f411176b56 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -206,6 +206,16 @@ Dit is de aanvulling achteraf op live synchronisatie (zie
 [Architectuur](Architecture.nl#live-sync)), die bewerkingen alleen toont
 wanneer ze binnenkomen. Beide lezen uit hetzelfde transactielogboek van
 `gramps-web-api`.
+
+### Toegevoegde en verwijderde items <a id="added-and-removed-items"></a>
+
+Als een bewerking een heel item aan een lijst toevoegt of er een verwijdert
+(een weblink, een attribuut, een adres, een gebeurtenisverwijzing), toont de
+vergelijking dat item op één regel met de ingevulde velden, bijvoorbeeld
+`path: https://en.wikipedia.org/wiki/George_VI, desc: Wikipedia`.
+
+Lege velden worden weggelaten, typen en datums worden met hun naam getoond,
+en een privé-item is als privé gemarkeerd.
 
 ### Nog geen ongedaan maken <a id="no-undo-yet"></a>
 

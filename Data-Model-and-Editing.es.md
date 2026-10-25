@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3d7d9790f5b9 -->
+<!-- translated-from-sha: c2f411176b56 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -204,6 +204,16 @@ Es el complemento a posteriori de la sincronización en vivo (véase
 [Arquitectura](Architecture.es#live-sync)), que solo muestra las ediciones a
 medida que llegan. Ambos leen del mismo registro de transacciones de
 `gramps-web-api`.
+
+### Elementos añadidos y eliminados <a id="added-and-removed-items"></a>
+
+Cuando una edición añade un elemento completo a una lista o elimina uno (un
+enlace web, un atributo, una dirección, una referencia a un evento), la
+comparación muestra ese elemento en una sola línea con sus campos rellenados,
+por ejemplo `path: https://en.wikipedia.org/wiki/George_VI, desc: Wikipedia`.
+
+Los campos vacíos se omiten, los tipos y las fechas se muestran por su
+nombre, y un elemento privado aparece marcado como privado.
 
 ### Todavía no hay deshacer <a id="no-undo-yet"></a>
 

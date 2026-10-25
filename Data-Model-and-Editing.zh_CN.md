@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3d7d9790f5b9 -->
+<!-- translated-from-sha: c2f411176b56 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -123,6 +123,12 @@ Gramps 本身无法合并标签，因此由应用自行处理：所有带有被�
 点击任意条目即可看到具体改了什么：逐字段的前后对比，而不只是“有东西改了”这一事实。
 
 这是实时同步（见[架构](Architecture.zh_CN#live-sync)）的事后补充，实时同步只在编辑到达时显示它们。两者都读取同一个 `gramps-web-api` 事务日志。
+
+### 添加和删除的条目 <a id="added-and-removed-items"></a>
+
+当一次编辑向列表中添加或从中删除一整个条目（网页链接、属性、地址、事件引用）时，对比会把该条目显示为一行，只列出已填写的字段，例如 `path: https://en.wikipedia.org/wiki/George_VI, desc: Wikipedia`。
+
+空字段会被省略，类型和日期按名称显示，私有条目会标记为私有。
 
 ### 尚不支持撤销 <a id="no-undo-yet"></a>
 

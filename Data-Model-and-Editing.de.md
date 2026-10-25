@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3d7d9790f5b9 -->
+<!-- translated-from-sha: c2f411176b56 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -212,6 +212,16 @@ Das ist die nachträgliche Ergänzung zur Live-Synchronisierung (siehe
 [Architektur](Architecture.de#live-sync)), die Bearbeitungen nur zeigt,
 während sie eintreffen. Beide lesen aus demselben Transaktionsprotokoll
 von `gramps-web-api`.
+
+### Hinzugefügte und entfernte Einträge <a id="added-and-removed-items"></a>
+
+Fügt eine Bearbeitung einer Liste einen ganzen Eintrag hinzu oder entfernt
+einen (einen Weblink, ein Attribut, eine Adresse, einen Ereignisverweis),
+zeigt der Vergleich diesen Eintrag in einer Zeile mit seinen ausgefüllten
+Feldern, zum Beispiel `path: https://en.wikipedia.org/wiki/George_VI, desc: Wikipedia`.
+
+Leere Felder werden weggelassen, Typen und Daten erscheinen mit ihrem Namen,
+und ein privater Eintrag ist als privat markiert.
 
 ### Noch kein Rückgängig <a id="no-undo-yet"></a>
 
