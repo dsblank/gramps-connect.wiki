@@ -27,6 +27,13 @@ The closest match is always at the top. Gramps Web API 3.25.0 changed how
 it scores search results, and the app reads either kind of score, so the
 order is the same whichever version your server runs.
 
+### Searching in your language
+
+The search uses the language you've picked for the app. The details under
+each result (dates, event types) are written in that language. On Gramps
+Web API 3.25.0 or later you can also search for standard types by their
+name in your language: with the app in German, "Taufe" finds baptisms.
+
 ## Searching one list
 
 Each list also has its own search box.
