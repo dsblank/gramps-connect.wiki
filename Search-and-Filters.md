@@ -21,6 +21,12 @@ One search box looks through every kind of record (people, families,
 events, places, sources) together. Results are laid out like a search
 engine's, ranked by how well each one matches, with a snippet of context.
 
+### Best matches first
+
+The closest match is always at the top. Gramps Web API 3.25.0 changed how
+it scores search results, and the app reads either kind of score, so the
+order is the same whichever version your server runs.
+
 ## Searching one list
 
 Each list also has its own search box.

@@ -166,6 +166,18 @@ A preview lists each setting found, what it would become and what it is
 now. Settings you never changed on desktop are marked "Gramps default" and
 left unticked. Nothing is saved until you press Save.
 
+## Your profile
+
+**User menu → Profile** shows your name and email, and lets you change
+your password.
+
+### Changing your password
+
+Enter your current password once and the new one twice. On Gramps Web API
+3.25.0 or later, changing your password signs out every other place you're
+logged in (other browsers, other devices, other windows of the app), but
+this window stays signed in. On older servers your other sessions carry on.
+
 ## API keys
 
 **User menu → API keys…** lists the keys that let Gramps on your computer,
@@ -187,7 +199,8 @@ Keys that Gramps Web Sync creates for itself show up here too.
 
 On a server older than gramps-web-api 3.23.0, the dialog instead offers to
 copy your current session's key. That key has full access, never expires
-and can't be removed later, not even by changing your password.
+and can't be removed later; on those servers not even changing your
+password ends it.
 
 ## The Help menu
 
