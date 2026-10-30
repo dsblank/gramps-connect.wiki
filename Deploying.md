@@ -183,7 +183,13 @@ docker compose restart caddy             # only if deploy/ratelimit.caddy change
 
 Usually only `app` and `worker` are recreated (`caddy` too when its image
 changed). `postgres` and `redis` keep running, and all data stays in
-Docker volumes. Caddy doesn't notice edits to its config files on its
+Docker volumes.
+
+`app` migrates the user database as it starts, and `worker` waits until
+`app` is up and answering ("healthy") before it starts. That way no
+background task runs against the old database layout while an update is
+migrating it. `up -d` can sit on "Waiting" for a minute or so while that
+happens. Caddy doesn't notice edits to its config files on its
 own, hence the restart. Never add `-v` to
 `docker compose down` unless you mean to delete everything (see
 [Notes](#notes)).
@@ -211,7 +217,7 @@ Copy any newly added settings from `.env.example` into `.env`, then run
 ### 5. Verify
 
 ```sh
-docker compose ps                  # app and worker recently created, "Up"
+docker compose ps                  # app "Up ... (healthy)", worker recently created
 docker compose logs --tail 50 app  # gunicorn "Booting worker" lines, no tracebacks
 ```
 
@@ -290,7 +296,8 @@ entrypoint:
 
 - generates and persists a Flask secret key if `GRAMPSWEB_SECRET_KEY` was
   left blank
-- runs user-database migrations
+- runs user-database migrations (on every start, not just the first:
+  that's how an update's migrations run)
 - seeds a **site admin** user (treeless, role 5) from `GRAMPSWEB_ADMIN_USER`
   / `GRAMPSWEB_ADMIN_PASSWORD` (both required in `deploy/.env` — no
   `admin`/`admin` fallback)
