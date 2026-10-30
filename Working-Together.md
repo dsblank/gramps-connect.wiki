@@ -76,6 +76,18 @@ browser with a View button. See
 [Data Model and Editing](Data-Model-and-Editing#whats-partially-editable-by-type)
 for which formats.
 
+### Guests and Members get the file directly
+
+Saving a finished file into the tree means adding a record, which Guests
+and Members can't do. When one of them runs a report or an export, the
+file goes straight to their downloads instead, and the dialog says so
+before they start. A guest's report leaves out private records, as the
+server does for anyone who can't see them.
+
+Like a saved one, the download survives moving to another page or
+closing the tab. If the tab closes before the file is ready, it downloads
+the next time that person opens Gramps Connect, within a day.
+
 ### Exports that had to leave something out
 
 Some exports can't hold everything in the tree. The GEDCOM 7 export, for
@@ -83,7 +95,8 @@ example, reports data GEDCOM 7 has no place for. When that happens, a
 yellow "Export ready" notice says so, and the full list is attached to the
 exported file as a note, so anyone who opens it in the Output view sees
 what's missing. Choosing Don't Save removes that note along with the file.
-This needs gramps-web-api v3.23.0 or later.
+This needs gramps-web-api v3.23.0 or later. For a file that goes straight to someone's
+downloads (see above), the notice lists what was left out instead.
 
 ## Knowing where you are
 
