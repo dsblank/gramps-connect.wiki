@@ -171,6 +171,12 @@ next to the Filters button and its clear (×) button, e.g.
 "Females AND NOT (Widowed OR Divorced)", so you can tell what's applied
 without opening the dialog.
 
+### Acting on everything a filter finds
+
+To delete or tag every record a filter or search finds, press Ctrl/Cmd+A
+in the list to select them all, then use Delete or Tag. See
+[Selecting everything a list shows](Data-Model-and-Editing#selecting-everything-a-list-shows).
+
 ## The home person
 
 Set a particular person as your own point of reference in the tree. The

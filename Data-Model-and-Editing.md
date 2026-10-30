@@ -184,6 +184,52 @@ formatting shows without ever running anything in it. Any asset it links
 by relative path won't load, though, since only that one file is
 available, not a folder of siblings.
 
+## Working with many records
+
+### Selecting several records
+
+Click a row to select it. Ctrl/Cmd+click adds or removes one more row, and
+Shift+click selects every row between the last one you clicked and this
+one, however far apart they are. Hovering over the list for a moment shows
+a reminder of these.
+
+With two rows selected, the right-hand pane shows both side by side, with
+Merge, Delete and Tag above them. With three or more it lists what's
+selected (the first 100 by name, then how many more) with Delete and Tag.
+
+### Selecting everything a list shows
+
+Ctrl/Cmd+A (while you're not typing in a box) selects every row in the
+list: everything your current search or filter shows, or the whole list
+when there's none. On a large list that's still loading, the pane shows
+"Selecting… 12,000 of 48,000" and the selection completes once every row
+is in.
+
+This is how to delete or tag everything a filter finds: filter, press
+Ctrl/Cmd+A, then Delete or Tag.
+
+### Deleting many records
+
+The dialog says how many records it will delete. For more than 500, it
+first asks for your password (unless you signed in within roughly the last
+15 minutes) as a safeguard against deleting the wrong set by mistake, e.g. a
+Ctrl/Cmd+A with the wrong filter.
+
+A large delete shows its progress and can't be closed until it finishes.
+On Gramps Web API 3.25.0 or later it runs on the server as one change. On
+older servers it goes in batches of 500, so if something fails partway,
+the dialog says how many were already deleted and the list shows what's
+left.
+
+Deleting places reattaches any place they enclosed to the nearest place
+that's still there, however many are deleted at once.
+
+### Tagging many records
+
+Tagging adds the tag to each selected record one at a time. For more than
+50, the dialog shows how many are done and has a Cancel button; whatever
+was already tagged stays tagged.
+
 ## Merging duplicate records
 
 Every record type except Tag can be merged: select two records of the same
