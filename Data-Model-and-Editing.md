@@ -195,7 +195,9 @@ a reminder of these.
 
 With two rows selected, the right-hand pane shows both side by side, with
 Merge, Delete and Tag above them. With three or more it lists what's
-selected (the first 100 by name, then how many more) with Delete and Tag.
+selected (the first 100, then how many more) with Delete and Tag. Each is
+named as in its own header: a person by name, an event by its type and
+date (e.g. "Birth: 1990").
 
 ### Selecting everything a list shows
 
@@ -223,6 +225,8 @@ left.
 
 Deleting places reattaches any place they enclosed to the nearest place
 that's still there, however many are deleted at once.
+
+As with any delete, it [can't be undone from Gramps Connect](#no-undo-yet).
 
 ### Tagging many records
 
@@ -282,7 +286,10 @@ item is marked Private.
 
 ### No undo yet
 
-Reverting a change means editing the record back by hand. See
+Reverting a change means editing the record back by hand. A deleted
+record can't be brought back from Gramps Connect either. The server still
+keeps every change, deletes included, in the tree's history, which is
+why delete dialogs say "This cannot be undone from here." See
 [Roadmap and Known Limitations](Roadmap) for where that stands.
 
 ## Cross-cutting gaps

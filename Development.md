@@ -68,6 +68,23 @@ an already-populated tree. Every fixture logs in as `gramps`/`gramps`.
   running Postgres plus the `SharedPostgreSQL` addon in addition to
   everything the SQLite fixtures need.
 
+### Fixture secrets
+
+Each fixture's `SECRET_KEY` (and, for the Postgres ones, the database
+password) isn't in its `config.cfg`. They come from the
+`GRAMPSWEB_SECRET_KEY` and `GRAMPSWEB_POSTGRES_PASSWORD` environment
+variables, which `config.cfg` fills in from an untracked `.env` next to
+it. Before the first run, copy that fixture's `.env.example` to `.env`
+and fill it in: any long random string for the key, and your local
+Postgres role's password.
+
+### Fixture media
+
+`layer3-sync`'s uploaded media lives in its own `api-fixture/media/`
+folder, one subfolder per tree. Without a `MEDIA_BASE_DIR`,
+gramps-web-api would fall back to the tree's Gramps media path, which is
+the desktop's Pictures folder when none is set.
+
 ## Building Gramplet wheels
 
 [Gramplets](Gramplets) run Python in the browser under Pyodide, against
