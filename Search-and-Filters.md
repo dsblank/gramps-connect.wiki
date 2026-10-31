@@ -34,6 +34,21 @@ each result (dates, event types) are written in that language. On Gramps
 Web API 3.25.0 or later you can also search for standard types by their
 name in your language: with the app in German, "Taufe" finds baptisms.
 
+### When the search index isn't built yet
+
+The whole-tree search needs the server's search index, which is built
+separately from the tree itself. A server with a background task queue
+builds it on its own. Without one, it stays empty until someone builds it,
+for example after upgrading to Gramps Web API 3.25.0, which replaced the
+old index with a new one.
+
+When the index is empty, the search page says so instead of just finding
+nothing. Tree owners and admins get a **Build search index** button right
+there; once it finishes, the search you typed runs again. Everyone else is
+told to ask the tree's owner, who can also build it from **Tools > Rebuild
+Search Index**. While the server is building the index by itself, the page
+says that too and asks you to try again in a few minutes.
+
 ## Searching one list
 
 Each list also has its own search box.
