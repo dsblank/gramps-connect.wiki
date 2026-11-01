@@ -46,7 +46,7 @@ to edit the tree (see
 
 A person's page has an **External Search** button next to Map, Timeline
 and Graphs. It opens a list of genealogy websites (FamilySearch, WikiTree,
-Find A Grave, Ancestry, MyHeritage, Geneanet and CompGen), each a link that
+Find A Grave, Ancestry, MyHeritage and Geneanet), each a link that
 opens that site's own search results for this person in a new tab. Each
 site says whether its records are open to everyone, need a free account,
 or need a subscription.
