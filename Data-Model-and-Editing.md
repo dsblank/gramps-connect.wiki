@@ -45,11 +45,18 @@ to edit the tree (see
 ### Searching other genealogy websites
 
 A person's page has an **External Search** button next to Map, Timeline
-and Graphs. It opens a list of genealogy websites (FamilySearch, WikiTree,
-Find A Grave, Ancestry, MyHeritage and Geneanet), each a link that
-opens that site's own search results for this person in a new tab. Each
-site says whether its records are open to everyone, need a free account,
-or need a subscription.
+and Graphs. It opens a list of websites, each a link that opens that
+site's own search results for this person in a new tab:
+
+- record collections: FamilySearch, Ancestry, MyHeritage and Findmypast
+- shared family trees: WikiTree, Geni and Geneanet
+- graves: Find A Grave and BillionGraves
+- books and the wider web: full-text searches of the Internet Archive and
+  HathiTrust's scanned books (directories, local and family histories),
+  and Google
+
+Each site says whether its records are open to everyone, need a free
+account, or need a subscription.
 
 The top of the dialog shows what will be searched for: the person's given
 name and surname, birth and death years, and birth place (or death place
@@ -65,6 +72,15 @@ it, and use **Try it with this person** to check the link before adding
 it. The placeholders are the same as Gramps Web's, so a custom URL from
 there works here unchanged. These choices are saved in your browser only,
 not shared with other users or other devices.
+
+### Suggested regional sites
+
+The main list only has sites that cover the whole world. **Customize…**
+also offers a few regional ones under **Suggested sites**: CompGen
+(Germany), Open Archives (the Netherlands and Belgium) and Trove's family
+notices (Australia). **Add** puts one into the list alongside your own
+custom search engines, and removing it there makes it available to add
+again.
 
 ## Editing
 
