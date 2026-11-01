@@ -92,6 +92,27 @@ It reads the same search index as the whole-tree search, so it shows the
 same notice and **Build search index** button when the index hasn't been
 built.
 
+### Records you've visited
+
+**View > Visited** lists the records you've opened, the most recent first,
+grouped under Today, Yesterday, Last 7 days, Last 30 days and Older. Each
+one looks like a search result and shows when you last opened it and when
+it last changed. Opening a record again moves it back to the top rather
+than listing it twice. The tabs along the top narrow the list to one kind
+of record.
+
+A record counts as visited when you pick it in a list and stay on it for a
+second, so stepping quickly through a list with the arrow keys doesn't fill
+the page up. Following a link to a record, a search result, or Back and
+Forward counts too. The first record a list selects by itself when you open
+it doesn't.
+
+The list is kept in your browser, not on the server, so it's yours alone
+and only on that computer: the desktop app and a web browser each keep
+their own. It holds your last 200 records, with a separate list for each
+tree and each person signed in. Records deleted since you opened them drop
+out of the list. **Clear history** at the top empties it.
+
 ## Searching one list
 
 Each list also has its own search box.
