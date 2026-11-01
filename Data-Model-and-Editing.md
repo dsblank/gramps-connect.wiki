@@ -35,6 +35,13 @@ its own details open below, while the list and your original selection
 stay where they were, however deep you go (see
 [Search and Filters](Search-and-Filters#drilling-down-without-losing-your-place)).
 
+### Bookmarking a record
+
+The star next to a record's name bookmarks it, in the tree's shared Gramps
+bookmarks, which **View > Bookmarks** lists. Changing it needs permission
+to edit the tree (see
+[Search and Filters](Search-and-Filters#bookmarks)).
+
 ## Editing
 
 ![Editing George VI in his full form: opening Details, adding a Wikipedia web link and saving, then opening History, where the newest entry shows the link that was added](images/editing.gif)

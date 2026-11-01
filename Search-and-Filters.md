@@ -113,6 +113,26 @@ their own. It holds your last 200 records, with a separate list for each
 tree and each person signed in. Records deleted since you opened them drop
 out of the list. **Clear history** at the top empties it.
 
+### Bookmarks
+
+The star next to a record's name in its details marks it as a bookmark;
+click it again to remove the bookmark. **View > Bookmarks** lists them all,
+with a section for each kind of record (people, families, places and so on)
+in the order they were added, and when each record last changed. The tabs
+along the top show just one kind.
+
+These are Gramps' own bookmarks, kept in the tree itself, so everyone
+working on the tree sees the same list, and so does Gramps desktop if it
+opens the same database. Adding or removing one needs permission to edit
+the tree. Anyone else sees the star only on records that are already
+bookmarked, and can't change it. Tags can't be bookmarked, since Gramps has
+no bookmarks for them.
+
+The page loads the list fresh each time you open it, so it picks up
+bookmarks other people have added since. A bookmark whose record has been
+deleted isn't shown, but stays in the shared list; the line at the bottom
+of the page counts any of those.
+
 ## Searching one list
 
 Each list also has its own search box.
