@@ -15,6 +15,19 @@ and sources. Click into any of those and its own details open below, while
 the list and your original selection stay exactly where they were, however
 deep you go.
 
+### Back and Forward
+
+The two arrows next to the Gramps Connect name at the top of every page
+step back and forward through where you've been: each record you picked,
+each list you switched to, and each map, timeline, chart or search page you
+opened. They're greyed out when there's nowhere to go.
+
+They follow the same history as the browser's own Back and Forward buttons,
+so either works. The difference is that the app's Back arrow stops at the
+first page you opened in Gramps Connect instead of taking you off the site.
+In the desktop app, which has no browser toolbar, these arrows are the way
+to go back.
+
 ## Searching the whole tree
 
 One search box looks through every kind of record (people, families,
