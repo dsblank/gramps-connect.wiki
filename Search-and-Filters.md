@@ -62,6 +62,36 @@ told to ask the tree's owner, who can also build it from **Tools > Rebuild
 Search Index**. While the server is building the index by itself, the page
 says that too and asks you to try again in a few minutes.
 
+### Recently changed records
+
+**View > Change Log** lists every record in the tree with the most recently
+changed first, whoever changed it, grouped under Today, Yesterday, Last 7
+days, Last 30 days and Older. Each one looks like a search result, with a
+thumbnail and a line of detail, and clicking it opens that record. The tabs
+along the top narrow the list to one kind of record, such as just people or
+just places.
+
+Three columns to the right of each record say more about its latest change:
+
+- **When:** the date and time, and how long ago that was.
+- **Who:** the person who made it.
+- **What:** whether the record was added or updated, which fields changed,
+  and how many changes it has had in all.
+
+The Who and What columns come from the record's change history, the same
+one its **History** button shows. A record last changed before the server
+kept history, or only from Gramps desktop, shows "Not recorded" there. On a
+narrow window, the columns move underneath each record.
+
+The page shows twenty at a time; **Load more** at the bottom brings the
+next twenty. Discussions, stories and chat messages are left out, since they
+have their own pages. It's the full version of Home's "Recently changed
+objects" panel, whose **See all changes** link opens it.
+
+It reads the same search index as the whole-tree search, so it shows the
+same notice and **Build search index** button when the index hasn't been
+built.
+
 ## Searching one list
 
 Each list also has its own search box.
