@@ -42,6 +42,30 @@ bookmarks, which **View > Bookmarks** lists. Changing it needs permission
 to edit the tree (see
 [Search and Filters](Search-and-Filters#bookmarks)).
 
+### Searching other genealogy websites
+
+A person's page has an **External Search** button next to Map, Timeline
+and Graphs. It opens a list of genealogy websites (FamilySearch, WikiTree,
+Find A Grave, Ancestry, MyHeritage, Geneanet and CompGen), each a link that
+opens that site's own search results for this person in a new tab. Each
+site says whether its records are open to everyone, need a free account,
+or need a subscription.
+
+The top of the dialog shows what will be searched for: the person's given
+name and surname, birth and death years, and birth place (or death place
+if there's no birth place). Click **Edit** to change any of these for this
+search only, for example to try another spelling or drop a wrong place.
+The person's record isn't changed. Searching sends these details to the
+site you click, as part of the link.
+
+**Customize…** lets you switch off sites you don't use and add your own.
+A custom search engine is a name plus a search URL with placeholders such
+as `{{name_surname}}` or `{{birth_year}}`. Click a placeholder to insert
+it, and use **Try it with this person** to check the link before adding
+it. The placeholders are the same as Gramps Web's, so a custom URL from
+there works here unchanged. These choices are saved in your browser only,
+not shared with other users or other devices.
+
 ## Editing
 
 ![Editing George VI in his full form: opening Details, adding a Wikipedia web link and saving, then opening History, where the newest entry shows the link that was added](images/editing.gif)
