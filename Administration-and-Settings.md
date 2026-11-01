@@ -203,6 +203,18 @@ copy your current session's key. That key has full access, never expires
 and can't be removed later; on those servers not even changing your
 password ends it.
 
+## Updating the local cache
+
+Gramps Connect keeps a copy of your tree in the browser so lists open
+quickly, and checks it against the server each time you open a list. If a
+list still looks out of date, for example after the tree was replaced or
+moved on the server, **Tools > Update local cache…** throws away this
+browser's copy and downloads the tree again.
+
+Nothing on the server changes, so anyone can use it, whatever their role.
+On a large tree the download takes a while, and the lists fill in as it
+arrives.
+
 ## The Help menu
 
 ### Researcher information

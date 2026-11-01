@@ -33,14 +33,19 @@ server deployment can share the exact same frontend code with no special
 casing: the cache only cares that it's talking to a `gramps-web-api`-shaped
 `/api/`, not who's hosting it.
 
-**A gotcha worth knowing**: the browser-side cache is keyed by a fixed
-filename per view, not by backend URL or tree ID. Switching which backend
-you're pointed at, or re-importing/recreating a tree against the same
-backend, can leave a browser profile serving stale cached rows with no
-automatic invalidation — the only check performed is schema compatibility,
-not data identity. If data ever looks stale after a backend swap, clear it
-manually: DevTools → Application → Storage → clear site data (or OPFS
-specifically).
+**How the cache decides it's stale**: before using a view's cached rows,
+the client checks them against the server (`cacheMeta.ts`): the backend
+URL, tree, user and column layout it was built with; the database's name
+and id; the number of rows, against `/api/metadata/`'s counts; and the
+newest entry in the tree's change history, so an edit to that table since
+the cache was written forces a refetch. Any mismatch throws the cached
+copy away and fetches it again.
+
+What it can't see is a change that leaves all of that the same: the tree's
+data replaced on the server outside the API with the same number of rows,
+for example. For that, **Tools > Update local cache…** throws away
+this browser's copy of every list and fetches it again (see
+[Administration and Settings](Administration-and-Settings#updating-the-local-cache)).
 
 ## Live sync
 
