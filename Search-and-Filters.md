@@ -85,8 +85,8 @@ narrow window, the columns move underneath each record.
 
 The page shows twenty at a time; **Load more** at the bottom brings the
 next twenty. Discussions, stories and chat messages are left out, since they
-have their own pages. It's the full version of Home's "Recently changed
-objects" panel, whose **See all changes** link opens it.
+have their own pages. It's the full version of the **Change Log** card on
+the Home page, whose **See all changes** link opens it.
 
 It reads the same search index as the whole-tree search, so it shows the
 same notice and **Build search index** button when the index hasn't been
@@ -113,6 +113,9 @@ their own. It holds your last 200 records, with a separate list for each
 tree and each person signed in. Records deleted since you opened them drop
 out of the list. **Clear history** at the top empties it.
 
+The **Recently visited** card on the Home page shows your last eight, with
+**See all visited** to open this page.
+
 ### Bookmarks
 
 The star next to a record's name in its details marks it as a bookmark;
@@ -132,6 +135,9 @@ The page loads the list fresh each time you open it, so it picks up
 bookmarks other people have added since. A bookmark whose record has been
 deleted isn't shown, but stays in the shared list; the line at the bottom
 of the page counts any of those.
+
+The **Bookmarks** card on the Home page shows the first eight, with
+**See all bookmarks** to open this page.
 
 ## Searching one list
 
