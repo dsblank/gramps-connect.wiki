@@ -142,25 +142,26 @@ The **Bookmarks** card on the Home page shows the first eight, with
 ### Anniversaries
 
 The **Anniversaries** card on the Home page shows the births, marriages
-and deaths whose day and month fall in the next 30 days, with the dates it
-covers ("Nov 4 – Dec 3") in the card's corner. Each row shows the event
+and deaths whose day and month fall in the next 7 days, soonest first, with
+the dates it covers ("Nov 4 – 10") in the card's corner. Each row shows the event
 and who it belongs to, the original date, how many years it marks, and how
 soon: "today", "tomorrow", "in 5 days". Click a row to open that person,
 or the couple for a marriage.
 
-### Most recent first
+### Recent events win a busy week
 
-Within those 30 days the card lists the most recent events first, so a
-sister's 14th wedding anniversary comes ahead of a great-great-grandfather's
-death in 1890. A date with no year comes last. The card shows eight; when
-the 30 days hold more, a line underneath says how many more there are.
+The card shows eight. When the week holds more, the most recent events
+get the places, so a sister's 14th wedding anniversary beats a
+great-great-grandfather's death in 1890, and a date with no year comes
+last. Those eight are still listed soonest first (on the same day, the
+most recent first), and a line underneath says how many more the week has.
 
 ### Earlier and later anniversaries
 
-The **‹** and **›** arrows step the card back or forward 30 days at a
-time. **‹** from the start shows the 30 days you just missed, with
+The **‹** and **›** arrows step the card back or forward a week at a
+time. **‹** from the start shows the week you just missed, with
 "yesterday" or "5 days ago" and the years each one marked then. The arrows
-go about a year either way.
+go a year either way.
 
 Windows you've already seen come back at once. A new one shows the
 current list faded, with a small spinner by the arrows, until it arrives.
