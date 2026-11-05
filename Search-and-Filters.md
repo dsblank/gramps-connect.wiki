@@ -139,33 +139,38 @@ of the page counts any of those.
 The **Bookmarks** card on the Home page shows the first eight, with
 **See all bookmarks** to open this page.
 
-### Upcoming anniversaries
+### Anniversaries
 
-The **Upcoming anniversaries** card on the Home page lists the next eight
-births, marriages and deaths whose day and month come up from today on,
-counting into the new year once the rest of this year runs out. Each row
-shows the event and who it belongs to, the original date, how many years it
-marks, and how soon: "today", "tomorrow", "in 5 days". Click a row to open
-that person, or the couple for a marriage.
+The **Anniversaries** card on the Home page shows the births, marriages
+and deaths whose day and month fall in the next 30 days, with the dates it
+covers ("Nov 4 – Dec 3") in the card's corner. Each row shows the event
+and who it belongs to, the original date, how many years it marks, and how
+soon: "today", "tomorrow", "in 5 days". Click a row to open that person,
+or the couple for a marriage.
 
-### Paging through anniversaries
+### Most recent first
 
-The **‹** and **›** arrows in the card's corner page through eight at a
-time. **‹** from the first page shows the ones you just missed, titled
-**Recent anniversaries**, with "yesterday" or "5 days ago" and the years
-each one marked when it passed. Keep going either way to see further out;
-each direction stops after a full year, so nothing repeats. Each page reads
-in calendar order, earliest at the top.
+Within those 30 days the card lists the most recent events first, so a
+sister's 14th wedding anniversary comes ahead of a great-great-grandfather's
+death in 1890. A date with no year comes last. The card shows eight; when
+the 30 days hold more, a line underneath says how many more there are.
 
-Pages you've already seen come back at once. Going further shows the
-current page faded, with a small spinner by the arrows, until the next one
-arrives.
+### Earlier and later anniversaries
+
+The **‹** and **›** arrows step the card back or forward 30 days at a
+time. **‹** from the start shows the 30 days you just missed, with
+"yesterday" or "5 days ago" and the years each one marked then. The arrows
+go about a year either way.
+
+Windows you've already seen come back at once. A new one shows the
+current list faded, with a small spinner by the arrows, until it arrives.
+
+### Which dates count
 
 Only exact dates count. A date marked about, before, after or estimated,
 a range or span, one missing its day or month, or one in a calendar other
 than Gregorian is left out. A date with a day and month but no year is
-included, just without the number of years. Events on the same day list
-the most recent year first.
+included, just without the number of years.
 
 The card covers everyone in the tree, living or not. Private events show
 only to people allowed to see private records.
