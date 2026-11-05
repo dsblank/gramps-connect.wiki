@@ -166,6 +166,19 @@ go a year either way.
 Windows you've already seen come back at once. A new one shows the
 current list faded, with a small spinner by the arrows, until it arrives.
 
+### Only living
+
+Tick **Only living** under the card's title to leave out anyone with a
+death recorded. Deaths disappear, a birth shows only when that person has
+no death, and a marriage only when neither spouse has one. A burial or
+cremation counts as a death here, and an event that isn't attached to
+anyone is left out too. Someone born in 1850 with no death recorded still
+counts as living.
+
+The box is remembered in this browser. With it ticked, the card may say
+"…and maybe more" instead of an exact count, since it stops checking once
+it has eight.
+
 ### Which dates count
 
 Only exact dates count. A date marked about, before, after or estimated,
