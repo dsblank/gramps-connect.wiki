@@ -168,12 +168,17 @@ current list faded, with a small spinner by the arrows, until it arrives.
 
 ### Only living
 
-Tick **Only living** under the card's title to leave out anyone with a
-death recorded. Deaths disappear, a birth shows only when that person has
-no death, and a marriage only when neither spouse has one. A burial or
-cremation counts as a death here, and an event that isn't attached to
-anyone is left out too. Someone born in 1850 with no death recorded still
-counts as living.
+Tick **Only living** under the card's title to leave out anyone who has
+died. Deaths disappear, a birth shows only when that person is living, and
+a marriage only when both spouses are. An event that isn't attached to
+anyone is left out too.
+
+Someone counts as having died when a death is recorded for them (a burial
+or cremation counts too), or when they were born longer ago than the tree's
+**Living age limit**, 110 years unless changed in
+[Preferences](Administration-and-Settings#living-age-limit). A baptism or
+christening stands in for a missing birth. Someone with neither a death
+nor a birth year recorded counts as living.
 
 The box is remembered in this browser. With it ticked, the card may say
 "…and maybe more" instead of an exact count, since it stops checking once

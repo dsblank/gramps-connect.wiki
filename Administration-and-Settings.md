@@ -151,10 +151,18 @@ These formats apply to records created in Gramps Connect, not to imported
 files. Imports keep the IDs in the file (a GEDCOM's @I12@ becomes I0012),
 and only an ID that's already taken is renumbered.
 
+### Living age limit
+
+Under **Living people**, the **Living age limit** (110 by default, as in
+Gramps) is how long after their birth someone with no death recorded
+still counts as living. The Home page's anniversaries use it for **Only
+living**. It's the same setting as Gramps desktop's "Maximum age probably
+alive", and imports from it below.
+
 ### Importing settings from Gramps desktop
 
-**Import from Gramps desktop…** copies the same settings, ID formats
-included, from Gramps on your computer:
+**Import from Gramps desktop…** copies the same settings, ID formats and
+living age limit included, from Gramps on your computer:
 
 1. Choose its `gramps.ini` (Linux and macOS: `~/.config/gramps/gramps60/`;
    Windows: `%APPDATA%\gramps\gramps60\`).
