@@ -148,6 +148,19 @@ shows the event and who it belongs to, the original date, how many years it
 marks, and how soon: "today", "tomorrow", "in 5 days". Click a row to open
 that person, or the couple for a marriage.
 
+### Paging through anniversaries
+
+The **‹** and **›** arrows in the card's corner page through eight at a
+time. **‹** from the first page shows the ones you just missed, titled
+**Recent anniversaries**, with "yesterday" or "5 days ago" and the years
+each one marked when it passed. Keep going either way to see further out;
+each direction stops after a full year, so nothing repeats. Each page reads
+in calendar order, earliest at the top.
+
+Pages you've already seen come back at once. Going further shows the
+current page faded, with a small spinner by the arrows, until the next one
+arrives.
+
 Only exact dates count. A date marked about, before, after or estimated,
 a range or span, one missing its day or month, or one in a calendar other
 than Gregorian is left out. A date with a day and month but no year is
