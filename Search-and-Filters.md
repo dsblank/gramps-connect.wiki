@@ -180,6 +180,10 @@ or cremation counts too), or when they were born longer ago than the tree's
 christening stands in for a missing birth. Someone with neither a death
 nor a birth year recorded counts as living.
 
+The same limit applies to the event itself: a marriage from longer ago
+than the living age limit is left out even when neither spouse's birth
+or death is recorded, since they can't both still be living.
+
 The box is remembered in this browser. With it ticked, the card may say
 "…and maybe more" instead of an exact count, since it stops checking once
 it has eight.
