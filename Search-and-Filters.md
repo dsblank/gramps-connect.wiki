@@ -46,6 +46,10 @@ record, which show just that one. **Graphs, home person** opens the family
 tree charts on your [home person](#the-home-person), or asks you to pick
 someone if you haven't set one.
 
+A last group, after another divider, opens the app's own lists: **Output**,
+**Discussions**, **Stories** and **Blog**, the same lists as in the side
+rail.
+
 ### Best matches first
 
 The closest match is always at the top. Gramps Web API 3.25.0 changed how
