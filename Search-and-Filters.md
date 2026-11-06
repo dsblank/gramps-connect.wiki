@@ -295,9 +295,33 @@ built-in rules. Each list gets the ones that make sense for that type:
 - **with attributes**, on People, Families, Events, Sources, Citations
   and Media
 
-The longer, type-specific rule sets the desktop app has for each type
-(Events by type or date, Places without coordinates, and so on) aren't
-here yet. Until they are, you can write your own as Custom Rules.
+#### Event and Place rules
+
+Events and Places also have most of the desktop app's own rules for those
+types, with a value to fill in:
+
+- **Events:** Event type is, Event date between, Description contains,
+  Has attribute (an attribute type and part of its value)
+- **Places:** Place type is, Name contains (the place's own name or an
+  alternative name), Code contains, Places without coordinates
+- **Both:** Gramps ID is, Gramps ID matches a regular expression, Changed
+  since, Number of references (more than, fewer than or exactly a count),
+  Notes contain text, Notes match a regular expression, Has a note of type,
+  Has a citation with confidence at least
+
+A type value (event, place, note or attribute type) offers Gramps'
+standard types as you type, and also takes the name of a custom type.
+Text and regular-expression matches ignore upper and lower case, as in
+the desktop app. **Changed since** takes a date like 2024-05-01, with an
+optional time like 2024-05-01 14:30, in your own time zone.
+
+A few desktop rules work differently here. **Event date between** is a
+plain date range, where the desktop's date rule also counts "about" and
+"before" dates as overlapping. **Name contains** doesn't search the full
+place title built from the places that enclose it.
+
+The other lists' type-specific rules aren't here yet. Until they are,
+you can write your own as Custom Rules.
 
 #### When there are no rules to pick
 
