@@ -230,8 +230,53 @@ longitude 5.
 
 ### Note
 
-Missing: text formatting and links (notes are plain text only), and the
-format flag (Flowed/Formatted).
+Missing: the format flag (Flowed/Formatted). A note Gramps marks as
+Formatted is shown in a fixed-width font, but the flag itself can't be
+changed here.
+
+### Formatting a note
+
+A note's text is edited with a rich-text editor. The toolbar has bold,
+italic, underline, strikethrough, superscript, subscript, highlight and
+text color, plus a button that clears formatting, and undo/redo.
+Ctrl/Cmd+B, I and U work as usual, Ctrl/Cmd+Shift+H highlights, and a few
+shortcuts apply as you type: `**bold**`, `_italic_`, `~~struck~~` and
+`==highlighted==`. A single `*` is left alone, so birth marks like
+`*1850` stay as typed.
+
+Formatting is stored the way Gramps stores it (the note's own styled
+text), not as HTML or Markdown. A note formatted here looks the same in
+Gramps desktop and in Gramps Web, and the other way round. Formatting
+those apps support but this toolbar doesn't offer, such as font face and
+font size, is shown and kept when you edit the text around it.
+
+Notes are laid out line by line, as in Gramps: Enter starts a new line,
+and a blank line is just an empty one. There are no headings or lists,
+because a Gramps note has no way to store them.
+
+### Links in a note
+
+The link button turns the selected text into a link to a web page. The
+person-and-arrow button next to it links to a record in the tree
+instead: choose the record type (Person, Family, Event, Place, Source,
+Citation, Repository, Media or Note) and search for it. With text
+selected, that text becomes the link; with nothing selected, the
+record's name is inserted as the link. These are the same record links
+Gramps desktop's note editor makes.
+
+Clicking a record link in a note opens that record. Web links open in a
+new tab.
+
+### Pictures in a note
+
+The image button places a picture inside the text: pick an existing
+media object or upload a new image. The picture sits in the line where
+the cursor was, can be dragged elsewhere, and is removed like any
+character.
+
+The picture is stored the way Gramps Web stores it: as a link to the
+media object, so Gramps desktop shows it as a link. Clicking a picture in
+a note opens its media record.
 
 ### Media
 

@@ -296,7 +296,7 @@ photo, or "© Jane Smith" for one you have permission to use.
 
 ## A family blog
 
-Write your own posts, with a title, author, free-text body and photos.
+Write your own posts, with a title, author, a formatted body and photos.
 
 The **Blog** view in the sidebar lists every post as a browsable,
 magazine-style feed. Click View to see one full-screen. The newest post
@@ -304,6 +304,36 @@ also shows up on Home.
 
 Under the hood, a post is an ordinary Source tagged "Blog" with its body as
 an attached Note, so it's searchable and editable like any other record.
+
+### Writing a post
+
+**New blog post** in the Blog view opens a full-screen page made for
+writing a whole story: a large title, the author, the post's photos, and
+a wide writing area. The text is written with the same editor as any
+note, so it can have bold, italics, highlights, colored text, links to
+people and other records, and pictures placed in the text (see
+[Formatting a note](Data-Model-and-Editing#formatting-a-note)).
+
+The first photo under **Media** is shown large at the top of the post and
+the others as a row of thumbnails under the text. For a picture in the
+middle of the story, use the editor's image button instead.
+
+### Previewing a post
+
+**Write** and **Preview** at the top switch between the editor and the
+post exactly as readers will see it: the title, byline, lead photo,
+text and thumbnails, in the same layout as **View**.
+
+### Drafts of a post
+
+What you write is kept in your browser as you go, so **Close**, a reload
+or a closed tab doesn't lose it: the next **New blog post** picks up
+where you left off. The draft is cleared when you **Publish**, or when
+you choose **Discard**. It's kept separately for each tree and user, and
+only in that browser.
+
+Escape doesn't close this page, so an Escape meant for a toolbar menu
+can't close the post by accident.
 
 ## Photo comparisons
 
