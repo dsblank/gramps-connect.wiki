@@ -79,7 +79,7 @@ are in the same place.
 ### Adding media
 
 A new media item always starts from a file. The Media list's **Add media**
-button, or **Add → Add media…** from anywhere, opens your computer's file
+button, or **Add → Add Media…** from anywhere, opens your computer's file
 picker, and each file you choose (you can pick several) becomes its own
 media item.
 
