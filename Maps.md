@@ -209,3 +209,6 @@ county, city, ...), so every county reads as the same family next to a
 state's outline, shaded by the place's Wikidata ID so neighbouring places of
 the same type still look distinct. The outline is labeled with the place's
 name, both in the overlay's media description and in the Overlays panel.
+
+Looking up a place that already has its Wikidata outline doesn't attach a
+second one; the existing overlay, and any edits made to it, stay as they are.

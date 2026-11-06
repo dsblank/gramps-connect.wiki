@@ -186,6 +186,10 @@ attachment. It's colored by the place's type and Wikidata ID, so
 different places don't all get the same fill. Levels of the hierarchy that
 already existed, or were reused, don't get one added.
 
+Looking the same place up again doesn't add a second copy of its outline:
+if the place already has the outline for that Wikidata item, it's kept as
+it is (including any edits you made to it) and no new one is fetched.
+
 #### Dated place names
 
 A place's own (primary) name can carry a date and a language, using the
