@@ -10,6 +10,14 @@ whole sibling rows.
 
 ![George VI in all three charts: the tree dragged along to his ancestors, the fan shaded by age at death and widened by a generation, and the Generations chart revealing his parents with its + button](images/charts.gif)
 
+### Opening a chart
+
+**View > Graphs, home person** opens the charts on your home person (see
+[The home person](Search-and-Filters#the-home-person)). If you haven't set
+one, it asks you to pick a person first. A person's or family's own Graphs
+button opens the charts on that person, or on the family's father (its
+mother if it has no father).
+
 ## Ancestor and descendant charts
 
 The classic tree layout, going up through a person's ancestors or down

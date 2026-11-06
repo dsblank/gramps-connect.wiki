@@ -34,6 +34,18 @@ One search box looks through every kind of record (people, families,
 events, places, sources) together. Results are laid out like a search
 engine's, ranked by how well each one matches, with a snippet of context.
 
+### The View menu
+
+**View > Search all** is the first item in the View menu. Below it are the
+ways back to records you already know about: **Bookmarks**, **Visited** and
+**Change Log**.
+
+After a divider come the whole-tree pictures. **Map all** and **Timeline
+all** show every record, unlike the Map and Timeline buttons on a single
+record, which show just that one. **Graphs, home person** opens the family
+tree charts on your [home person](#the-home-person), or asks you to pick
+someone if you haven't set one.
+
 ### Best matches first
 
 The closest match is always at the top. Gramps Web API 3.25.0 changed how
