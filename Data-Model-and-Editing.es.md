@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2bd4c2854477 -->
+<!-- translated-from-sha: 41de42d8be69 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -154,6 +154,28 @@ escrito en el formato de lugar activo del árbol. Vea
 [Mapas](Maps.es#names-and-titles-from-wikidata) para saber cómo se eligen los
 nombres, los títulos y sus idiomas.
 
+#### Títulos de lugar en los que se puede buscar <a id="place-titles-you-can-search"></a>
+
+Un lugar tiene un **Nombre** («Indianapolis») y un **Título** guardado
+(«Indianapolis, Marion County, Indiana, United States»). El editor de
+lugares muestra ambos. La tabla de Lugares muestra el título guardado, y
+su cuadro de búsqueda busca en él, así que una búsqueda de «Marion»
+encuentra todos los lugares cuyo título dice Marion County, y la lista
+muestra por qué coincidió cada uno.
+
+El botón **Reconstruir** del campo Título vuelve a escribir el título en
+el formato de lugar activo (véase **Preferencias**) a partir del nombre y
+sus lugares contenedores. Úselo después de mover un lugar a otro lugar
+contenedor, o para un título anterior a la jerarquía del lugar. Aparece en
+gris mientras la lista de lugares aún se está cargando, y cuando el título
+ya está al día.
+
+Escribir un nombre nuevo reconstruye el título por usted, siempre que el
+título siguiera al nombre: vacío, el nombre sin más o un título
+reconstruido. Un título que haya escrito usted se deja como está. El
+nombre en sí sigue siendo solo el nombre propio del lugar, para que los
+títulos automáticos de otros sitios no repitan los lugares contenedores.
+
 #### Añadir un lugar nuevo <a id="adding-a-new-place"></a>
 
 El editor de un lugar totalmente nuevo pregunta primero si añadirlo
@@ -175,6 +197,11 @@ cualquier otro adjunto. Se colorea según el tipo de lugar y su ID de
 Wikidata, para que no todos los lugares tengan el mismo relleno. Los
 niveles de la jerarquía que ya existían, o que se reutilizaron, no reciben
 uno.
+
+Volver a buscar el mismo lugar no añade una segunda copia de su
+contorno: si el lugar ya tiene el contorno de ese elemento de Wikidata, se
+conserva tal cual (incluidos los cambios que le haya hecho) y no se
+descarga uno nuevo.
 
 #### Nombres de lugar con fecha <a id="dated-place-names"></a>
 
@@ -243,6 +270,23 @@ Las vistas previas HTML se muestran aisladas (sin scripts), de modo que el
 formato de un informe generado se ve sin ejecutar nunca nada de su
 contenido. Eso sí, los recursos enlazados por ruta relativa no se cargan,
 ya que solo está disponible ese archivo, no una carpeta con sus vecinos.
+
+#### Descargar un archivo <a id="downloading-a-file"></a>
+
+Cada objeto multimedia tiene un botón Descargar junto a Ver, también los
+archivos que el navegador no puede mostrar en absoluto, como un zip, donde
+es la única forma de obtener el archivo. Los elementos de Salida conservan
+su propio botón Descargar en la parte superior del panel, que entonces
+pregunta si se quiere conservar el archivo generado.
+
+El visor de fotos a pantalla completa y el visor de archivos también
+tienen un botón Descargar en la esquina superior derecha, junto al botón
+de cerrar. Guarda el archivo que ya está en pantalla, así que nada se
+descarga dos veces.
+
+El archivo se guarda con su nombre original: el nombre que se le dio a un
+informe o exportación generados, si no el nombre propio del archivo según
+su ruta guardada (sin carpetas), y si no el handle del registro.
 
 ## Trabajar con muchos registros <a id="working-with-many-records"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 6a5850a3d65d -->
+<!-- translated-from-sha: 3ea153486a40 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Español](Maps.es) · [Français](Maps.fr) · [Nederlands](Maps.nl) · [简体中文](Maps.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,6 +13,27 @@ Sie alte Karten über das echte Gelände.
 ## Ereignisse auf der Karte <a id="events-on-the-map"></a>
 
 Die Karte zeigt, wo die Ereignisse in Ihrem Stammbaum stattfanden.
+
+### Koordinaten in jedem Gramps-Format <a id="coordinates-in-any-gramps-format"></a>
+
+Breite und Länge eines Orts können in jeder Form geschrieben werden, die
+Gramps Desktop akzeptiert: Dezimalgrad (`42.6986`), Grad, Minuten und
+Sekunden (`42° 41′ 55″ N`, `N42º41'55"`), Dezimalminuten (`42°41.92'N`)
+oder Doppelpunkt-Schreibweise (`42:41:55`). Jede wird genau dort
+platziert, wo Gramps sie hinsetzt, einschließlich der Vorzeichen für Süd
+und West.
+
+Die Richtungsbuchstaben können auch die Ihrer Oberflächensprache sein, so
+wie Gramps Desktop sie in seiner Sprache liest: `O` für West im
+Französischen, `O` für Ost im Deutschen, `С`/`Ю`/`В`/`З` im Russischen,
+`北纬`/`东经` im Chinesischen und so weiter. Da derselbe Buchstabe in
+verschiedenen Sprachen Verschiedenes bedeuten kann, werden sie in der
+Sprache gelesen, auf die Gramps Connect gerade eingestellt ist. Die
+englischen N, S, E und W funktionieren immer, in jeder Sprache.
+
+Der Ortseditor zeigt jeden Wert beim Tippen als Dezimalzahl in der
+Vorschau, sodass Sie ihn vor dem Speichern prüfen können (siehe
+[Datenmodell und Bearbeiten](Data-Model-and-Editing.de#checking-coordinates-as-you-type)).
 
 ## Historische Karten <a id="historical-maps"></a>
 
@@ -63,6 +84,12 @@ Schaltfläche **Kartenüberlagerung erstellen**. Sie fügt die neue
 Beschreibungen, die Zeiten eines GPS-Tracks, mehrteilige Formen und die
 eigenen Farben der Datei, wo sie welche setzt. Höhenangaben werden nicht
 übernommen.
+
+Eine Form, der die Datei keine Farbe gab, bleibt beim Speichern im
+Editor für Kartenüberlagerungen ohne Farbe, sodass sie immer in der
+eigenen Farbe der Karte gezeichnet wird (die sich mit hellem und dunklem
+Modus ändert), bis Sie ihr eine Farbe geben. Der Editor zeigt sie auch in
+dieser Farbe.
 
 Eine Form, die der Editor nicht ändern kann, etwa ein Gebiet mit einem Loch
 oder eines, dessen Umriss sich selbst kreuzt, wird gestrichelt angezeigt
@@ -178,6 +205,19 @@ Format „München“ statt „Munich“ zeigt. Auch die Suche läuft in dieser
 ersten Sprache. Für eine Sprache, in der Wikidata keinen Namen hat, wird
 ein sprachneutraler oder englischer Name verwendet.
 
+### Den Namen eines Orts aus Wikidata ersetzen <a id="replacing-a-places-name-from-wikidata"></a>
+
+Das Nachschlagen eines Orts, der schon einen Namen hat, ändert diesen
+Namen nie von selbst – er kann bewusst von dem bei Wikidata abweichen
+(„Omas Hof bei Indianapolis“). Unterscheidet sich der vorhandene Name vom
+ausgewählten Ort, bietet die Bestätigungsseite unter dem Ort selbst ein
+Kästchen **Den Namen „…“ durch „…“ ersetzen** an (standardmäßig aus).
+
+Ist es angehakt, bekommt der Ort den Namen von Wikidata und einen neuen
+Titel im aktiven Ortsformat. Der alte Name geht nicht verloren: Er bleibt
+als alternativer Name erhalten, sodass er weiterhin in der Suche und in
+der Namensliste des Orts erscheint.
+
 ### Umrisse aus Wikidata <a id="outlines-from-wikidata"></a>
 
 Ein Kontrollkästchen auf dem Bestätigungsbildschirm (standardmäßig an)
@@ -192,3 +232,7 @@ Bundeslands als dieselbe Familie erkennbar ist, abgestuft nach der
 Wikidata-ID des Orts, sodass benachbarte Orte desselben Typs dennoch
 unterscheidbar bleiben. Der Umriss trägt den Namen des Orts, sowohl in der
 Medienbeschreibung der Überlagerung als auch im Überlagerungen-Fenster.
+
+Das Nachschlagen eines Orts, der schon seinen Wikidata-Umriss hat, hängt
+keinen zweiten an; die vorhandene Überlagerung und alle Änderungen daran
+bleiben, wie sie sind.

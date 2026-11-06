@@ -115,18 +115,65 @@ Diese sitzen unter einer Liste:
 | Ansichts-Gramplet | Was es tut |
 |---|---|
 | Age-at-Death Histogram | Interaktives Plotly-Histogramm des Sterbealters über den Stammbaum (oder die aktuell gefilterte Liste) |
-| All Relationships | Verwandtschaftsberechnungen über den ganzen Stammbaum |
+| All Relationships to Home Person | Jeder Weg, auf dem die ausgewählte Person mit Ihrer Ausgangsperson verwandt ist, mit den gemeinsamen Vorfahren, über die jeder führt |
 | Attributes / Backlinks / Children / Citations / Coordinates / Events / Gallery / Notes | Detailbereiche im Stil der Desktop-Gramplets für den ausgewählten Datensatz |
 | Born In | Nachschlagen nach Geburtsort |
-| Crossing Relationships | Findet Verwandtschaften, die Generationen auf ungewöhnliche Weise kreuzen |
+| Crossing Relationships | Abfragen über mehrere Datensätze hinweg: Personen, die am selben Ort geboren und gestorben sind, gut belegte Personen ohne Notizen, Familien mit mehr als 4 Kindern |
 | GOQL Query | Eine rohe GOQL-where-Bedingung eintippen und Feldausdrücke als Spalten wählen |
 | Hello Table | Das minimale Einstiegsbeispiel |
 | People Search | Eine Live-Suche nach Personen während der Eingabe, nach Name, Geschlecht und Sterbedatum |
 | Phonebook Surname Sort | Akzent-unabhängige Nachnamensortierung (z. B. sortiert „Müller“ neben „Muller“) |
-| Relationship / Relationships | Wie zwei ausgewählte Personen verwandt sind |
+| Relationship to Home Person | Wie die ausgewählte Person mit Ihrer Ausgangsperson verwandt ist, mit einem Diagramm der Personen dazwischen (siehe unten) |
 | Selected Record | Reagiert auf den gerade geöffneten Datensatz |
 | To-Do / Todo Tracker | Verfolgt Forschungs-To-dos über den ganzen Stammbaum |
 | Tree Statistics | Ein Dashboard mit Datensatzzahlen und abgeleiteten Prozentwerten |
+
+### Das Verwandtschaftsdiagramm <a id="the-relationship-chart"></a>
+
+**Relationship to Home Person** sagt, wie die ausgewählte Person mit Ihrer
+Ausgangsperson verwandt ist, mit denselben Worten, die die Statusleiste von
+Gramps Desktop verwendet („Cousin 2. Grades“). Darunter zeichnet
+es die Personen, über die die Verwandtschaft läuft.
+
+Das Diagramm ist das in der Genealogie übliche „umgekehrte V“. Oben steht
+der gemeinsame Vorfahr oder das Vorfahrenpaar nebeneinander. Die Linie Ihrer
+Ausgangsperson läuft links hinunter, die der ausgewählten Person rechts,
+eine Zeile pro Generation. Bei einer Verwandtschaft mit Generationsabstand
+ist eine Seite einfach eine Zeile länger. Jede Karte zeigt den Namen der
+Person (im Namensformat Ihres Stammbaums), ihre Jahre und wie sie mit
+Ihrer Ausgangsperson verwandt ist; fahren Sie mit der Maus über eine Karte
+für die vollständigen Daten. Ein Klick auf eine Karte bietet dieselben
+Möglichkeiten wie eine Person in einer Gramplet-Tabelle: sie unter Personen
+öffnen oder auf der Karte, der Zeitleiste oder im Baum zeigen.
+
+Ein Ehepartner erscheint als zwei nebeneinander verbundene Karten, und ein
+direkter Vorfahr oder Nachkomme ist eine einzelne Spalte.
+
+### Angeheiratete <a id="in-laws"></a>
+
+Der Verwandtschaftsrechner von Gramps, den gramps-connect nach der
+Formulierung fragt, liefert nur Blutsverwandte (einschließlich Stief- und
+Halbverwandtschaften) und Ehepartner, daher zeigt die Statusleiste von
+Gramps Desktop für den Vater Ihrer Frau nichts. Gramps Desktop findet
+Angeheiratete nur in seiner Schnellansicht **Alle Beziehungen**.
+
+Das Diagramm findet sie auf dieselbe Weise: Gibt es keine
+Blutsverwandtschaft, sucht es über eine Ehe an einem oder beiden Enden.
+Das deckt die Verwandten Ihres Ehepartners ab („Vater der Ehefrau“), die
+Ehepartner Ihrer Verwandten („Ehefrau des Bruders“) und die Ehepartner der
+Verwandten Ihres Ehepartners („Ehefrau des Bruders der Ehefrau“). Jede
+eingeheiratete Person steht neben ihrem Ehepartner, durch Ringe verbunden,
+und die Karten jenseits einer Ehe sagen, wie sie darüber verwandt sind.
+
+### Verwandtschaftsdiagramme in eigenen Gramplets <a id="relationship-charts-in-your-own-gramplets"></a>
+
+Das Diagramm gehört zur App und wird nicht vom Gramplet gezeichnet, daher
+kann jedes Gramplet eines zeigen. `db.get_relationship_paths()` findet die
+Personen zwischen zwei Personen, jede beschriftet mit ihrer Verwandtschaft
+zur ersten, und `relationship_chart(path)` zeichnet einen dieser Pfade. Ein
+Pfad sind einfache Daten, also kann ein Gramplet vorher die Beschriftung
+jeder Karte ändern oder einen eigenen Pfad bauen. Siehe die Hilfe
+**Writing a Gramplet** im Editor.
 
 ## Der Ansichts-Gramplets-Bereich <a id="the-view-gramplets-panel"></a>
 

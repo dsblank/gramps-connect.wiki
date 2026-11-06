@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 76e0539a2285 -->
+<!-- translated-from-sha: 86d108962c99 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Español](Administration-and-Settings.es) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -133,11 +133,15 @@ Les formats de lieu de Gramps sont là aussi :
   un numéro de maison se joint à sa rue, et s'il faut inverser l'ordre,
   avec un exemple de chacun sur un lieu de votre arbre.
 
-Les titres de lieu suivent le format dans les tableaux des Lieux et des
-Événements, les détails, la Carte, la Chronologie, les récits et les
-résultats de recherche. Le lieu d'un événement est nommé comme il
-s'appelait à la date de l'événement, d'après les noms de lieu datés et les
-lieux englobants de Gramps.
+Les titres de lieu suivent le format dans le tableau des Événements, les
+détails, la Carte, la Chronologie, les récits et les résultats de
+recherche. Le tableau des Lieux est l'exception : il montre le titre
+enregistré de chaque lieu, le texte sur lequel porte sa zone de recherche
+(voir
+[Des titres de lieu où l'on peut chercher](Data-Model-and-Editing.fr#place-titles-you-can-search)).
+Le lieu d'un événement est nommé comme il s'appelait à la date de
+l'événement, d'après les noms de lieu datés et les lieux englobants de
+Gramps.
 
 Le tableau des Lieux trie par le nom propre de chaque lieu, puis par son
 titre enregistré, pour s'aligner sur les titres automatiques qui

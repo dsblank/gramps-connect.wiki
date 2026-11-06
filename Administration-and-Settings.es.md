@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 76e0539a2285 -->
+<!-- translated-from-sha: 86d108962c99 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -128,10 +128,14 @@ Aquí están también los formatos de lugar de Gramps:
   casa a su calle y si se invierte el orden, con un ejemplo de cada uno
   sobre un lugar de su árbol.
 
-Los títulos de lugar siguen el formato en las tablas de Lugares y Eventos,
-los detalles, el Mapa, la Cronología, las historias y los resultados de
-búsqueda. El lugar de un evento se nombra como se llamaba en la fecha del
-evento, usando los nombres de lugar con fecha y los lugares contenedores de
+Los títulos de lugar siguen el formato en la tabla de Eventos, los
+detalles, el Mapa, la Cronología, las historias y los resultados de
+búsqueda. La tabla de Lugares es la excepción: muestra el título guardado
+de cada lugar, que es el texto en el que busca su cuadro de búsqueda
+(véase
+[Títulos de lugar en los que se puede buscar](Data-Model-and-Editing.es#place-titles-you-can-search)).
+El lugar de un evento se nombra como se llamaba en la fecha del evento,
+usando los nombres de lugar con fecha y los lugares contenedores de
 Gramps.
 
 La tabla de Lugares ordena por el nombre propio de cada lugar y luego por

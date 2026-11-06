@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 6a5850a3d65d -->
+<!-- translated-from-sha: 3ea153486a40 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Deutsch](Maps.de) · [Español](Maps.es) · [Français](Maps.fr) · [简体中文](Maps.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,6 +13,25 @@ over het echte terrein.
 ## Gebeurtenissen op de kaart <a id="events-on-the-map"></a>
 
 De kaart toont waar de gebeurtenissen in uw stamboom plaatsvonden.
+
+### Coördinaten in elke Gramps-notatie <a id="coordinates-in-any-gramps-format"></a>
+
+De breedte- en lengtegraad van een plaats kunnen worden geschreven in elke
+vorm die Gramps Desktop accepteert: decimale graden (`42.6986`), graden,
+minuten en seconden (`42° 41′ 55″ N`, `N42º41'55"`), decimale minuten
+(`42°41.92'N`) of dubbelepuntnotatie (`42:41:55`). Elke vorm wordt precies
+daar geplaatst waar Gramps hem zet, inclusief de tekens voor zuid en west.
+
+De richtingsletters kunnen ook die van uw interfacetaal zijn, zoals Gramps
+Desktop ze in zijn taal leest: `O` voor west in het Frans, `O` voor oost
+in het Duits, `С`/`Ю`/`В`/`З` in het Russisch, `北纬`/`东经` in het Chinees,
+enzovoort. Omdat dezelfde letter in verschillende talen iets anders kan
+betekenen, worden ze gelezen in de taal waarop Gramps Connect op dat
+moment is ingesteld. De Engelse N, S, E en W werken altijd, in elke taal.
+
+De plaatseditor toont elke waarde tijdens het typen als decimaal getal,
+zodat u die kunt controleren voordat u opslaat (zie
+[Gegevensmodel en bewerken](Data-Model-and-Editing.nl#checking-coordinates-as-you-type)).
 
 ## Historische kaarten <a id="historical-maps"></a>
 
@@ -60,6 +79,11 @@ waaraan het bestand is gekoppeld.
 Overlays houden alles wat het bestand had: namen, beschrijvingen, de tijden
 van een GPS-track, vormen uit meerdere delen, en de eigen kleuren van het
 bestand als het die instelt. Hoogtes worden niet behouden.
+
+Een vorm die van het bestand geen kleur kreeg, blijft zonder kleur als u
+opslaat in de overlay-editor, zodat hij altijd in de eigen kleur van de
+kaart wordt getekend (die meeverandert met de lichte en donkere modus) tot
+u er een kiest. De editor toont hem ook in die kleur.
 
 Een vorm die de editor niet kan wijzigen, zoals een gebied met een gat of
 een gebied waarvan de omtrek zichzelf kruist, wordt gestippeld getoond en
@@ -172,6 +196,19 @@ Duitse notatie "München" toont in plaats van "Munich". Ook het zoeken
 gebeurt in die eerste taal. Voor een taal waarin Wikidata geen naam heeft,
 wordt een taalneutrale of Engelse naam gebruikt.
 
+### De naam van een plaats vervangen door die van Wikidata <a id="replacing-a-places-name-from-wikidata"></a>
+
+Een plaats opzoeken die al een naam heeft, verandert die naam nooit
+vanzelf – hij kan bewust afwijken van die van Wikidata ("Oma's boerderij
+bij Indianapolis"). Als de bestaande naam verschilt van de plaats die u
+koos, biedt het bevestigingsscherm onder de plaats zelf een vakje
+**De naam "…" vervangen door "…"** aan (standaard uit).
+
+Aanvinken geeft de plaats de naam van Wikidata en een nieuwe titel in de
+actieve plaatsnotatie. De oude naam gaat niet verloren: hij blijft
+bewaard als alternatieve naam, zodat hij nog steeds in de zoekresultaten
+en in de namenlijst van de plaats verschijnt.
+
 ### Omtrekken uit Wikidata <a id="outlines-from-wikidata"></a>
 
 Een selectievakje op het bevestigingsscherm (standaard aan) haalt ook een
@@ -186,3 +223,7 @@ als dezelfde familie leest, met een schakering op basis van de
 Wikidata-ID van de plaats zodat naburige plaatsen van hetzelfde type toch
 van elkaar te onderscheiden zijn. De omtrek draagt de naam van de plaats,
 zowel in de mediabeschrijving van de overlay als in het paneel Overlays.
+
+Een plaats opzoeken die zijn Wikidata-omtrek al heeft, koppelt er geen
+tweede aan; de bestaande overlay, en alle bewerkingen daaraan, blijven
+zoals ze zijn.

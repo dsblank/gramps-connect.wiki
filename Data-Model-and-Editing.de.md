@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2bd4c2854477 -->
+<!-- translated-from-sha: 41de42d8be69 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -160,6 +160,28 @@ Titel im aktiven Ortsformat des Stammbaums. Wie Namen, Titel und ihre
 Sprachen gewählt werden, steht unter
 [Karten](Maps.de#names-and-titles-from-wikidata).
 
+#### Durchsuchbare Ortstitel <a id="place-titles-you-can-search"></a>
+
+Ein Ort hat sowohl einen **Namen** („Indianapolis“) als auch einen
+gespeicherten **Titel** („Indianapolis, Marion County, Indiana, United
+States“). Der Ortseditor zeigt beide. Die Ortstabelle zeigt den
+gespeicherten Titel, und ihr Suchfeld durchsucht ihn, sodass eine Suche
+nach „Marion“ jeden Ort findet, in dessen Titel Marion County steht, und
+die Liste zeigt, warum jeder davon passte.
+
+Die Schaltfläche **Neu aufbauen** am Feld Titel schreibt den Titel im
+aktiven Ortsformat (siehe **Einstellungen**) aus dem Namen und seinen
+übergeordneten Orten neu. Verwenden Sie sie, nachdem Sie einen Ort unter
+einen anderen übergeordneten Ort verschoben haben, oder für einen Titel,
+der älter ist als die Hierarchie des Orts. Sie ist ausgegraut, solange die
+Ortsliste noch lädt und wenn der Titel schon aktuell ist.
+
+Das Eintippen eines neuen Namens baut den Titel für Sie neu auf, solange
+der Titel noch dem Namen folgte: leer, der bloße Name oder ein neu
+aufgebauter Titel. Ein Titel, den Sie selbst eingetippt haben, bleibt
+unberührt. Der Name selbst bleibt nur der eigene Name des Orts, damit
+automatische Titel anderswo die übergeordneten Orte nicht wiederholen.
+
 #### Einen neuen Ort hinzufügen <a id="adding-a-new-place"></a>
 
 Der Editor eines ganz neuen Orts fragt zuerst, ob er manuell oder aus
@@ -182,6 +204,11 @@ Anhang bearbeiten oder entfernen. Er wird nach Ortstyp und Wikidata-ID
 eingefärbt, damit nicht alle Orte dieselbe Füllung bekommen. Ebenen der
 Hierarchie, die schon existierten oder wiederverwendet wurden, bekommen
 keinen nachträglich.
+
+Den gleichen Ort erneut nachzuschlagen fügt keine zweite Kopie seines
+Umrisses hinzu: Hat der Ort schon den Umriss für dieses Wikidata-Objekt,
+bleibt er, wie er ist (einschließlich Ihrer Änderungen daran), und es
+wird kein neuer abgerufen.
 
 #### Datierte Ortsnamen <a id="dated-place-names"></a>
 
@@ -253,6 +280,24 @@ Formatierung eines erzeugten Berichts sichtbar ist, ohne dass darin je
 etwas ausgeführt wird. Über einen relativen Pfad verlinkte Inhalte laden
 allerdings nicht, da nur diese eine Datei verfügbar ist, kein Ordner mit
 Geschwisterdateien.
+
+#### Eine Datei herunterladen <a id="downloading-a-file"></a>
+
+Jedes Medienobjekt hat neben Ansehen eine Schaltfläche Herunterladen, auch
+Dateien, die der Browser gar nicht anzeigen kann, etwa eine ZIP-Datei, wo
+sie der einzige Weg ist, an die Datei zu kommen. Ausgabe-Einträge behalten
+ihre eigene Schaltfläche Herunterladen oben im Bereich, die dann fragt, ob
+die erzeugte Datei behalten werden soll.
+
+Der Vollbild-Fotobetrachter und der Dateibetrachter haben ebenfalls eine
+Schaltfläche Herunterladen in der oberen rechten Ecke, neben der
+Schließen-Schaltfläche. Sie speichert die Datei, die schon angezeigt wird,
+sodass nichts zweimal abgerufen wird.
+
+Die Datei wird unter ihrem ursprünglichen Namen gespeichert: dem Namen,
+den ein erzeugter Bericht oder Export bekommen hat, sonst dem eigenen
+Dateinamen aus ihrem gespeicherten Pfad (ohne Ordner), sonst dem Handle
+des Datensatzes.
 
 ## Mit vielen Datensätzen arbeiten <a id="working-with-many-records"></a>
 

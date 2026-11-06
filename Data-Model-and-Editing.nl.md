@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2bd4c2854477 -->
+<!-- translated-from-sha: 41de42d8be69 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -153,6 +153,28 @@ in de actieve plaatsnotatie van de stamboom. Zie
 [Kaarten](Maps.nl#names-and-titles-from-wikidata) voor hoe namen, titels en
 hun talen worden gekozen.
 
+#### Doorzoekbare plaatstitels <a id="place-titles-you-can-search"></a>
+
+Een plaats heeft zowel een **Naam** ("Indianapolis") als een opgeslagen
+**Titel** ("Indianapolis, Marion County, Indiana, United States"). De
+plaatseditor toont beide. De tabel Plaatsen toont de opgeslagen titel, en
+het zoekvak zoekt daarin, zodat zoeken op "Marion" elke plaats vindt
+waarvan de titel Marion County noemt, en de lijst toont waarom elke
+plaats overeenkwam.
+
+De knop **Opnieuw opbouwen** bij het veld Titel schrijft de titel opnieuw
+in de actieve plaatsnotatie (zie **Voorkeuren**) op basis van de naam en
+de omvattende plaatsen. Gebruik hem nadat u een plaats onder een andere
+omvattende plaats hebt gezet, of voor een titel die ouder is dan de
+hiërarchie van de plaats. Hij is grijs zolang de plaatsenlijst nog laadt,
+en als de titel al bijgewerkt is.
+
+Een nieuwe naam typen bouwt de titel voor u opnieuw op, zolang de titel
+de naam nog volgde: leeg, alleen de naam, of een opnieuw opgebouwde titel.
+Een titel die u zelf hebt getypt, blijft ongemoeid. De naam zelf blijft
+alleen de eigen naam van de plaats, zodat automatische titels elders de
+omvattende plaatsen niet herhalen.
+
 #### Een nieuwe plaats toevoegen <a id="adding-a-new-place"></a>
 
 De editor van een gloednieuwe plaats vraagt eerst of u die handmatig of
@@ -175,6 +197,11 @@ of verwijderen zoals elke andere bijlage. Hij krijgt een kleur op basis
 van het plaatstype en de Wikidata-ID, zodat niet alle plaatsen dezelfde
 vulling krijgen. Niveaus van de hiërarchie die al bestonden, of opnieuw
 zijn gebruikt, krijgen er achteraf geen.
+
+Dezelfde plaats opnieuw opzoeken voegt geen tweede kopie van de omtrek
+toe: als de plaats de omtrek voor dat Wikidata-item al heeft, blijft die
+zoals hij is (inclusief uw bewerkingen) en wordt er geen nieuwe
+opgehaald.
 
 #### Gedateerde plaatsnamen <a id="dated-place-names"></a>
 
@@ -246,6 +273,23 @@ opmaak van een gemaakt rapport zichtbaar is zonder dat er ooit iets in
 wordt uitgevoerd. Bronnen die via een relatief pad zijn gekoppeld, laden
 echter niet, omdat alleen dat ene bestand beschikbaar is, geen map met
 bestanden ernaast.
+
+#### Een bestand downloaden <a id="downloading-a-file"></a>
+
+Elk mediaobject heeft een knop Downloaden naast Bekijken, ook bestanden
+die de browser helemaal niet kan tonen, zoals een zip, waarvoor het de
+enige manier is om het bestand te krijgen. Items in Uitvoer houden hun
+eigen knop Downloaden bovenaan het paneel, die dan vraagt of het
+gegenereerde bestand moet worden bewaard.
+
+De schermvullende fotoviewer en de bestandsviewer hebben ook een knop
+Downloaden in de rechterbovenhoek, naast de sluitknop. Die slaat het
+bestand op dat al op het scherm staat, zodat niets twee keer wordt
+opgehaald.
+
+Het bestand wordt opgeslagen onder de oorspronkelijke naam: de naam die
+een gegenereerd rapport of export kreeg, anders de eigen bestandsnaam uit
+het opgeslagen pad (zonder mappen), anders de handle van het record.
 
 ## Werken met veel records <a id="working-with-many-records"></a>
 

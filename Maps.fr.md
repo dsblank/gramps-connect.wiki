@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 6a5850a3d65d -->
+<!-- translated-from-sha: 3ea153486a40 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Deutsch](Maps.de) · [Español](Maps.es) · [Nederlands](Maps.nl) · [简体中文](Maps.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,6 +13,26 @@ d'anciennes cartes sur le terrain réel.
 ## Les événements sur la carte <a id="events-on-the-map"></a>
 
 La carte montre où ont eu lieu les événements de votre arbre.
+
+### Des coordonnées dans n'importe quel format Gramps <a id="coordinates-in-any-gramps-format"></a>
+
+La latitude et la longitude d'un lieu peuvent s'écrire sous toutes les
+formes qu'accepte Gramps de bureau : degrés décimaux (`42.6986`), degrés,
+minutes et secondes (`42° 41′ 55″ N`, `N42º41'55"`), minutes décimales
+(`42°41.92'N`) ou notation à deux-points (`42:41:55`). Chacune est placée
+exactement là où Gramps la met, signes sud et ouest compris.
+
+Les lettres de direction peuvent aussi être celles de la langue de votre
+interface, comme Gramps de bureau les lit dans sa langue : `O` pour ouest
+en français, `O` pour est en allemand, `С`/`Ю`/`В`/`З` en russe,
+`北纬`/`东经` en chinois, etc. Comme une même lettre peut signifier des
+choses différentes selon la langue, elles sont lues dans la langue
+actuellement choisie dans Gramps Connect. Les N, S, E et W anglais
+fonctionnent toujours, dans toutes les langues.
+
+L'éditeur de lieu affiche chaque valeur en décimal pendant la saisie,
+pour que vous puissiez la vérifier avant d'enregistrer (voir
+[Modèle de données et édition](Data-Model-and-Editing.fr#checking-coordinates-as-you-type)).
 
 ## Cartes historiques <a id="historical-maps"></a>
 
@@ -62,6 +82,12 @@ Les superpositions gardent tout ce que contenait le fichier : noms,
 descriptions, horodatages d'une trace GPS, formes en plusieurs parties, et
 les couleurs propres au fichier quand il en définit. Les altitudes ne sont
 pas conservées.
+
+Une forme à laquelle le fichier n'a pas donné de couleur reste sans
+couleur quand vous enregistrez dans l'éditeur de superpositions, donc elle
+est toujours dessinée dans la couleur propre de la carte (qui change avec
+les modes clair et sombre) jusqu'à ce que vous lui en choisissiez une.
+L'éditeur l'affiche aussi dans cette couleur.
 
 Une forme que l'éditeur ne peut pas modifier, comme une région trouée ou
 dont le contour se croise lui-même, est affichée en pointillés et
@@ -177,6 +203,19 @@ format allemand affiche « München » plutôt que « Munich ». La recherche se
 fait aussi dans cette première langue. Une langue pour laquelle Wikidata
 n'a pas de nom se rabat sur un nom neutre ou anglais.
 
+### Remplacer le nom d'un lieu par celui de Wikidata <a id="replacing-a-places-name-from-wikidata"></a>
+
+Rechercher un lieu qui a déjà un nom ne change jamais ce nom tout seul :
+il peut être volontairement différent de celui de Wikidata (« La ferme de
+mamie près d'Indianapolis »). Quand le nom existant diffère du lieu
+choisi, l'écran de confirmation propose une case **Remplacer le nom « … »
+par « … »** sous le lieu lui-même (décochée par défaut).
+
+La cocher donne au lieu le nom de Wikidata et un nouveau titre dans le
+format de lieu actif. L'ancien nom n'est pas perdu : il est conservé comme
+nom alternatif, donc il apparaît toujours dans la recherche et dans la
+liste des noms du lieu.
+
 ### Contours depuis Wikidata <a id="outlines-from-wikidata"></a>
 
 Une case à cocher sur l'écran de confirmation (activée par défaut) va
@@ -191,3 +230,7 @@ même famille à côté du contour d'un État, nuancée selon l'ID Wikidata du
 lieu pour que des lieux voisins du même type restent distincts. Le contour
 porte le nom du lieu, à la fois dans la description média de la
 superposition et dans le panneau Superpositions.
+
+Rechercher un lieu qui a déjà son contour Wikidata n'en attache pas un
+second ; la superposition existante, et toutes les modifications qui y ont
+été faites, restent telles quelles.

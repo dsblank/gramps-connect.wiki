@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 76e0539a2285 -->
+<!-- translated-from-sha: 86d108962c99 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -132,10 +132,14 @@ Auch die Ortsformate von Gramps sind hier:
   ihrer Straße verbunden wird und ob die Reihenfolge umgekehrt wird,
   jeweils mit einem Beispiel anhand eines Orts aus Ihrem Stammbaum.
 
-Ortstitel folgen dem Format in den Orts- und Ereignistabellen, Details,
-der Karte, der Zeitleiste, Geschichten und Suchergebnissen. Der Ort eines
-Ereignisses wird so benannt, wie er zum Datum des Ereignisses hieß, anhand
-der datierten Ortsnamen und übergeordneten Orte von Gramps.
+Ortstitel folgen dem Format in der Ereignistabelle, den Details, der
+Karte, der Zeitleiste, Geschichten und Suchergebnissen. Die Ortstabelle
+ist die Ausnahme: Sie zeigt den gespeicherten Titel jedes Orts, also den
+Text, den ihr Suchfeld durchsucht (siehe
+[Durchsuchbare Ortstitel](Data-Model-and-Editing.de#place-titles-you-can-search)).
+Der Ort eines Ereignisses wird so benannt, wie er zum Datum des
+Ereignisses hieß, anhand der datierten Ortsnamen und übergeordneten Orte
+von Gramps.
 
 Die Ortstabelle sortiert nach dem eigenen Namen jedes Orts und dann nach
 seinem gespeicherten Titel, sodass sie zu automatischen Titeln passt, die

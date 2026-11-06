@@ -115,18 +115,68 @@ Estos están bajo una lista:
 | Gramplet de vista | Qué hace |
 |---|---|
 | Age-at-Death Histogram | Histograma interactivo de plotly de la edad al fallecer en todo el árbol (o en la lista filtrada actual) |
-| All Relationships | Cálculos de relaciones en todo el árbol |
+| All Relationships to Home Person | Todas las formas en que la persona seleccionada está emparentada con su persona inicial, con los antepasados comunes por los que pasa cada una |
 | Attributes / Backlinks / Children / Citations / Coordinates / Events / Gallery / Notes | Paneles de detalles al estilo de los Gramplets de escritorio para el registro seleccionado |
 | Born In | Búsqueda por lugar de nacimiento |
-| Crossing Relationships | Encuentra relaciones que cruzan generaciones de formas poco habituales |
+| Crossing Relationships | Consultas que cruzan registros: personas nacidas y fallecidas en el mismo lugar, personas bien documentadas sin notas, familias con más de 4 hijos |
 | GOQL Query | Escriba una cláusula where de GOQL en bruto y elija expresiones de campo como columnas |
 | Hello Table | El ejemplo inicial mínimo |
 | People Search | Una búsqueda en vivo de Personas mientras escribe, por nombre, sexo y fecha de defunción |
 | Phonebook Surname Sort | Ordenación de apellidos que ignora los acentos (p. ej. «Müller» se ordena junto a «Muller») |
-| Relationship / Relationships | Cómo están emparentadas dos personas seleccionadas |
+| Relationship to Home Person | Cómo está emparentada la persona seleccionada con su persona inicial, con un diagrama de las personas intermedias (véase abajo) |
 | Selected Record | Reacciona al registro que esté abierto en ese momento |
 | To-Do / Todo Tracker | Lleva el control de las tareas de investigación pendientes en todo el árbol |
 | Tree Statistics | Un tablero con recuentos de registros y porcentajes derivados |
+
+### El diagrama de parentesco <a id="the-relationship-chart"></a>
+
+**Relationship to Home Person** dice cómo está emparentada la persona
+seleccionada con su persona inicial, con las mismas palabras que usa la
+barra de estado de Gramps de escritorio («primo
+segundo»). Debajo dibuja las personas por las que pasa el parentesco.
+
+El diagrama es la habitual «V invertida» de la genealogía. El antepasado
+común está arriba, o la pareja de antepasados uno al lado del otro. La
+línea de su persona inicial baja por la izquierda y la de la persona
+seleccionada por la derecha, una fila por generación. En un parentesco con
+diferencia de generaciones, un lado simplemente tiene una fila más. Cada
+tarjeta muestra el nombre de la persona (en el formato de nombre de su
+árbol), sus años y cómo está emparentada con su persona inicial; pase el
+ratón por encima de una tarjeta para ver las fechas completas. Haga clic
+en una tarjeta para tener las mismas opciones que con una persona en una
+tabla de Gramplet: abrirla en Personas o mostrarla en el Mapa, la
+Cronología o el Árbol.
+
+Un cónyuge aparece como dos tarjetas unidas una al lado de la otra, y un
+antepasado o descendiente directo es una sola columna.
+
+### Parientes políticos <a id="in-laws"></a>
+
+La calculadora de parentesco de Gramps, a la que gramps-connect pide la
+redacción, solo da parientes de sangre (incluidos los parentescos por
+segundas nupcias y los medios hermanos) y cónyuges, así que la barra de
+estado de Gramps de escritorio no muestra nada para el padre de su
+esposa. Gramps de escritorio solo encuentra a los parientes políticos en
+su vista rápida **Todas las relaciones**.
+
+El diagrama los encuentra del mismo modo: cuando no hay parentesco de
+sangre, busca a través de un matrimonio en un extremo o en ambos. Eso
+cubre a los parientes de su cónyuge («padre de la esposa»), a los
+cónyuges de sus parientes («esposa del hermano») y a los cónyuges de los
+parientes de su cónyuge («esposa del hermano de la esposa»). Cada persona
+que entró por matrimonio aparece junto a su cónyuge, unida por anillos, y
+las tarjetas más allá de un matrimonio dicen cómo están emparentadas a
+través de él.
+
+### Diagramas de parentesco en sus propios Gramplets <a id="relationship-charts-in-your-own-gramplets"></a>
+
+El diagrama forma parte de la aplicación, no lo dibuja el Gramplet, así
+que cualquier Gramplet puede mostrar uno. `db.get_relationship_paths()`
+encuentra las personas entre dos personas, cada una etiquetada con su
+parentesco con la primera, y `relationship_chart(path)` dibuja uno de esos
+caminos. Un camino son datos simples, así que un Gramplet puede cambiar
+antes la etiqueta de cualquier tarjeta o construir un camino propio. Vea
+la ayuda **Writing a Gramplet** del editor.
 
 ## El panel Gramplets de vista <a id="the-view-gramplets-panel"></a>
 

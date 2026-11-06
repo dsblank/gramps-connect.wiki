@@ -114,18 +114,64 @@ Deze staan onder een lijst:
 | Weergave-Gramplet | Wat hij doet |
 |---|---|
 | Age-at-Death Histogram | Interactief plotly-histogram van de leeftijd bij overlijden in de hele stamboom (of de huidige gefilterde lijst) |
-| All Relationships | Relatieberekeningen in de hele stamboom |
+| All Relationships to Home Person | Elke manier waarop de geselecteerde persoon verwant is aan uw startpersoon, met de gemeenschappelijke voorouders waar elke relatie via loopt |
 | Attributes / Backlinks / Children / Citations / Coordinates / Events / Gallery / Notes | Detailpanelen in de stijl van de desktop-Gramplets voor het geselecteerde record |
 | Born In | Opzoeken op geboorteplaats |
-| Crossing Relationships | Vindt relaties die op ongewone manieren generaties kruisen |
+| Crossing Relationships | Zoekopdrachten over records heen: personen geboren en overleden op dezelfde plaats, goed onderbouwde personen zonder notities, gezinnen met meer dan 4 kinderen |
 | GOQL Query | Typ een ruwe GOQL-where-clausule en kies veldexpressies als kolommen |
 | Hello Table | Het minimale startvoorbeeld |
 | People Search | Live zoeken naar Personen terwijl u typt, op naam, geslacht en overlijdensdatum |
 | Phonebook Surname Sort | Sorteren op achternaam zonder onderscheid in accenten (bijv. "Müller" komt naast "Muller") |
-| Relationship / Relationships | Hoe twee geselecteerde personen verwant zijn |
+| Relationship to Home Person | Hoe de geselecteerde persoon verwant is aan uw startpersoon, met een grafiek van de personen daartussen (zie hieronder) |
 | Selected Record | Reageert op het record dat op dat moment open is |
 | To-Do / Todo Tracker | Houdt onderzoekstaken in de hele stamboom bij |
 | Tree Statistics | Een dashboard met aantallen records en afgeleide percentages |
+
+### De verwantschapsgrafiek <a id="the-relationship-chart"></a>
+
+**Relationship to Home Person** zegt hoe de geselecteerde persoon verwant
+is aan uw startpersoon, met dezelfde woorden die de statusbalk van Gramps
+Desktop gebruikt ("achterneef"). Daaronder tekent het de personen via wie
+de verwantschap loopt.
+
+De grafiek is de in de genealogie gebruikelijke "omgekeerde V". De
+gemeenschappelijke voorouder staat bovenaan, of het voorouderpaar naast
+elkaar. De lijn van uw startpersoon loopt links naar beneden en die van de
+geselecteerde persoon rechts, één rij per generatie. Bij een verwantschap
+met generatieverschil is één kant gewoon een rij langer. Elke kaart toont
+de naam van de persoon (in de naamnotatie van uw stamboom), de jaren en
+hoe die verwant is aan uw startpersoon; beweeg de muis over een kaart voor
+de volledige datums. Klik op een kaart voor dezelfde keuzes als bij een
+persoon in een Gramplet-tabel: openen in Personen, of tonen op de Kaart,
+de Tijdlijn of in de Boom.
+
+Een partner verschijnt als twee kaarten naast elkaar verbonden, en een
+directe voorouder of nakomeling is één kolom.
+
+### Aangetrouwde familie <a id="in-laws"></a>
+
+De verwantschapsrekenaar van Gramps, die gramps-connect om de bewoording
+vraagt, geeft alleen bloedverwanten (inclusief stief- en
+halfverwantschappen) en partners, dus de statusbalk van Gramps Desktop
+toont niets voor de vader van uw vrouw. Gramps Desktop vindt aangetrouwde
+familie alleen in zijn snelweergave **Alle relaties**.
+
+De grafiek vindt ze op dezelfde manier: als er geen bloedverwantschap is,
+zoekt hij via een huwelijk aan één of beide kanten. Dat dekt de familie
+van uw partner ("vader van de echtgenote"), de partners van uw familie
+("echtgenote van de broer") en de partners van de familie van uw partner
+("echtgenote van de broer van de echtgenote"). Elke aangetrouwde persoon
+staat naast zijn of haar partner, verbonden door ringen, en de kaarten
+voorbij een huwelijk zeggen hoe ze daardoor verwant zijn.
+
+### Verwantschapsgrafieken in uw eigen Gramplets <a id="relationship-charts-in-your-own-gramplets"></a>
+
+De grafiek hoort bij de app en wordt niet door het Gramplet getekend, dus
+elk Gramplet kan er een tonen. `db.get_relationship_paths()` vindt de
+personen tussen twee personen, elk gelabeld met de verwantschap tot de
+eerste, en `relationship_chart(path)` tekent een van die paden. Een pad is
+gewone data, dus een Gramplet kan eerst het label van elke kaart wijzigen,
+of een eigen pad bouwen. Zie de help **Writing a Gramplet** in de editor.
 
 ## Het paneel Weergave-Gramplets <a id="the-view-gramplets-panel"></a>
 

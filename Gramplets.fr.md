@@ -118,18 +118,68 @@ Ceux-ci se placent sous une liste :
 | Gramplet de vue | Ce qu'il fait |
 |---|---|
 | Age-at-Death Histogram | Histogramme plotly interactif de l'âge au décès sur tout l'arbre (ou la liste actuellement filtrée) |
-| All Relationships | Calculs de relations sur tout l'arbre |
+| All Relationships to Home Person | Toutes les façons dont la personne sélectionnée est apparentée à votre personne de référence, avec les ancêtres communs par lesquels passe chacune |
 | Attributes / Backlinks / Children / Citations / Coordinates / Events / Gallery / Notes | Panneaux de détail dans le style des Gramplets de bureau pour la fiche sélectionnée |
 | Born In | Recherche par lieu de naissance |
-| Crossing Relationships | Trouve les relations qui croisent les générations de façon inhabituelle |
+| Crossing Relationships | Des requêtes qui croisent les enregistrements : personnes nées et décédées au même endroit, personnes bien sourcées sans notes, familles de plus de 4 enfants |
 | GOQL Query | Taper une clause where GOQL brute, et choisir des expressions de champs comme colonnes |
 | Hello Table | L'exemple de départ minimal |
 | People Search | Une recherche d'Individus en direct, au fil de la frappe, par nom, sexe et date de décès |
 | Phonebook Surname Sort | Tri des noms de famille insensible aux accents (par ex. « Müller » se trie à côté de « Muller ») |
-| Relationship / Relationships | Comment deux personnes sélectionnées sont apparentées |
+| Relationship to Home Person | Comment la personne sélectionnée est apparentée à votre personne de référence, avec un diagramme des personnes entre les deux (voir plus bas) |
 | Selected Record | Réagit à la fiche actuellement ouverte |
 | To-Do / Todo Tracker | Suit les tâches de recherche à faire sur tout l'arbre |
 | Tree Statistics | Un tableau de bord des comptes de fiches et pourcentages dérivés |
+
+### Le diagramme de parenté <a id="the-relationship-chart"></a>
+
+**Relationship to Home Person** indique comment la personne sélectionnée
+est apparentée à votre personne de référence, avec les mêmes mots que la
+barre d'état de Gramps de bureau (« cousin issu de germains »). En
+dessous, il dessine les personnes par lesquelles passe la parenté.
+
+Le diagramme est le « V renversé » habituel en généalogie. L'ancêtre
+commun est en haut, ou le couple d'ancêtres côte à côte. La lignée de
+votre personne de référence descend à gauche et celle de la personne
+sélectionnée à droite, une ligne par génération. Dans une parenté à
+générations décalées, un côté a simplement une ligne de plus. Chaque carte
+montre le nom de la personne (dans le format de nom de votre arbre), ses
+années et sa parenté avec votre personne de référence ; survolez une carte
+pour voir ses dates complètes. Cliquez sur une carte pour les mêmes choix
+qu'avec une personne dans un tableau de Gramplet : l'ouvrir dans
+Personnes, ou la montrer sur la Carte, la Chronologie ou l'Arbre.
+
+Un conjoint apparaît sous forme de deux cartes jointes côte à côte, et un
+ancêtre ou descendant direct forme une seule colonne.
+
+### Belle-famille <a id="in-laws"></a>
+
+Le calculateur de parenté de Gramps, auquel gramps-connect demande la
+formulation, ne donne que les parents par le sang (y compris les
+demi-parentés et les parentés par remariage) et les conjoints, si bien que
+la barre d'état de Gramps de bureau n'affiche rien pour le père de votre
+épouse. Gramps de bureau ne trouve la belle-famille que dans sa vue rapide
+**Toutes les relations**.
+
+Le diagramme la trouve de la même façon : quand il n'y a pas de parenté
+par le sang, il cherche à travers un mariage à une extrémité ou aux deux.
+Cela couvre les parents de votre conjoint (« père de l'épouse »), les
+conjoints de vos parents (« épouse du frère ») et les conjoints des parents
+de votre conjoint (« épouse du frère de l'épouse »). Chaque personne entrée
+par mariage est placée à côté de son conjoint, reliée par des anneaux, et
+les cartes au-delà d'un mariage disent comment elles sont apparentées par
+ce mariage.
+
+### Des diagrammes de parenté dans vos propres Gramplets <a id="relationship-charts-in-your-own-gramplets"></a>
+
+Le diagramme fait partie de l'application, il n'est pas dessiné par le
+Gramplet, donc n'importe quel Gramplet peut en afficher un.
+`db.get_relationship_paths()` trouve les personnes entre deux personnes,
+chacune étiquetée avec sa parenté avec la première, et
+`relationship_chart(path)` dessine l'un de ces chemins. Un chemin est une
+simple donnée, donc un Gramplet peut d'abord changer l'étiquette de
+n'importe quelle carte, ou construire son propre chemin. Voir l'aide
+**Writing a Gramplet** de l'éditeur.
 
 ## Le panneau Gramplets de vue <a id="the-view-gramplets-panel"></a>
 

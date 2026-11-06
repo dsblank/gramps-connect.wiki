@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 76e0539a2285 -->
+<!-- translated-from-sha: 86d108962c99 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -129,11 +129,14 @@ Ook de plaatsnotaties van Gramps staan hier:
   omgedraaid, met een voorbeeld van elke notatie op een plaats uit uw
   stamboom.
 
-Plaatstitels volgen de notatie in de tabellen Plaatsen en Gebeurtenissen,
-details, de Kaart, de Tijdlijn, verhalen en zoekresultaten. De plaats van
-een gebeurtenis wordt genoemd zoals die heette op de datum van de
-gebeurtenis, met de gedateerde plaatsnamen en omvattende plaatsen van
-Gramps.
+Plaatstitels volgen de notatie in de tabel Gebeurtenissen, details, de
+Kaart, de Tijdlijn, verhalen en zoekresultaten. De tabel Plaatsen is de
+uitzondering: die toont de opgeslagen titel van elke plaats, de tekst
+waarin het zoekvak zoekt (zie
+[Doorzoekbare plaatstitels](Data-Model-and-Editing.nl#place-titles-you-can-search)).
+De plaats van een gebeurtenis wordt genoemd zoals die heette op de datum
+van de gebeurtenis, met de gedateerde plaatsnamen en omvattende plaatsen
+van Gramps.
 
 De tabel Plaatsen sorteert op de eigen naam van elke plaats en dan op de
 opgeslagen titel, zodat die aansluit bij automatische titels die met de

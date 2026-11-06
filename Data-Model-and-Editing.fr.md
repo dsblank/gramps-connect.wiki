@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2bd4c2854477 -->
+<!-- translated-from-sha: 41de42d8be69 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -162,6 +162,28 @@ Chaque niveau créé par la recherche reçoit son propre nom et un titre
 [Cartes](Maps.fr#names-and-titles-from-wikidata) pour la façon dont les noms,
 les titres et leurs langues sont choisis.
 
+#### Des titres de lieu où l'on peut chercher <a id="place-titles-you-can-search"></a>
+
+Un lieu a à la fois un **Nom** (« Indianapolis ») et un **Titre**
+enregistré (« Indianapolis, Marion County, Indiana, United States »).
+L'éditeur de lieu montre les deux. Le tableau des Lieux montre le titre
+enregistré, et sa zone de recherche porte sur lui, si bien qu'une
+recherche de « Marion » trouve tous les lieux dont le titre mentionne
+Marion County, et la liste montre pourquoi chacun correspond.
+
+Le bouton **Reconstruire** du champ Titre réécrit le titre dans le format
+de lieu actif (voir **Préférences**) à partir du nom et de ses lieux
+englobants. Utilisez-le après avoir déplacé un lieu dans un autre lieu
+englobant, ou pour un titre antérieur à la hiérarchie du lieu. Il est
+grisé tant que la liste des lieux est en cours de chargement, et quand le
+titre est déjà à jour.
+
+Taper un nouveau nom reconstruit le titre pour vous, tant que le titre
+suivait encore le nom : vide, le nom seul, ou un titre reconstruit. Un
+titre que vous avez tapé vous-même n'est pas touché. Le nom lui-même reste
+seulement le nom propre du lieu, pour que les titres automatiques ailleurs
+ne répètent pas les lieux englobants.
+
 #### Ajouter un nouveau lieu <a id="adding-a-new-place"></a>
 
 L'éditeur d'un tout nouveau lieu demande d'abord s'il faut l'ajouter
@@ -183,6 +205,11 @@ Médias comme n'importe quelle autre pièce jointe. Il est coloré selon le
 type du lieu et son ID Wikidata, pour que les lieux n'aient pas tous le
 même remplissage. Les niveaux de la hiérarchie qui existaient déjà, ou qui
 ont été réutilisés, n'en reçoivent pas.
+
+Rechercher à nouveau le même lieu n'ajoute pas une seconde copie de son
+contour : si le lieu a déjà le contour de cet élément Wikidata, il est
+gardé tel quel (y compris vos modifications) et aucun nouveau n'est
+récupéré.
 
 #### Noms de lieu datés <a id="dated-place-names"></a>
 
@@ -253,6 +280,23 @@ Les aperçus HTML sont affichés de façon isolée (sans scripts), pour que la
 mise en forme d'un rapport généré s'affiche sans jamais rien y exécuter.
 Les ressources liées par un chemin relatif ne se chargent toutefois pas,
 puisque seul ce fichier est disponible, pas un dossier de fichiers voisins.
+
+#### Télécharger un fichier <a id="downloading-a-file"></a>
+
+Chaque objet média a un bouton Télécharger à côté de Voir, y compris les
+fichiers que le navigateur ne peut pas du tout afficher, comme un zip,
+pour lesquels c'est le seul moyen d'obtenir le fichier. Les éléments de
+Sortie gardent leur propre bouton Télécharger en haut du volet, qui
+demande alors s'il faut garder le fichier généré.
+
+La visionneuse de photos en plein écran et la visionneuse de fichiers ont
+aussi un bouton Télécharger dans le coin supérieur droit, à côté du bouton
+de fermeture. Il enregistre le fichier déjà affiché, donc rien n'est
+récupéré deux fois.
+
+Le fichier est enregistré sous son nom d'origine : le nom donné à un
+rapport ou un export généré, sinon le nom propre du fichier d'après son
+chemin enregistré (sans dossiers), sinon le handle de l'enregistrement.
 
 ## Travailler avec de nombreux enregistrements <a id="working-with-many-records"></a>
 

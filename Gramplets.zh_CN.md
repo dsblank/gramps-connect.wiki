@@ -77,18 +77,36 @@ Gramplet 以带 *Gramplet* 标签的普通媒体对象存储，因此适用通�
 | 视图 Gramplet | 功能 |
 |---|---|
 | Age-at-Death Histogram | 整棵家谱（或当前筛选后的列表）去世年龄的交互式 plotly 直方图 |
-| All Relationships | 在整棵家谱中计算关系 |
+| All Relationships to Home Person | 所选人物与您的主人翁之间的每一种亲属关系，以及每种关系所经过的共同祖先 |
 | Attributes / Backlinks / Children / Citations / Coordinates / Events / Gallery / Notes | 针对所选记录、风格类似桌面版 Gramplet 的详情面板 |
 | Born In | 按出生地查询 |
-| Crossing Relationships | 找出以不寻常方式跨越世代的关系 |
+| Crossing Relationships | 跨记录的查询：出生地和死亡地相同的人、来源充分但没有笔记的人、子女超过 4 个的家庭 |
 | GOQL Query | 输入原始的 GOQL where 子句，并选择字段表达式作为列 |
 | Hello Table | 最简单的入门示例 |
 | People Search | 边输入边搜索成员的实时搜索，可按姓名、性别和去世日期筛选 |
 | Phonebook Surname Sort | 忽略重音的姓氏排序（例如“Müller”排在“Muller”旁边） |
-| Relationship / Relationships | 两个选中的人是什么亲属关系 |
+| Relationship to Home Person | 所选人物与您的主人翁是什么关系，并附有中间人物的图表（见下文） |
 | Selected Record | 对当前打开的记录做出响应 |
 | To-Do / Todo Tracker | 跟踪整棵家谱中的研究待办事项 |
 | Tree Statistics | 显示记录数量及派生百分比的仪表板 |
+
+### 亲属关系图 <a id="the-relationship-chart"></a>
+
+**Relationship to Home Person** 会用与 Gramps 桌面版状态栏相同的措辞（例如“隔一代的从堂兄弟”）说明所选人物与您的主人翁是什么关系。在其下方，它会画出这段关系所经过的人。
+
+该图是家谱学中常见的“倒 V 形”。共同祖先位于顶部，或者祖先夫妇并排位于顶部。您的主人翁一支沿左侧向下，所选人物一支沿右侧向下，每代一行。在隔代的关系中，一侧只是多出一行。每张卡片显示此人的姓名（使用您家谱的姓名格式）、生卒年份，以及与您的主人翁的关系；将鼠标悬停在卡片上可查看完整日期。点击卡片会出现与 Gramplet 表格中人物相同的选项：在“人物”中打开，或在地图、时间线或家谱图上显示。
+
+配偶显示为并排相连的两张卡片，直系祖先或后代则是单独一列。
+
+### 姻亲 <a id="in-laws"></a>
+
+gramps-connect 用来获取措辞的 Gramps 亲属关系计算器只给出血亲（包括继亲和半血亲）以及配偶，所以 Gramps 桌面版的状态栏对您妻子的父亲什么也不显示。Gramps 桌面版只在其 **所有关系** 快速视图中找出姻亲。
+
+该图以相同的方式找出姻亲：没有血缘关系时，它会通过一端或两端的婚姻来查找。这涵盖了您配偶的亲属（“妻子的父亲”）、您亲属的配偶（“兄弟的妻子”），以及您配偶的亲属的配偶（“妻子的兄弟的妻子”）。每位因婚姻加入的人都位于其配偶旁边，以戒指相连，婚姻另一侧的卡片会说明他们通过这段婚姻是什么关系。
+
+### 在您自己的 Gramplet 中使用亲属关系图 <a id="relationship-charts-in-your-own-gramplets"></a>
+
+该图是应用的一部分，而不是由 Gramplet 绘制的，因此任何 Gramplet 都可以显示它。`db.get_relationship_paths()` 会找出两个人之间的人物，每人都标注着与第一个人的关系，`relationship_chart(path)` 则画出其中一条路径。路径是普通数据，因此 Gramplet 可以先修改任意卡片的标签，或自行构建一条路径。见编辑器中的 **Writing a Gramplet** 帮助。
 
 ## 视图 Gramplet 面板 <a id="the-view-gramplets-panel"></a>
 

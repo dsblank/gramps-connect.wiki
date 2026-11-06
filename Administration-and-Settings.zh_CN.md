@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 76e0539a2285 -->
+<!-- translated-from-sha: 86d108962c99 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -75,7 +75,7 @@ Gramps 的地点格式也在这里：
 - 使用哪种格式，
 - 一个可以添加的格式列表。每种格式选择显示地点层级中的哪些级别、一种语言、门牌号如何与街道连接，以及是否反转顺序，并以您家谱中的一个地点为例展示每种格式。
 
-地点标题在地点表和事件表、详情、地图、时间线、故事和搜索结果中遵循该格式。事件的地点按事件日期时的名称命名，使用 Gramps 带日期的地点名称和上级地点。
+地点标题在事件表、详情、地图、时间线、故事和搜索结果中遵循该格式。地点表是例外：它显示每个地点保存的标题，也就是其搜索框所匹配的文本（见[可搜索的地点标题](Data-Model-and-Editing.zh_CN#place-titles-you-can-search)）。事件的地点按事件日期时的名称命名，使用 Gramps 带日期的地点名称和上级地点。
 
 地点表先按每个地点自身的名称、再按其存储的标题排序，从而与以地点名称开头的自动标题保持一致，标准的“完整”格式就是如此。
 
