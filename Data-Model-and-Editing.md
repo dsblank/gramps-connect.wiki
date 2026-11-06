@@ -302,6 +302,17 @@ itself, its type and its checksum stay as the server derived them from
 the upload. Attributes, citations, notes and tags are editable through the
 same related-records sections every other record type uses.
 
+#### The media date
+
+A media item's date is when the photo was taken (or the document
+written), as in Gramps desktop. The Edit media dialog says so under the
+Date field.
+
+For a scan, use the date of the original, not the day it was scanned.
+When a photo shows something that happened at another time, such as a
+later picture of an earlier wedding, keep the photo's own date here and
+link the photo to that event instead. The event has its own date.
+
 #### Viewing files in the browser
 
 Photos open full-size on click. A Media (or Output) item whose file is a
