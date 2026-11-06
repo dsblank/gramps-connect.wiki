@@ -254,6 +254,21 @@ formatting shows without ever running anything in it. Any asset it links
 by relative path won't load, though, since only that one file is
 available, not a folder of siblings.
 
+#### Downloading a file
+
+Every Media item has a Download button next to View, including files
+the browser can't show at all, such as a zip, where it's the only way to
+get the file. Output items keep their own Download button at the top of
+the pane, which then asks whether to keep the generated file.
+
+The full-screen photo viewer and file viewer also have a Download button
+in the top-right corner, beside the close button. It saves the file
+already on screen, so nothing is fetched twice.
+
+The file is saved under its original name: the name a generated report
+or export was given, otherwise the file's own name from its stored path
+(without any folders), otherwise the record's handle.
+
 ## Working with many records
 
 ### Selecting several records
