@@ -424,6 +424,13 @@ depending on type) are kept and the other's are discarded, while
 list-shaped things like notes, citations, media and attributes are
 combined from both.
 
+### Telling two places apart
+
+When merging places, each choice shows the place's stored Title exactly
+as it is, not the title built from its enclosing places. Two duplicates
+usually build the same title from their hierarchy, so the stored Title
+(with the ID) is what tells them apart.
+
 ### References to the merged record
 
 Every other reference to the record that didn't survive is repointed to
