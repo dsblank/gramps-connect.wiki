@@ -257,9 +257,8 @@ available, not a folder of siblings.
 #### Downloading a file
 
 Every Media item has a Download button, on the same row as View (and
-Map, for a map overlay), including files
-the browser can't show at all, such as a zip, where it's the only way to
-get the file. Output items keep their own Download button at the top of
+Map, for a map overlay). Files the browser can't show at all, such as a
+zip, get it too, as the only way to get the file. Output items keep their own Download button at the top of
 the pane, which then asks whether to keep the generated file.
 
 The full-screen photo viewer and file viewer also have a Download button
