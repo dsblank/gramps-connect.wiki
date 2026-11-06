@@ -117,8 +117,10 @@ Gramps' place formats are here too:
   street, and whether to reverse the order, with an example of each on a
   place from your tree.
 
-Place titles follow the format in the Places and Events tables, details,
-the Map, the Timeline, stories and search results. An event's place is
+Place titles follow the format in the Events table, details, the Map, the
+Timeline, stories and search results. The Places table is the exception:
+it shows each place's stored title, the text its search box matches (see
+[Place titles you can search](Data-Model-and-Editing#place-titles-you-can-search)). An event's place is
 named as it was on the event's date, using Gramps' dated place names and
 enclosing places.
 

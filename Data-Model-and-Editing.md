@@ -147,18 +147,24 @@ the tree's active place format. See
 [Maps](Maps#names-and-titles-from-wikidata) for how names, titles and
 their languages are chosen.
 
-#### Titles when you rename a place
+#### Place titles you can search
 
-Typing in a place's **Name** box also rewrites its stored title in the
-active place format, from the new name plus its enclosing places. With the
-Full format, renaming "Indy" to "Indianapolis" gives the title
-"Indianapolis, Marion County, Indiana, United States", not just
-"Indianapolis".
+A place has both a **Name** ("Indianapolis") and a stored **Title**
+("Indianapolis, Marion County, Indiana, United States"). The place editor
+shows both. The Places table shows the stored title, and its search box
+matches it, so a search for "Marion" finds every place whose title says
+Marion County, and the list shows why each one matched.
 
-This matters when **Enable automatic place title generation** is off in
-**Preferences**: that's when the stored title is what lists show, as in
-Gramps desktop. The name itself stays just the place's own name, so
-automatic titles don't repeat the enclosing places.
+The **Rebuild** button on the Title field rewrites the title in the active
+place format (see **Preferences**) from the name and its enclosing places.
+Use it after moving a place into a different enclosing place, or for a
+title that predates the place's hierarchy. It's greyed out while the places
+list is still loading, and when the title is already up to date.
+
+Typing a new name rebuilds the title for you, as long as the title was
+still following the name: blank, the bare name, or a rebuilt title. A title
+you've typed yourself is left alone. The name itself stays just the place's
+own name, so automatic titles elsewhere don't repeat the enclosing places.
 
 #### Adding a new place
 
