@@ -260,6 +260,15 @@ to a browser tab. An "Open on GitHub" link still reaches the real wiki page
 for anyone who wants to edit or comment. Help → About's "Read the overview"
 link opens this wiki directly in a new tab.
 
+### Where you are in the wiki
+
+The page you're reading is highlighted in the sidebar, however you got
+there: from a search result, a link inside another page, or the Back
+button. After jumping to a section from search, you can see at a glance
+which page it belongs to.
+
+A page the sidebar doesn't list leaves nothing highlighted.
+
 ### Searching the wiki
 
 The search box at the top of Documentation's sidebar searches every page
