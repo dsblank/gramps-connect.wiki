@@ -184,6 +184,18 @@ that language, so switching to a German format shows "München" rather than
 "Munich". Search also runs in that first language. A language Wikidata has
 no name for falls back to a language-neutral or English one.
 
+### Replacing a place's name from Wikidata
+
+Looking up a place that already has a name never changes that name on its
+own -- it may be deliberately different from Wikidata's ("Grandma's farm
+near Indianapolis"). When the existing name differs from the place you
+picked, the confirmation screen offers a **Replace the name "…" with "…"**
+checkbox under the place itself (off by default).
+
+Ticking it gives the place Wikidata's name and a fresh title in the active
+place format. The old name isn't lost: it's kept as an alternative name, so
+it still shows up in search and in the place's names list.
+
 ### Outlines from Wikidata
 
 A checkbox on the confirmation screen (on by default) also fetches an
