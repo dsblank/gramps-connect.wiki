@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3a0d3a4f9ab3 -->
+<!-- translated-from-sha: 8cfa3bc0b810 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Español](Architecture.es) · [Français](Architecture.fr) · [Nederlands](Architecture.nl) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -38,16 +38,22 @@ echte Server-Bereitstellung genau denselben Frontend-Code ohne
 Sonderbehandlung teilen können: dem Cache ist nur wichtig, dass er mit
 einem `gramps-web-api`-förmigen `/api/` spricht, nicht, wer es hostet.
 
-**Eine Falle, die man kennen sollte**: der browserseitige Cache ist
-nach einem festen Dateinamen pro Ansicht geschlüsselt, nicht nach
-Backend-URL oder Stammbaum-ID. Zu wechseln, auf welches Backend man
-zeigt, oder einen Stammbaum gegen dasselbe Backend neu zu importieren/
-neu anzulegen, kann ein Browser-Profil mit veralteten zwischen-
-gespeicherten Zeilen ohne automatische Invalidierung zurücklassen — die
-einzige durchgeführte Prüfung ist Schema-Kompatibilität, nicht
-Datenidentität. Sehen Daten nach einem Backend-Wechsel jemals veraltet
-aus, von Hand leeren: DevTools → Application → Storage → Website-Daten
-löschen (oder gezielt OPFS).
+**Woran der Cache erkennt, dass er veraltet ist**: Bevor der Client die
+zwischengespeicherten Zeilen einer Ansicht verwendet, prüft er sie gegen
+den Server (`cacheMeta.ts`): die Backend-URL, den Stammbaum, den Benutzer
+und das Spaltenlayout, mit denen sie erstellt wurden; Name und ID der
+Datenbank; die Anzahl der Zeilen, verglichen mit den Zählungen von
+`/api/metadata/`; und den neuesten Eintrag im Änderungsverlauf des
+Stammbaums, sodass eine Änderung an dieser Tabelle seit dem Schreiben des
+Caches ein erneutes Laden erzwingt. Jede Abweichung verwirft die
+zwischengespeicherte Kopie und lädt sie neu.
+
+Was er nicht sehen kann, ist eine Änderung, die all das gleich lässt: zum
+Beispiel die Daten des Stammbaums, die auf dem Server an der API vorbei
+durch dieselbe Anzahl Zeilen ersetzt wurden. Dafür verwirft
+**Werkzeuge → Lokalen Cache aktualisieren…** die Kopie dieses Browsers
+von jeder Liste und lädt sie neu (siehe
+[Verwaltung und Einstellungen](Administration-and-Settings.de#updating-the-local-cache)).
 
 ## Live-Synchronisierung <a id="live-sync"></a>
 

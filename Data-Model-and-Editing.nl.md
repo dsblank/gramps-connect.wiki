@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 7390e6de6388 -->
+<!-- translated-from-sha: 2bd4c2854477 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -36,6 +36,56 @@ gebeurtenissen, gezin, foto's, notities, bronnen — verschijnt ernaast.
 Klik op een daarvan en de eigen details ervan openen zich eronder,
 terwijl de lijst en uw oorspronkelijke selectie blijven waar ze waren,
 hoe diep u ook gaat (zie [Zoeken en filters](Search-and-Filters.nl#drilling-down-without-losing-your-place)).
+
+### Een bladwijzer voor een record <a id="bookmarking-a-record"></a>
+
+De ster naast de naam van een record zet er een bladwijzer voor, in de
+gedeelde Gramps-bladwijzers van de stamboom, die **Beeld → Bladwijzers**
+toont. Hem wijzigen vereist toestemming om de stamboom te bewerken (zie
+[Zoeken en filters](Search-and-Filters.nl#bookmarks)).
+
+### Andere genealogiewebsites doorzoeken <a id="searching-other-genealogy-websites"></a>
+
+De pagina van een persoon heeft naast Kaart, Tijdlijn en Grafieken een
+knop **Externe zoekopdracht**. Die opent een lijst met websites, elk een
+link die de zoekresultaten van die site voor deze persoon in een nieuw
+tabblad opent:
+
+- archiefcollecties: FamilySearch, Ancestry, MyHeritage en Findmypast
+- gedeelde stambomen: WikiTree, Geni en Geneanet
+- graven: Find A Grave en BillionGraves
+- boeken en de rest van het web: zoeken in de volledige tekst van de
+  gescande boeken van Internet Archive en HathiTrust (adresboeken, lokale
+  en familiegeschiedenissen), en Google
+
+Bij elke site staat of de gegevens voor iedereen toegankelijk zijn, een
+gratis account vereisen of een abonnement.
+
+Bovenaan het dialoogvenster staat waarnaar wordt gezocht: de voornaam en
+achternaam van de persoon, geboorte- en overlijdensjaar, en geboorteplaats
+(of overlijdensplaats als er geen geboorteplaats is). Klik op
+**Bewerken** om een van deze alleen voor deze zoekopdracht te wijzigen,
+bijvoorbeeld om een andere spelling te proberen of een verkeerde plaats
+weg te laten. Het record van de persoon verandert niet. Zoeken stuurt
+deze gegevens als deel van de link naar de site waarop u klikt.
+
+Met **Aanpassen…** kunt u sites die u niet gebruikt uitzetten en eigen
+sites toevoegen. Een eigen zoekmachine is een naam plus een zoek-URL met
+plaatshouders zoals `{{name_surname}}` of `{{birth_year}}`. Klik op een
+plaatshouder om hem in te voegen, en gebruik **Proberen met deze
+persoon** om de link te controleren voordat u hem toevoegt. De
+plaatshouders zijn dezelfde als die van Gramps Web, dus een eigen URL van
+daar werkt hier ongewijzigd. Deze keuzes worden alleen in uw browser
+bewaard, niet gedeeld met andere gebruikers of andere apparaten.
+
+### Voorgestelde regionale sites <a id="suggested-regional-sites"></a>
+
+De hoofdlijst bevat alleen sites die de hele wereld bestrijken.
+**Aanpassen…** biedt onder **Voorgestelde sites** ook een paar regionale
+aan: CompGen (Duitsland), Open Archives (Nederland en België) en de
+familieberichten van Trove (Australië). **Toevoegen** zet er een in de
+lijst naast uw eigen zoekmachines, en als u hem daar verwijdert, kan hij
+weer worden toegevoegd.
 
 ## Bewerken <a id="editing"></a>
 
@@ -133,6 +183,31 @@ met dezelfde datumeditor als gebeurtenissen en citaten. Dat is wat de
 zichtbaarheid op datum van kaartoverlays leest (zie
 [Kaarten](Maps.nl#when-an-overlay-appears)).
 
+#### Coördinaten controleren tijdens het typen <a id="checking-coordinates-as-you-type"></a>
+
+De vakken Breedtegraad en Lengtegraad worden tijdens het typen
+gecontroleerd, op dezelfde manier als de kaart ze leest (zie
+[Kaarten](Maps.nl#coordinates-in-any-gramps-format)). Onder een leesbare
+waarde toont een kleine regel die als decimaal getal, zoals
+`= 42.698611° N`. De letter daar is altijd de Engelse, dus een
+richtingsletter die in de verkeerde taal is getypt valt meteen op: een
+Duitse `O` (oost) verschijnt in de voorvertoning als `E`.
+
+Een onleesbare waarde wordt rood gemarkeerd met een paar voorbeeldnotaties,
+en als maar één van de twee vakken is ingevuld, wordt gemeld dat de plaats
+beide nodig heeft om op de kaart te verschijnen. Net als in Gramps Desktop
+kan een rode waarde toch worden opgeslagen, zodat het corrigeren van een
+ander veld van een plaats met kapotte geïmporteerde coördinaten niet wordt
+geblokkeerd.
+
+#### Coördinaten plakken vanaf een kaartsite <a id="pasting-coordinates-from-a-map-site"></a>
+
+Een paar "breedtegraad, lengtegraad" plakken zoals Google Maps of
+OpenStreetMap het kopiëren (`42.69861, 2.89556`), in een van beide vakken,
+vult ze allebei in. Alles wat geen paar is, wordt gewoon geplakt. Eén
+waarde met een decimale komma, zoals `42,5`, blijft ongemoeid in plaats
+van te worden gesplitst in breedtegraad 42 en lengtegraad 5.
+
 #### Wat nog ontbreekt <a id="still-missing"></a>
 
 - Alternatieve namen: de lijst `alt_names` van een plaats wordt alleen-
@@ -171,6 +246,59 @@ opmaak van een gemaakt rapport zichtbaar is zonder dat er ooit iets in
 wordt uitgevoerd. Bronnen die via een relatief pad zijn gekoppeld, laden
 echter niet, omdat alleen dat ene bestand beschikbaar is, geen map met
 bestanden ernaast.
+
+## Werken met veel records <a id="working-with-many-records"></a>
+
+### Meerdere records selecteren <a id="selecting-several-records"></a>
+
+Klik op een rij om hem te selecteren. Ctrl/Cmd+klik voegt nog een rij
+toe of haalt hem weg, en Shift+klik selecteert elke rij tussen de laatste
+waarop u klikte en deze, hoe ver ze ook uit elkaar liggen. Als u even
+boven de lijst blijft hangen, verschijnt hier een geheugensteuntje voor.
+
+Met twee geselecteerde rijen toont het rechterpaneel ze naast elkaar, met
+Samenvoegen, Verwijderen en Label erboven. Met drie of meer toont het wat
+er is geselecteerd (de eerste 100, dan hoeveel er nog meer zijn) met
+Verwijderen en Label. Elk heet zoals in zijn eigen kop: een persoon bij
+naam, een gebeurtenis bij type en datum (bijv. "Geboorte: 1990").
+
+### Alles selecteren wat een lijst toont <a id="selecting-everything-a-list-shows"></a>
+
+Ctrl/Cmd+A (als u niet in een vak aan het typen bent) selecteert elke rij
+van de lijst: alles wat uw huidige zoekopdracht of filter toont, of de
+hele lijst als er geen is. Bij een grote lijst die nog laadt, toont het
+paneel "Selecteren… 12.000 van 48.000" en wordt de selectie voltooid zodra
+elke rij binnen is.
+
+Zo verwijdert of labelt u alles wat een filter vindt: filter, druk op
+Ctrl/Cmd+A, en dan Verwijderen of Label.
+
+### Veel records verwijderen <a id="deleting-many-records"></a>
+
+Het dialoogvenster zegt hoeveel records het gaat verwijderen. Bij meer dan
+500 vraagt het eerst om uw wachtwoord (tenzij u zich in ongeveer de
+laatste 15 minuten hebt aangemeld), als beveiliging tegen het per ongeluk
+verwijderen van de verkeerde set, bijv. een Ctrl/Cmd+A met het verkeerde
+filter.
+
+Een grote verwijdering toont de voortgang en kan pas worden gesloten als
+ze klaar is. Op Gramps Web API 3.25.0 of later draait ze op de server als
+één wijziging. Op oudere servers gaat ze in porties van 500, dus als er
+halverwege iets misgaat, zegt het dialoogvenster hoeveel er al zijn
+verwijderd en toont de lijst wat er over is.
+
+Bij het verwijderen van plaatsen wordt elke plaats die ze omvatten
+opnieuw gekoppeld aan de dichtstbijzijnde plaats die er nog is, hoeveel
+er ook tegelijk worden verwijderd.
+
+Zoals elke verwijdering kan ze
+[niet ongedaan worden gemaakt vanuit Gramps Connect](#no-undo-yet).
+
+### Veel records labelen <a id="tagging-many-records"></a>
+
+Labelen voegt het label aan elk geselecteerd record één voor één toe. Bij
+meer dan 50 toont het dialoogvenster hoeveel er klaar zijn en heeft het
+een knop Annuleren; wat al gelabeld is, blijft gelabeld.
 
 ## Dubbele records samenvoegen <a id="merging-duplicate-records"></a>
 
@@ -230,7 +358,11 @@ en een privé-item is als privé gemarkeerd.
 ### Nog geen ongedaan maken <a id="no-undo-yet"></a>
 
 Een wijziging terugdraaien betekent het record met de hand terug bewerken.
-Zie [Roadmap en bekende beperkingen](Roadmap.nl) voor hoe het daarmee staat.
+Een verwijderd record kan ook niet vanuit Gramps Connect worden
+teruggehaald. De server bewaart elke wijziging, verwijderingen inbegrepen,
+nog steeds in de geschiedenis van de stamboom; daarom zeggen
+verwijderdialogen "Dit kan hier niet ongedaan worden gemaakt." Zie
+[Roadmap en bekende beperkingen](Roadmap.nl) voor hoe het daarmee staat.
 
 ## Algemene tekortkomingen <a id="cross-cutting-gaps"></a>
 

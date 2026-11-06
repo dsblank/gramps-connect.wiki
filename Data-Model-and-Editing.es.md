@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 7390e6de6388 -->
+<!-- translated-from-sha: 2bd4c2854477 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -36,6 +36,57 @@ familia, fotos, notas, fuentes) aparece a su lado. Haga clic en
 cualquiera de ellos y sus propios detalles se abren debajo, mientras la
 lista y su selección original permanecen donde estaban, por mucho que
 profundice (véase [Búsqueda y filtros](Search-and-Filters.es#drilling-down-without-losing-your-place)).
+
+### Marcar un registro <a id="bookmarking-a-record"></a>
+
+La estrella junto al nombre de un registro lo añade a los marcadores
+compartidos de Gramps del árbol, que muestra **Ver → Marcadores**.
+Cambiarla requiere permiso para editar el árbol (véase
+[Búsqueda y filtros](Search-and-Filters.es#bookmarks)).
+
+### Buscar en otros sitios web de genealogía <a id="searching-other-genealogy-websites"></a>
+
+La página de una persona tiene un botón **Búsqueda externa** junto a
+Mapa, Cronología y Diagramas. Abre una lista de sitios web, cada uno un
+enlace que abre en una pestaña nueva los resultados de búsqueda de ese
+sitio para esta persona:
+
+- colecciones de registros: FamilySearch, Ancestry, MyHeritage y
+  Findmypast
+- árboles compartidos: WikiTree, Geni y Geneanet
+- tumbas: Find A Grave y BillionGraves
+- libros y el resto de la web: búsquedas de texto completo en los libros
+  escaneados de Internet Archive y HathiTrust (directorios, historias
+  locales y familiares), y Google
+
+Cada sitio indica si sus registros están abiertos a todos, requieren una
+cuenta gratuita o una suscripción.
+
+La parte superior del diálogo muestra lo que se va a buscar: el nombre y
+el apellido de la persona, los años de nacimiento y defunción, y el lugar
+de nacimiento (o el de defunción si no hay lugar de nacimiento). Haga clic
+en **Editar** para cambiar cualquiera de ellos solo para esta búsqueda,
+por ejemplo para probar otra grafía o quitar un lugar erróneo. El registro
+de la persona no cambia. Al buscar, estos datos se envían al sitio en el
+que hace clic, como parte del enlace.
+
+**Personalizar…** le permite desactivar los sitios que no usa y añadir
+los suyos. Un buscador personalizado es un nombre más una URL de búsqueda
+con marcadores como `{{name_surname}}` o `{{birth_year}}`. Haga clic en
+un marcador para insertarlo, y use **Probar con esta persona** para
+comprobar el enlace antes de añadirlo. Los marcadores son los mismos que
+los de Gramps Web, así que una URL personalizada de allí funciona aquí
+sin cambios. Estas preferencias se guardan solo en su navegador, sin
+compartirse con otros usuarios ni con otros dispositivos.
+
+### Sitios regionales sugeridos <a id="suggested-regional-sites"></a>
+
+La lista principal solo tiene sitios que cubren todo el mundo.
+**Personalizar…** también ofrece algunos regionales en **Sitios
+sugeridos**: CompGen (Alemania), Open Archives (Países Bajos y Bélgica) y
+los avisos familiares de Trove (Australia). **Añadir** coloca uno en la
+lista junto a sus buscadores personalizados, y quitarlo de ahí hace que
+vuelva a estar disponible para añadir.
 
 ## Edición <a id="editing"></a>
 
@@ -132,6 +183,30 @@ idioma, con el mismo editor de fechas que los eventos y las citas. Es lo
 que lee la visibilidad por fechas de las superposiciones del mapa (véase
 [Mapas](Maps.es#when-an-overlay-appears)).
 
+#### Comprobar las coordenadas mientras escribe <a id="checking-coordinates-as-you-type"></a>
+
+Los cuadros Latitud y Longitud se comprueban mientras escribe, de la
+misma forma en que los lee el mapa (véase
+[Mapas](Maps.es#coordinates-in-any-gramps-format)). Bajo un valor que puede
+leer, una línea pequeña lo muestra en decimal, como `= 42.698611° N`. La
+letra ahí es siempre la inglesa, así que una letra de dirección escrita en
+el idioma equivocado se nota enseguida: p. ej. una `O` alemana (este)
+se previsualiza como `E`.
+
+Un valor que no puede leer se marca en rojo con unos cuantos formatos de
+ejemplo, y rellenar solo uno de los dos cuadros indica que el lugar
+necesita ambos para aparecer en el mapa. Como en Gramps de escritorio, un
+valor en rojo se puede guardar igualmente, para que corregir otro campo de
+un lugar con coordenadas importadas defectuosas no quede bloqueado.
+
+#### Pegar coordenadas desde un sitio de mapas <a id="pasting-coordinates-from-a-map-site"></a>
+
+Pegar un par «latitud, longitud», tal como lo copian Google Maps u
+OpenStreetMap (`42.69861, 2.89556`), en cualquiera de los dos cuadros
+rellena ambos. Lo que no sea un par se pega con normalidad. Un único
+valor con coma decimal como `42,5` se deja tal cual en lugar de dividirse
+en latitud 42 y longitud 5.
+
 #### Lo que aún falta <a id="still-missing"></a>
 
 - Nombres alternativos: la lista `alt_names` de un lugar se muestra en
@@ -168,6 +243,60 @@ Las vistas previas HTML se muestran aisladas (sin scripts), de modo que el
 formato de un informe generado se ve sin ejecutar nunca nada de su
 contenido. Eso sí, los recursos enlazados por ruta relativa no se cargan,
 ya que solo está disponible ese archivo, no una carpeta con sus vecinos.
+
+## Trabajar con muchos registros <a id="working-with-many-records"></a>
+
+### Seleccionar varios registros <a id="selecting-several-records"></a>
+
+Haga clic en una fila para seleccionarla. Ctrl/Cmd+clic añade o quita
+una fila más, y Mayús+clic selecciona todas las filas entre la última en
+la que hizo clic y esta, por muy separadas que estén. Si se detiene un
+momento sobre la lista, aparece un recordatorio de esto.
+
+Con dos filas seleccionadas, el panel derecho muestra ambas una al lado
+de la otra, con Fusionar, Eliminar y Etiqueta encima. Con tres o más,
+enumera lo seleccionado (los 100 primeros y luego cuántos más) con
+Eliminar y Etiqueta. Cada uno se nombra como en su propio encabezado: una
+persona por su nombre, un evento por su tipo y fecha (p. ej.
+«Nacimiento: 1990»).
+
+### Seleccionar todo lo que muestra una lista <a id="selecting-everything-a-list-shows"></a>
+
+Ctrl/Cmd+A (cuando no está escribiendo en un cuadro) selecciona todas
+las filas de la lista: todo lo que muestra su búsqueda o filtro actual, o
+la lista entera si no hay ninguno. En una lista grande que todavía se
+está cargando, el panel muestra «Seleccionando… 12.000 de 48.000» y la
+selección se completa cuando han llegado todas las filas.
+
+Así se elimina o etiqueta todo lo que encuentra un filtro: filtre, pulse
+Ctrl/Cmd+A y luego Eliminar o Etiqueta.
+
+### Eliminar muchos registros <a id="deleting-many-records"></a>
+
+El diálogo indica cuántos registros va a eliminar. Para más de 500,
+primero le pide su contraseña (salvo que haya iniciado sesión en los
+últimos 15 minutos aproximadamente) como protección contra borrar el
+conjunto equivocado por error, p. ej. un Ctrl/Cmd+A con el filtro
+equivocado.
+
+Una eliminación grande muestra su progreso y no se puede cerrar hasta que
+termina. En Gramps Web API 3.25.0 o posterior se ejecuta en el servidor
+como un único cambio. En servidores más antiguos va en lotes de 500, así
+que si algo falla a medio camino, el diálogo dice cuántos se han
+eliminado ya y la lista muestra lo que queda.
+
+Al eliminar lugares, cualquier lugar que contuvieran se vuelve a enlazar
+al lugar más cercano que siga existiendo, por muchos que se eliminen a la
+vez.
+
+Como cualquier eliminación,
+[no se puede deshacer desde Gramps Connect](#no-undo-yet).
+
+### Etiquetar muchos registros <a id="tagging-many-records"></a>
+
+El etiquetado añade la etiqueta a cada registro seleccionado de uno en
+uno. Para más de 50, el diálogo muestra cuántos van hechos y tiene un
+botón Cancelar; lo que ya se ha etiquetado sigue etiquetado.
 
 ## Fusionar registros duplicados <a id="merging-duplicate-records"></a>
 
@@ -227,7 +356,11 @@ nombre, y un elemento privado aparece marcado como privado.
 
 ### Todavía no hay deshacer <a id="no-undo-yet"></a>
 
-Revertir un cambio significa volver a editar el registro a mano. Vea
+Revertir un cambio significa volver a editar el registro a mano. Un
+registro eliminado tampoco se puede recuperar desde Gramps Connect. El
+servidor sigue guardando cada cambio, eliminaciones incluidas, en el
+historial del árbol, y por eso los diálogos de eliminación dicen «Esto no
+se puede deshacer desde aquí». Vea
 [Hoja de ruta y limitaciones conocidas](Roadmap.es) para saber cómo va.
 
 ## Carencias generales <a id="cross-cutting-gaps"></a>

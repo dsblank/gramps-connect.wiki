@@ -1,4 +1,4 @@
-<!-- translated-from-sha: b2de3a13457e -->
+<!-- translated-from-sha: 81f9ebc35755 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Español](FAQ.es) · [Français](FAQ.fr) · [Nederlands](FAQ.nl)*
 <!-- wiki-i18n:available-in:end -->

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c1345ba27095 -->
+<!-- translated-from-sha: b1931f2eb328 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Charts) · [Deutsch](Charts.de) · [Español](Charts.es) · [Français](Charts.fr) · [Nederlands](Charts.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -8,6 +8,10 @@
 Gramps Connect 可以绘制三种家谱图：祖先图和后代图、圆形的扇形图，以及显示完整兄弟姐妹行的世代图。
 
 ![乔治六世的三种图表：拖动树状图查看他的祖先，扇形图按去世年龄着色并多展开一代，世代图用 + 按钮显示他的父母](images/charts.gif)
+
+### 打开图表 <a id="opening-a-chart"></a>
+
+**视图 → 图表（主人翁）** 会以您的主人翁为中心打开图表（见[主人翁](Search-and-Filters.zh_CN#the-home-person)）。如果您还没有设置主人翁，它会先请您选择一个人。人物或家庭自己的“图表”按钮会以该人物为中心打开图表，或者以该家庭的父亲为中心（没有父亲时则为母亲）。
 
 ## 祖先图和后代图 <a id="ancestor-and-descendant-charts"></a>
 

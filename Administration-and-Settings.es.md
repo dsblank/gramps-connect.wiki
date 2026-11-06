@@ -1,4 +1,4 @@
-<!-- translated-from-sha: e992eddec430 -->
+<!-- translated-from-sha: 76e0539a2285 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -110,6 +110,12 @@ Algunas cosas conservan su propia disposición:
   el formato, como hace Gramps de escritorio.
 - Los diagramas de árbol, abanico y familia y el texto de las historias
   conservan su disposición con el nombre de pila primero.
+- Los padres y cónyuges de una familia y los participantes de un evento,
+  en los resultados de búsqueda y en la tarjeta Registro de cambios de
+  Inicio (y en Ver → Registro de cambios), usan el formato de nombre del
+  propio servidor, ya que a la búsqueda del servidor no se le puede pedir
+  otro. Marcadores y Visitados siguen el suyo. Las propias personas siguen
+  usando su formato.
 
 ### Lugares <a id="places"></a>
 
@@ -160,10 +166,20 @@ los archivos importados. Las importaciones conservan los ID del archivo
 (el @I12@ de un GEDCOM se convierte en I0012), y solo se renumera un ID que
 ya está ocupado.
 
+### Límite de edad de los vivos <a id="living-age-limit"></a>
+
+En **Personas vivas**, el **Límite de edad de los vivos** (110 por
+defecto, como en Gramps) es cuánto tiempo después de su nacimiento alguien
+sin defunción registrada sigue contando como vivo. Los aniversarios de la
+página de Inicio lo usan para **Solo vivos**. Es el mismo ajuste que
+«Edad máxima probable de vida» de Gramps de escritorio, y se importa desde
+él (véase abajo).
+
 ### Importar ajustes desde Gramps de escritorio <a id="importing-settings-from-gramps-desktop"></a>
 
 **Importar desde Gramps de escritorio…** copia los mismos ajustes,
-incluidos los formatos de ID, desde Gramps en su ordenador:
+incluidos los formatos de ID y el límite de edad de los vivos, desde Gramps
+en su ordenador:
 
 1. Elija su `gramps.ini` (Linux y macOS: `~/.config/gramps/gramps60/`;
    Windows: `%APPDATA%\gramps\gramps60\`).
@@ -176,6 +192,19 @@ Una vista previa muestra cada ajuste encontrado, en qué se convertiría y
 cuál es ahora. Los ajustes que nunca cambió en el escritorio aparecen
 marcados como «Predeterminado de Gramps» y sin seleccionar. No se guarda
 nada hasta que pulse Guardar.
+
+## Su perfil <a id="your-profile"></a>
+
+**Menú de usuario → Perfil** muestra su nombre y correo electrónico, y le
+permite cambiar la contraseña.
+
+### Cambiar la contraseña <a id="changing-your-password"></a>
+
+Introduzca su contraseña actual una vez y la nueva dos veces. En Gramps
+Web API 3.25.0 o posterior, cambiar la contraseña cierra la sesión en
+todos los demás sitios donde la tenga iniciada (otros navegadores, otros
+dispositivos, otras ventanas de la aplicación), pero esta ventana sigue
+conectada. En servidores más antiguos, sus otras sesiones continúan.
 
 ## Claves de API <a id="api-keys"></a>
 
@@ -200,8 +229,21 @@ mismo también aparecen aquí.
 
 En un servidor anterior a gramps-web-api 3.23.0, el diálogo ofrece en su
 lugar copiar la clave de su sesión actual. Esa clave tiene acceso total,
-nunca caduca y no se puede eliminar después, ni siquiera cambiando la
-contraseña.
+nunca caduca y no se puede eliminar después; en esos servidores ni
+siquiera cambiar la contraseña la anula.
+
+## Actualizar la caché local <a id="updating-the-local-cache"></a>
+
+Gramps Connect guarda una copia de su árbol en el navegador para que las
+listas se abran rápido, y la comprueba con el servidor cada vez que abre
+una lista. Si una lista sigue pareciendo desactualizada, por ejemplo
+después de que el árbol se haya sustituido o movido en el servidor,
+**Herramientas → Actualizar caché local…** descarta la copia de este
+navegador y vuelve a descargar el árbol.
+
+No cambia nada en el servidor, así que cualquiera puede usarlo, sea cual
+sea su rol. En un árbol grande la descarga tarda un rato, y las listas se
+van llenando a medida que llega.
 
 ## El menú Ayuda <a id="the-help-menu"></a>
 
@@ -224,6 +266,14 @@ Un administrador del sitio, o el propietario de un servidor con un solo
 árbol, ve además una sección Advertencias con los ajustes del servidor
 obsoletos y qué usar en su lugar.
 
+### Foro de discusión <a id="discussion-forum"></a>
+
+**Ayuda → Foro de discusión** abre la categoría gramps-connect del
+[foro Discourse de Gramps](https://gramps.discourse.group/c/gramps-connect/35)
+en una pestaña nueva del navegador. Es el lugar para hacer preguntas,
+compartir consejos o comentar un problema antes de abrir un informe de
+error.
+
 ### Este wiki, dentro de la aplicación <a id="this-wiki-inside-the-app"></a>
 
 **Ayuda → Documentación** abre las páginas de este wiki dentro de la
@@ -243,6 +293,18 @@ esa sección, donde las coincidencias siguen resaltadas hasta que siga un
 enlace o vuelva atrás. La búsqueda no distingue mayúsculas ni acentos, así que
 «eintrage» encuentra «Einträge», y las frases en chino, japonés y coreano
 se buscan tal como están escritas. Pulse Esc para vaciarlo.
+
+### Ayuda antes de iniciar sesión <a id="help-before-signing-in"></a>
+
+La página de inicio de sesión tiene tres enlaces bajo el formulario:
+**Documentación**, **Foro de discusión** y **Acerca de**. Abren lo mismo
+que sus entradas del menú Ayuda, así que quien aún no ha iniciado sesión,
+o no puede, sigue pudiendo leer esta wiki, preguntar en el foro o ver qué
+es este sitio y con qué servidor se comunica.
+
+Aparecen en todos los servidores, incluidos los autoalojados, y son
+deliberadamente discretos: la página de inicio de sesión es la puerta de
+entrada de su servidor, no la página principal del proyecto.
 
 ### Páginas traducidas <a id="translated-pages"></a>
 

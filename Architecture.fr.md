@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3a0d3a4f9ab3 -->
+<!-- translated-from-sha: 8cfa3bc0b810 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es) · [Nederlands](Architecture.nl) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -38,15 +38,22 @@ et un vrai déploiement serveur peuvent partager exactement le même code
 frontend sans traitement spécial : le cache se soucie seulement de
 parler à un `/api/` de forme `gramps-web-api`, pas de qui l'héberge.
 
-**Un piège à connaître** : le cache côté navigateur est indexé par un
-nom de fichier fixe par vue, pas par URL de backend ou ID d'arbre.
-Changer de backend visé, ou réimporter/recréer un arbre contre le même
-backend, peut laisser un profil de navigateur servir des lignes en
-cache obsolètes sans invalidation automatique — la seule vérification
-effectuée porte sur la compatibilité de schéma, pas l'identité des
-données. Si les données semblent un jour obsolètes après un changement
-de backend, les effacer manuellement : DevTools → Application →
-Storage → effacer les données du site (ou spécifiquement OPFS).
+**Comment le cache décide qu'il est obsolète** : avant d'utiliser les
+lignes en cache d'une vue, le client les vérifie auprès du serveur
+(`cacheMeta.ts`) : l'URL du backend, l'arbre, l'utilisateur et la
+disposition des colonnes avec lesquels elles ont été construites ; le nom
+et l'id de la base de données ; le nombre de lignes, comparé aux comptes
+de `/api/metadata/` ; et l'entrée la plus récente de l'historique des
+modifications de l'arbre, si bien qu'une modification de cette table
+depuis l'écriture du cache force un nouveau chargement. Toute différence
+fait jeter la copie en cache et la recharger.
+
+Ce qu'il ne peut pas voir, c'est un changement qui laisse tout cela
+identique : par exemple, les données de l'arbre remplacées sur le serveur
+en dehors de l'API avec le même nombre de lignes. Pour cela,
+**Outils → Mettre à jour le cache local…** jette la copie de ce
+navigateur pour chaque liste et la recharge (voir
+[Administration et réglages](Administration-and-Settings.fr#updating-the-local-cache)).
 
 ## Synchronisation en direct <a id="live-sync"></a>
 

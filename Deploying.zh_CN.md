@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f713252fde5e -->
+<!-- translated-from-sha: e404deea5e13 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [Français](Deploying.fr) · [Nederlands](Deploying.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -125,7 +125,9 @@ docker compose up -d                     # 重新创建有变化的部分
 docker compose restart caddy             # 仅当 deploy/ratelimit.caddy 有变化时
 ```
 
-通常只有 `app` 和 `worker` 会被重新创建（`caddy` 的镜像有变化时它也会被重新创建）。`postgres` 和 `redis` 保持运行，所有数据都保留在 Docker 卷中。Caddy 不会自行察觉其配置文件的修改，所以需要重启。除非您确实想删除一切，否则永远不要给 `docker compose down` 加上 `-v`（见[备注](#notes)）。
+通常只有 `app` 和 `worker` 会被重新创建（`caddy` 的镜像有变化时它也会被重新创建）。`postgres` 和 `redis` 保持运行，所有数据都保留在 Docker 卷中。
+
+`app` 在启动时迁移用户数据库，而 `worker` 会等到 `app` 已启动并能应答（“healthy”）后才启动。这样在更新迁移数据库时，不会有后台任务针对旧的数据库结构运行。在此期间 `up -d` 可能会在 “Waiting” 上停留一分钟左右。Caddy 不会自行察觉其配置文件的修改，所以需要重启。除非您确实想删除一切，否则永远不要给 `docker compose down` 加上 `-v`（见[备注](#notes)）。
 
 **如果 `git pull` 因本地修改而拒绝执行**：使用真实域名的主机有一个编辑过的 `deploy/Caddyfile`（见 [TLS](#tls)），它从不会被提交，所以一次修改了仓库中该文件的更新会与它冲突。用以下命令保留您的修改：
 
@@ -146,7 +148,7 @@ diff .env.example .env
 ### 5. 验证 <a id="5-verify"></a>
 
 ```sh
-docker compose ps                  # app 和 worker 刚刚创建，状态为 "Up"
+docker compose ps                  # app 为 "Up ... (healthy)"，worker 刚刚创建
 docker compose logs --tail 50 app  # gunicorn 的 "Booting worker" 行，没有 traceback
 ```
 
@@ -204,7 +206,7 @@ docker compose -f deploy/docker-compose.yml exec app sh
 首次启动时（`app-users`/`app-db` 卷第一次为空时），入口脚本会：
 
 - 如果 `GRAMPSWEB_SECRET_KEY` 留空，则生成并持久化一个 Flask 密钥
-- 运行用户数据库迁移
+- 运行用户数据库迁移（每次启动都会运行，而不只是第一次：更新的迁移就是这样执行的）
 - 根据 `GRAMPSWEB_ADMIN_USER` / `GRAMPSWEB_ADMIN_PASSWORD`（两者在 `deploy/.env` 中都是必需的——没有 `admin`/`admin` 回退）创建一个**站点管理员**用户（不属于任何家谱，角色 5）
 
 不属于任何家谱的站点管理员可以通过 API 创建/列出/删除家谱，但是——由于 `app/` 的前端没有选择家谱的界面，并且总是期望已登录用户的 JWT 中已经带有一棵家谱——**在被分配到某棵家谱之前，无法浏览家谱数据**。多家谱模式下没有用于创建家谱的 CLI 命令，所以请通过 API 创建第一棵家谱（只需一次）：

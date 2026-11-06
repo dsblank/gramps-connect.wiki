@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 57ffe8c1afb2 -->
+<!-- translated-from-sha: cfc4aa624cab -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Español](Working-Together.es) · [Français](Working-Together.fr) · [Nederlands](Working-Together.nl) · [简体中文](Working-Together.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -85,6 +85,20 @@ per Ansehen-Schaltfläche im Browser ansehen. Siehe
 [Datenmodell und Bearbeitung](Data-Model-and-Editing.de#whats-partially-editable-by-type)
 für die unterstützten Formate.
 
+### Gäste und Mitglieder bekommen die Datei direkt <a id="guests-and-members-get-the-file-directly"></a>
+
+Eine fertige Datei im Stammbaum zu speichern heißt, einen Datensatz
+hinzuzufügen, was Gäste und Mitglieder nicht dürfen. Wenn einer von ihnen
+einen Bericht oder Export ausführt, landet die Datei stattdessen direkt in
+seinen Downloads, und der Dialog sagt das vor dem Start. Der Bericht eines
+Gastes lässt private Datensätze weg, wie es der Server für jeden tut, der
+sie nicht sehen darf.
+
+Wie eine gespeicherte Datei übersteht der Download den Wechsel auf eine
+andere Seite oder das Schließen des Tabs. Schließt sich der Tab, bevor die
+Datei fertig ist, wird sie heruntergeladen, wenn diese Person Gramps
+Connect das nächste Mal öffnet, innerhalb eines Tages.
+
 ### Exporte, die etwas weglassen mussten <a id="exports-that-had-to-leave-something-out"></a>
 
 Manche Exporte können nicht alles aus dem Stammbaum aufnehmen. Der
@@ -93,7 +107,8 @@ hat. Dann sagt das ein gelber Hinweis „Export bereit“, und die vollständige
 Liste wird der exportierten Datei als Notiz angehängt, sodass jeder, der
 sie in der Ausgabe-Ansicht öffnet, sieht, was fehlt. Nicht speichern
 entfernt diese Notiz zusammen mit der Datei. Das braucht gramps-web-api ab
-v3.23.0.
+v3.23.0. Bei einer Datei, die direkt in den Downloads landet (siehe
+oben), listet stattdessen der Hinweis auf, was weggelassen wurde.
 
 ## Wissen, wo man ist <a id="knowing-where-you-are"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c1345ba27095 -->
+<!-- translated-from-sha: b1931f2eb328 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Charts) · [Deutsch](Charts.de) · [Français](Charts.fr) · [Nederlands](Charts.nl) · [简体中文](Charts.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -10,6 +10,14 @@ diagramas de ascendientes y descendientes, un diagrama circular en abanico
 y un diagrama de Generaciones que muestra filas completas de hermanos.
 
 ![Jorge VI en los tres gráficos: el árbol arrastrado hasta sus antepasados, el abanico sombreado por edad al morir y ampliado una generación, y el gráfico de Generaciones mostrando a sus padres con su botón +](images/charts.gif)
+
+### Abrir un diagrama <a id="opening-a-chart"></a>
+
+**Ver → Diagramas, persona inicial** abre los diagramas en su persona
+inicial (véase [La persona inicial](Search-and-Filters.es#the-home-person)).
+Si no ha elegido una, primero le pide que elija a una persona. El botón
+Diagramas de una persona o familia abre los diagramas en esa persona, o
+en el padre de la familia (en la madre si no hay padre).
 
 ## Diagramas de ascendientes y descendientes <a id="ancestor-and-descendant-charts"></a>
 

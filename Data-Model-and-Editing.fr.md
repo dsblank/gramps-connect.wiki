@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 7390e6de6388 -->
+<!-- translated-from-sha: 2bd4c2854477 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Deutsch](Data-Model-and-Editing.de) · [Español](Data-Model-and-Editing.es) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -38,6 +38,59 @@ sur l'un d'eux ouvre ses propres détails en dessous, tandis que la
 liste et la sélection d'origine restent où elles étaient, quelle que
 soit la profondeur atteinte (voir
 [Recherche et filtres](Search-and-Filters.fr#drilling-down-without-losing-your-place)).
+
+### Mettre un signet sur un enregistrement <a id="bookmarking-a-record"></a>
+
+L'étoile à côté du nom d'un enregistrement le met en signet, dans les
+signets Gramps partagés de l'arbre, que liste **Affichage → Signets**. La
+modifier nécessite la permission de modifier l'arbre (voir
+[Recherche et filtres](Search-and-Filters.fr#bookmarks)).
+
+### Rechercher sur d'autres sites de généalogie <a id="searching-other-genealogy-websites"></a>
+
+La page d'une personne a un bouton **Recherche externe** à côté de
+Carte, Chronologie et Diagrammes. Il ouvre une liste de sites web, chacun
+étant un lien qui ouvre dans un nouvel onglet les résultats de recherche
+de ce site pour cette personne :
+
+- collections d'archives : FamilySearch, Ancestry, MyHeritage et
+  Findmypast
+- arbres partagés : WikiTree, Geni et Geneanet
+- sépultures : Find A Grave et BillionGraves
+- livres et le reste du web : recherches en texte intégral dans les
+  livres numérisés d'Internet Archive et de HathiTrust (annuaires,
+  histoires locales et familiales), et Google
+
+Chaque site indique si ses archives sont ouvertes à tous, nécessitent un
+compte gratuit ou un abonnement.
+
+Le haut de la boîte de dialogue montre ce qui sera recherché : le prénom
+et le nom de la personne, ses années de naissance et de décès, et son lieu
+de naissance (ou de décès s'il n'y a pas de lieu de naissance). Cliquez
+sur **Modifier** pour changer l'un d'eux pour cette recherche seulement,
+par exemple pour essayer une autre orthographe ou retirer un lieu erroné.
+L'enregistrement de la personne n'est pas modifié. La recherche envoie
+ces informations au site sur lequel vous cliquez, dans le lien.
+
+**Personnaliser…** vous permet de désactiver les sites que vous
+n'utilisez pas et d'ajouter les vôtres. Un moteur de recherche
+personnalisé, c'est un nom plus une URL de recherche avec des
+paramètres comme `{{name_surname}}` ou `{{birth_year}}`. Cliquez sur un
+paramètre pour l'insérer, et utilisez **Essayer avec cette personne**
+pour vérifier le lien avant de l'ajouter. Les paramètres sont les mêmes
+que ceux de Gramps Web, donc une URL personnalisée venue de là fonctionne
+ici telle quelle. Ces choix sont enregistrés dans votre navigateur
+uniquement, sans être partagés avec d'autres utilisateurs ou d'autres
+appareils.
+
+### Sites régionaux suggérés <a id="suggested-regional-sites"></a>
+
+La liste principale ne contient que des sites couvrant le monde entier.
+**Personnaliser…** propose aussi quelques sites régionaux sous **Sites
+suggérés** : CompGen (Allemagne), Open Archives (Pays-Bas et Belgique) et
+les avis de famille de Trove (Australie). **Ajouter** en place un dans la
+liste à côté de vos moteurs personnalisés, et le retirer de là le rend de
+nouveau disponible à l'ajout.
 
 ## Éditer <a id="editing"></a>
 
@@ -138,6 +191,31 @@ avec le même éditeur de date que les événements et les citations. C'est
 ce que lit la visibilité par date des superpositions de carte (voir
 [Cartes](Maps.fr#when-an-overlay-appears)).
 
+#### Vérifier les coordonnées pendant la saisie <a id="checking-coordinates-as-you-type"></a>
+
+Les champs Latitude et Longitude sont vérifiés pendant la saisie, de la
+même façon que la carte les lit (voir
+[Cartes](Maps.fr#coordinates-in-any-gramps-format)). Sous une valeur
+lisible, une petite ligne l'affiche en décimal, par exemple
+`= 42.698611° N`. La lettre y est toujours l'anglaise, donc une lettre de
+direction tapée dans la mauvaise langue se voit tout de suite : par ex.
+un `O` allemand (est) s'affiche en aperçu comme `E`.
+
+Une valeur illisible est marquée en rouge avec quelques exemples de
+formats, et ne remplir qu'un des deux champs signale que le lieu a besoin
+des deux pour apparaître sur la carte. Comme dans Gramps de bureau, une
+valeur en rouge peut quand même être enregistrée, pour que corriger un
+autre champ d'un lieu aux coordonnées importées défectueuses ne soit pas
+bloqué.
+
+#### Coller des coordonnées depuis un site de cartes <a id="pasting-coordinates-from-a-map-site"></a>
+
+Coller une paire « latitude, longitude », telle que Google Maps ou
+OpenStreetMap la copient (`42.69861, 2.89556`), dans l'un des deux champs
+remplit les deux. Tout ce qui n'est pas une paire se colle normalement.
+Une valeur seule avec une virgule décimale comme `42,5` est laissée telle
+quelle au lieu d'être coupée en latitude 42 et longitude 5.
+
 #### Ce qui manque encore <a id="still-missing"></a>
 
 - Noms alternatifs : la liste `alt_names` d'un lieu est affichée en
@@ -175,6 +253,62 @@ Les aperçus HTML sont affichés de façon isolée (sans scripts), pour que la
 mise en forme d'un rapport généré s'affiche sans jamais rien y exécuter.
 Les ressources liées par un chemin relatif ne se chargent toutefois pas,
 puisque seul ce fichier est disponible, pas un dossier de fichiers voisins.
+
+## Travailler avec de nombreux enregistrements <a id="working-with-many-records"></a>
+
+### Sélectionner plusieurs enregistrements <a id="selecting-several-records"></a>
+
+Cliquez sur une ligne pour la sélectionner. Ctrl/Cmd+clic ajoute ou
+retire une ligne de plus, et Maj+clic sélectionne toutes les lignes entre
+la dernière sur laquelle vous avez cliqué et celle-ci, aussi éloignées
+soient-elles. Survoler la liste un instant affiche un rappel de ces
+raccourcis.
+
+Avec deux lignes sélectionnées, le volet de droite les montre côte à côte,
+avec Fusionner, Supprimer et Étiquette au-dessus. Avec trois ou plus, il
+liste la sélection (les 100 premières, puis combien d'autres) avec
+Supprimer et Étiquette. Chacune est nommée comme dans son propre en-tête :
+une personne par son nom, un événement par son type et sa date (par ex.
+« Naissance : 1990 »).
+
+### Sélectionner tout ce qu'affiche une liste <a id="selecting-everything-a-list-shows"></a>
+
+Ctrl/Cmd+A (quand vous n'êtes pas en train de taper dans un champ)
+sélectionne toutes les lignes de la liste : tout ce qu'affiche votre
+recherche ou filtre actuel, ou la liste entière s'il n'y en a pas. Sur une
+grande liste encore en chargement, le volet affiche « Sélection… 12 000
+sur 48 000 » et la sélection se complète une fois toutes les lignes
+arrivées.
+
+C'est ainsi qu'on supprime ou étiquette tout ce que trouve un filtre :
+filtrez, appuyez sur Ctrl/Cmd+A, puis Supprimer ou Étiquette.
+
+### Supprimer de nombreux enregistrements <a id="deleting-many-records"></a>
+
+La boîte de dialogue indique combien d'enregistrements elle va supprimer.
+Au-delà de 500, elle demande d'abord votre mot de passe (sauf si vous vous
+êtes connecté dans les 15 dernières minutes environ), comme garde-fou
+contre la suppression par erreur du mauvais ensemble, par ex. un
+Ctrl/Cmd+A avec le mauvais filtre.
+
+Une grosse suppression affiche sa progression et ne peut pas être fermée
+avant la fin. Avec Gramps Web API 3.25.0 ou ultérieur, elle s'exécute sur
+le serveur en une seule modification. Sur les serveurs plus anciens, elle
+procède par lots de 500 : si quelque chose échoue en cours de route, la
+boîte de dialogue indique combien ont déjà été supprimés et la liste
+montre ce qui reste.
+
+Supprimer des lieux rattache tout lieu qu'ils englobaient au lieu le plus
+proche qui existe encore, quel que soit le nombre supprimé d'un coup.
+
+Comme toute suppression, elle
+[ne peut pas être annulée depuis Gramps Connect](#no-undo-yet).
+
+### Étiqueter de nombreux enregistrements <a id="tagging-many-records"></a>
+
+L'étiquetage ajoute l'étiquette à chaque enregistrement sélectionné, un
+par un. Au-delà de 50, la boîte de dialogue montre combien sont faits et
+propose un bouton Annuler ; ce qui est déjà étiqueté le reste.
 
 ## Fusionner les enregistrements en double <a id="merging-duplicate-records"></a>
 
@@ -236,8 +370,12 @@ nom, et un élément privé est marqué comme privé.
 ### Pas encore d'annulation <a id="no-undo-yet"></a>
 
 Revenir sur un changement veut dire remodifier l'enregistrement à la main.
-Voir [Feuille de route et limitations connues](Roadmap.fr) pour l'état
-d'avancement.
+Un enregistrement supprimé ne peut pas non plus être récupéré depuis
+Gramps Connect. Le serveur garde quand même chaque modification,
+suppressions comprises, dans l'historique de l'arbre ; c'est pourquoi les
+boîtes de dialogue de suppression disent « Cela ne peut pas être annulé
+d'ici. » Voir [Feuille de route et limitations connues](Roadmap.fr) pour
+l'état d'avancement.
 
 ## Lacunes transversales <a id="cross-cutting-gaps"></a>
 

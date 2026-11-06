@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c1345ba27095 -->
+<!-- translated-from-sha: b1931f2eb328 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Charts) · [Deutsch](Charts.de) · [Español](Charts.es) · [Nederlands](Charts.nl) · [简体中文](Charts.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -10,6 +10,16 @@ diagrammes d'ascendants et de descendants, un diagramme circulaire en
 éventail, et un diagramme Générations qui montre des fratries entières.
 
 ![George VI dans les trois graphiques : l’arbre déplacé jusqu’à ses ancêtres, l’éventail coloré selon l’âge au décès et élargi d’une génération, et le graphique Générations révélant ses parents avec son bouton +](images/charts.gif)
+
+### Ouvrir un diagramme <a id="opening-a-chart"></a>
+
+**Affichage → Diagrammes, personne de référence** ouvre les diagrammes
+sur votre personne de référence (voir
+[La personne de référence](Search-and-Filters.fr#the-home-person)). Si vous
+n'en avez pas défini, il vous demande d'abord de choisir une personne. Le
+bouton Diagrammes d'une personne ou d'une famille ouvre les diagrammes sur
+cette personne, ou sur le père de la famille (sa mère s'il n'y a pas de
+père).
 
 ## Diagrammes d'ascendants et de descendants <a id="ancestor-and-descendant-charts"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: bad6ad0bceb2 -->
+<!-- translated-from-sha: cd5b671ae5cc -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Search-and-Filters) · [Deutsch](Search-and-Filters.de) · [Español](Search-and-Filters.es) · [Français](Search-and-Filters.fr) · [简体中文](Search-and-Filters.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -16,12 +16,228 @@ notities en bronnen. Klik op een van die onderdelen en de eigen details
 openen eronder, terwijl de lijst en uw oorspronkelijke selectie precies
 blijven waar ze waren, hoe diep u ook gaat.
 
+### Terug en Vooruit <a id="back-and-forward"></a>
+
+De twee pijlen naast de naam Gramps Connect bovenaan elke pagina gaan
+terug en vooruit door waar u bent geweest: elk record dat u koos, elke
+lijst waarnaar u overschakelde, en elke kaart, tijdlijn, grafiek of
+zoekpagina die u opende. Ze zijn grijs als er nergens heen te gaan is.
+
+Ze volgen dezelfde geschiedenis als de knoppen Terug en Vooruit van de
+browser zelf, dus beide werken. Het verschil is dat de Terug-pijl van de
+app stopt bij de eerste pagina die u in Gramps Connect opende, in plaats
+van u van de site af te sturen. In de desktop-app, die geen
+browserwerkbalk heeft, zijn deze pijlen de manier om terug te gaan.
+
 ## De hele stamboom doorzoeken <a id="searching-the-whole-tree"></a>
 
 Eén zoekvak doorzoekt elk soort record (personen, gezinnen,
 gebeurtenissen, plaatsen, bronnen) tegelijk. De resultaten staan zoals bij
 een zoekmachine, gerangschikt op hoe goed elk resultaat past, met een
 fragment als context.
+
+### Het menu Beeld <a id="the-view-menu"></a>
+
+**Beeld → Alles doorzoeken** is het eerste item in het menu Beeld.
+Daaronder staan de wegen terug naar records die u al kent:
+**Bladwijzers**, **Bezocht** en **Wijzigingslog**.
+
+Na een scheidingslijn komen de beelden van de hele stamboom. **Alles op
+kaart** en **Alles op tijdlijn** tonen elk record, anders dan de knoppen
+Kaart en Tijdlijn van één record, die alleen dat record tonen.
+**Grafieken, startpersoon** opent de stamboomgrafieken op uw
+[startpersoon](#the-home-person), of vraagt u iemand te kiezen als u er
+geen hebt ingesteld.
+
+Een laatste groep, na nog een scheidingslijn, opent de eigen lijsten van
+de app: **Uitvoer**, **Discussies**, **Verhalen** en **Blog**, dezelfde
+lijsten als in de zijbalk.
+
+### Beste resultaten eerst <a id="best-matches-first"></a>
+
+Het beste resultaat staat altijd bovenaan. Gramps Web API 3.25.0 heeft
+veranderd hoe zoekresultaten worden gescoord, en de app leest beide
+soorten score, dus de volgorde is hetzelfde welke versie uw server ook
+draait.
+
+### Zoeken in uw taal <a id="searching-in-your-language"></a>
+
+De zoekfunctie gebruikt de taal die u voor de app hebt gekozen. De
+gegevens onder elk resultaat (datums, gebeurtenistypen) staan in die
+taal. Op Gramps Web API 3.25.0 of later kunt u standaardtypen ook zoeken
+op hun naam in uw taal: met de app in het Nederlands vindt "Doop"
+dopen.
+
+### Als de zoekindex nog niet is opgebouwd <a id="when-the-search-index-isnt-built-yet"></a>
+
+Zoeken in de hele stamboom heeft de zoekindex van de server nodig, die los
+van de stamboom zelf wordt opgebouwd. Een server met een wachtrij voor
+achtergrondtaken bouwt hem zelf op. Zonder die wachtrij blijft hij leeg
+tot iemand hem opbouwt, bijvoorbeeld na de upgrade naar Gramps Web API
+3.25.0, die de oude index door een nieuwe heeft vervangen.
+
+Als de index leeg is, zegt de zoekpagina dat in plaats van gewoon niets te
+vinden. Eigenaren van de stamboom en beheerders krijgen daar meteen een
+knop **Zoekindex opbouwen**; zodra die klaar is, wordt de zoekopdracht
+die u typte opnieuw uitgevoerd. Alle anderen krijgen te horen dat ze het
+de eigenaar van de stamboom moeten vragen, die hem ook kan opbouwen via
+**Extra → Zoekindex opnieuw opbouwen**. Terwijl de server de index zelf
+opbouwt, zegt de pagina dat ook en vraagt u het over een paar minuten
+opnieuw te proberen.
+
+### Onlangs gewijzigde records <a id="recently-changed-records"></a>
+
+**Beeld → Wijzigingslog** toont elk record in de stamboom met het meest
+recent gewijzigde eerst, wie het ook heeft gewijzigd, gegroepeerd onder
+Vandaag, Gisteren, Afgelopen 7 dagen, Afgelopen 30 dagen en Ouder. Elk
+ziet eruit als een zoekresultaat, met een miniatuur en een regel detail,
+en klikken opent dat record. De tabbladen bovenaan beperken de lijst tot
+één soort record, zoals alleen personen of alleen plaatsen.
+
+Drie kolommen rechts van elk record vertellen meer over de laatste
+wijziging:
+
+- **Wanneer:** de datum en tijd, en hoe lang geleden dat was.
+- **Wie:** de persoon die de wijziging maakte.
+- **Wat:** of het record is toegevoegd of bijgewerkt, welke velden zijn
+  gewijzigd, en hoeveel wijzigingen het in totaal heeft gehad.
+
+De kolommen Wie en Wat komen uit de wijzigingsgeschiedenis van het
+record, dezelfde die de knop **Geschiedenis** toont. Een record dat voor
+het laatst is gewijzigd voordat de server een geschiedenis bijhield, of
+alleen vanuit Gramps Desktop, toont daar "Niet vastgelegd". In een smal
+venster schuiven de kolommen onder elk record.
+
+De pagina toont er twintig tegelijk; **Meer laden** onderaan haalt de
+volgende twintig op. Discussies, verhalen en chatberichten worden
+weggelaten, omdat ze hun eigen pagina's hebben. Het is de volledige
+versie van de kaart **Wijzigingslog** op de startpagina, waarvan de link
+**Alle wijzigingen bekijken** hem opent.
+
+Hij leest dezelfde zoekindex als het zoeken in de hele stamboom, en toont
+dus dezelfde melding en dezelfde knop **Zoekindex opbouwen** als de index
+niet is opgebouwd.
+
+### Records die u hebt bezocht <a id="records-youve-visited"></a>
+
+**Beeld → Bezocht** toont de records die u hebt geopend, het meest
+recente eerst, gegroepeerd onder Vandaag, Gisteren, Afgelopen 7 dagen,
+Afgelopen 30 dagen en Ouder. Elk ziet eruit als een zoekresultaat en
+toont wanneer u het voor het laatst opende en wanneer het voor het laatst
+is gewijzigd. Een record opnieuw openen zet het weer bovenaan in plaats
+van het twee keer te tonen. De tabbladen bovenaan beperken de lijst tot
+één soort record.
+
+Een record telt als bezocht als u het in een lijst kiest en er een seconde
+op blijft staan, zodat snel door een lijst gaan met de pijltjestoetsen de
+pagina niet volstopt. Een link naar een record volgen, een zoekresultaat,
+of Terug en Vooruit telt ook. Het eerste record dat een lijst bij het
+openen zelf selecteert, telt niet.
+
+De lijst wordt in uw browser bewaard, niet op de server, dus hij is
+alleen van u en alleen op die computer: de desktop-app en een webbrowser
+houden elk hun eigen lijst bij. Hij bevat uw laatste 200 records, met een
+aparte lijst voor elke stamboom en elke aangemelde persoon. Records die
+zijn verwijderd sinds u ze opende, vallen uit de lijst. **Geschiedenis
+wissen** bovenaan maakt hem leeg.
+
+De kaart **Onlangs bezocht** op de startpagina toont uw laatste acht, met
+**Alle bezochte bekijken** om deze pagina te openen.
+
+### Bladwijzers <a id="bookmarks"></a>
+
+De ster naast de naam van een record in de details markeert het als
+bladwijzer; klik nogmaals om de bladwijzer weg te halen. **Beeld →
+Bladwijzers** toont ze allemaal, met een sectie voor elke soort record
+(personen, gezinnen, plaatsen enzovoort) in de volgorde waarin ze zijn
+toegevoegd, en wanneer elk record voor het laatst is gewijzigd. De
+tabbladen bovenaan tonen er één soort.
+
+Dit zijn de eigen bladwijzers van Gramps, bewaard in de stamboom zelf,
+dus iedereen die aan de stamboom werkt ziet dezelfde lijst, en Gramps
+Desktop ook als het dezelfde database opent. Er een toevoegen of
+verwijderen vereist toestemming om de stamboom te bewerken. Anderen zien
+de ster alleen bij records die al een bladwijzer hebben, en kunnen hem
+niet wijzigen. Labels kunnen geen bladwijzer krijgen, omdat Gramps daar
+geen bladwijzers voor heeft.
+
+De pagina laadt de lijst elke keer dat u hem opent opnieuw, zodat hij
+bladwijzers oppikt die anderen intussen hebben toegevoegd. Een bladwijzer
+waarvan het record is verwijderd, wordt niet getoond, maar blijft in de
+gedeelde lijst; de regel onderaan de pagina telt hoeveel daarvan er zijn.
+
+De kaart **Bladwijzers** op de startpagina toont de eerste acht, met
+**Alle bladwijzers bekijken** om deze pagina te openen.
+
+### Jubilea <a id="anniversaries"></a>
+
+De kaart **Jubilea** op de startpagina toont de geboorten, huwelijken en
+overlijdens waarvan dag en maand in de komende 7 dagen vallen, de
+eerstvolgende eerst, met de periode die hij beslaat ("4 – 10 nov.") in de
+hoek van de kaart. Elke rij toont de gebeurtenis en van wie die is, de
+oorspronkelijke datum, hoeveel jaar het geleden is en hoe snel: "vandaag",
+"morgen", "over 5 dagen". Klik op een rij om die persoon te openen, of
+het paar bij een huwelijk.
+
+### Recente gebeurtenissen winnen in een drukke week <a id="recent-events-win-a-busy-week"></a>
+
+De kaart toont er acht. Als de week er meer bevat, krijgen de meest
+recente gebeurtenissen de plaatsen, zodat de 14e trouwdag van een zus
+wint van het overlijden van een betovergrootvader in 1890, en een datum
+zonder jaar als laatste komt. Die acht staan nog steeds op volgorde van
+nabijheid (op dezelfde dag de meest recente eerst), en een regel eronder
+zegt hoeveel meer de week bevat.
+
+### Eerdere en latere jubilea <a id="earlier-and-later-anniversaries"></a>
+
+De pijlen **‹** en **›** zetten de kaart telkens een week terug of
+vooruit. **‹** vanaf het begin toont de week die u net hebt gemist, met
+"gisteren" of "5 dagen geleden" en de jaren die elk toen markeerde. De
+pijlen gaan tot een jaar in beide richtingen.
+
+Periodes die u al hebt gezien, komen meteen terug. Een nieuwe toont de
+huidige lijst vervaagd, met een kleine laadindicator bij de pijlen, tot
+hij binnen is.
+
+### Alleen levenden <a id="only-living"></a>
+
+Vink **Alleen levenden** onder de titel van de kaart aan om iedereen die
+is overleden weg te laten. Overlijdens verdwijnen, een geboorte verschijnt
+alleen als die persoon leeft, en een huwelijk alleen als beide partners
+leven. Een gebeurtenis die aan niemand is gekoppeld, wordt ook
+weggelaten.
+
+Iemand telt als overleden als er een overlijden voor is vastgelegd (een
+begrafenis of crematie telt ook), of als die langer geleden is geboren dan
+de **Leeftijdsgrens voor levenden** van de stamboom, 110 jaar tenzij
+gewijzigd in [Voorkeuren](Administration-and-Settings.nl#living-age-limit).
+Een doop vervangt een ontbrekende geboorte. Iemand zonder vastgelegd
+overlijden en zonder geboortejaar telt als levend.
+
+Dezelfde grens geldt voor de gebeurtenis zelf: een huwelijk van langer
+geleden dan de leeftijdsgrens voor levenden wordt weggelaten, ook als van
+geen van beide partners geboorte of overlijden is vastgelegd, omdat ze
+niet allebei nog kunnen leven.
+
+Het vakje wordt in deze browser onthouden. Als het is aangevinkt, kan de
+kaart "…en misschien meer" zeggen in plaats van een exact aantal, omdat
+hij stopt met controleren zodra hij er acht heeft.
+
+### Welke datums tellen <a id="which-dates-count"></a>
+
+Alleen exacte datums tellen. Een datum gemarkeerd als omstreeks, voor, na
+of geschat, een bereik of periode, een datum zonder dag of maand, of een
+in een andere kalender dan de gregoriaanse wordt weggelaten. Een datum
+met dag en maand maar zonder jaar telt mee, alleen zonder het aantal
+jaren.
+
+De kaart omvat iedereen in de stamboom, levend of niet. Privégebeurtenissen
+zijn alleen zichtbaar voor wie privérecords mag zien.
+
+De kaart laadt los van de rest van de startpagina en toont "Jubilea
+zoeken…" tot de lijst er is, zodat de andere kaarten er niet op wachten.
+Bij een zeer grote stamboom kan dat enkele seconden duren voor iemand die
+als gast is aangemeld.
 
 ## Eén lijst doorzoeken <a id="searching-one-list"></a>
 
@@ -169,6 +385,13 @@ Zodra een filter actief is, toont de kop van de lijst een samenvatting in
 gewone taal naast de knop Filters en de wisknop (×), bijvoorbeeld "Vrouwen
 EN NIET (Weduwe OF Gescheiden)", zodat u ziet wat er is toegepast zonder
 het venster te openen.
+
+### Alles bewerken wat een filter vindt <a id="acting-on-everything-a-filter-finds"></a>
+
+Om elk record dat een filter of zoekopdracht vindt te verwijderen of te
+labelen, drukt u op Ctrl/Cmd+A in de lijst om ze allemaal te selecteren,
+en gebruikt u daarna Verwijderen of Label. Zie
+[Alles selecteren wat een lijst toont](Data-Model-and-Editing.nl#selecting-everything-a-list-shows).
 
 ## De startpersoon <a id="the-home-person"></a>
 

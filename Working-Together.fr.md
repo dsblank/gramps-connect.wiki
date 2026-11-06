@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 57ffe8c1afb2 -->
+<!-- translated-from-sha: cfc4aa624cab -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Deutsch](Working-Together.de) · [Español](Working-Together.es) · [Nederlands](Working-Together.nl) · [简体中文](Working-Together.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -85,6 +85,20 @@ s'afficher dans le navigateur avec un bouton Afficher. Voir
 [Modèle de données et édition](Data-Model-and-Editing.fr#whats-partially-editable-by-type)
 pour les formats concernés.
 
+### Les invités et les membres reçoivent le fichier directement <a id="guests-and-members-get-the-file-directly"></a>
+
+Enregistrer un fichier terminé dans l'arbre revient à ajouter un
+enregistrement, ce que les invités et les membres ne peuvent pas faire.
+Quand l'un d'eux lance un rapport ou un export, le fichier va directement
+dans ses téléchargements, et la boîte de dialogue le dit avant de
+commencer. Le rapport d'un invité laisse de côté les enregistrements
+privés, comme le fait le serveur pour quiconque ne peut pas les voir.
+
+Comme un fichier enregistré, le téléchargement survit au passage à une
+autre page ou à la fermeture de l'onglet. Si l'onglet se ferme avant que
+le fichier soit prêt, il se télécharge la prochaine fois que cette personne
+ouvre Gramps Connect, dans la journée.
+
 ### Exports qui ont dû laisser quelque chose de côté <a id="exports-that-had-to-leave-something-out"></a>
 
 Certains exports ne peuvent pas tout contenir de l'arbre. L'export GEDCOM
@@ -93,7 +107,9 @@ place. Dans ce cas, un avis jaune « Export prêt » l'indique, et la liste
 complète est jointe au fichier exporté sous forme de note, pour que
 quiconque l'ouvre dans la vue Sortie voie ce qui manque. Choisir Ne pas
 enregistrer supprime cette note avec le fichier. Cela nécessite
-gramps-web-api v3.23.0 ou ultérieur.
+gramps-web-api v3.23.0 ou ultérieur. Pour un fichier qui va directement
+dans les téléchargements (voir ci-dessus), c'est l'avis qui liste ce qui a
+été laissé de côté.
 
 ## Savoir où vous êtes <a id="knowing-where-you-are"></a>
 

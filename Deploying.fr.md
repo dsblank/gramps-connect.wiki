@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f713252fde5e -->
+<!-- translated-from-sha: e404deea5e13 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [Nederlands](Deploying.nl) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -203,10 +203,16 @@ docker compose restart caddy             # seulement si deploy/ratelimit.caddy a
 
 En général, seuls `app` et `worker` sont recréés (`caddy` aussi quand son
 image a changé). `postgres` et `redis` continuent de tourner, et toutes
-les données restent dans des volumes Docker. Caddy ne remarque pas tout
-seul les modifications de ses fichiers de configuration, d'où le
-redémarrage. N'ajoutez jamais `-v` à `docker compose down` sauf si vous
-voulez tout supprimer (voir [Remarques](#notes)).
+les données restent dans des volumes Docker.
+
+`app` migre la base de données utilisateurs au démarrage, et `worker`
+attend que `app` soit lancé et réponde (« healthy ») avant de démarrer.
+Ainsi, aucune tâche de fond ne tourne contre l'ancienne structure de la
+base pendant qu'une mise à jour la migre. `up -d` peut rester une minute
+environ sur « Waiting » pendant ce temps. Caddy ne remarque pas tout seul
+les modifications de ses fichiers de configuration, d'où le redémarrage.
+N'ajoutez jamais `-v` à `docker compose down` sauf si vous voulez tout
+supprimer (voir [Remarques](#notes)).
 
 **Si `git pull` refuse** à cause de modifications locales : un hôte avec
 un vrai domaine a un `deploy/Caddyfile` modifié (voir [TLS](#tls)) qui
@@ -231,7 +237,7 @@ puis relancez `docker compose up -d` si vous avez changé quelque chose.
 ### 5. Vérifier <a id="5-verify"></a>
 
 ```sh
-docker compose ps                  # app et worker récemment créés, "Up"
+docker compose ps                  # app "Up ... (healthy)", worker récemment créé
 docker compose logs --tail 50 app  # lignes gunicorn "Booting worker", pas de tracebacks
 ```
 
@@ -314,7 +320,9 @@ Au premier démarrage (la première fois que les volumes
 
 - génère et conserve durablement une clé secrète Flask si
   `GRAMPSWEB_SECRET_KEY` a été laissé vide
-- exécute les migrations de la base de données utilisateurs
+- exécute les migrations de la base de données utilisateurs (à chaque
+  démarrage, pas seulement au premier : c'est ainsi que s'appliquent les
+  migrations d'une mise à jour)
 - sème un utilisateur **administrateur du site** (sans arbre, rôle 5) à
   partir de `GRAMPSWEB_ADMIN_USER` / `GRAMPSWEB_ADMIN_PASSWORD` (les
   deux requis dans `deploy/.env` — pas de repli `admin`/`admin`)

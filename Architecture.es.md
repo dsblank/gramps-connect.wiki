@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3a0d3a4f9ab3 -->
+<!-- translated-from-sha: 8cfa3bc0b810 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Français](Architecture.fr) · [Nederlands](Architecture.nl) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -37,15 +37,22 @@ despliegue real en servidor pueden compartir exactamente el mismo código de
 frontend sin casos especiales: a la caché solo le importa que está hablando
 con una `/api/` con la forma de `gramps-web-api`, no quién la aloja.
 
-**Una trampa que conviene conocer**: la caché del navegador se identifica
-por un nombre de archivo fijo por vista, no por la URL del backend ni por
-el ID del árbol. Cambiar el backend al que apunta, o volver a importar o
-recrear un árbol en el mismo backend, puede dejar un perfil del navegador
-sirviendo filas en caché obsoletas sin invalidación automática: la única
-comprobación que se hace es la compatibilidad del esquema, no la identidad
-de los datos. Si alguna vez los datos parecen obsoletos tras cambiar de
-backend, bórrelos manualmente: DevTools → Application → Storage → clear
-site data (o específicamente OPFS).
+**Cómo decide la caché que está obsoleta**: antes de usar las filas en
+caché de una vista, el cliente las comprueba con el servidor
+(`cacheMeta.ts`): la URL del backend, el árbol, el usuario y la
+disposición de columnas con que se crearon; el nombre y el id de la base
+de datos; el número de filas, frente a los recuentos de `/api/metadata/`;
+y la entrada más reciente del historial de cambios del árbol, de modo que
+una edición en esa tabla desde que se escribió la caché obliga a volver a
+descargarla. Cualquier discrepancia descarta la copia en caché y la vuelve
+a descargar.
+
+Lo que no puede ver es un cambio que deja todo eso igual: por ejemplo, los
+datos del árbol sustituidos en el servidor fuera de la API con el mismo
+número de filas. Para eso, **Herramientas → Actualizar caché local…**
+descarta la copia de este navegador de cada lista y la vuelve a descargar
+(véase
+[Administración y ajustes](Administration-and-Settings.es#updating-the-local-cache)).
 
 ## Sincronización en vivo <a id="live-sync"></a>
 

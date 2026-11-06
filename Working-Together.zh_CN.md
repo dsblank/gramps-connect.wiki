@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 57ffe8c1afb2 -->
+<!-- translated-from-sha: cfc4aa624cab -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Deutsch](Working-Together.de) · [Español](Working-Together.es) · [Français](Working-Together.fr) · [Nederlands](Working-Together.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -49,9 +49,15 @@ Gramps Connect 的设计初衷就是让多人同时编辑同一棵家谱。本�
 
 大多数生成的文件和其他媒体项一样，可以通过“查看”按钮在浏览器中查看。支持哪些格式见[数据模型与编辑](Data-Model-and-Editing.zh_CN#whats-partially-editable-by-type)。
 
+### 访客和成员直接获得文件 <a id="guests-and-members-get-the-file-directly"></a>
+
+把完成的文件保存进家谱意味着添加一条记录，而访客和成员没有这个权限。当他们运行报告或导出时，文件会直接进入他们的下载，对话框会在开始前说明这一点。访客的报告会略去私密记录，与服务器对任何无权查看私密记录的人所做的一样。
+
+与保存的文件一样，下载在切换到其他页面或关闭标签页后依然继续。如果标签页在文件就绪前关闭，该文件会在此人下次打开 Gramps Connect 时下载（一天之内有效）。
+
 ### 不得不省略部分内容的导出 <a id="exports-that-had-to-leave-something-out"></a>
 
-有些导出无法容纳家谱中的全部内容。例如 GEDCOM 7 导出会报告 GEDCOM 7 无处存放的数据。这时会出现黄色的“导出就绪”提示说明情况，完整清单会以笔记形式附加到导出文件上，任何人在“输出”视图中打开它都能看到缺了什么。选择“不保存”会把这条笔记连同文件一起删除。这需要 gramps-web-api v3.23.0 或更高版本。
+有些导出无法容纳家谱中的全部内容。例如 GEDCOM 7 导出会报告 GEDCOM 7 无处存放的数据。这时会出现黄色的“导出就绪”提示说明情况，完整清单会以笔记形式附加到导出文件上，任何人在“输出”视图中打开它都能看到缺了什么。选择“不保存”会把这条笔记连同文件一起删除。这需要 gramps-web-api v3.23.0 或更高版本。对于直接进入下载的文件（见上文），则由提示列出被省略的内容。
 
 ## 清楚自己在哪里 <a id="knowing-where-you-are"></a>
 

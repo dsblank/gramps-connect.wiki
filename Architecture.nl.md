@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3a0d3a4f9ab3 -->
+<!-- translated-from-sha: 8cfa3bc0b810 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es) · [Français](Architecture.fr) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -37,15 +37,22 @@ serverinstallatie ook precies dezelfde frontendcode delen zonder
 speciale gevallen: de cache wil alleen weten dat hij met een `/api/` in
 de vorm van `gramps-web-api` praat, niet wie die host.
 
-**Een valkuil om te kennen**: de cache aan de browserzijde heeft een vaste
-bestandsnaam per weergave als sleutel, niet de backend-URL of het
-stamboom-id. Wisselen naar een andere backend, of een stamboom opnieuw
-importeren/aanmaken op dezelfde backend, kan ertoe leiden dat een
-browserprofiel verouderde rijen uit de cache serveert zonder automatische
-ongeldigverklaring — de enige controle die wordt uitgevoerd is
-schemacompatibiliteit, niet de identiteit van de gegevens. Als gegevens er
-na een wissel van backend ooit verouderd uitzien, wis ze dan handmatig:
-DevTools → Application → Storage → clear site data (of specifiek OPFS).
+**Hoe de cache bepaalt dat hij verouderd is**: voordat de client de
+gecachte rijen van een weergave gebruikt, controleert hij ze bij de server
+(`cacheMeta.ts`): de backend-URL, de stamboom, de gebruiker en de
+kolomindeling waarmee ze zijn opgebouwd; de naam en het id van de
+database; het aantal rijen, vergeleken met de tellingen van
+`/api/metadata/`; en de nieuwste vermelding in de wijzigingsgeschiedenis
+van de stamboom, zodat een bewerking van die tabel sinds het schrijven van
+de cache een nieuwe download afdwingt. Elk verschil gooit de gecachte kopie
+weg en haalt hem opnieuw op.
+
+Wat hij niet kan zien, is een wijziging die dat allemaal gelijk laat: de
+gegevens van de stamboom die op de server buiten de API om zijn vervangen
+door hetzelfde aantal rijen, bijvoorbeeld. Daarvoor gooit
+**Extra → Lokale cache bijwerken…** de kopie van elke lijst in deze
+browser weg en haalt hem opnieuw op (zie
+[Beheer en instellingen](Administration-and-Settings.nl#updating-the-local-cache)).
 
 ## Live synchronisatie <a id="live-sync"></a>
 

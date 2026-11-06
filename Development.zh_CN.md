@@ -1,4 +1,4 @@
-<!-- translated-from-sha: ae14bcf9957b -->
+<!-- translated-from-sha: 794d81ddb3ff -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Development) · [Deutsch](Development.de) · [Español](Development.es) · [Français](Development.fr) · [Nederlands](Development.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -37,6 +37,14 @@ python3 deploy/webapi-requirements.py ~/gramps/gramps-web-api/pyproject.toml \
 - **`layer2-local-cache/api-fixture-example/`**——最轻量的选择：一个运行在 `:5002` 上的纯 SQLite 实例，加载了 Gramps 自己的官方示例数据库 `example.gramps`，适合测试真实多样的日期（修饰符、质量、范围/区间）。在 `app/.env.local` 中设置 `VITE_API_BASE=http://localhost:5002` 即可指向它。实时同步同样适用于它，因为那只是对 `/api/transactions/history/` 的一次轮询，与 Postgres 无关。
 - **`layer2-local-cache/api-fixture/`**——另一个纯 SQLite 实例，加载的是 `gramps-bench` 生成的合成数据，用于在大家谱上做规模测试。
 - **`layer3-sync/api-fixture/`**——一个以真正的 Postgres（`SharedPostgreSQL`）为后端的实例，适合测试多个写入者对同一棵家谱真正并发的编辑。`app/.env.example` 默认的 `VITE_API_BASE` 指向的就是它；除 SQLite 测试环境所需的一切外，它还需要一个正在运行的 Postgres 以及 `SharedPostgreSQL` 插件。
+
+### 测试夹具的密钥 <a id="fixture-secrets"></a>
+
+每个测试夹具的 `SECRET_KEY`（以及 Postgres 夹具的数据库密码）不在它的 `config.cfg` 中。它们来自环境变量 `GRAMPSWEB_SECRET_KEY` 和 `GRAMPSWEB_POSTGRES_PASSWORD`，`config.cfg` 会从旁边一个不受版本控制的 `.env` 中读取并填入。首次运行前，把该夹具的 `.env.example` 复制为 `.env` 并填写：密钥填任意一串较长的随机字符串，另外填写您本地 Postgres 角色的密码。
+
+### 测试夹具的媒体 <a id="fixture-media"></a>
+
+`layer3-sync` 上传的媒体存放在它自己的 `api-fixture/media/` 文件夹中，每个家谱一个子文件夹。如果没有 `MEDIA_BASE_DIR`，gramps-web-api 会退回到该家谱的 Gramps 媒体路径，而在没有设置时那就是桌面系统的“图片”文件夹。
 
 ## 构建 Gramplet wheel <a id="building-gramplet-wheels"></a>
 

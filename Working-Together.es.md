@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 57ffe8c1afb2 -->
+<!-- translated-from-sha: cfc4aa624cab -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Deutsch](Working-Together.de) · [Français](Working-Together.fr) · [Nederlands](Working-Together.nl) · [简体中文](Working-Together.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -82,6 +82,20 @@ multimedia, pueden verse en el navegador con un botón Ver. Vea
 [Modelo de datos y edición](Data-Model-and-Editing.es#whats-partially-editable-by-type)
 para saber qué formatos.
 
+### Los invitados y los miembros reciben el archivo directamente <a id="guests-and-members-get-the-file-directly"></a>
+
+Guardar un archivo terminado en el árbol significa añadir un registro, y
+eso no pueden hacerlo los invitados ni los miembros. Cuando uno de ellos
+ejecuta un informe o una exportación, el archivo va directamente a sus
+descargas, y el diálogo lo indica antes de empezar. El informe de un
+invitado omite los registros privados, como hace el servidor con
+cualquiera que no pueda verlos.
+
+Igual que uno guardado, la descarga sobrevive a cambiar de página o a
+cerrar la pestaña. Si la pestaña se cierra antes de que el archivo esté
+listo, se descarga la próxima vez que esa persona abra Gramps Connect,
+dentro de un día.
+
 ### Exportaciones que tuvieron que omitir algo <a id="exports-that-had-to-leave-something-out"></a>
 
 Algunas exportaciones no pueden contener todo lo que hay en el árbol. La
@@ -90,7 +104,8 @@ exportación GEDCOM 7, por ejemplo, informa de los datos para los que GEDCOM
 indica, y la lista completa se adjunta al archivo exportado como nota, de
 modo que quien lo abra en la vista Salida vea lo que falta. Elegir No
 guardar elimina esa nota junto con el archivo. Esto requiere gramps-web-api
-v3.23.0 o posterior.
+v3.23.0 o posterior. Para un archivo que va directamente a las descargas
+(véase arriba), es el aviso el que enumera lo que se omitió.
 
 ## Saber dónde está <a id="knowing-where-you-are"></a>
 

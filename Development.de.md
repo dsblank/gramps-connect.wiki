@@ -1,4 +1,4 @@
-<!-- translated-from-sha: ae14bcf9957b -->
+<!-- translated-from-sha: 794d81ddb3ff -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Development) · [Español](Development.es) · [Français](Development.fr) · [Nederlands](Development.nl) · [简体中文](Development.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -76,6 +76,25 @@ bereits befüllten Stammbaum. Jede Fixture meldet sich als
   `app/.env.example`, und es braucht ein laufendes Postgres plus das
   Add-on `SharedPostgreSQL` zusätzlich zu allem, was die
   SQLite-Fixtures brauchen.
+
+### Fixture-Geheimnisse <a id="fixture-secrets"></a>
+
+Der `SECRET_KEY` jeder Fixture (und bei den Postgres-Fixtures das
+Datenbankpasswort) steht nicht in ihrer `config.cfg`. Sie kommen aus den
+Umgebungsvariablen `GRAMPSWEB_SECRET_KEY` und
+`GRAMPSWEB_POSTGRES_PASSWORD`, die `config.cfg` aus einer nicht
+versionierten `.env` daneben befüllt. Kopieren Sie vor dem ersten Lauf die
+`.env.example` dieser Fixture nach `.env` und füllen Sie sie aus: eine
+beliebige lange Zufallszeichenkette für den Schlüssel und das Passwort
+Ihrer lokalen Postgres-Rolle.
+
+### Fixture-Medien <a id="fixture-media"></a>
+
+Die hochgeladenen Medien von `layer3-sync` liegen in einem eigenen Ordner
+`api-fixture/media/`, ein Unterordner pro Stammbaum. Ohne
+`MEDIA_BASE_DIR` würde gramps-web-api auf den Gramps-Medienpfad des
+Stammbaums zurückfallen, und das ist der Bilder-Ordner des Desktops, wenn
+keiner gesetzt ist.
 
 ## Gramplet-Wheels bauen <a id="building-gramplet-wheels"></a>
 

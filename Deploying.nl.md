@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f713252fde5e -->
+<!-- translated-from-sha: e404deea5e13 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [Français](Deploying.fr) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -200,9 +200,15 @@ docker compose restart caddy             # alleen als deploy/ratelimit.caddy is 
 
 Meestal worden alleen `app` en `worker` opnieuw aangemaakt (`caddy` ook als
 het image is gewijzigd). `postgres` en `redis` blijven draaien, en alle
-gegevens blijven in Docker-volumes. Caddy merkt wijzigingen in zijn
-configuratiebestanden niet zelf op, vandaar de herstart. Voeg nooit `-v` toe aan `docker compose down`, tenzij u echt alles wilt
-verwijderen (zie [Opmerkingen](#notes)).
+gegevens blijven in Docker-volumes.
+
+`app` migreert bij het starten de gebruikersdatabase, en `worker` wacht
+tot `app` draait en antwoordt ("healthy") voordat hij start. Zo draait er
+geen achtergrondtaak tegen de oude database-indeling terwijl een update
+die migreert. `up -d` kan daarbij een minuut of zo op "Waiting" blijven
+staan. Caddy merkt wijzigingen in zijn configuratiebestanden niet zelf op,
+vandaar de herstart. Voeg nooit `-v` toe aan `docker compose down`, tenzij
+u echt alles wilt verwijderen (zie [Opmerkingen](#notes)).
 
 **Als `git pull` weigert** vanwege lokale wijzigingen: een host met een
 echt domein heeft een bewerkte `deploy/Caddyfile` (zie [TLS](#tls)) die
@@ -227,7 +233,7 @@ voer daarna opnieuw `docker compose up -d` uit als u iets hebt gewijzigd.
 ### 5. Controleren <a id="5-verify"></a>
 
 ```sh
-docker compose ps                  # app en worker onlangs aangemaakt, "Up"
+docker compose ps                  # app "Up ... (healthy)", worker onlangs aangemaakt
 docker compose logs --tail 50 app  # gunicorn-regels "Booting worker", geen tracebacks
 ```
 
@@ -310,7 +316,8 @@ Bij de eerste keer opstarten (de eerste keer dat de volumes
 
 - het genereert en bewaart een geheime Flask-sleutel als
   `GRAMPSWEB_SECRET_KEY` leeg is gelaten
-- het voert de migraties van de gebruikersdatabase uit
+- het voert de migraties van de gebruikersdatabase uit (bij elke start,
+  niet alleen de eerste: zo worden de migraties van een update uitgevoerd)
 - het maakt een **sitebeheerder** aan (zonder stamboom, rol 5) op basis
   van `GRAMPSWEB_ADMIN_USER` / `GRAMPSWEB_ADMIN_PASSWORD` (beide verplicht
   in `deploy/.env` — geen terugval op `admin`/`admin`)

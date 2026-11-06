@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 7390e6de6388 -->
+<!-- translated-from-sha: 2bd4c2854477 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Data-Model-and-Editing) · [Español](Data-Model-and-Editing.es) · [Français](Data-Model-and-Editing.fr) · [Nederlands](Data-Model-and-Editing.nl) · [简体中文](Data-Model-and-Editing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -37,6 +37,58 @@ Ereignisse, Familie, Fotos, Notizen, Quellen — erscheint daneben. In
 eines davon klicken, öffnet dessen eigene Details darunter, während die
 Liste und die ursprüngliche Auswahl dort bleiben, wo sie waren, egal wie
 tief man geht (siehe [Suche und Filter](Search-and-Filters.de#drilling-down-without-losing-your-place)).
+
+### Einen Datensatz als Lesezeichen setzen <a id="bookmarking-a-record"></a>
+
+Der Stern neben dem Namen eines Datensatzes setzt ein Lesezeichen in den
+gemeinsamen Gramps-Lesezeichen des Stammbaums, die **Ansicht →
+Lesezeichen** auflistet. Es zu ändern erfordert die Berechtigung, den
+Stammbaum zu bearbeiten (siehe
+[Suche und Filter](Search-and-Filters.de#bookmarks)).
+
+### Andere Genealogie-Websites durchsuchen <a id="searching-other-genealogy-websites"></a>
+
+Die Seite einer Person hat neben Karte, Zeitleiste und Diagramme eine
+Schaltfläche **Externe Suche**. Sie öffnet eine Liste von Websites, jede
+ein Link, der die Suchergebnisse dieser Website für diese Person in einem
+neuen Tab öffnet:
+
+- Datensammlungen: FamilySearch, Ancestry, MyHeritage und Findmypast
+- gemeinsame Stammbäume: WikiTree, Geni und Geneanet
+- Gräber: Find A Grave und BillionGraves
+- Bücher und das weitere Web: Volltextsuchen in den gescannten Büchern
+  von Internet Archive und HathiTrust (Adressbücher, Orts- und
+  Familiengeschichten) sowie Google
+
+Bei jeder Website steht, ob ihre Daten für alle offen sind, ein
+kostenloses Konto brauchen oder ein Abonnement.
+
+Oben im Dialog steht, wonach gesucht wird: Vorname und Nachname der
+Person, Geburts- und Sterbejahr und Geburtsort (oder Sterbeort, wenn es
+keinen Geburtsort gibt). Klicken Sie auf **Bearbeiten**, um davon etwas
+nur für diese Suche zu ändern, etwa um eine andere Schreibweise zu
+versuchen oder einen falschen Ort wegzulassen. Der Datensatz der Person
+wird nicht geändert. Die Suche sendet diese Angaben als Teil des Links an
+die angeklickte Website.
+
+**Anpassen…** lässt Sie Websites, die Sie nicht nutzen, ausschalten und
+eigene hinzufügen. Eine eigene Suchmaschine besteht aus einem Namen und
+einer Such-URL mit Platzhaltern wie `{{name_surname}}` oder
+`{{birth_year}}`. Klicken Sie auf einen Platzhalter, um ihn einzufügen,
+und prüfen Sie den Link mit **Mit dieser Person ausprobieren**, bevor Sie
+ihn hinzufügen. Die Platzhalter sind dieselben wie bei Gramps Web, eine
+eigene URL von dort funktioniert hier also unverändert. Diese
+Einstellungen werden nur in Ihrem Browser gespeichert, nicht mit anderen
+Benutzern oder anderen Geräten geteilt.
+
+### Vorgeschlagene regionale Websites <a id="suggested-regional-sites"></a>
+
+Die Hauptliste enthält nur Websites, die die ganze Welt abdecken.
+**Anpassen…** bietet unter **Vorgeschlagene Websites** auch einige
+regionale an: CompGen (Deutschland), Open Archives (Niederlande und
+Belgien) und die Familienanzeigen von Trove (Australien). **Hinzufügen**
+stellt eine davon neben Ihre eigenen Suchmaschinen in die Liste, und wenn
+Sie sie dort entfernen, kann sie wieder hinzugefügt werden.
 
 ## Bearbeiten <a id="editing"></a>
 
@@ -138,6 +190,31 @@ tragen, mit demselben Datumseditor wie bei Ereignissen und Fundstellen.
 Diesen liest die datumsabhängige Sichtbarkeit der Kartenüberlagerungen
 (siehe [Karten](Maps.de#when-an-overlay-appears)).
 
+#### Koordinaten beim Tippen prüfen <a id="checking-coordinates-as-you-type"></a>
+
+Die Felder Breite und Länge werden beim Tippen geprüft, genauso wie die
+Karte sie liest (siehe
+[Karten](Maps.de#coordinates-in-any-gramps-format)). Unter einem lesbaren
+Wert zeigt eine kleine Zeile ihn als Dezimalzahl, etwa `= 42.698611° N`.
+Der Buchstabe dort ist immer der englische, sodass ein in der falschen
+Sprache getippter Richtungsbuchstabe sofort auffällt: ein deutsches `O`
+(Ost) erscheint in der Vorschau als `E`.
+
+Ein nicht lesbarer Wert wird rot markiert, mit einigen Beispielformaten,
+und wenn nur eines der beiden Felder ausgefüllt ist, wird vermerkt, dass
+der Ort beide braucht, um auf der Karte zu erscheinen. Wie in Gramps
+Desktop lässt sich ein roter Wert trotzdem speichern, damit das Korrigieren
+eines anderen Feldes an einem Ort mit kaputten importierten Koordinaten
+nicht blockiert wird.
+
+#### Koordinaten von einer Kartenseite einfügen <a id="pasting-coordinates-from-a-map-site"></a>
+
+Ein Paar „Breite, Länge“, wie Google Maps oder OpenStreetMap es kopieren
+(`42.69861, 2.89556`), füllt beim Einfügen in eines der beiden Felder
+beide aus. Alles, was kein Paar ist, wird normal eingefügt. Ein einzelner
+Wert mit Dezimalkomma wie `42,5` bleibt unverändert, statt in Breite 42
+und Länge 5 aufgeteilt zu werden.
+
 #### Noch fehlend <a id="still-missing"></a>
 
 - Alternative Namen: Die Liste `alt_names` eines Orts wird nur lesend
@@ -176,6 +253,61 @@ Formatierung eines erzeugten Berichts sichtbar ist, ohne dass darin je
 etwas ausgeführt wird. Über einen relativen Pfad verlinkte Inhalte laden
 allerdings nicht, da nur diese eine Datei verfügbar ist, kein Ordner mit
 Geschwisterdateien.
+
+## Mit vielen Datensätzen arbeiten <a id="working-with-many-records"></a>
+
+### Mehrere Datensätze auswählen <a id="selecting-several-records"></a>
+
+Klicken Sie auf eine Zeile, um sie auszuwählen. Strg/Cmd+Klick fügt eine
+weitere Zeile hinzu oder entfernt sie, und Umschalt+Klick wählt jede Zeile
+zwischen der zuletzt angeklickten und dieser aus, egal wie weit sie
+auseinanderliegen. Wenn Sie kurz über der Liste verweilen, erscheint eine
+Erinnerung daran.
+
+Mit zwei ausgewählten Zeilen zeigt der rechte Bereich beide
+nebeneinander, mit Zusammenführen, Löschen und Etikett darüber. Mit drei
+oder mehr listet er die Auswahl auf (die ersten 100, dann wie viele noch
+folgen) mit Löschen und Etikett. Jeder Eintrag heißt wie in seiner eigenen
+Kopfzeile: eine Person mit Namen, ein Ereignis mit Typ und Datum (z. B.
+„Geburt: 1990“).
+
+### Alles auswählen, was eine Liste zeigt <a id="selecting-everything-a-list-shows"></a>
+
+Strg/Cmd+A (solange Sie nicht in ein Feld tippen) wählt jede Zeile der
+Liste aus: alles, was Ihre aktuelle Suche oder Ihr Filter zeigt, oder die
+ganze Liste, wenn es keinen gibt. Bei einer großen Liste, die noch lädt,
+zeigt der Bereich „Auswählen… 12.000 von 48.000“, und die Auswahl wird
+vollständig, sobald jede Zeile da ist.
+
+So löschen oder etikettieren Sie alles, was ein Filter findet: filtern,
+Strg/Cmd+A drücken, dann Löschen oder Etikett.
+
+### Viele Datensätze löschen <a id="deleting-many-records"></a>
+
+Der Dialog sagt, wie viele Datensätze er löschen wird. Bei mehr als 500
+fragt er zuerst nach Ihrem Passwort (außer Sie haben sich in etwa den
+letzten 15 Minuten angemeldet), als Schutz davor, versehentlich die
+falsche Menge zu löschen, z. B. nach Strg/Cmd+A mit dem falschen Filter.
+
+Ein großes Löschen zeigt seinen Fortschritt und lässt sich nicht
+schließen, bis es fertig ist. Ab Gramps Web API 3.25.0 läuft es auf dem
+Server als eine einzige Änderung. Auf älteren Servern geht es in Portionen
+von 500; schlägt also unterwegs etwas fehl, sagt der Dialog, wie viele
+schon gelöscht wurden, und die Liste zeigt, was übrig ist.
+
+Beim Löschen von Orten wird jeder Ort, den sie umschlossen, an den
+nächsten noch vorhandenen Ort gehängt, egal wie viele auf einmal gelöscht
+werden.
+
+Wie jedes Löschen lässt es sich
+[in Gramps Connect nicht rückgängig machen](#no-undo-yet).
+
+### Viele Datensätze etikettieren <a id="tagging-many-records"></a>
+
+Das Etikettieren fügt das Etikett jedem ausgewählten Datensatz einzeln
+hinzu. Bei mehr als 50 zeigt der Dialog, wie viele fertig sind, und hat
+eine Abbrechen-Schaltfläche; was schon etikettiert ist, bleibt
+etikettiert.
 
 ## Doppelte Datensätze zusammenführen <a id="merging-duplicate-records"></a>
 
@@ -236,8 +368,11 @@ und ein privater Eintrag ist als privat markiert.
 ### Noch kein Rückgängig <a id="no-undo-yet"></a>
 
 Eine Änderung zurückzunehmen heißt, den Datensatz von Hand zurück zu
-bearbeiten. Siehe [Roadmap und bekannte Einschränkungen](Roadmap.de) für den
-Stand dazu.
+bearbeiten. Auch ein gelöschter Datensatz lässt sich in Gramps Connect
+nicht zurückholen. Der Server bewahrt jede Änderung, Löschungen
+eingeschlossen, weiterhin im Verlauf des Stammbaums auf; deshalb sagen
+Lösch-Dialoge „Das kann hier nicht rückgängig gemacht werden.“ Siehe
+[Roadmap und bekannte Einschränkungen](Roadmap.de) für den Stand dazu.
 
 ## Übergreifende Lücken <a id="cross-cutting-gaps"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: e992eddec430 -->
+<!-- translated-from-sha: 76e0539a2285 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -65,6 +65,7 @@ gramps-web-api 正在逐步淘汰存储在其数据库中的设置。如果仍�
 
 - 无论哪种格式，人物列表都先按姓、再按名排序，与 Gramps 桌面版相同。
 - 家谱图、扇形图、家庭图以及故事文本保留名在前的排列。
+- 搜索结果以及首页“变更日志”卡片（和 视图 → 变更日志）中家庭的父母、配偶和事件参与者使用服务器自己的姓名格式，因为无法要求服务器的搜索使用其他格式。书签和“已访问”遵循您的格式。人物本身仍遵循您的格式。
 
 ### 地点 <a id="places"></a>
 
@@ -92,15 +93,27 @@ Gramps Connect 会给新记录分配当前已用最大编号之后的下一个�
 
 这些格式适用于在 Gramps Connect 中创建的记录，不适用于导入的文件。导入会保留文件中的 ID（GEDCOM 中的 @I12@ 变为 I0012），只有已被占用的 ID 才会重新编号。
 
+### 在世年龄上限 <a id="living-age-limit"></a>
+
+在 **在世人物** 下，**在世年龄上限**（默认 110，与 Gramps 相同）表示没有死亡记录的人在出生后多少年内仍算作在世。首页的纪念日在 **仅在世者** 中使用它。它与 Gramps 桌面版的“最大可能在世年龄”是同一个设置，并会从那里导入（见下文）。
+
 ### 从 Gramps 桌面版导入设置 <a id="importing-settings-from-gramps-desktop"></a>
 
-**从 Gramps 桌面版导入…** 会从您电脑上的 Gramps 复制相同的设置，包括 ID 格式：
+**从 Gramps 桌面版导入…** 会从您电脑上的 Gramps 复制相同的设置，包括 ID 格式和在世年龄上限：
 
 1. 选择它的 `gramps.ini`（Linux 和 macOS：`~/.config/gramps/gramps60/`；Windows：`%APPDATA%\gramps\gramps60\`）。
 2. 如果您创建过自己的地点格式，再从上一级文件夹添加 `place_formats.xml`。
 3. 选择您的 Gramps 桌面版所用的语言，因为 Gramps 在每种语言中对日期格式的编号都不同。
 
 预览会列出找到的每项设置、它将变成什么以及当前是什么。您在桌面版上从未改过的设置会标记为“Gramps 默认”且不勾选。在您按下“保存”之前，什么都不会保存。
+
+## 您的个人资料 <a id="your-profile"></a>
+
+**用户菜单 → 个人资料** 显示您的姓名和电子邮件，并可在此更改密码。
+
+### 更改密码 <a id="changing-your-password"></a>
+
+输入一次当前密码，再输入两次新密码。在 Gramps Web API 3.25.0 或更高版本上，更改密码会让您在其他所有已登录的地方退出登录（其他浏览器、其他设备、本应用的其他窗口），但当前窗口保持登录。在较旧的服务器上，您的其他会话会继续有效。
 
 ## API 密钥 <a id="api-keys"></a>
 
@@ -116,7 +129,13 @@ Gramps Connect 会给新记录分配当前已用最大编号之后的下一个�
 
 ### 较旧的服务器 <a id="older-servers"></a>
 
-在早于 gramps-web-api 3.23.0 的服务器上，该对话框改为提供复制您当前会话的密钥。这个密钥拥有完全访问权限、永不过期，而且之后无法删除，即使更改密码也不行。
+在早于 gramps-web-api 3.23.0 的服务器上，该对话框改为提供复制您当前会话的密钥。这个密钥拥有完全访问权限、永不过期，而且之后无法删除；在这些服务器上，即使更改密码也无法使其失效。
+
+## 更新本地缓存 <a id="updating-the-local-cache"></a>
+
+Gramps Connect 会在浏览器中保留一份您家谱的副本，以便列表快速打开，并在每次打开列表时对照服务器检查它。如果某个列表看起来仍然过时，例如家谱在服务器上被替换或迁移之后，**工具 → 更新本地缓存…** 会丢弃此浏览器的副本并重新下载家谱。
+
+服务器上什么都不会改变，因此任何人都可以使用它，无论其角色如何。对于大型家谱，下载需要一段时间，列表会随着数据到达逐步填充。
 
 ## “帮助”菜单 <a id="the-help-menu"></a>
 
@@ -130,6 +149,10 @@ Gramps Connect 会给新记录分配当前已用最大编号之后的下一个�
 
 站点管理员或单家谱服务器的所有者还会看到“警告”部分，列出已弃用的服务器设置以及应改用什么。
 
+### 讨论论坛 <a id="discussion-forum"></a>
+
+**帮助 → 讨论论坛** 会在新的浏览器标签页中打开 [Gramps Discourse 论坛](https://gramps.discourse.group/c/gramps-connect/35)的 gramps-connect 分类。在那里可以提问、分享技巧，或在提交错误报告之前先讨论问题。
+
 ### 应用内的本 wiki <a id="this-wiki-inside-the-app"></a>
 
 **帮助 → 文档** 在应用内打开本 wiki 的页面，带有侧边栏导航、页面间链接和图片，而不必切换到浏览器标签页。“在 GitHub 上打开”链接仍会打开真正的 wiki 页面，供想要编辑或评论的人使用。帮助 → 关于 中的“阅读概览”链接会直接在新标签页中打开本 wiki。
@@ -137,6 +160,12 @@ Gramps Connect 会给新记录分配当前已用最大编号之后的下一个�
 ### 搜索本 wiki <a id="searching-the-wiki"></a>
 
 “文档”侧边栏顶部的搜索框会以您当前阅读的语言搜索本 wiki 的所有页面。结果会显示页面和章节，并高亮匹配的词语；点击某个结果即可直接跳转到该章节，匹配的词语会保持高亮，直到您点击链接或返回。搜索不区分大小写和重音符号，因此“eintrage”也能找到“Einträge”；中文、日文和韩文的词句按原样匹配。按 Esc 可清空搜索框。
+
+### 登录前的帮助 <a id="help-before-signing-in"></a>
+
+登录页面的表单下方有三个链接：**文档**、**讨论论坛** 和 **关于**。它们打开的内容与“帮助”菜单中对应的项相同，因此还没有登录或无法登录的人，仍然可以阅读本 wiki、在论坛上提问，或查看这个网站是什么以及它连接的是哪台服务器。
+
+它们在每台服务器上都会显示，包括自托管的服务器，并且有意保持低调：登录页面是您服务器的大门，而不是项目的主页。
 
 ### 翻译页面 <a id="translated-pages"></a>
 

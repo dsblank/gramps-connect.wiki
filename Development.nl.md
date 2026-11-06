@@ -1,4 +1,4 @@
-<!-- translated-from-sha: ae14bcf9957b -->
+<!-- translated-from-sha: 794d81ddb3ff -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Development) · [Deutsch](Development.de) · [Español](Development.es) · [Français](Development.fr) · [简体中文](Development.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -72,6 +72,25 @@ fixture logt in als `gramps`/`gramps`.
   Hiernaar wijst de standaard-`VITE_API_BASE` van `app/.env.example`, en
   het vereist een draaiende Postgres plus de add-on `SharedPostgreSQL`,
   naast alles wat de SQLite-fixtures nodig hebben.
+
+### Fixture-geheimen <a id="fixture-secrets"></a>
+
+De `SECRET_KEY` van elke fixture (en, bij de Postgres-fixtures, het
+databasewachtwoord) staat niet in de `config.cfg`. Ze komen uit de
+omgevingsvariabelen `GRAMPSWEB_SECRET_KEY` en
+`GRAMPSWEB_POSTGRES_PASSWORD`, die `config.cfg` invult vanuit een
+ongevolgde `.env` ernaast. Kopieer vóór de eerste run de `.env.example`
+van die fixture naar `.env` en vul hem in: een willekeurige lange
+lange tekenreeks voor de sleutel, en het wachtwoord van uw lokale
+Postgres-rol.
+
+### Fixture-media
+
+De geüploade media van `layer3-sync` staan in een eigen map
+`api-fixture/media/`, met één submap per stamboom. Zonder
+`MEDIA_BASE_DIR` zou gramps-web-api terugvallen op het Gramps-mediapad van
+de stamboom, en dat is de map Afbeeldingen van de desktop als er geen is
+ingesteld.
 
 ## Gramplet-wheels bouwen <a id="building-gramplet-wheels"></a>
 

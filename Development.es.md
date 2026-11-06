@@ -1,4 +1,4 @@
-<!-- translated-from-sha: ae14bcf9957b -->
+<!-- translated-from-sha: 794d81ddb3ff -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Development) · [Deutsch](Development.de) · [Français](Development.fr) · [Nederlands](Development.nl) · [简体中文](Development.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -72,6 +72,24 @@ inician sesión como `gramps`/`gramps`.
   la que apunta el `VITE_API_BASE` por defecto de `app/.env.example`, y
   necesita un Postgres en ejecución y el complemento `SharedPostgreSQL`,
   además de todo lo que necesitan los entornos de prueba con SQLite.
+
+### Secretos de los fixtures <a id="fixture-secrets"></a>
+
+El `SECRET_KEY` de cada fixture (y, en los de Postgres, la contraseña de
+la base de datos) no está en su `config.cfg`. Vienen de las variables de
+entorno `GRAMPSWEB_SECRET_KEY` y `GRAMPSWEB_POSTGRES_PASSWORD`, que
+`config.cfg` rellena desde un `.env` sin seguimiento situado a su lado.
+Antes de la primera ejecución, copie el `.env.example` de ese fixture a
+`.env` y rellénelo: cualquier cadena aleatoria larga para la clave, y la
+contraseña de su rol local de Postgres.
+
+### Multimedia de los fixtures <a id="fixture-media"></a>
+
+Los archivos multimedia subidos de `layer3-sync` están en su propia
+carpeta `api-fixture/media/`, con una subcarpeta por árbol. Sin un
+`MEDIA_BASE_DIR`, gramps-web-api recurriría a la ruta multimedia de
+Gramps del árbol, que es la carpeta Imágenes del escritorio cuando no hay
+ninguna configurada.
 
 ## Compilar las wheels de los Gramplets <a id="building-gramplet-wheels"></a>
 

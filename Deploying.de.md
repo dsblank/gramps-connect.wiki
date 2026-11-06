@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f713252fde5e -->
+<!-- translated-from-sha: e404deea5e13 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Español](Deploying.es) · [Français](Deploying.fr) · [Nederlands](Deploying.nl) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -203,10 +203,15 @@ docker compose restart caddy             # nur wenn deploy/ratelimit.caddy sich 
 
 Meist werden nur `app` und `worker` neu erzeugt (`caddy` auch, wenn sich
 sein Image geändert hat). `postgres` und `redis` laufen weiter, und alle
-Daten bleiben in Docker-Volumes. Caddy bemerkt Änderungen an seinen
-Konfigurationsdateien nicht von selbst, daher der Neustart. Niemals
-`-v` an `docker compose down` anhängen, außer man will wirklich alles
-löschen (siehe [Anmerkungen](#notes)).
+Daten bleiben in Docker-Volumes.
+
+`app` migriert beim Start die Benutzerdatenbank, und `worker` wartet, bis
+`app` läuft und antwortet („healthy“), bevor er startet. So läuft keine
+Hintergrundaufgabe gegen das alte Datenbanklayout, während ein Update es
+migriert. `up -d` kann dabei eine Minute oder so bei „Waiting“ stehen.
+Caddy bemerkt Änderungen an seinen Konfigurationsdateien nicht von selbst,
+daher der Neustart. Niemals `-v` an `docker compose down` anhängen, außer
+man will wirklich alles löschen (siehe [Anmerkungen](#notes)).
 
 **Falls `git pull` sich weigert** wegen lokaler Änderungen: ein Host mit
 echter Domain hat eine bearbeitete `deploy/Caddyfile` (siehe
@@ -233,7 +238,7 @@ etwas geändert hat.
 ### 5. Überprüfen <a id="5-verify"></a>
 
 ```sh
-docker compose ps                  # app und worker frisch erzeugt, "Up"
+docker compose ps                  # app "Up ... (healthy)", worker frisch erzeugt
 docker compose logs --tail 50 app  # gunicorn-Zeilen "Booting worker", keine Tracebacks
 ```
 
@@ -317,7 +322,8 @@ sind) macht der Entrypoint Folgendes:
 
 - erzeugt und speichert einen Flask-Geheimschlüssel dauerhaft, falls
   `GRAMPSWEB_SECRET_KEY` leer gelassen wurde
-- führt Migrationen der Benutzerdatenbank aus
+- führt Migrationen der Benutzerdatenbank aus (bei jedem Start, nicht
+  nur beim ersten: so laufen die Migrationen eines Updates)
 - sät einen **Site-Admin**-Benutzer (stammbaumlos, Rolle 5) aus
   `GRAMPSWEB_ADMIN_USER` / `GRAMPSWEB_ADMIN_PASSWORD` (beide in
   `deploy/.env` erforderlich — kein `admin`/`admin`-Rückfall)

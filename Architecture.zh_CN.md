@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3a0d3a4f9ab3 -->
+<!-- translated-from-sha: 8cfa3bc0b810 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es) · [Français](Architecture.fr) · [Nederlands](Architecture.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -15,7 +15,9 @@ Gramps Connect 是一个 React 前端（`app/`），通过 REST API 与 `gramps-
 
 这也是为什么固定使用 `admin`/`admin` 的桌面版和真正的服务器部署可以共享完全相同的前端代码而无需任何特殊处理：缓存只关心它连接的是一个形如 `gramps-web-api` 的 `/api/`，而不关心由谁托管。
 
-**一个值得了解的陷阱**：浏览器端缓存以每个视图固定的文件名为键，而不是以后端 URL 或家谱 ID 为键。切换所连接的后端，或者在同一后端上重新导入/重新创建家谱，可能会让浏览器配置文件继续提供过时的缓存行，且不会自动失效——唯一执行的检查是模式（schema）兼容性，而不是数据身份。如果切换后端后数据看起来过时，请手动清除：DevTools → Application → Storage → clear site data（或专门清除 OPFS）。
+**缓存如何判断自己已过时**：在使用某个视图的缓存行之前，客户端会对照服务器检查它们（`cacheMeta.ts`）：构建缓存时使用的后端 URL、家谱、用户和列布局；数据库的名称和 id；行数，与 `/api/metadata/` 的计数对比；以及家谱变更历史中最新的一条，因此自写入缓存以来对该表的任何编辑都会强制重新获取。任何不一致都会丢弃缓存副本并重新获取。
+
+它看不到的是让上述一切保持不变的变更：例如在服务器上绕过 API 用相同行数替换了家谱的数据。对于这种情况，**工具 → 更新本地缓存…** 会丢弃此浏览器中每个列表的副本并重新获取（见[管理与设置](Administration-and-Settings.zh_CN#updating-the-local-cache)）。
 
 ## 实时同步 <a id="live-sync"></a>
 

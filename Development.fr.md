@@ -1,4 +1,4 @@
-<!-- translated-from-sha: ae14bcf9957b -->
+<!-- translated-from-sha: 794d81ddb3ff -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Development) · [Deutsch](Development.de) · [Español](Development.es) · [Nederlands](Development.nl) · [简体中文](Development.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -78,6 +78,24 @@ fixture se connecte comme `gramps`/`gramps`.
   vise, et cela nécessite un Postgres en cours d'exécution plus
   l'extension `SharedPostgreSQL` en plus de tout ce dont les fixtures
   SQLite ont besoin.
+
+### Secrets des fixtures <a id="fixture-secrets"></a>
+
+Le `SECRET_KEY` de chaque fixture (et, pour celles en Postgres, le mot de
+passe de la base) n'est pas dans son `config.cfg`. Ils viennent des
+variables d'environnement `GRAMPSWEB_SECRET_KEY` et
+`GRAMPSWEB_POSTGRES_PASSWORD`, que `config.cfg` remplit depuis un `.env`
+non suivi placé à côté. Avant la première exécution, copiez le
+`.env.example` de cette fixture vers `.env` et remplissez-le : n'importe
+quelle longue chaîne aléatoire pour la clé, et le mot de passe de votre
+rôle Postgres local.
+
+### Médias des fixtures <a id="fixture-media"></a>
+
+Les médias téléversés de `layer3-sync` sont dans leur propre dossier
+`api-fixture/media/`, un sous-dossier par arbre. Sans `MEDIA_BASE_DIR`,
+gramps-web-api se rabattrait sur le chemin des médias Gramps de l'arbre,
+qui est le dossier Images du bureau quand aucun n'est défini.
 
 ## Construire les wheels de Gramplet <a id="building-gramplet-wheels"></a>
 

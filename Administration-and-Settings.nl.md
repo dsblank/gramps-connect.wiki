@@ -1,4 +1,4 @@
-<!-- translated-from-sha: e992eddec430 -->
+<!-- translated-from-sha: 76e0539a2285 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Deutsch](Administration-and-Settings.de) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -110,6 +110,12 @@ Een paar dingen houden hun eigen opmaak:
   ook, zoals Gramps Desktop.
 - De Boom-, Waaier- en Gezinsgrafieken en de tekst van verhalen houden hun
   opmaak met de voornaam eerst.
+- De ouders, partners en gebeurtenisdeelnemers van een gezin gebruiken in
+  zoekresultaten en in de kaart Wijzigingslog op de startpagina (en in
+  Beeld → Wijzigingslog) de naamnotatie van de server zelf, omdat de
+  zoekfunctie van de server niet om een andere kan worden gevraagd.
+  Bladwijzers en Bezocht volgen de uwe. De personen zelf volgen nog steeds
+  uw notatie.
 
 ### Plaatsen <a id="places"></a>
 
@@ -160,10 +166,20 @@ niet voor geïmporteerde bestanden. Imports houden de ID's uit het bestand
 (@I12@ uit een GEDCOM wordt I0012), en alleen een ID die al bezet is,
 wordt hernummerd.
 
+### Leeftijdsgrens voor levenden <a id="living-age-limit"></a>
+
+Onder **Levende personen** bepaalt de **Leeftijdsgrens voor levenden**
+(standaard 110, zoals in Gramps) hoe lang na de geboorte iemand zonder
+vastgelegd overlijden nog als levend telt. De jubilea op de startpagina
+gebruiken die voor **Alleen levenden**. Het is dezelfde instelling als
+"Maximale leeftijd waarop iemand waarschijnlijk nog leeft" in Gramps
+Desktop, en wordt daaruit geïmporteerd (zie hieronder).
+
 ### Instellingen importeren uit Gramps Desktop <a id="importing-settings-from-gramps-desktop"></a>
 
 **Importeren uit Gramps Desktop…** kopieert dezelfde instellingen,
-inclusief ID-notaties, uit Gramps op uw computer:
+inclusief ID-notaties en leeftijdsgrens voor levenden, uit Gramps op uw
+computer:
 
 1. Kies de `gramps.ini` ervan (Linux en macOS:
    `~/.config/gramps/gramps60/`; Windows: `%APPDATA%\gramps\gramps60\`).
@@ -176,6 +192,19 @@ Een voorbeeld toont elke gevonden instelling, wat die zou worden en wat die
 nu is. Instellingen die u op de desktop nooit hebt gewijzigd, zijn
 gemarkeerd als "Standaard van Gramps" en niet aangevinkt. Er wordt niets
 opgeslagen tot u op Opslaan drukt.
+
+## Uw profiel <a id="your-profile"></a>
+
+**Gebruikersmenu → Profiel** toont uw naam en e-mailadres, en laat u uw
+wachtwoord wijzigen.
+
+### Uw wachtwoord wijzigen <a id="changing-your-password"></a>
+
+Voer uw huidige wachtwoord één keer in en het nieuwe twee keer. Op Gramps
+Web API 3.25.0 of later meldt het wijzigen van uw wachtwoord u af op
+alle andere plekken waar u bent aangemeld (andere browsers, andere
+apparaten, andere vensters van de app), maar dit venster blijft
+aangemeld. Op oudere servers lopen uw andere sessies gewoon door.
 
 ## API-sleutels <a id="api-keys"></a>
 
@@ -201,7 +230,21 @@ zichzelf maakt, verschijnen hier ook.
 Op een server ouder dan gramps-web-api 3.23.0 biedt het venster in plaats
 daarvan aan de sleutel van uw huidige sessie te kopiëren. Die sleutel
 heeft volledige toegang, verloopt nooit en kan later niet worden
-verwijderd, zelfs niet door uw wachtwoord te wijzigen.
+verwijderd; op die servers maakt zelfs het wijzigen van uw wachtwoord er
+geen einde aan.
+
+## De lokale cache bijwerken <a id="updating-the-local-cache"></a>
+
+Gramps Connect bewaart een kopie van uw stamboom in de browser zodat
+lijsten snel openen, en controleert die bij de server telkens wanneer u
+een lijst opent. Als een lijst er toch verouderd uitziet, bijvoorbeeld
+nadat de stamboom op de server is vervangen of verplaatst, gooit
+**Extra → Lokale cache bijwerken…** de kopie in deze browser weg en
+downloadt de stamboom opnieuw.
+
+Op de server verandert niets, dus iedereen kan het gebruiken, welke rol
+hij ook heeft. Bij een grote stamboom duurt de download even, en de lijsten
+vullen zich naarmate hij binnenkomt.
 
 ## Het Help-menu <a id="the-help-menu"></a>
 
@@ -224,6 +267,13 @@ Een sitebeheerder, of de eigenaar van een server met één stamboom, ziet
 ook een sectie Waarschuwingen met verouderde serverinstellingen en wat u in
 plaats daarvan gebruikt.
 
+### Discussieforum <a id="discussion-forum"></a>
+
+**Help → Discussieforum** opent de categorie gramps-connect op het
+[Discourse-forum van Gramps](https://gramps.discourse.group/c/gramps-connect/35)
+in een nieuw browsertabblad. Daar kunt u vragen stellen, tips delen of
+een probleem bespreken voordat u een bugrapport indient.
+
 ### Deze wiki, in de app <a id="this-wiki-inside-the-app"></a>
 
 **Help → Documentatie** opent de pagina's van deze wiki in de app zelf,
@@ -243,6 +293,18 @@ een link volgt of teruggaat. Hoofdletters en accenten maken niet uit,
 dus "eintrage" vindt ook "Einträge", en Chinese, Japanse en Koreaanse
 zinnen worden gezocht zoals ze geschreven zijn. Druk op Esc om het vak te
 legen.
+
+### Hulp vóór het aanmelden <a id="help-before-signing-in"></a>
+
+De aanmeldpagina heeft drie links onder het formulier: **Documentatie**,
+**Discussieforum** en **Over**. Ze openen hetzelfde als de bijbehorende
+items in het Help-menu, zodat iemand die nog niet is aangemeld, of dat
+niet lukt, toch deze wiki kan lezen, op het forum een vraag kan stellen
+of kan zien wat deze site is en met welke server hij praat.
+
+Ze staan op elke server, ook zelf gehoste, en zijn bewust klein gehouden:
+de aanmeldpagina is de voordeur van uw server, geen homepage voor het
+project.
 
 ### Vertaalde pagina's <a id="translated-pages"></a>
 

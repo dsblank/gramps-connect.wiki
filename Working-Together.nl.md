@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 57ffe8c1afb2 -->
+<!-- translated-from-sha: cfc4aa624cab -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Deutsch](Working-Together.de) · [Español](Working-Together.es) · [Français](Working-Together.fr) · [简体中文](Working-Together.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -84,6 +84,20 @@ een knop Bekijken in de browser worden bekeken. Zie
 [Datamodel en bewerken](Data-Model-and-Editing.nl#whats-partially-editable-by-type)
 voor welke formaten.
 
+### Gasten en leden krijgen het bestand direct <a id="guests-and-members-get-the-file-directly"></a>
+
+Een voltooid bestand in de stamboom opslaan betekent een record
+toevoegen, en dat kunnen gasten en leden niet. Wanneer een van hen een
+rapport of export uitvoert, gaat het bestand in plaats daarvan direct naar
+hun downloads, en het dialoogvenster zegt dat voordat ze beginnen. Het
+rapport van een gast laat privérecords weg, zoals de server doet voor
+iedereen die ze niet mag zien.
+
+Net als een opgeslagen bestand overleeft de download het wisselen naar een
+andere pagina of het sluiten van het tabblad. Als het tabblad sluit voordat
+het bestand klaar is, wordt het gedownload de volgende keer dat die persoon
+Gramps Connect opent, binnen een dag.
+
 ### Exports die iets moesten weglaten <a id="exports-that-had-to-leave-something-out"></a>
 
 Sommige exports kunnen niet alles uit de stamboom bevatten. De
@@ -92,7 +106,9 @@ heeft. Dan zegt een gele melding "Export gereed" dat, en de volledige
 lijst wordt als notitie aan het geëxporteerde bestand gekoppeld, zodat
 iedereen die het in de weergave Uitvoer opent ziet wat er ontbreekt. Niet
 opslaan verwijdert die notitie samen met het bestand. Dit vereist
-gramps-web-api v3.23.0 of later.
+gramps-web-api v3.23.0 of later. Bij een bestand dat direct naar de
+downloads gaat (zie hierboven), somt de melding in plaats daarvan op wat
+er is weggelaten.
 
 ## Weten waar u bent <a id="knowing-where-you-are"></a>
 

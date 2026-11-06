@@ -1,4 +1,4 @@
-<!-- translated-from-sha: c1345ba27095 -->
+<!-- translated-from-sha: b1931f2eb328 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Charts) · [Deutsch](Charts.de) · [Español](Charts.es) · [Français](Charts.fr) · [简体中文](Charts.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -10,6 +10,14 @@ nakomelingengrafieken, een ronde waaiergrafiek en een Generaties-grafiek
 die hele rijen broers en zussen toont.
 
 ![George VI in alle drie de grafieken: de boom versleept naar zijn voorouders, de waaier gekleurd naar leeftijd bij overlijden en een generatie verder, en de Generaties-grafiek die met de knop + zijn ouders laat zien](images/charts.gif)
+
+### Een grafiek openen <a id="opening-a-chart"></a>
+
+**Beeld → Grafieken, startpersoon** opent de grafieken op uw startpersoon
+(zie [De startpersoon](Search-and-Filters.nl#the-home-person)). Als u er geen
+hebt ingesteld, wordt u eerst gevraagd een persoon te kiezen. De knop
+Grafieken van een persoon of gezin opent de grafieken op die persoon, of
+op de vader van het gezin (de moeder als er geen vader is).
 
 ## Voorouder- en nakomelingengrafieken <a id="ancestor-and-descendant-charts"></a>
 

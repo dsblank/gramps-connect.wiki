@@ -1,4 +1,4 @@
-<!-- translated-from-sha: e992eddec430 -->
+<!-- translated-from-sha: 76e0539a2285 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -114,6 +114,12 @@ Einiges behält sein eigenes Layout:
   Format, wie Gramps Desktop.
 - Die Baum-, Fächer- und Familiendiagramme und Geschichtentexte behalten
   ihr Layout mit dem Vornamen zuerst.
+- Die Eltern und Ehepartner einer Familie und die Beteiligten eines
+  Ereignisses verwenden in Suchergebnissen und in der Karte
+  Änderungsprotokoll der Startseite (und unter Ansicht → Änderungsprotokoll)
+  das Namensformat des Servers, da man die Suche des Servers nicht nach
+  einem anderen fragen kann. Lesezeichen und Besucht folgen Ihrem. Die
+  Personen selbst folgen weiterhin Ihrem Format.
 
 ### Orte <a id="places"></a>
 
@@ -162,10 +168,20 @@ importierte Dateien. Importe behalten die IDs aus der Datei (aus @I12@
 einer GEDCOM-Datei wird I0012), und nur eine bereits vergebene ID wird neu
 nummeriert.
 
+### Lebensalter-Grenze <a id="living-age-limit"></a>
+
+Unter **Lebende Personen** legt die **Lebensalter-Grenze** (standardmäßig
+110, wie in Gramps) fest, wie lange nach der Geburt jemand ohne erfassten
+Tod noch als lebend gilt. Die Jahrestage der Startseite verwenden sie für
+**Nur Lebende**. Es ist dieselbe Einstellung wie „Maximales Alter
+wahrscheinlich lebend“ in Gramps Desktop und wird von dort mit importiert
+(siehe unten).
+
 ### Einstellungen aus Gramps Desktop importieren <a id="importing-settings-from-gramps-desktop"></a>
 
 **Aus Gramps Desktop importieren…** übernimmt dieselben Einstellungen,
-einschließlich der ID-Formate, aus Gramps auf Ihrem Rechner:
+einschließlich der ID-Formate und der Lebensalter-Grenze, aus Gramps auf
+Ihrem Rechner:
 
 1. Wählen Sie dessen `gramps.ini` (Linux und macOS:
    `~/.config/gramps/gramps60/`; Windows: `%APPDATA%\gramps\gramps60\`).
@@ -178,6 +194,19 @@ Eine Vorschau listet jede gefundene Einstellung auf, was daraus würde und
 was sie derzeit ist. Einstellungen, die Sie am Desktop nie geändert haben,
 sind als „Gramps-Standard“ markiert und nicht angehakt. Nichts wird
 gespeichert, bevor Sie auf Speichern drücken.
+
+## Ihr Profil <a id="your-profile"></a>
+
+**Benutzermenü → Profil** zeigt Ihren Namen und Ihre E-Mail-Adresse und
+lässt Sie Ihr Passwort ändern.
+
+### Passwort ändern <a id="changing-your-password"></a>
+
+Geben Sie Ihr aktuelles Passwort einmal und das neue zweimal ein. Ab
+Gramps Web API 3.25.0 meldet eine Passwortänderung Sie überall sonst ab,
+wo Sie angemeldet sind (andere Browser, andere Geräte, andere Fenster der
+App), dieses Fenster bleibt aber angemeldet. Auf älteren Servern laufen
+Ihre anderen Sitzungen weiter.
 
 ## API-Schlüssel <a id="api-keys"></a>
 
@@ -202,8 +231,21 @@ für sich selbst anlegt, erscheinen hier ebenfalls.
 
 Auf einem Server älter als gramps-web-api 3.23.0 bietet der Dialog
 stattdessen an, den Schlüssel Ihrer aktuellen Sitzung zu kopieren. Dieser
-hat vollen Zugriff, läuft nie ab und lässt sich später nicht entfernen,
-nicht einmal durch eine Passwortänderung.
+hat vollen Zugriff, läuft nie ab und lässt sich später nicht entfernen;
+auf diesen Servern beendet ihn nicht einmal eine Passwortänderung.
+
+## Den lokalen Cache aktualisieren <a id="updating-the-local-cache"></a>
+
+Gramps Connect hält eine Kopie Ihres Stammbaums im Browser, damit Listen
+schnell öffnen, und prüft sie bei jedem Öffnen einer Liste gegen den
+Server. Wirkt eine Liste trotzdem veraltet, zum Beispiel nachdem der
+Stammbaum auf dem Server ersetzt oder verschoben wurde, verwirft
+**Werkzeuge → Lokalen Cache aktualisieren…** die Kopie dieses Browsers
+und lädt den Stammbaum neu herunter.
+
+Auf dem Server ändert sich nichts, daher kann jeder es verwenden,
+unabhängig von seiner Rolle. Bei einem großen Stammbaum dauert der
+Download eine Weile, und die Listen füllen sich, während er eintrifft.
 
 ## Das Hilfe-Menü <a id="the-help-menu"></a>
 
@@ -227,6 +269,13 @@ Ein Site-Admin oder der Eigentümer eines Servers mit nur einem Stammbaum
 sieht außerdem einen Abschnitt „Warnungen“ mit allen veralteten
 Servereinstellungen und was stattdessen zu verwenden ist.
 
+### Diskussionsforum <a id="discussion-forum"></a>
+
+**Hilfe → Diskussionsforum** öffnet die Kategorie gramps-connect im
+[Gramps-Discourse-Forum](https://gramps.discourse.group/c/gramps-connect/35)
+in einem neuen Browser-Tab. Dort kann man Fragen stellen, Tipps teilen
+oder ein Problem besprechen, bevor man einen Fehlerbericht einreicht.
+
 ### Dieses Wiki in der App <a id="this-wiki-inside-the-app"></a>
 
 **Hilfe → Dokumentation** öffnet die Seiten dieses Wikis innerhalb der App,
@@ -247,6 +296,19 @@ Groß- und Kleinschreibung und Akzente spielen
 keine Rolle, sodass „eintrage“ auch „Einträge“ findet, und chinesische,
 japanische und koreanische Ausdrücke werden so gefunden, wie sie
 geschrieben sind. Esc leert das Feld.
+
+### Hilfe vor der Anmeldung <a id="help-before-signing-in"></a>
+
+Die Anmeldeseite hat unter dem Formular drei Links: **Dokumentation**,
+**Diskussionsforum** und **Über**. Sie öffnen dasselbe wie die
+entsprechenden Einträge im Hilfe-Menü, sodass jemand, der noch nicht
+angemeldet ist oder sich nicht anmelden kann, trotzdem dieses Wiki lesen,
+im Forum fragen oder sehen kann, was diese Website ist und mit welchem
+Server sie spricht.
+
+Sie erscheinen auf jedem Server, auch auf selbst gehosteten, und sind
+bewusst klein gehalten: Die Anmeldeseite ist die Eingangstür Ihres
+Servers, keine Homepage des Projekts.
 
 ### Übersetzte Seiten <a id="translated-pages"></a>
 
