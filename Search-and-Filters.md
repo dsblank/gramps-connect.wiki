@@ -279,15 +279,29 @@ single rule needs no extra click. Examples:
 - born or died between two dates you type in (any date Gramps understands,
   not just a bare year)
 
-There are dozens more, matching the desktop app's Custom Filter rules. The
-built-in list currently covers People and Families, as the desktop app's
-own rule set does. Every other list still gets the full dialog, building
-your own rules and saving and loading filters, just with an empty built-in
-list to start from.
+There are dozens more for People, matching the desktop app's Custom
+Filter rules.
+
+#### Built-in rules on every list
+
+Every list with a Filters button (all but Tags) has a basic set of
+built-in rules. Each list gets the ones that make sense for that type:
+
+- **Tagged** (with a tag name you type in), **Private** and **Not private**,
+  on every list
+- **with notes**, on all but Notes
+- **with media**, on Families, Events, Places, Sources and Citations
+- **with sources**, on Families, Events, Places and Media
+- **with attributes**, on People, Families, Events, Sources, Citations
+  and Media
+
+The longer, type-specific rule sets the desktop app has for each type
+(Events by type or date, Places without coordinates, and so on) aren't
+here yet. Until they are, you can write your own as Custom Rules.
 
 #### When there are no rules to pick
 
-On a list with no built-in rules, and before you've written any Custom
+If a list ever has nothing to pick, with no built-in rules and no Custom
 Rules for it, **+ Add rule** doesn't show an empty search box. It says
 there are no rules for this list yet and points you to the **Custom
 Rules** button just above the Filter Builder. Once you save a Custom Rule
