@@ -285,6 +285,14 @@ own rule set does. Every other list still gets the full dialog, building
 your own rules and saving and loading filters, just with an empty built-in
 list to start from.
 
+#### When there are no rules to pick
+
+On a list with no built-in rules, and before you've written any Custom
+Rules for it, **+ Add rule** doesn't show an empty search box. It says
+there are no rules for this list yet and points you to the **Custom
+Rules** button just above the Filter Builder. Once you save a Custom Rule
+there, it appears in **+ Add rule** with the usual search box.
+
 #### Combining rules: AND, OR and NOT
 
 Combine several rules with AND or OR, and nest a rule group inside another
