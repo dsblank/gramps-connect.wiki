@@ -147,6 +147,19 @@ the tree's active place format. See
 [Maps](Maps#names-and-titles-from-wikidata) for how names, titles and
 their languages are chosen.
 
+#### Titles when you rename a place
+
+Typing in a place's **Name** box also rewrites its stored title in the
+active place format, from the new name plus its enclosing places. With the
+Full format, renaming "Indy" to "Indianapolis" gives the title
+"Indianapolis, Marion County, Indiana, United States", not just
+"Indianapolis".
+
+This matters when **Enable automatic place title generation** is off in
+**Preferences**: that's when the stored title is what lists show, as in
+Gramps desktop. The name itself stays just the place's own name, so
+automatic titles don't repeat the enclosing places.
+
 #### Adding a new place
 
 A brand-new place's editor asks up front whether to add it manually or
