@@ -144,8 +144,30 @@ detach.
 A place's enclosing (parent) hierarchy can be filled in with a Wikidata
 lookup: search by name, confirm a match, and it creates or links the
 city/county/state/country chain, each level with its own coordinates.
-There's still no way to add, remove or reorder an enclosing place by hand,
-independent of Wikidata.
+You can also edit the hierarchy by hand; see the next section.
+
+#### Editing enclosing places by hand
+
+A place's **Enclosing places** list in the side panel can be edited
+directly. Click **+** and pick a place. If the place already has an
+enclosing place, you choose where the new one goes: **between** this
+place and an existing one, which adds a level (a city inside a state
+becomes a city inside a county inside that state, with the county placed
+inside the state for you), or **as another enclosing place** alongside
+the current ones.
+
+Each row has its own **−** to remove it, which doesn't delete the enclosing
+place itself. A place with no enclosing places left becomes a top-level
+place. The **📅** button sets when this place was inside that one ("from
+1820 to 1850"), for places whose boundaries changed over time. When there
+is more than one, **↑** and **↓** reorder them. Titles use the first one
+whose date fits, and an undated one always fits.
+
+A place can't be put inside itself or inside a place that's already
+within it. If a place's title was still following its name and hierarchy,
+it's rebuilt for the new hierarchy. A title you typed yourself is kept,
+and places further down keep their stored titles until you use **Rebuild**
+on them (see below).
 
 #### Place types
 
