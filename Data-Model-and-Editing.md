@@ -58,7 +58,7 @@ site's own search results for this person in a new tab:
 Each site says whether its records are open to everyone, need a free
 account, or need a subscription.
 
-The top of the dialog shows what will be searched for: the person's given
+The top of the window shows what will be searched for: the person's given
 name and surname, birth and death years, and birth place (or death place
 if there's no birth place). Click **Edit** to change any of these for this
 search only, for example to try another spelling or drop a wrong place.
@@ -72,6 +72,21 @@ it, and use **Try it with this person** to check the link before adding
 it. The placeholders are the same as Gramps Web's, so a custom URL from
 there works here unchanged. These choices are saved in your browser only,
 not shared with other users or other devices.
+
+### The External Search window
+
+External Search opens in a floating window, like Conversations and
+Gramplets, rather than a dialog that blocks the page. It stays open while
+you move around the app, so you can keep the person's events and sources
+in view, or look up a different person, while working through the sites.
+Drag it by its title bar, resize it from its corner, and double-click the
+title to maximize it. Its position and size are remembered.
+
+There is one External Search window. Clicking **External Search** on
+another person's page switches it to that person, starting again from
+their own details. The **▾** button minimizes it to a chip along the
+bottom of the screen, next to minimized Gramplets and Conversations.
+Click the chip to bring the window back.
 
 ### Suggested regional sites
 
