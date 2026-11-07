@@ -123,8 +123,6 @@ exactly, including dropping a comma or brackets next to a missing part.
 
 A few things keep their own layout:
 
-- The People list sorts by surname, then given name, whatever the format,
-  as Gramps desktop does.
 - The Tree, Fan and Family charts and story text keep their given-name-first
   layout.
 - A family's parents, spouses and event participants in search results and
@@ -132,6 +130,22 @@ A few things keep their own layout:
   name format, since the server's search can't be asked for another one.
   Bookmarks and Visited follow yours. The people themselves
   still follow your format.
+
+### Sorting people by the name format
+
+The People list sorts by the name format too, as Gramps desktop does. With
+"Surname, Given Suffix" it sorts by surname, then given name. With "Given"
+or "Given Surname Suffix" it sorts by given name, then surname. Clicking
+the Name column's header flips the same order.
+
+The sort follows the name parts in the order the format writes them.
+Surname and given name decide it. Other parts (suffix, title, nickname)
+only count when a custom format starts with one, e.g. a nickname-first
+format sorts by nickname. Sorting by those other parts is slower on a
+large tree.
+
+Changing the format in Preferences re-sorts the list right away, unless
+you've clicked another column to sort by.
 
 ### A name's own display format
 
@@ -147,8 +161,10 @@ that was switched off in Gramps desktop, falls back to the tree's format.
 
 Names the server formats ignore a name's own format: a person's parents and
 spouses in the detail panels, plus the search results and Change Log
-entries listed above. **Sort as** and **Group as** are saved for Gramps
-desktop but don't change the order of the People list here.
+entries listed above.
+
+A name's **Sort as** is saved for Gramps desktop, but here everyone sorts
+by the tree's name format. **Group as** is saved for Gramps desktop too.
 
 ### Name parts in a person's details
 
