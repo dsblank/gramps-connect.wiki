@@ -170,6 +170,25 @@ coordinates and creates or links its whole enclosing hierarchy at once
 (city, county, state, country), each with its own coordinates, instead of
 you creating and connecting every level by hand.
 
+### Finding the right place in the results
+
+The search matches the *start* of a place's name and its alternate names
+on Wikidata, not its description. So "Hamilton, Indiana" finds the town
+(Wikidata lists that as one of its alternate names), but "Hamilton City"
+won't find it, because that isn't one of its names. If a common name
+doesn't turn up your place, search for the bare name, or for "Name, State"
+or "Name, Country". Typing a Wikidata ID such as `Q2161311` finds exactly
+that place.
+
+Each search brings back up to 50 matches, most relevant first: places
+named exactly what you typed come first, then other places, then
+everything else (people, films, sports teams). Words you typed beyond the
+name that appear in a result's description move it up, too. Within each
+group the results keep Wikidata's own order.
+
+When Wikidata has more matches, a **More results** button below the list
+fetches the next 50 and ranks them in with the ones already shown.
+
 ### Names and titles from Wikidata
 
 Each place gets just its own name ("Indianapolis"), never the whole
