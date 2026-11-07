@@ -172,13 +172,18 @@ you creating and connecting every level by hand.
 
 ### Finding the right place in the results
 
-The search matches the *start* of a place's name and its alternate names
-on Wikidata, not its description. So "Hamilton, Indiana" finds the town
-(Wikidata lists that as one of its alternate names), but "Hamilton City"
-won't find it, because that isn't one of its names. If a common name
-doesn't turn up your place, search for the bare name, or for "Name, State"
-or "Name, Country". Typing a Wikidata ID such as `Q2161311` finds exactly
-that place.
+The search first looks for places whose name, or one of their alternate
+names on Wikidata, *starts with* what you typed. Typing a Wikidata ID such
+as `Q2161311` finds exactly that place.
+
+When nothing that's a place starts with what you typed, as with
+"Hamilton Indiana" (the town is just "Hamilton"), the search tries again
+more broadly. It looks for places whose name *or description* mention
+your words, so "town in Indiana" counts. A note above the results says
+when this happened. This broader search only returns things Wikidata has
+coordinates for, which leaves out people and films but also any place on
+Wikidata without a location yet. It searches once you pause typing, not
+on every letter.
 
 Each search brings back up to 50 matches, most relevant first: places
 named exactly what you typed come first, then other places. Words you typed beyond the
