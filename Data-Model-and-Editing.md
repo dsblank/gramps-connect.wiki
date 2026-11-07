@@ -123,8 +123,8 @@ compact. Tags are shown on their heading's line too, next to their own
 ### Web link types
 
 A web link's Type box suggests Gramps' built-in link types: E-mail, Web
-Home, Web Search and FTP. Click the empty box to see them all, or start
-typing to narrow them down.
+Home, Web Search and FTP. Its up-and-down arrow shows it has choices. Click
+the empty box to see them all, or start typing to narrow them down.
 
 You can still type your own label instead, which is saved as a custom
 type. Leaving the box empty saves the link as Unknown, Gramps' own default.
@@ -132,7 +132,8 @@ type. Leaving the box empty saves the link as Unknown, Gramps' own default.
 ### Choosing a type
 
 The **Type** field of a place, event, note or repository is a
-select-or-enter box. Clicking it lists Gramps' built-in types (Country,
+select-or-enter box, marked with the same up-and-down arrow as other
+dropdowns. Clicking it lists Gramps' built-in types (Country,
 State, County, City, … for a place), then any custom types already used
 in this tree under **Used in this tree**. Typing narrows the list, and
 anything that isn't on it is saved as a new custom type.
