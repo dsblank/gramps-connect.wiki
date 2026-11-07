@@ -176,13 +176,17 @@ still finds only the Smyths.
 To group one name, open its name editor, expand **Sorting & display**, and
 type the group in **Group as**. Editors (and above) also get **Group
 everyone named Smyth as Smith**, which groups every Smyth in the tree at
-once when you press Done. A surname that's already grouped says so under
-the field, with a button to stop grouping it.
+once. A surname that's already grouped says so under the field, with a
+button to stop grouping it.
 
-Grouping everyone takes effect right away, even if you then cancel editing
-the person, and it isn't in the change history, so it can't be undone
-there. Both work the same way as in Gramps desktop. A person's details show
-**Grouped as** when their name has a group other than its own surname.
+Grouping everyone, or stopping, happens when you save the person. Until
+then the name editor shows what will change, with an **Undo** button, and
+cancelling the edit drops it. (Gramps desktop applies it as soon as the
+name editor closes.) Once saved, it isn't in the change history, so it
+can't be undone there.
+
+A person's details show **Grouped as** when their name has a group other
+than its own surname.
 
 Groups someone else creates while you have the app open only reach you
 after a reload. Groups set on a single name stay up to date.
