@@ -4,8 +4,9 @@
 
 # Administration and Settings
 
-This page covers the settings a tree's owner manages, the keys that let
-other programs open your tree, and what's on the Help menu.
+This page covers your preferences, the settings a tree's owner manages,
+the keys that let other programs open your tree, and what's on the Help
+menu.
 
 ## Administration (tree owners)
 
@@ -29,13 +30,29 @@ config file (see [Installing](Installing) and [Deploying](Deploying)).
 gramps-web-api is phasing out settings stored in its database. If any are
 still there, Help → System Information lists them with a warning.
 
+## Preferences
+
+**Preferences** is the first item in the user menu, for everyone. It has
+two tabs: **General** for your own choices, and **Family tree** for the
+tree's shared settings.
+
+### Light/dark mode and language
+
+The **General** tab switches between light and dark mode and picks the
+language Gramps Connect is shown in. Both take effect right away, with no
+Save.
+
+These are just for you, in this browser: someone else using the same tree
+keeps their own. They used to sit directly in the user menu.
+
 ## Tree preferences
 
-**Administration → Preferences** sets how this tree's dates, names and
-places are written, for everyone using it in Gramps Connect. Only the
-tree's owner (or a site admin) can change them.
+The **Family tree** tab of Preferences sets how this tree's dates, names
+and places are written, for everyone using it in Gramps Connect, and the
+IDs new records get. Everyone can see these settings, but only the tree's owner (or a site
+admin) can change them. For anyone else the tab is read-only.
 
-![Opening Administration from the user menu and, under Preferences, choosing written-out dates and given-name-first names, then saving: George VI's page now reads George VI Windsor, born December 14, 1895](images/preferences.gif)
+This tab used to be **Administration → Preferences**.
 
 ### Dates
 
