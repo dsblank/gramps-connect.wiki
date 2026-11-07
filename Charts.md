@@ -25,6 +25,21 @@ through their descendants. Click and drag anywhere on the chart to pan
 around. It can be exported like the fan chart (see
 [Exporting a chart](#exporting-a-chart)).
 
+### Expanding and collapsing branches
+
+A box at the edge of what's shown, with more ancestors or descendants
+beyond it, has a filled "+" on its outer side. Click it to show the next
+generation of that branch.
+
+A box that is showing its parents or children has an outlined "−" in the
+same place. Click it to fold that branch back to a "+". Nothing is thrown
+away: clicking the "+" again brings the branch back straight away, as
+deep as it was before.
+
+Collapsing only folds the box you clicked. If the same person shows up
+twice in the tree (for example through a cousin marriage), the other copy
+stays as it is.
+
 ## Fan chart
 
 A circular "fan" of a person's ancestors.
