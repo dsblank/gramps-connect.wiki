@@ -181,10 +181,16 @@ or "Name, Country". Typing a Wikidata ID such as `Q2161311` finds exactly
 that place.
 
 Each search brings back up to 50 matches, most relevant first: places
-named exactly what you typed come first, then other places, then
-everything else (people, films, sports teams). Words you typed beyond the
+named exactly what you typed come first, then other places. Words you typed beyond the
 name that appear in a result's description move it up, too. Within each
 group the results keep Wikidata's own order.
+
+Matches that aren't places (people, surnames, films, sports teams) are
+hidden, judged by how Wikidata describes them ("town in Indiana" is a
+place, "British racing driver" isn't). The count below the list says how
+many were hidden; **Show non-places** brings them back, in case a place
+was described in a way that didn't look like one. This only works for
+English descriptions: searching in another language hides nothing.
 
 When Wikidata has more matches, a **More results** button below the list
 fetches the next 50 and ranks them in with the ones already shown.
