@@ -9,7 +9,9 @@
 gramps-connect-desktop is the standalone build (see [Installing](Installing)).
 One file bundles [`app/`](Architecture)'s frontend and `gramps-web-api`'s
 backend together with SQLite, runs entirely on your own machine, and only
-listens on `127.0.0.1` — nothing about it is reachable over a network, and
+listens on `127.0.0.1` by default — nothing about it is reachable over a
+network unless you start it with `--host` (see
+[Installing](Installing#choosing-the-port-or-reaching-it-from-another-computer)), and
 it always has exactly one hardcoded user (`admin`/`admin`). It's for trying
 Gramps Connect on your own machine, not for sharing a tree with anyone
 else.
@@ -34,7 +36,7 @@ day-to-day use.
 
 ## Will my data or anything I do in gramps-connect-desktop get sent anywhere?
 
-No. It only listens on `127.0.0.1`, telemetry is disabled, and everything
+No. By default it only listens on `127.0.0.1`, telemetry is disabled, and everything
 it stores lives in `~/.gramps-connect-desktop` on your own machine. The one
 opt-in exception is outbound e-mail (password reset, etc.) — see
 [Installing#configuration](Installing#configuration) — which is off unless
