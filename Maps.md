@@ -13,6 +13,17 @@ real terrain.
 
 The map shows where the events in your tree took place.
 
+### Filtered lists don't hide anything
+
+The map and the timeline always cover the whole tree. Searching or
+filtering the Events, Places or Media list narrows that list only: the
+map's markers and the timeline's events stay as they were, and clearing
+the filter changes nothing on them.
+
+The same holds for charts and the relationship chart. A person, family
+or ancestor left out of a filtered People or Families list still shows
+with their name and dates.
+
 ### Coordinates in any Gramps format
 
 A place's latitude and longitude can be written in any of the forms
