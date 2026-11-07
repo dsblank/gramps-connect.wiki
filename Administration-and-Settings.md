@@ -157,9 +157,11 @@ you've clicked another column to sort by.
 ### A name's own display format
 
 A single name can override the tree's name format. In a person's name
-editor, open **Sorting & display** and pick **Display as**. For example,
-choose "Given Surname" for one person whose name reads oddly surname-first.
-"Default" means the tree's format.
+editor, open **Display & surname group** and pick **Display as**. For
+example, choose "Given Surname Suffix" for one person whose name reads oddly
+surname-first. "Default" means the tree's format, and the list also offers
+the tree's custom formats. The section opens by itself when the name
+already has its own format or a surname group.
 
 As in Gramps desktop, that name then shows in its own format wherever the
 tree's format would apply: lists, pickers, details, Home and the
@@ -170,8 +172,8 @@ Names the server formats ignore a name's own format: a person's parents and
 spouses in the detail panels, plus the search results and Change Log
 entries listed above.
 
-A name's **Sort as** is saved for Gramps desktop, but here everyone sorts
-by the tree's name format.
+The name editor has no **Sort as**: here everyone sorts by the tree's name
+format. A Sort as set in Gramps desktop is kept unchanged when you save.
 
 ### Surname groups
 
@@ -180,7 +182,7 @@ desktop: Smyth and Smythe grouped as Smith, say. Searching the People list
 for "Smith" then also finds the Smyths and Smythes. Searching for "Smyth"
 still finds only the Smyths.
 
-To group one name, open its name editor, expand **Sorting & display**, and
+To group one name, open its name editor, expand **Display & surname group**, and
 type the group in **Group as**. Editors (and above) also get **Group
 everyone named Smyth as Smith**, which groups every Smyth in the tree at
 once. A surname that's already grouped says so under the field, with a
