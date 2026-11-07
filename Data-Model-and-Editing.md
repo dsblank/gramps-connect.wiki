@@ -398,6 +398,28 @@ itself, its type and its checksum stay as the server derived them from
 the upload. Attributes, citations, notes and tags are editable through the
 same related-records sections every other record type uses.
 
+#### Shrinking large images
+
+When you add an image that's large, either over 5 MB or more than 5000
+pixels on its longest side, gramps-connect asks before uploading it. You can
+keep the original, or upload a smaller copy that's 4000, 2500 or 1600
+pixels on its longest side. The dialog shows the size each choice gives.
+This applies however you add the image: dropping it on the app, the file
+picker, a record's media list, a note's **Insert image** or a story's
+photos.
+
+A smaller copy is plenty for anything viewed on screen, such as a map
+overlay, a photo on a story slide or a picture in a note, and it loads
+much faster everywhere it's shown. Keep the original when fine detail
+matters, such as small print on a scanned document.
+
+Resizing happens in your browser before anything is sent. The copy keeps
+the image's format (a PNG keeps its transparency), and a JPEG keeps its
+photo details, such as the date taken, camera and location. If you add
+several large images at once, one question covers them all. The dialog
+remembers your last choice, and **Cancel** uploads nothing. Ordinary phone
+photos are small enough that you won't be asked.
+
 #### The media date
 
 A media item's date is when the photo was taken (or the document
