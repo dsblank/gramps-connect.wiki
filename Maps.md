@@ -117,6 +117,11 @@ In the panel you can:
   settings,
 - click an overlay to fly the map to fit its full extent.
 
+Each row shows the item's own name. Uploaded map files often have no
+names on their shapes, so an unnamed item uses its overlay's media
+description instead (say "Indiana 1817"). If one file has several unnamed
+items, they are numbered: "Indiana 1817 (1)", "(2)" and so on.
+
 A child place's shape or image draws on top of its parent's, so a smaller
 overlay never disappears under a larger one that encloses it.
 
