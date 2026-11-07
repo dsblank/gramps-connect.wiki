@@ -123,6 +123,20 @@ spouses in the detail panels, plus the search results and Change Log
 entries listed above. **Sort as** and **Group as** are saved for Gramps
 desktop but don't change the order of the People list here.
 
+### Name parts in a person's details
+
+A person's details list the parts of their name that the name format
+leaves out: **Title**, **Suffix**, **Call name**, **Nickname** and
+**Family nickname**. With the default format ("Surname, Given Suffix"), a
+nickname or call name shows up here instead of disappearing.
+
+A part the format already shows isn't repeated. For example, a suffix only
+appears here when the name is shown in a format without one, such as
+"Given".
+
+The name's type also appears when it isn't a Birth Name (e.g. "Married
+Name"), and so does the name's date when it has one.
+
 ### Places
 
 Gramps' place formats are here too:
