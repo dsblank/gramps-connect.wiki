@@ -129,6 +129,19 @@ typing to narrow them down.
 You can still type your own label instead, which is saved as a custom
 type. Leaving the box empty saves the link as Unknown, Gramps' own default.
 
+### Choosing a type
+
+The **Type** field of a place, event, note or repository is a
+select-or-enter box. Clicking it lists Gramps' built-in types (Country,
+State, County, City, … for a place), then any custom types already used
+in this tree under **Used in this tree**. Typing narrows the list, and
+anything that isn't on it is saved as a new custom type.
+
+When you leave the field, a spelling that differs only in capitals or
+spaces snaps to the existing one, so "county" becomes "County" instead of
+a second, near-duplicate custom type. The Type boxes on the Wikidata
+lookup's confirmation screen work the same way.
+
 ## What's fully editable today
 
 **Person** and **Family** records are the most complete, with one notable
@@ -188,7 +201,7 @@ Each level's Type field is guessed from Wikidata too, from a table of
 about 2700 administrative-division and settlement classes across most
 countries (not just the U.S.-shaped city/county/state/country). An
 unrecognized class leaves Type blank on the confirmation screen for you to
-fill in by hand.
+pick or type yourself.
 
 #### Titles for looked-up places
 
@@ -550,12 +563,13 @@ why delete dialogs say "This cannot be undone from here." See
 
 ## Cross-cutting gaps
 
-### GrampsType fields are mostly free text
+### Some GrampsType fields are still free text
 
-Family's relationship type and a name's type and origin have a dropdown
-of Gramps' built-in values, and a web link's type suggests its built-in
-types while still taking your own label (see
-[Web link types](#web-link-types)). Other GrampsType fields, an
+Place, event, note and repository types suggest built-in and in-use types
+(see [Choosing a type](#choosing-a-type)). Family's relationship type and
+a name's type and origin have a dropdown of Gramps' built-in values, and a
+web link's type suggests its built-in types while still taking your own
+label (see [Web link types](#web-link-types)). Other GrampsType fields, an
 attribute's type among them, are plain text, without suggestions or
 validation yet.
 
