@@ -347,6 +347,17 @@ formatting shows without ever running anything in it. Any asset it links
 by relative path won't load, though, since only that one file is
 available, not a folder of siblings.
 
+#### Zooming a photo
+
+The full-screen photo viewer has zoom out (−) and zoom in (+) buttons in
+the top-right corner, beside Download. Each click zooms by half again,
+toward the middle of the screen, up to 8 times the fitted size.
+
+You can also zoom with the mouse wheel or a pinch, which zooms toward
+the spot you're pointing at, or double-click to zoom in and again to go
+back. The + and − keys zoom too, and 0 fits the photo to the screen
+again. Once zoomed in, drag to move around the photo.
+
 #### Downloading a file
 
 Every Media item has a Download button, on the same row as View (and
