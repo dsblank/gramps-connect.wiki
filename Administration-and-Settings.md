@@ -106,6 +106,23 @@ A few things keep their own layout:
   Bookmarks and Visited follow yours. The people themselves
   still follow your format.
 
+### A name's own display format
+
+A single name can override the tree's name format. In a person's name
+editor, open **Sorting & display** and pick **Display as**. For example,
+choose "Given Surname" for one person whose name reads oddly surname-first.
+"Default" means the tree's format.
+
+As in Gramps desktop, that name then shows in its own format wherever the
+tree's format would apply: lists, pickers, details, Home and the
+Map/Timeline subject. A format that no longer exists, or a custom format
+that was switched off in Gramps desktop, falls back to the tree's format.
+
+Names the server formats ignore a name's own format: a person's parents and
+spouses in the detail panels, plus the search results and Change Log
+entries listed above. **Sort as** and **Group as** are saved for Gramps
+desktop but don't change the order of the People list here.
+
 ### Places
 
 Gramps' place formats are here too:
