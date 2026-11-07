@@ -164,7 +164,28 @@ spouses in the detail panels, plus the search results and Change Log
 entries listed above.
 
 A name's **Sort as** is saved for Gramps desktop, but here everyone sorts
-by the tree's name format. **Group as** is saved for Gramps desktop too.
+by the tree's name format.
+
+### Surname groups
+
+Spelling variants of one family name can be grouped together, as in Gramps
+desktop: Smyth and Smythe grouped as Smith, say. Searching the People list
+for "Smith" then also finds the Smyths and Smythes. Searching for "Smyth"
+still finds only the Smyths.
+
+To group one name, open its name editor, expand **Sorting & display**, and
+type the group in **Group as**. Editors (and above) also get **Group
+everyone named Smyth as Smith**, which groups every Smyth in the tree at
+once when you press Done. A surname that's already grouped says so under
+the field, with a button to stop grouping it.
+
+Grouping everyone takes effect right away, even if you then cancel editing
+the person, and it isn't in the change history, so it can't be undone
+there. Both work the same way as in Gramps desktop. A person's details show
+**Grouped as** when their name has a group other than its own surname.
+
+Groups someone else creates while you have the app open only reach you
+after a reload. Groups set on a single name stay up to date.
 
 ### Name parts in a person's details
 

@@ -228,6 +228,10 @@ Each list also has its own search box.
 By default, the box does a fast plain-text match against that record
 type's common fields.
 
+On the People list, a word also matches a surname's group, so searching
+for "Smith" finds a Smyth grouped as Smith. See [Surname
+groups](Administration-and-Settings#surname-groups).
+
 ### GOQL search
 
 A checkbox next to the box switches it into [GOQL](GOQL), a small query
