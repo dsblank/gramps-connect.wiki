@@ -38,9 +38,10 @@ tree's shared settings.
 
 ### Light/dark mode and language
 
-The **General** tab switches between light and dark mode and picks the
-language Gramps Connect is shown in. Both take effect right away, with no
-Save.
+The **General** tab chooses **Light**, **Dark** or **Auto** mode and picks
+the language Gramps Connect is shown in. **Auto**, the starting choice,
+follows your computer's own light or dark setting. Both take effect right
+away, with no Save.
 
 These are just for you, in this browser: someone else using the same tree
 keeps their own. They used to sit directly in the user menu.
@@ -54,6 +55,11 @@ export or download.
 
 Turning it on asks your browser for permission first. It only works while
 Gramps Connect is open in a tab. The switch used to be in the user menu.
+
+When notifications can't work, the switch says why: the browser has
+blocked them for this site (allow them in the browser's site settings,
+then turn the switch on again), or the page isn't on a secure `https://`
+connection, where browsers don't offer them at all.
 
 ## Tree preferences
 
@@ -136,7 +142,8 @@ A few things keep their own layout:
 The People list sorts by the name format too, as Gramps desktop does. With
 "Surname, Given Suffix" it sorts by surname, then given name. With "Given"
 or "Given Surname Suffix" it sorts by given name, then surname. Clicking
-the Name column's header flips the same order.
+the Name column's header flips the same order. Person pickers in edit
+dialogs list people in the same order.
 
 The sort follows the name parts in the order the format writes them.
 Surname and given name decide it. Other parts (suffix, title, nickname)
@@ -188,8 +195,13 @@ can't be undone there.
 A person's details show **Grouped as** when their name has a group other
 than its own surname.
 
-Groups someone else creates while you have the app open only reach you
-after a reload. Groups set on a single name stay up to date.
+Groups someone else creates while you have the app open reach you when you
+come back to the tab or open a name editor. Groups set on a single name
+stay up to date on their own.
+
+Person pickers in edit dialogs (choosing a spouse, say) follow groups the
+same way the People list does. A search typed before the app has finished
+looking up groups updates itself once they arrive.
 
 ### Name parts in a person's details
 
