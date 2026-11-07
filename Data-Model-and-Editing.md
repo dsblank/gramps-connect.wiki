@@ -356,7 +356,13 @@ toward the middle of the screen, up to 8 times the fitted size.
 You can also zoom with the mouse wheel or a pinch, which zooms toward
 the spot you're pointing at, or double-click to zoom in and again to go
 back. The + and − keys zoom too, and 0 fits the photo to the screen
-again. Once zoomed in, drag to move around the photo.
+again.
+
+Once zoomed in, drag the photo (or use the arrow keys) to move around
+it. It stops at the photo's edges, so you can't lose it off screen.
+
+Click the dark area around the photo, the close button, or press Escape
+to close the viewer. Clicking the photo itself doesn't close it.
 
 #### Downloading a file
 
