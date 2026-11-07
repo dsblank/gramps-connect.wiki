@@ -45,6 +45,16 @@ Save.
 These are just for you, in this browser: someone else using the same tree
 keeps their own. They used to sit directly in the user menu.
 
+### Desktop notifications
+
+Also on the **General** tab, **Desktop notifications** shows alerts as
+notifications from your computer as well as inside the page. These alerts
+include a new message, an invitation to a discussion, or a finished report,
+export or download.
+
+Turning it on asks your browser for permission first. It only works while
+Gramps Connect is open in a tab. The switch used to be in the user menu.
+
 ## Tree preferences
 
 The **Family tree** tab of Preferences sets how this tree's dates, names
