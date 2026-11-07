@@ -122,14 +122,16 @@ used everywhere else in the app.
 
 ### Compact layout
 
-A **Compact** checkbox, next to the chart's instructions:
+A **Compact** checkbox, next to the chart's instructions, is on by
+default:
 
 - drops each card's photo,
 - puts birth and death dates beside the name instead of below it,
 - lists a sibling or children group as a vertical stack instead of side by
   side.
 
-This helps once a sibling row gets wide.
+This keeps a wide sibling row manageable. Uncheck it for the larger
+cards with photos.
 
 ## Exporting a chart
 
