@@ -222,6 +222,24 @@ still following the name: blank, the bare name, or a rebuilt title. A title
 you've typed yourself is left alone. The name itself stays just the place's
 own name, so automatic titles elsewhere don't repeat the enclosing places.
 
+#### Alternate names
+
+A place's **Details** list its **Alternate names**, which you can add,
+edit and remove. Each one has a name, a language (such as `en`, `fr` or
+`la`, or blank) and an optional date for when the name applied, e.g. an
+older name and the era it was used. The detail pane lists them under
+**Also known as**, and they're kept for search.
+
+Merging places and Wikidata's **Replace the name** add alternate names
+for you: a merge keeps the merged-away place's names, and a replaced name
+stays on as an alternate. That can leave near-duplicates, such as
+"Indianapolis" in two languages or old full-title names like
+"Indianapolis, Marion Co., IN", which you can now remove here.
+
+A title uses the primary name first, then these in order: the first one
+valid at the date, in the place format's language. See below for when an
+alternate name ends up in titles instead of the primary one.
+
 #### Fixing place name languages
 
 A title uses each place's first name in the place format's language, as
@@ -296,10 +314,6 @@ longitude 5.
 
 #### Still missing
 
-- Alternate names: a place's `alt_names` list is shown read-only, with no
-  way to add, edit or remove entries. Each entry is a name with its own
-  date and language, e.g. for recording an older name and the era it
-  applied.
 - Historical locations.
 - Code.
 
