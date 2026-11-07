@@ -227,7 +227,9 @@ own name, so automatic titles elsewhere don't repeat the enclosing places.
 A place's **Details** list its **Alternate names**, which you can add,
 edit and remove. Each one has a name, a language (such as `en`, `fr` or
 `la`, or blank) and an optional date for when the name applied, e.g. an
-older name and the era it was used. The detail pane lists them under
+older name and the era it was used. Each name sits in its own box with
+its language and date, so it's clear which date goes with which name. The
+detail pane lists them under
 **Also known as**, and they're kept for search.
 
 Merging places and Wikidata's **Replace the name** add alternate names
