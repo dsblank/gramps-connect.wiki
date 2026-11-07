@@ -166,8 +166,8 @@ whose date fits, and an undated one always fits.
 A place can't be put inside itself or inside a place that's already
 within it. If a place's title was still following its name and hierarchy,
 it's rebuilt for the new hierarchy. A title you typed yourself is kept,
-and places further down keep their stored titles until you use **Rebuild**
-on them (see below).
+and places further down keep their stored titles until you pick the built
+title in their own editor (see below).
 
 #### Place hierarchy
 
@@ -205,11 +205,15 @@ shows both. The Places table shows the stored title, and its search box
 matches it, so a search for "Marion" finds every place whose title says
 Marion County, and the list shows why each one matched.
 
-The **Rebuild** button on the Title field rewrites the title in the active
-place format (see **Preferences**) from the name and its enclosing places.
-Use it after moving a place into a different enclosing place, or for a
-title that predates the place's hierarchy. It's greyed out while the places
-list is still loading, and when the title is already up to date.
+When the title differs from the one the active place format (see
+**Preferences**) would build from the name and its enclosing places, two
+choices appear under the Title field: **Your title**, and **From the name
+and enclosing places**, each showing its full text. Pick either one, and
+switch back if you change your mind before saving. This comes up after a
+Wikidata lookup adds enclosing places to a place that already had a title,
+after moving a place into a different enclosing place, or for a title that
+predates the place's hierarchy. The choice doesn't appear while the places
+list is still loading, or when the two titles already match.
 
 Typing a new name rebuilds the title for you, as long as the title was
 still following the name: blank, the bare name, or a rebuilt title. A title
