@@ -214,8 +214,8 @@ Wikidata lookup adds enclosing places to a place that already had a title,
 after moving a place into a different enclosing place, for a title that
 predates the place's hierarchy, or for a place saved with no title at all
 (**Your title** then says so, and the Places list shows just its name). The
-choice doesn't appear while the places
-list is still loading, or when the two titles already match.
+choice appears once the place's enclosing places have loaded, and not at
+all when the two titles already match.
 
 Typing a new name rebuilds the title for you, as long as the title was
 still following the name: blank, the bare name, or a rebuilt title. A title
