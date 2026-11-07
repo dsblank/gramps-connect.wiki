@@ -169,6 +169,19 @@ it's rebuilt for the new hierarchy. A title you typed yourself is kept,
 and places further down keep their stored titles until you use **Rebuild**
 on them (see below).
 
+#### Place hierarchy
+
+When a place sits more than one level deep, the side panel shows a
+**Place hierarchy** tree above the **Enclosing places** list. It goes from
+the top-level place down to this one, indented one step per level, with
+each level's type next to its name, so you can check a whole chain such
+as country, state, county, city at a glance.
+
+Click any level to open that place, so you can move up the hierarchy one
+click at a time. The tree follows the first enclosing place at each
+level. A place with more than one enclosing place shows only that first
+branch here, and the full list stays in **Enclosing places** below.
+
 #### Place types
 
 Each level's Type field is guessed from Wikidata too, from a table of
