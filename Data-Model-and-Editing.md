@@ -211,8 +211,10 @@ choices appear under the Title field: **Your title**, and **From the name
 and enclosing places**, each showing its full text. Pick either one, and
 switch back if you change your mind before saving. This comes up after a
 Wikidata lookup adds enclosing places to a place that already had a title,
-after moving a place into a different enclosing place, or for a title that
-predates the place's hierarchy. The choice doesn't appear while the places
+after moving a place into a different enclosing place, for a title that
+predates the place's hierarchy, or for a place saved with no title at all
+(**Your title** then says so, and the Places list shows just its name). The
+choice doesn't appear while the places
 list is still loading, or when the two titles already match.
 
 Typing a new name rebuilds the title for you, as long as the title was
