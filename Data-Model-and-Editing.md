@@ -131,7 +131,7 @@ type. Leaving the box empty saves the link as Unknown, Gramps' own default.
 
 ### Choosing a type
 
-The **Type** field of a place, event, note or repository is a
+The **Type** field of a place, event, note, repository or attribute is a
 select-or-enter box, marked with the same up-and-down arrow as other
 dropdowns. Clicking it lists Gramps' built-in types (Country,
 State, County, City, … for a place), then any custom types already used
@@ -142,6 +142,12 @@ When you leave the field, a spelling that differs only in capitals or
 spaces snaps to the existing one, so "county" becomes "County" instead of
 a second, near-duplicate custom type. The Type boxes on the Wikidata
 lookup's confirmation screen work the same way.
+
+An attribute's type works the same way too. People, families, events and
+media share Gramps' built-in attribute types (Age, Cause, Nickname,
+Occupation, …), and **Used in this tree** lists only the custom types
+already used on that kind of record. Sources and citations have their own
+attribute types.
 
 ## What's fully editable today
 
@@ -564,15 +570,15 @@ why delete dialogs say "This cannot be undone from here." See
 
 ## Cross-cutting gaps
 
-### Some GrampsType fields are still free text
+### Some type dropdowns don't take custom values
 
-Place, event, note and repository types suggest built-in and in-use types
-(see [Choosing a type](#choosing-a-type)). Family's relationship type and
-a name's type and origin have a dropdown of Gramps' built-in values, and a
-web link's type suggests its built-in types while still taking your own
-label (see [Web link types](#web-link-types)). Other GrampsType fields, an
-attribute's type among them, are plain text, without suggestions or
-validation yet.
+Place, event, note, repository and attribute types suggest built-in and
+in-use types and take your own (see [Choosing a type](#choosing-a-type)),
+and so does a web link's type (see [Web link types](#web-link-types)).
+A family's relationship type, a name's type and origin, a child's
+relationship to each parent, an event reference's role and a repository
+reference's media type are dropdowns of Gramps' built-in values only, so a
+custom value can't be entered there yet.
 
 ### Concurrent edits are caught, not merged
 
