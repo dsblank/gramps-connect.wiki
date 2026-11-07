@@ -97,6 +97,10 @@ it up with the real terrain. Each image overlay has its own opacity and
 stacking order, which decides which one sits on top when several overlap,
 like an old county map layered under a more detailed township survey.
 
+A newly added image starts out named after its own media description, the
+name the Overlays panel lists it under. Change or clear it in the
+overlay's name box.
+
 ### The Overlays panel
 
 Once saved, a live panel on the map lists every overlay, drawn region and
