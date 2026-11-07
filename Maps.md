@@ -226,6 +226,13 @@ Ticking it gives the place Wikidata's name and a fresh title in the active
 place format. The old name isn't lost: it's kept as an alternative name, so
 it still shows up in search and in the place's names list.
 
+The new name takes the old name's language (usually none) rather than
+Wikidata's, so titles show it instead of the old one. Wikidata's name is
+also kept as an alternative name in its own language. Places replaced
+before this worked that way can be fixed with **Tools > Fix Place Name
+Languages…** (see
+[Data Model and Editing](Data-Model-and-Editing#fixing-place-name-languages)).
+
 ### Outlines from Wikidata
 
 A checkbox on the confirmation screen (on by default) also fetches an

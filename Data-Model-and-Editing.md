@@ -222,6 +222,25 @@ still following the name: blank, the bare name, or a rebuilt title. A title
 you've typed yourself is left alone. The name itself stays just the place's
 own name, so automatic titles elsewhere don't repeat the enclosing places.
 
+#### Fixing place name languages
+
+A title uses each place's first name in the place format's language, as
+Gramps desktop does, starting with the primary name. A place whose primary
+name has a different language than one of its alternate names shows the
+alternate one in titles instead. Earlier versions of Wikidata's **Replace
+the name** left places like that: the new name got Wikidata's language
+("en"), and the old name, kept with no language, kept winning.
+
+**Tools > Fix Place Name Languages…** finds those places and lists what it
+would change before changing anything. It gives each primary name the
+place format's language. It also rebuilds stored titles that were
+following the old names, including titles of places further down that
+include a fixed place's name. A title you wrote yourself is left alone.
+
+Each place is saved separately, so any one of them can be undone from its
+**History**. Places changed by someone else after the list was shown keep
+those changes.
+
 #### Adding a new place
 
 A brand-new place's editor asks up front whether to add it manually or
