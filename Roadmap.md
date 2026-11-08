@@ -42,9 +42,6 @@ merges client-side instead) — see
   [GOQL](GOQL) depend on) already does real SQL pushdown via a different
   code path; whether that supersedes fixing the older endpoint is still an
   open question.
-- A full object-model UI redesign, a proper design system, and
-  search-as-navigation are all directions being considered, not yet
-  scoped.
 
 ## Feature ideas and backlog
 

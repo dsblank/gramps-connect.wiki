@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dd86aec0bc9c -->
+<!-- translated-from-sha: 075e96a54245 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [Français](Roadmap.fr) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -46,9 +46,6 @@ behalve Label (dat in plaats daarvan aan de clientzijde samenvoegt) — zie
   Connect en [GOQL](GOQL.nl) afhankelijk zijn) doet via een ander codepad al
   echte SQL-pushdown; of dat het repareren van het oudere endpoint
   overbodig maakt, is nog een open vraag.
-- Een volledig herontwerp van de gebruikersinterface van het
-  objectmodel, een echt designsysteem en zoeken-als-navigatie zijn allemaal
-  richtingen die worden overwogen, maar nog niet zijn uitgewerkt.
 
 ## Ideeën voor functies en backlog <a id="feature-ideas-and-backlog"></a>
 

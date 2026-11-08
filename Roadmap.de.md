@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dd86aec0bc9c -->
+<!-- translated-from-sha: 075e96a54245 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Español](Roadmap.es) · [Français](Roadmap.fr) · [Nederlands](Roadmap.nl) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -49,9 +49,6 @@ unterstützt (das stattdessen clientseitig zusammenführt) — siehe
   abhängen) macht bereits echtes SQL-Pushdown über einen anderen
   Codepfad; ob das die Reparatur des älteren Endpunkts überflüssig
   macht, ist noch eine offene Frage.
-- Eine vollständige Neugestaltung der Objektmodell-Oberfläche, ein
-  richtiges Designsystem und Suche-als-Navigation sind allesamt in
-  Erwägung gezogene Richtungen, noch nicht eingeplant.
 
 ## Funktionsideen und Rückstand <a id="feature-ideas-and-backlog"></a>
 

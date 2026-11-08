@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dd86aec0bc9c -->
+<!-- translated-from-sha: 075e96a54245 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Français](Roadmap.fr) · [Nederlands](Roadmap.nl) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -46,9 +46,6 @@ excepto Etiqueta (que se fusiona en el cliente); véase
   [GOQL](GOQL.es)), ya delega realmente en SQL por otra ruta de código; si
   eso hace innecesario corregir el endpoint antiguo sigue siendo una
   cuestión abierta.
-- Un rediseño completo de la interfaz del modelo de objetos, un sistema de
-  diseño propiamente dicho y la búsqueda como forma de navegación son
-  direcciones que se están considerando, aún sin definir.
 
 ## Ideas de funciones y pendientes <a id="feature-ideas-and-backlog"></a>
 

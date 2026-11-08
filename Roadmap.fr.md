@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dd86aec0bc9c -->
+<!-- translated-from-sha: 075e96a54245 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [Nederlands](Roadmap.nl) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -49,9 +49,6 @@ sauf Étiquette (qui fusionne côté client à la place) — voir
   Connect et [GOQL](GOQL.fr)) fait déjà du vrai SQL pushdown via un chemin
   de code différent ; la question de savoir si cela rend inutile la
   correction de l'ancien endpoint reste ouverte.
-- Une refonte complète de l'interface du modèle d'objets, un véritable
-  système de design, et la recherche-comme-navigation sont toutes des
-  directions envisagées, pas encore planifiées.
 
 ## Idées de fonctionnalités et arriéré <a id="feature-ideas-and-backlog"></a>
 
