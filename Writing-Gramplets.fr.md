@@ -145,7 +145,7 @@ d'un événement.
 ```python
 born_and_died_same_place = people(
     "birth.place.title == death.place.title and birth.place.title is not None",
-    order=[{"column": "surname", "direction": "asc"}],
+    order=["surname"],
     limit=50,
 )
 ```

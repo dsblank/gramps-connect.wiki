@@ -51,6 +51,25 @@ when the field you're filtering on isn't one you're displaying.
 No `await` is needed, even though this is a real network call under the
 hood. It's inserted for you automatically.
 
+### Sorting results
+
+`order=` is a list of columns, most significant first. A leading `-`
+sorts that column from highest to lowest:
+
+```python
+recent = people(order=["-change"], limit=10)
+by_name = people(order=["surname", "given_name"])
+oldest_first = people("birth.date.sortval > 0", order=["birth.date.sortval"])
+```
+
+A column can be anything `what=` accepts, including a path across a
+relationship like `birth.date.sortval`. Sorting by a field inside a record
+is slower on a large tree than sorting by a name or ID, so narrow the
+results with `where=` first.
+
+Gramplets written with the older `{"column": ..., "direction": ...}` form
+still work.
+
 ### Where lookups can go
 
 Lookups (`people()`, `get_object()`, `count()`, `db.…` and the rest) work
@@ -131,7 +150,7 @@ person's birth event, a family's father, an event's place.
 ```python
 born_and_died_same_place = people(
     "birth.place.title == death.place.title and birth.place.title is not None",
-    order=[{"column": "surname", "direction": "asc"}],
+    order=["surname"],
     limit=50,
 )
 ```
