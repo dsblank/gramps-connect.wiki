@@ -299,33 +299,65 @@ built-in rules. Each list gets the ones that make sense for that type:
 - **with attributes**, on People, Families, Events, Sources, Citations
   and Media
 
-#### Event and Place rules
+#### Rules for each type
 
-Events and Places also have most of the desktop app's own rules for those
-types, with a value to fill in:
+Every list except People and Families also has most of the desktop app's
+own rules for its type, with a value to fill in:
 
 - **Events:** Event type is, Event date between, Description contains,
   Has attribute (an attribute type and part of its value)
 - **Places:** Place type is, Name contains (the place's own name or an
   alternative name), Code contains, Places without coordinates
-- **Both:** Gramps ID is, Gramps ID matches a regular expression, Changed
-  since, Number of references (more than, fewer than or exactly a count),
-  Notes contain text, Notes match a regular expression, Has a note of type,
-  Has a citation with confidence at least
+- **Sources:** Title, Author, Abbreviation or Publication info contains,
+  Number of repositories, Repository call number contains, Has attribute
+- **Citations:** Volume/Page contains, Confidence at least, Date between,
+  Source's Gramps ID is or matches a regular expression, Source title or
+  author contains, Has attribute
+- **Media:** Title, Media type or Path contains, Date between, Has
+  attribute, Cites the source with Gramps ID, Has a citation with
+  Volume/Page containing
+- **Repositories:** Name contains, Repository type is, Address contains,
+  Web address contains
+- **Notes:** Text contains, Text matches a regular expression, Note type is
 
-A type value (event, place, note or attribute type) offers Gramps'
-standard types as you type, and also takes the name of a custom type.
-Text and regular-expression matches ignore upper and lower case, as in
-the desktop app. **Changed since** takes a date like 2024-05-01, with an
-optional time like 2024-05-01 14:30, in your own time zone.
+#### Rules shared by those lists
 
-A few desktop rules work differently here. **Event date between** is a
-plain date range, where the desktop's date rule also counts "about" and
-"before" dates as overlapping. **Name contains** doesn't search the full
-place title built from the places that enclose it.
+Those seven lists also share these rules:
 
-The other lists' type-specific rules aren't here yet. Until they are,
-you can write your own as Custom Rules.
+- **Gramps ID is**, **Gramps ID matches a regular expression**,
+  **Changed since** and **Number of references** (more than, fewer than
+  or exactly a count), on all seven
+- **Notes contain text**, **Notes match a regular expression** and **Has a
+  note of type**, on all but Notes
+- **Has a citation with confidence at least**, on Events, Places and Media
+
+#### Filling in values
+
+A type value (event, place, note, repository or attribute type) offers
+Gramps' standard types as you type, and also takes the name of a custom
+type. Source and citation attributes are always custom in Gramps, so just
+type the name. Text and regular-expression matches ignore upper and lower
+case, as in the desktop app. **Changed since** takes a date like
+2024-05-01, with an optional time like 2024-05-01 14:30, in your own time
+zone.
+
+#### Differences from the desktop app
+
+A few desktop rules work differently here:
+
+- The **date between** rules use a plain date range. The desktop's date
+  rule also counts "about" and "before" dates as overlapping.
+- **Name contains** for Places doesn't search the full place title built
+  from the places that enclose it.
+- **Address contains** for Repositories looks in each part of an address
+  (street, city, country, ...) separately, so text that runs across two
+  parts, like "Main St, Springfield", won't match.
+- **Source's Gramps ID is** for Citations finds what it says. The same
+  rule in the desktop app (Gramps 6.0) never matches anything.
+
+People have their own rules, described above. Families so far have only
+the basic set. The remaining desktop rules for both aren't here yet;
+until they are, you can write your own as Custom Rules.
 
 #### When there are no rules to pick
 
