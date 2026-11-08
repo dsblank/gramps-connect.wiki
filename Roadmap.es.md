@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 85deb9c1dc16 -->
+<!-- translated-from-sha: cad1a52b5713 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Français](Roadmap.fr) · [Nederlands](Roadmap.nl) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -27,11 +27,6 @@ excepto Etiqueta (que se fusiona en el cliente); véase
   memoria/Redis, separado de la ruta de sincronización duradera basada en
   el historial de transacciones que se describe en
   [Arquitectura](Architecture.es#live-sync).
-- **Autenticación/permisos.** `app/` tiene un formulario de inicio de
-  sesión mínimo que usa credenciales reales (nada fijo en el código fuera
-  de la [versión de escritorio](Installing.es)), pero todavía no gestiona la
-  rotación de tokens de actualización ni su caducidad. La clase `Auth` de
-  gramps-web es la referencia que se está siguiendo.
 - **La experiencia de fusión/conflictos** ante ediciones realmente
   simultáneas del mismo objeto es una cuestión de diseño abierta, aún sin
   resolver; el entorno de prueba `dev-fixtures/layer3-sync/` (véase

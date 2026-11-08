@@ -26,10 +26,6 @@ merges client-side instead) — see
   planned as a deliberately ephemeral, in-memory/Redis mechanism, kept
   separate from the durable transaction-history sync path described in
   [Architecture](Architecture#live-sync).
-- **Auth/permissions.** `app/` has a minimal login form using real
-  credentials (nothing hardcoded outside the [desktop build](Installing)),
-  but no refresh-token rotation or expiry handling yet. gramps-web's own
-  `Auth` class is the reference being built against.
 - **Merge/conflict UX** for genuinely concurrent edits to the same
   object is an open design question, not yet resolved — the
   `dev-fixtures/layer3-sync/` fixture (see [Development](Development#dev-fixtures))

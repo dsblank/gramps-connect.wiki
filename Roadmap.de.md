@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 85deb9c1dc16 -->
+<!-- translated-from-sha: cad1a52b5713 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Español](Roadmap.es) · [Français](Roadmap.fr) · [Nederlands](Roadmap.nl) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -28,11 +28,6 @@ unterstützt (das stattdessen clientseitig zusammenführt) — siehe
   als bewusst kurzlebiger, speicherinterner/Redis-Mechanismus geplant,
   getrennt vom dauerhaften Transaktionsverlauf-Synchronisierungsweg,
   der in [Architektur](Architecture.de#live-sync) beschrieben ist.
-- **Auth/Berechtigungen.** `app/` hat ein minimales Login-Formular mit
-  echten Zugangsdaten (nichts fest codiert außerhalb der
-  [Desktop-Version](Installing.de)), aber noch keine Refresh-Token-Rotation
-  oder Ablaufbehandlung. Die eigene `Auth`-Klasse von gramps-web ist die
-  Referenz, gegen die entwickelt wird.
 - **Merge-/Konflikt-UX** für wirklich gleichzeitige Bearbeitungen
   desselben Objekts ist eine offene Designfrage, noch nicht gelöst — die
   Fixture `dev-fixtures/layer3-sync/` (siehe

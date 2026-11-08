@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 85deb9c1dc16 -->
+<!-- translated-from-sha: cad1a52b5713 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [Nederlands](Roadmap.nl) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -28,12 +28,6 @@ sauf Étiquette (qui fusionne côté client à la place) — voir
   mémoire/Redis, gardé séparé du chemin durable de synchronisation par
   historique de transactions décrit dans
   [Architecture](Architecture.fr#live-sync).
-- **Authentification/permissions.** `app/` a un formulaire de connexion
-  minimal utilisant de vraies informations d'identification (rien de
-  fixé en dur en dehors de la [version pour ordinateur](Installing.fr)),
-  mais pas encore de rotation de jeton de rafraîchissement ni de
-  gestion d'expiration. La propre classe `Auth` de gramps-web est la
-  référence par rapport à laquelle c'est construit.
 - **UX de fusion/conflit** pour des modifications réellement
   concurrentes du même objet est une question de conception ouverte,
   pas encore résolue — la fixture `dev-fixtures/layer3-sync/` (voir

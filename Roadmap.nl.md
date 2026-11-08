@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 85deb9c1dc16 -->
+<!-- translated-from-sha: cad1a52b5713 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [Français](Roadmap.fr) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -28,11 +28,6 @@ behalve Label (dat in plaats daarvan aan de clientzijde samenvoegt) — zie
   gescheiden gehouden van het duurzame synchronisatiepad via de
   transactiegeschiedenis dat in [Architectuur](Architecture.nl#live-sync)
   wordt beschreven.
-- **Authenticatie/rechten.** `app/` heeft een minimaal inlogformulier met
-  echte inloggegevens (niets hardgecodeerd buiten de
-  [desktopversie](Installing.nl)), maar nog geen rotatie van refresh-tokens
-  of afhandeling van verlopen tokens. De eigen klasse `Auth` van
-  gramps-web is de referentie waartegen wordt gebouwd.
 - **UX voor samenvoegen/conflicten** bij echt gelijktijdige bewerkingen
   van hetzelfde object is een open ontwerpvraag die nog niet is opgelost
   — de fixture `dev-fixtures/layer3-sync/` (zie

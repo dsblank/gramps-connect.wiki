@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 85deb9c1dc16 -->
+<!-- translated-from-sha: cad1a52b5713 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [Français](Roadmap.fr) · [Nederlands](Roadmap.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -16,7 +16,6 @@ Gramps Connect 正在积极开发中。本页如实说明哪些功能尚未实�
 ## 架构与产品方向 <a id="architecture-and-product-direction"></a>
 
 - **在线状态层**（谁正在查看或编辑什么）计划实现为一种刻意保持短暂的内存/Redis 机制，与[架构](Architecture.zh_CN#live-sync)中描述的持久化事务历史同步路径分开。
-- **认证/权限。** `app/` 有一个使用真实凭据的最简登录表单（除[桌面版](Installing.zh_CN)外没有任何硬编码），但还没有刷新令牌轮换或过期处理。正在参照 gramps-web 自己的 `Auth` 类来实现。
 - 对同一对象真正并发编辑时的**合并/冲突体验**是一个尚未解决的开放设计问题——`dev-fixtures/layer3-sync/` 测试环境（见[开发](Development.zh_CN#dev-fixtures)）正是为测试这种场景而存在的。现在保存时会检测记录在编辑表单打开后是否已在服务器上被修改，并拒绝覆盖它（见[数据模型与编辑](Data-Model-and-Editing.zh_CN#cross-cutting-gaps)），但这只是冲突*检测*，而不是解决——仍然无法并排查看两个版本或合并它们。
 - **`gramps-web-api` 的筛选下推缺口**：较旧的 `GrampsObjectsResource.get()` 端点仍然会无条件地加载所有对象，然后才应用 `filter`/`rules`/`gql`/`oql`——这是超大家谱上的一个已知性能问题。较新的 `ObjectQueryResource` 端点（Gramps Connect 自己的 `/query/` 端点和 [GOQL](GOQL.zh_CN) 所依赖的端点）已经通过另一条代码路径实现了真正的 SQL 下推；它是否能取代对旧端点的修复，仍是一个悬而未决的问题。
 - 对象模型界面的全面重新设计、一套正式的设计系统，以及“搜索即导航”，都是正在考虑但尚未确定范围的方向。
