@@ -354,13 +354,22 @@ Add one with "+ Add alternate location", fill in any of its fields, and
 remove it with "−". It's the same list as Gramps desktop's Alternate
 Locations tab, so changes show up there too.
 
-## What's partially editable, by type
-
 ### Note
 
-Missing: the format flag (Flowed/Formatted). A note Gramps marks as
-Formatted is shown in a fixed-width font, but the flag itself can't be
-changed here.
+Every Note field is editable: its text and formatting, type, privacy,
+tags, and whether it's preformatted.
+
+### Preformatted notes
+
+The Preformatted switch in the note editor is the same setting as
+Gramps desktop's Preformatted checkbox. Turn it on for a note laid out
+with spaces and tabs, such as a census transcription set out as a table.
+Gramps then keeps that spacing in reports instead of re-flowing the text.
+
+While it's on, the editor uses a fixed-width font and doesn't wrap long
+lines, so columns line up as you type, the same way the note is shown on
+its record. The Tab key types a tab instead of moving to the next field;
+Shift+Tab still moves back out of the editor.
 
 ### Formatting a note
 
@@ -405,6 +414,8 @@ character.
 The picture is stored the way Gramps Web stores it: as a link to the
 media object, so Gramps desktop shows it as a link. Clicking a picture in
 a note opens its media record.
+
+## What's partially editable, by type
 
 ### Media
 

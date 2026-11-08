@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4d949068fc27 -->
+<!-- translated-from-sha: dd86aec0bc9c -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [Français](Roadmap.fr) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -12,8 +12,8 @@ nodig hebt, of om een plek te kiezen om bij te dragen.
 
 ## Grootste hiaten vandaag <a id="biggest-gaps-today"></a>
 
-- **Bewerken is nog niet volledig.** Bij Notitie ontbreekt nog
-  de opmaakvlag (doorlopend/opgemaakt). Zie
+- **Bewerken is nog niet volledig.** LDS-wijdingen bij personen
+  en gezinnen zijn nog alleen-lezen. Zie
   [Datamodel en bewerken](Data-Model-and-Editing.nl) voor het volledige
   overzicht per type.
 

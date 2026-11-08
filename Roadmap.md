@@ -11,8 +11,8 @@ picking somewhere to contribute.
 
 ## Biggest gaps today
 
-- **Editing coverage isn't complete.** Note is still missing its
-  format flag (Flowed/Formatted). See
+- **Editing coverage isn't complete.** LDS ordinances on people
+  and families are still read-only. See
   [Data Model and Editing](Data-Model-and-Editing) for the full,
   type-by-type breakdown.
 

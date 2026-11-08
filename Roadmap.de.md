@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4d949068fc27 -->
+<!-- translated-from-sha: dd86aec0bc9c -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Español](Roadmap.es) · [Français](Roadmap.fr) · [Nederlands](Roadmap.nl) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,8 +13,8 @@ Mitwirken auszusuchen.
 
 ## Größte Lücken heute <a id="biggest-gaps-today"></a>
 
-- **Die Bearbeitungsabdeckung ist nicht vollständig.** Bei Note fehlt
-  noch das Formatkennzeichen (Fließtext/Formatiert). Siehe
+- **Die Bearbeitungsabdeckung ist nicht vollständig.** HLT-Verordnungen
+  bei Personen und Familien sind noch schreibgeschützt. Siehe
   [Datenmodell und Bearbeitung](Data-Model-and-Editing.de) für die
   vollständige Aufschlüsselung nach Typ.
 

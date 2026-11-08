@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4d949068fc27 -->
+<!-- translated-from-sha: dd86aec0bc9c -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [Nederlands](Roadmap.nl) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -12,8 +12,9 @@ ce dont vous avez besoin, ou pour choisir où contribuer.
 
 ## Plus grandes lacunes aujourd'hui <a id="biggest-gaps-today"></a>
 
-- **La couverture d'édition n'est pas complète.** Il manque encore
-  à Note son indicateur de format (fluide/formaté). Voir
+- **La couverture d'édition n'est pas complète.** Les ordonnances
+  des Saints des Derniers Jours des personnes et des familles sont encore en
+  lecture seule. Voir
   [Modèle de données et édition](Data-Model-and-Editing.fr) pour la
   répartition complète, type par type.
 
