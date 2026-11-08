@@ -61,6 +61,25 @@ blocked them for this site (allow them in the browser's site settings,
 then turn the switch on again), or the page isn't on a secure `https://`
 connection, where browsers don't offer them at all.
 
+### Saving, loading and resetting your settings
+
+At the bottom of the **General** tab, **Settings in this browser** has
+three buttons. **Download settings** saves your settings in this browser
+to a `.json` file. **Load settings…** reads such a file back, for example
+to set up a second computer the same way. **Reset settings…** puts
+everything back to how it was when you first opened Gramps Connect.
+
+The file covers light/dark mode, language, notifications, column widths
+and pane sizes, where the map and floating windows were, your External
+Search sites, chart export choices, which views show each Gramplet, your
+home person and any unsent blog post draft. It doesn't include your
+sign-in, your Visited history, or the family tree's own preferences on the
+**Family tree** tab, which are kept on the server.
+
+Loading adds to what you have: a setting that isn't in the file stays as
+it is. Both Load and Reset ask before changing anything, then reload the
+page so every setting takes effect; you stay signed in.
+
 ## Tree preferences
 
 The **Family tree** tab of Preferences sets how this tree's dates, names

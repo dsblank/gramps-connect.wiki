@@ -34,18 +34,36 @@ with the current token, so waking the computer doesn't leave parts of
 the page failed.
 
 **`localStorage`** holds UI preferences, and — unlike the auth tokens —
-**none of it is cleared on logout**:
+**none of it is cleared on logout**.
+
+Every key, in both storages, is defined in one file,
+`app/src/store/storageKeys.ts`, and follows one pattern:
+`gramps-connect:<camelCaseName>`, with `:`-separated parts for keys built
+at runtime (`gramps-connect:blogDraft:<treeId>:<username>`). A test fails
+if any other file spells out a key, so a new one has to be added there and
+marked as either a setting (covered by Preferences' Download / Load /
+Reset settings) or excluded (sign-in, per-tab state, Visited history).
+Mantine's light/dark choice is moved there too, as
+`gramps-connect:colorScheme`.
+
+Some examples:
 
 | Key | Scope | File |
 |---|---|---|
-| `gramps-connect_home_person` | per-tree (keyed by `getTreeId()`) | `app/src/store/homePersonPreference.ts` |
-| `gramps-connect_column_widths` | global | `app/src/store/columnWidths.ts` |
-| `gramps-connect_tree_manual_expand` | global | `app/src/store/treeExpandPreference.ts` |
-| `gramps-connect_aside_widths` | global | `app/src/App.tsx` |
-| `gramps-connect:map-viewport` | global | `app/src/components/visuals/MapCanvas.tsx` |
-| `gramps-connect_browser_notifications_enabled` | global | `app/src/store/browserNotifications.ts` |
+| `gramps-connect:homePerson` | per-tree (keyed by `getTreeId()`) | `app/src/store/homePersonPreference.ts` |
+| `gramps-connect:columnWidths` | global | `app/src/store/columnWidths.ts` |
+| `gramps-connect:treeManualExpand` | global | `app/src/store/treeExpandPreference.ts` |
+| `gramps-connect:asideWidths` | global | `app/src/App.tsx` |
+| `gramps-connect:mapViewport` | global | `app/src/components/visuals/MapCanvas.tsx` |
+| `gramps-connect:browserNotifications` | global | `app/src/store/browserNotifications.ts` |
 
-None of these are namespaced by user, and only `home_person` is namespaced
+Older versions used mixed names (`gramps-connect_column_widths`,
+`gramps-connect.lang`, `mantine-color-scheme-value`, ...).
+`app/src/store/storageMigration.ts` moves them to the new names once, at
+startup, before anything reads them, including the sign-in keys, so
+nobody is signed out by the upgrade.
+
+None of these are namespaced by user, and only `homePerson` is namespaced
 by tree. Practical effect: on a shared machine, the next person to log in
 (even into a different tree, for the global keys) inherits the previous
 user's column widths, pane sizes, map viewport, and notification toggle —

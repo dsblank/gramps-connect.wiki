@@ -19,14 +19,14 @@
 
 | 键 | 作用范围 | 文件 |
 |---|---|---|
-| `gramps-connect_home_person` | 按家谱（以 `getTreeId()` 为键） | `app/src/store/homePersonPreference.ts` |
-| `gramps-connect_column_widths` | 全局 | `app/src/store/columnWidths.ts` |
-| `gramps-connect_tree_manual_expand` | 全局 | `app/src/store/treeExpandPreference.ts` |
-| `gramps-connect_aside_widths` | 全局 | `app/src/App.tsx` |
-| `gramps-connect:map-viewport` | 全局 | `app/src/components/visuals/MapCanvas.tsx` |
-| `gramps-connect_browser_notifications_enabled` | 全局 | `app/src/store/browserNotifications.ts` |
+| `gramps-connect:homePerson` | 按家谱（以 `getTreeId()` 为键） | `app/src/store/homePersonPreference.ts` |
+| `gramps-connect:columnWidths` | 全局 | `app/src/store/columnWidths.ts` |
+| `gramps-connect:treeManualExpand` | 全局 | `app/src/store/treeExpandPreference.ts` |
+| `gramps-connect:asideWidths` | 全局 | `app/src/App.tsx` |
+| `gramps-connect:mapViewport` | 全局 | `app/src/components/visuals/MapCanvas.tsx` |
+| `gramps-connect:browserNotifications` | 全局 | `app/src/store/browserNotifications.ts` |
 
-这些键都没有按用户划分命名空间，只有 `home_person` 按家谱划分。实际影响是：在一台共用的电脑上，下一个登录的人（对于全局键而言，即使登录的是另一棵家谱）会继承上一个用户的列宽、窗格大小、地图视口和通知开关——如果是同一棵家谱，还会继承其主人翁选择。不会暴露任何敏感信息（这里没有家谱数据或凭据，只有显示偏好），但这是用户可能注意到并询问的真实行为。
+这些键都没有按用户划分命名空间，只有 `homePerson` 按家谱划分。实际影响是：在一台共用的电脑上，下一个登录的人（对于全局键而言，即使登录的是另一棵家谱）会继承上一个用户的列宽、窗格大小、地图视口和通知开关——如果是同一棵家谱，还会继承其主人翁选择。不会暴露任何敏感信息（这里没有家谱数据或凭据，只有显示偏好），但这是用户可能注意到并询问的真实行为。
 
 如果将来需要按用户隔离，修复方法与 `homePersonPreference.ts` 已用于按家谱划分的模式相同——用用户 id（或用户名）代替家谱 id 作为存储对象的键，或在家谱 id 之外再加上它。
 

@@ -41,15 +41,15 @@ authenticatietokens — **wordt niets daarvan gewist bij uitloggen**:
 
 | Sleutel | Bereik | Bestand |
 |---|---|---|
-| `gramps-connect_home_person` | per stamboom (met `getTreeId()` als sleutel) | `app/src/store/homePersonPreference.ts` |
-| `gramps-connect_column_widths` | globaal | `app/src/store/columnWidths.ts` |
-| `gramps-connect_tree_manual_expand` | globaal | `app/src/store/treeExpandPreference.ts` |
-| `gramps-connect_aside_widths` | globaal | `app/src/App.tsx` |
-| `gramps-connect:map-viewport` | globaal | `app/src/components/visuals/MapCanvas.tsx` |
-| `gramps-connect_browser_notifications_enabled` | globaal | `app/src/store/browserNotifications.ts` |
+| `gramps-connect:homePerson` | per stamboom (met `getTreeId()` als sleutel) | `app/src/store/homePersonPreference.ts` |
+| `gramps-connect:columnWidths` | globaal | `app/src/store/columnWidths.ts` |
+| `gramps-connect:treeManualExpand` | globaal | `app/src/store/treeExpandPreference.ts` |
+| `gramps-connect:asideWidths` | globaal | `app/src/App.tsx` |
+| `gramps-connect:mapViewport` | globaal | `app/src/components/visuals/MapCanvas.tsx` |
+| `gramps-connect:browserNotifications` | globaal | `app/src/store/browserNotifications.ts` |
 
 Geen van deze heeft een naamruimte per gebruiker, en alleen
-`home_person` heeft er een per stamboom. Praktisch gevolg: op een
+`homePerson` heeft er een per stamboom. Praktisch gevolg: op een
 gedeelde computer erft de volgende persoon die inlogt (zelfs in een
 andere stamboom, voor de globale sleutels) de kolombreedtes,
 paneelgroottes, het kaartbeeld en de meldingsschakelaar van de vorige

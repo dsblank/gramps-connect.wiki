@@ -42,15 +42,15 @@ Auth-Token — **nichts davon wird bei der Abmeldung gelöscht**:
 
 | Schlüssel | Geltungsbereich | Datei |
 |---|---|---|
-| `gramps-connect_home_person` | pro Stammbaum (geschlüsselt nach `getTreeId()`) | `app/src/store/homePersonPreference.ts` |
-| `gramps-connect_column_widths` | global | `app/src/store/columnWidths.ts` |
-| `gramps-connect_tree_manual_expand` | global | `app/src/store/treeExpandPreference.ts` |
-| `gramps-connect_aside_widths` | global | `app/src/App.tsx` |
-| `gramps-connect:map-viewport` | global | `app/src/components/visuals/MapCanvas.tsx` |
-| `gramps-connect_browser_notifications_enabled` | global | `app/src/store/browserNotifications.ts` |
+| `gramps-connect:homePerson` | pro Stammbaum (geschlüsselt nach `getTreeId()`) | `app/src/store/homePersonPreference.ts` |
+| `gramps-connect:columnWidths` | global | `app/src/store/columnWidths.ts` |
+| `gramps-connect:treeManualExpand` | global | `app/src/store/treeExpandPreference.ts` |
+| `gramps-connect:asideWidths` | global | `app/src/App.tsx` |
+| `gramps-connect:mapViewport` | global | `app/src/components/visuals/MapCanvas.tsx` |
+| `gramps-connect:browserNotifications` | global | `app/src/store/browserNotifications.ts` |
 
 Keiner davon ist nach Benutzer mit einem Namensraum versehen, und nur
-`home_person` nach Stammbaum. Praktischer Effekt: auf einem geteilten
+`homePerson` nach Stammbaum. Praktischer Effekt: auf einem geteilten
 Rechner erbt die nächste Person, die sich anmeldet (selbst in einem
 anderen Stammbaum, bei den globalen Schlüsseln), die Spaltenbreiten,
 Bereichsgrößen, den Kartenausschnitt und die Benachrichtigungs-

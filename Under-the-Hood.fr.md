@@ -44,14 +44,14 @@ n'est effacé à la déconnexion** :
 
 | Clé | Portée | Fichier |
 |---|---|---|
-| `gramps-connect_home_person` | par arbre (indexée par `getTreeId()`) | `app/src/store/homePersonPreference.ts` |
-| `gramps-connect_column_widths` | globale | `app/src/store/columnWidths.ts` |
-| `gramps-connect_tree_manual_expand` | globale | `app/src/store/treeExpandPreference.ts` |
-| `gramps-connect_aside_widths` | globale | `app/src/App.tsx` |
-| `gramps-connect:map-viewport` | globale | `app/src/components/visuals/MapCanvas.tsx` |
-| `gramps-connect_browser_notifications_enabled` | globale | `app/src/store/browserNotifications.ts` |
+| `gramps-connect:homePerson` | par arbre (indexée par `getTreeId()`) | `app/src/store/homePersonPreference.ts` |
+| `gramps-connect:columnWidths` | globale | `app/src/store/columnWidths.ts` |
+| `gramps-connect:treeManualExpand` | globale | `app/src/store/treeExpandPreference.ts` |
+| `gramps-connect:asideWidths` | globale | `app/src/App.tsx` |
+| `gramps-connect:mapViewport` | globale | `app/src/components/visuals/MapCanvas.tsx` |
+| `gramps-connect:browserNotifications` | globale | `app/src/store/browserNotifications.ts` |
 
-Aucune n'a d'espace de noms par utilisateur, et seule `home_person` en
+Aucune n'a d'espace de noms par utilisateur, et seule `homePerson` en
 a un par arbre. Effet pratique : sur une machine partagée, la
 prochaine personne à se connecter (même dans un arbre différent, pour
 les clés globales) hérite des largeurs de colonnes, tailles de

@@ -44,15 +44,15 @@ sesión**:
 
 | Clave | Alcance | Archivo |
 |---|---|---|
-| `gramps-connect_home_person` | por árbol (con clave `getTreeId()`) | `app/src/store/homePersonPreference.ts` |
-| `gramps-connect_column_widths` | global | `app/src/store/columnWidths.ts` |
-| `gramps-connect_tree_manual_expand` | global | `app/src/store/treeExpandPreference.ts` |
-| `gramps-connect_aside_widths` | global | `app/src/App.tsx` |
-| `gramps-connect:map-viewport` | global | `app/src/components/visuals/MapCanvas.tsx` |
-| `gramps-connect_browser_notifications_enabled` | global | `app/src/store/browserNotifications.ts` |
+| `gramps-connect:homePerson` | por árbol (con clave `getTreeId()`) | `app/src/store/homePersonPreference.ts` |
+| `gramps-connect:columnWidths` | global | `app/src/store/columnWidths.ts` |
+| `gramps-connect:treeManualExpand` | global | `app/src/store/treeExpandPreference.ts` |
+| `gramps-connect:asideWidths` | global | `app/src/App.tsx` |
+| `gramps-connect:mapViewport` | global | `app/src/components/visuals/MapCanvas.tsx` |
+| `gramps-connect:browserNotifications` | global | `app/src/store/browserNotifications.ts` |
 
 Ninguna de estas claves tiene espacio de nombres por usuario, y solo
-`home_person` lo tiene por árbol. Efecto práctico: en un equipo
+`homePerson` lo tiene por árbol. Efecto práctico: en un equipo
 compartido, la siguiente persona que inicie sesión (incluso en otro árbol,
 en el caso de las claves globales) hereda los anchos de columna, los
 tamaños de los paneles, la vista del mapa y la opción de notificaciones
