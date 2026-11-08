@@ -51,6 +51,35 @@ when the field you're filtering on isn't one you're displaying.
 No `await` is needed, even though this is a real network call under the
 hood. It's inserted for you automatically.
 
+### Where lookups can go
+
+Lookups (`people()`, `get_object()`, `count()`, `db.…` and the rest) work
+at the top level of your code, in list comprehensions, and in functions
+you define with `def` and call by name. A generator expression works too
+when it's passed straight to `any()`, `all()`, `sum()`, `min()`, `max()`,
+`sorted()`, `list()`, `set()`, `tuple()`, `dict()` or a `", ".join()`:
+
+```python
+if any(get_object("Person", h).gender == 0 for h in handles):
+    print("At least one woman")
+```
+
+A lookup can't go inside a lambda, a method of a class, a function with a
+decorator, a function that uses `yield`, or a function passed around as a
+value (such as `key=my_func`). If you try, the error names the lookup and
+the line, says which of these is the reason, and suggests what to write
+instead. Usually that means looking the data up first in a list
+comprehension, then using the results:
+
+```python
+found = [get_object("Person", h) for h in handles]
+found.sort(key=lambda p: p.gramps_id)
+```
+
+A generator expression that looks up data and is used anywhere else, such
+as saved in a variable and looped over later, stops with a note saying to
+use a list comprehension instead.
+
 ### Showing results
 
 - **`row(*values)`** adds one row to the table. Passing a whole

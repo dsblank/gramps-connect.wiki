@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dc56d3f0a41e -->
+<!-- translated-from-sha: 1d558e68e51c -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Writing-Gramplets) · [Deutsch](Writing-Gramplets.de) · [Français](Writing-Gramplets.fr) · [Nederlands](Writing-Gramplets.nl) · [简体中文](Writing-Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -55,6 +55,38 @@ muestre.
 
 No hace falta `await`, aunque por debajo es una llamada de red real. Se
 inserta automáticamente.
+
+### Dónde pueden ir las consultas <a id="where-lookups-can-go"></a>
+
+Las consultas (`people()`, `get_object()`, `count()`, `db.…` y las demás)
+funcionan en el nivel superior de su código, en las listas por comprensión
+y en las funciones que define con `def` y llama por su nombre. Una
+expresión generadora también funciona si se pasa directamente a `any()`,
+`all()`, `sum()`, `min()`, `max()`, `sorted()`, `list()`, `set()`,
+`tuple()`, `dict()` o a un `", ".join()`:
+
+```python
+if any(get_object("Person", h).gender == 0 for h in handles):
+    print("At least one woman")
+```
+
+Una consulta no puede ir dentro de una lambda, de un método de una clase,
+de una función con decorador, de una función que usa `yield` ni de una
+función que se pasa como valor (por ejemplo `key=my_func`). Si lo intenta,
+el error indica la consulta y la línea, explica cuál de estos casos es el
+motivo y sugiere qué escribir en su lugar. Normalmente eso significa
+obtener primero los datos en una lista por comprensión y luego usar los
+resultados:
+
+```python
+found = [get_object("Person", h) for h in handles]
+found.sort(key=lambda p: p.gramps_id)
+```
+
+Una expresión generadora que consulta datos y se usa en cualquier otro
+lugar, por ejemplo guardada en una variable y recorrida después, se
+detiene con una nota que indica usar una lista por comprensión en su
+lugar.
 
 ### Mostrar resultados <a id="showing-results"></a>
 

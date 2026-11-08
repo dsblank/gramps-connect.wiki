@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dc56d3f0a41e -->
+<!-- translated-from-sha: 1d558e68e51c -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Writing-Gramplets) · [Deutsch](Writing-Gramplets.de) · [Español](Writing-Gramplets.es) · [Français](Writing-Gramplets.fr) · [简体中文](Writing-Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -55,6 +55,37 @@ dat u toont.
 
 Er is geen `await` nodig, ook al is dit onder de motorkap een echte
 netwerkaanroep. Die wordt automatisch voor u ingevoegd.
+
+### Waar opvragingen kunnen staan <a id="where-lookups-can-go"></a>
+
+Opvragingen (`people()`, `get_object()`, `count()`, `db.…` en de rest)
+werken op het hoogste niveau van uw code, in list comprehensions en in
+functies die u met `def` definieert en bij naam aanroept. Een
+generatorexpressie werkt ook als die direct wordt doorgegeven aan `any()`,
+`all()`, `sum()`, `min()`, `max()`, `sorted()`, `list()`, `set()`,
+`tuple()`, `dict()` of een `", ".join()`:
+
+```python
+if any(get_object("Person", h).gender == 0 for h in handles):
+    print("At least one woman")
+```
+
+Een opvraging kan niet in een lambda staan, in een methode van een klasse,
+in een functie met een decorator, in een functie die `yield` gebruikt of in
+een functie die als waarde wordt doorgegeven (zoals `key=my_func`). Als u
+het toch probeert, noemt de foutmelding de opvraging en de regel, zegt
+welke van deze redenen het is en stelt voor wat u in plaats daarvan kunt
+schrijven. Meestal betekent dat: eerst de gegevens opvragen in een list
+comprehension en daarna de resultaten gebruiken:
+
+```python
+found = [get_object("Person", h) for h in handles]
+found.sort(key=lambda p: p.gramps_id)
+```
+
+Een generatorexpressie die gegevens opvraagt en ergens anders wordt
+gebruikt, bijvoorbeeld opgeslagen in een variabele en later doorlopen,
+stopt met een opmerking dat u beter een list comprehension kunt gebruiken.
 
 ### Resultaten tonen <a id="showing-results"></a>
 

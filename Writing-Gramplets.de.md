@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dc56d3f0a41e -->
+<!-- translated-from-sha: 1d558e68e51c -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Writing-Gramplets) · [Español](Writing-Gramplets.es) · [Français](Writing-Gramplets.fr) · [Nederlands](Writing-Gramplets.nl) · [简体中文](Writing-Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -54,6 +54,37 @@ ist, das Sie anzeigen.
 
 Kein `await` nötig, obwohl das im Hintergrund ein echter Netzwerkaufruf
 ist. Es wird automatisch für Sie eingefügt.
+
+### Wo Abfragen stehen können <a id="where-lookups-can-go"></a>
+
+Abfragen (`people()`, `get_object()`, `count()`, `db.…` und die übrigen)
+funktionieren auf der obersten Ebene Ihres Codes, in List Comprehensions
+und in Funktionen, die Sie mit `def` definieren und über ihren Namen
+aufrufen. Ein Generatorausdruck funktioniert ebenfalls, wenn er direkt an
+`any()`, `all()`, `sum()`, `min()`, `max()`, `sorted()`, `list()`, `set()`,
+`tuple()`, `dict()` oder ein `", ".join()` übergeben wird:
+
+```python
+if any(get_object("Person", h).gender == 0 for h in handles):
+    print("At least one woman")
+```
+
+Eine Abfrage kann nicht in einem Lambda stehen, in einer Methode einer
+Klasse, in einer Funktion mit Decorator, in einer Funktion mit `yield` oder
+in einer Funktion, die als Wert weitergegeben wird (etwa `key=my_func`).
+Versuchen Sie es doch, nennt die Fehlermeldung die Abfrage und die Zeile,
+sagt, welcher dieser Gründe vorliegt, und schlägt vor, was Sie stattdessen
+schreiben können. Meist heißt das: die Daten zuerst in einer List
+Comprehension abfragen und dann mit den Ergebnissen arbeiten:
+
+```python
+found = [get_object("Person", h) for h in handles]
+found.sort(key=lambda p: p.gramps_id)
+```
+
+Ein Generatorausdruck mit einer Abfrage, der anderswo verwendet wird, etwa
+in einer Variablen gespeichert und später durchlaufen, bricht mit dem
+Hinweis ab, stattdessen eine List Comprehension zu verwenden.
 
 ### Ergebnisse anzeigen <a id="showing-results"></a>
 

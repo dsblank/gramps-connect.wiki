@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dc56d3f0a41e -->
+<!-- translated-from-sha: 1d558e68e51c -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Writing-Gramplets) · [Deutsch](Writing-Gramplets.de) · [Español](Writing-Gramplets.es) · [Français](Writing-Gramplets.fr) · [Nederlands](Writing-Gramplets.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -37,6 +37,24 @@ for person in matches:
 `where=` 用 [GOQL](GOQL.zh_CN) 编写，语法与任何列表的搜索框相同。它可以跨越关系（`birth.date.sortval`），即使您筛选的字段并不是您要显示的字段。
 
 虽然底层是真实的网络调用，但无需 `await`，它会被自动插入。
+
+### 查询可以写在哪里 <a id="where-lookups-can-go"></a>
+
+查询（`people()`、`get_object()`、`count()`、`db.…` 等）可以写在代码的顶层、列表推导式中，以及用 `def` 定义并按名称调用的函数中。生成器表达式如果直接传给 `any()`、`all()`、`sum()`、`min()`、`max()`、`sorted()`、`list()`、`set()`、`tuple()`、`dict()` 或 `", ".join()`，也可以使用：
+
+```python
+if any(get_object("Person", h).gender == 0 for h in handles):
+    print("At least one woman")
+```
+
+查询不能写在 lambda、类的方法、带装饰器的函数、使用 `yield` 的函数，或作为值传递的函数（例如 `key=my_func`）中。如果这样写，错误信息会指出是哪个查询、在哪一行、属于以上哪种原因，并建议改写方式。通常的做法是先在列表推导式中查出数据，再使用结果：
+
+```python
+found = [get_object("Person", h) for h in handles]
+found.sort(key=lambda p: p.gramps_id)
+```
+
+在其他地方使用的、包含查询的生成器表达式（例如存进变量、稍后再遍历）会停止运行，并附带提示，建议改用列表推导式。
 
 ### 显示结果 <a id="showing-results"></a>
 

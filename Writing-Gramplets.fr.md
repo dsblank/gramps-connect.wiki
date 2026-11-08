@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dc56d3f0a41e -->
+<!-- translated-from-sha: 1d558e68e51c -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Writing-Gramplets) · [Deutsch](Writing-Gramplets.de) · [Español](Writing-Gramplets.es) · [Nederlands](Writing-Gramplets.nl) · [简体中文](Writing-Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -55,6 +55,38 @@ pas l'un de ceux que vous affichez.
 
 Pas besoin d'`await`, même s'il s'agit en coulisse d'un vrai appel
 réseau. Il est inséré automatiquement.
+
+### Où placer les requêtes <a id="where-lookups-can-go"></a>
+
+Les requêtes (`people()`, `get_object()`, `count()`, `db.…` et les
+autres) fonctionnent au niveau principal de votre code, dans les listes
+en compréhension et dans les fonctions que vous définissez avec `def` et
+appelez par leur nom. Une expression génératrice fonctionne aussi quand
+elle est passée directement à `any()`, `all()`, `sum()`, `min()`, `max()`,
+`sorted()`, `list()`, `set()`, `tuple()`, `dict()` ou à un `", ".join()` :
+
+```python
+if any(get_object("Person", h).gender == 0 for h in handles):
+    print("At least one woman")
+```
+
+Une requête ne peut pas se trouver dans une lambda, une méthode de classe,
+une fonction avec un décorateur, une fonction qui utilise `yield` ou une
+fonction transmise comme valeur (par exemple `key=my_func`). Si vous
+essayez, l'erreur indique la requête et la ligne, précise laquelle de ces
+raisons s'applique et suggère quoi écrire à la place. En général, cela
+veut dire récupérer d'abord les données dans une liste en compréhension,
+puis utiliser les résultats :
+
+```python
+found = [get_object("Person", h) for h in handles]
+found.sort(key=lambda p: p.gramps_id)
+```
+
+Une expression génératrice qui interroge des données et qui est utilisée
+ailleurs, par exemple enregistrée dans une variable puis parcourue plus
+tard, s'arrête avec une note indiquant d'utiliser plutôt une liste en
+compréhension.
 
 ### Afficher les résultats <a id="showing-results"></a>
 
