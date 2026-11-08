@@ -1,4 +1,4 @@
-<!-- translated-from-sha: cad1a52b5713 -->
+<!-- translated-from-sha: 4d949068fc27 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Français](Roadmap.fr) · [Nederlands](Roadmap.nl) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -12,8 +12,8 @@ dónde contribuir.
 
 ## Las mayores carencias hoy <a id="biggest-gaps-today"></a>
 
-- **La edición no está completa.** A Lugar y a Nota les faltan campos
-  concretos. Consulte [Modelo de datos y edición](Data-Model-and-Editing.es)
+- **La edición no está completa.** A Nota todavía le falta el
+  indicador de formato (fluido/formateado). Consulte [Modelo de datos y edición](Data-Model-and-Editing.es)
   para ver el desglose completo, tipo por tipo.
 
 La fusión de registros duplicados está disponible para todos los tipos

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: cad1a52b5713 -->
+<!-- translated-from-sha: 4d949068fc27 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [Nederlands](Roadmap.nl) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -12,8 +12,8 @@ ce dont vous avez besoin, ou pour choisir où contribuer.
 
 ## Plus grandes lacunes aujourd'hui <a id="biggest-gaps-today"></a>
 
-- **La couverture d'édition n'est pas complète.** Place et Note ont
-  chacun des champs manquants spécifiques. Voir
+- **La couverture d'édition n'est pas complète.** Il manque encore
+  à Note son indicateur de format (fluide/formaté). Voir
   [Modèle de données et édition](Data-Model-and-Editing.fr) pour la
   répartition complète, type par type.
 

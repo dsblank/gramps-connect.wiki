@@ -1,4 +1,4 @@
-<!-- translated-from-sha: cad1a52b5713 -->
+<!-- translated-from-sha: 4d949068fc27 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [Français](Roadmap.fr) · [Nederlands](Roadmap.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -9,7 +9,7 @@ Gramps Connect 正在积极开发中。本页如实说明哪些功能尚未实�
 
 ## 目前最大的缺口 <a id="biggest-gaps-today"></a>
 
-- **编辑覆盖尚不完整。** 地点和摘录各自缺少一些特定字段。完整的逐类型说明见[数据模型与编辑](Data-Model-and-Editing.zh_CN)。
+- **编辑覆盖尚不完整。** 摘录仍缺少格式标记（流式/已格式化）。完整的逐类型说明见[数据模型与编辑](Data-Model-and-Editing.zh_CN)。
 
 除标签外（标签改为在客户端合并），所有类型都支持合并重复记录——见[数据模型与编辑](Data-Model-and-Editing.zh_CN#merging-duplicate-records)。
 

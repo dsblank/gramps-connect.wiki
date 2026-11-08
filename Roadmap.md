@@ -11,8 +11,8 @@ picking somewhere to contribute.
 
 ## Biggest gaps today
 
-- **Editing coverage isn't complete.** Place and Note are each missing
-  specific fields. See
+- **Editing coverage isn't complete.** Note is still missing its
+  format flag (Flowed/Formatted). See
   [Data Model and Editing](Data-Model-and-Editing) for the full,
   type-by-type breakdown.
 

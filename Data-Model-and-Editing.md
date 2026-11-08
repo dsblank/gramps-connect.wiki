@@ -155,9 +155,10 @@ attribute types.
 exception: LDS ordinances are fully read-only, with no edit, add or
 detach.
 
-## What's partially editable, by type
-
 ### Place
+
+Every Place field is editable, in both the full Place editor and the
+smaller one that opens from an event's Place field.
 
 #### Enclosing places from Wikidata
 
@@ -334,10 +335,26 @@ that isn't a pair pastes normally. A single value with a decimal comma
 like `42,5` is left alone rather than split into latitude 42 and
 longitude 5.
 
-#### Still missing
+#### Place code
 
-- Historical locations.
-- Code.
+The Code box holds a short code for the place, such as a country code
+(`GB`) or a postal code, the same field as Code in Gramps desktop's Place
+editor.
+
+#### Alternate locations
+
+Alternate Locations lists older-style addresses for a place: street,
+locality, city, parish, county, state, postal code, country and phone.
+Gramps used these before places became a hierarchy, and keeps them to
+record what a place belonged to at other times, such as an earlier parish
+or county. Trees imported from GEDCOM or older Gramps versions often have
+them.
+
+Add one with "+ Add alternate location", fill in any of its fields, and
+remove it with "−". It's the same list as Gramps desktop's Alternate
+Locations tab, so changes show up there too.
+
+## What's partially editable, by type
 
 ### Note
 
