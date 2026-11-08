@@ -371,6 +371,29 @@ People have their own rules, described above. Their remaining desktop
 rules aren't here yet; until they are, you can write your own as Custom
 Rules.
 
+#### Bookmarks, home person and saved filters
+
+Three rules use what's already set up in the app instead of a value you
+type:
+
+- **Bookmarked**, on every list, matches the records starred as
+  [bookmarks](#bookmarks). The bookmarks are the tree's shared ones, so it
+  finds the same records for everyone.
+- **Home person**, on People, matches your [home person](#the-home-person).
+  It's greyed out until you've set one. The desktop app's version of this
+  rule uses the database's default person instead, which can be someone
+  else.
+- **Matches saved filter "…"** appears under **Saved filters**, once for
+  each saved filter of the same kind. It matches whatever that filter
+  matches, so you can build on a filter you've already saved, or use NOT
+  to find everyone it leaves out. A saved filter can use another one. The
+  filter you're editing is greyed out in the list, since a filter can't
+  use itself.
+
+These rules use the bookmarks, home person and saved filters as they are
+when you click **Apply**. If a bookmark or a saved filter changes later,
+apply the filter again to pick that up.
+
 #### When there are no rules to pick
 
 If a list ever has nothing to pick, with no built-in rules and no Custom
