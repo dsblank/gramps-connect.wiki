@@ -246,6 +246,17 @@ header to sort all keep the record you had selected, as long as it's still
 in the results. If it isn't, the selection moves to the first row of what's
 now showing.
 
+### Picking a record: names that start with your words first
+
+The search boxes for choosing an existing record (an enclosing place, an
+event's place, a source, a person to add to a family, a tag, and so on)
+show at most 20 matches. Records whose name starts with what you typed come
+first, then everything else that merely contains it.
+
+So typing "USA" puts the place called USA at the top, instead of behind
+"Albany, NY, USA" and every other place that ends in USA. The count under
+the list still includes all matches.
+
 ## Filters
 
 A **Filters** button next to every primary list's title (People, Families,
