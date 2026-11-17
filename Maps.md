@@ -220,6 +220,25 @@ English descriptions: searching in another language hides nothing.
 When Wikidata has more matches, a **More results** button below the list
 fetches the next 50 and ranks them in with the ones already shown.
 
+### Disambiguation pages
+
+Some Wikidata matches are disambiguation pages rather than places, such as
+"Richland Township, Indiana", which only says that thirteen Indiana
+townships share that name. These are always listed, with a
+**Disambiguation** badge, even while non-places are hidden.
+
+Picking one doesn't build a place from it. Instead, the list switches to
+the places that its Wikipedia page links to, each with its full article
+name ("Richland Township, Benton County, Indiana") and a short
+description, most relevant first. Pick the right one to carry on as
+usual. **Open page** shows the Wikipedia page itself, and **Back to
+results** returns to the search.
+
+The Wikipedia page used is the one in the search language when there is
+one, otherwise English. Links that point to a broader disambiguation page
+are kept so you can open them in turn. Other links, like the state or
+"U.S. state", fall to the bottom or are hidden with the other non-places.
+
 ### Names and titles from Wikidata
 
 Each place gets just its own name ("Indianapolis"), never the whole
