@@ -124,30 +124,38 @@ your Home person, in the same words Gramps Desktop uses ("second cousin
 once removed", "father-in-law"). Below that it draws the people the
 relationship goes through.
 
-The chart is the usual genealogy "inverted V". The common ancestor is at the
-top, or the ancestor couple side by side. Your Home person's line runs down
-the left and the selected person's down the right, one row per generation.
-In a "removed" relationship one side is simply a row longer. Each card shows
-the person's name (in your tree's name format), their years and how they're
-related to your Home person; hover over a card for their full dates. Click
-a card for the same choices as a person in a Gramplet table: open them in
-People, or show them on the Map, Timeline or Tree.
+The chart is drawn the way a family tree would show it. For an ordinary
+relationship that's the genealogist's "inverted V": the common ancestor is
+at the top, or the ancestor couple side by side. Your Home person's line
+runs down the left and the selected person's down the right, one row per
+generation. In a "removed" relationship one side is simply a row longer.
+Each card shows the person's name (in your tree's name format), their years
+and how they're related to your Home person; hover over a card for their
+full dates. Click a card for the same choices as a person in a Gramplet
+table: open them in People, or show them on the Map, Timeline or Tree.
 
-A spouse shows as two cards joined side by side, and a direct ancestor or
+A spouse shows as two cards joined by rings, and a direct ancestor or
 descendant is a single column.
 
 ### Finding the connection
 
 gramps-web-api (3.26 or later) searches for the shortest chain of parents,
 children, siblings and marriages between the two people. It only looks at
-the people near them, so the answer comes in well under a second even on a
-tree of 100,000 people. A chain can be up to 15 links long, which reaches
-about seventh cousins; past that, the Gramplet says no relationship was
-found.
+the people near them, so the answer comes in about a second even on a tree
+of 100,000 people. A chain can be up to 15 links long, which reaches about
+seventh cousins; past that, the Gramplet says no relationship was found.
 
-When the two are connected more than one way, the chart shows the shortest.
 The same connection taken the long way round, such as "my father's son"
 for "my brother", isn't counted as another one.
+
+### More than one connection
+
+Two people can be connected several ways: cousins who married, or descent
+from one ancestor down two lines. The sentence and the chart start with the
+shortest, and when there are others (up to five), page buttons above the
+chart step through them. Next to the buttons is what each one makes the
+selected person, so you can see at a glance whether it's the same
+relationship by another route or a different one.
 
 ### In-laws
 
@@ -162,22 +170,29 @@ Those cards build the name from the person before them, in your language:
 
 ### Connections through several marriages
 
-Some people are connected only through a marriage in the middle of the
-chain, such as your wife's sister's husband's brother. That doesn't fit one
-family tree, so the chart shows these as a single row of cards, in order,
-with rings at each marriage.
+Some people are connected through a marriage in the middle of the chain,
+such as your sister-in-law's cousin. The chart draws each family on either
+side of the marriage the usual way and puts them side by side, joined by
+the rings: your family on the left, down to your brother; his wife beside
+him; her family on the right, up to the grandparents she shares with her
+cousin and down to the cousin.
+
+Where two people are siblings, their parents are drawn above them, as in
+any family tree. In the rare chain that would draw two cards on top of each
+other, the chart gives everyone a column of their own instead, as a
+staircase.
 
 ### Relationship charts in your own Gramplets
 
 The chart is part of the app, not drawn by the Gramplet, so any Gramplet can
 show one. `db.get_relationship_paths()` finds the chains between two
 people. Each chain lists every person on it, how they're linked to the
-person before them, and their relationship to the first person.
-`relationship_chart(path)` draws one of those chains. Options limit the
-search to blood relatives (`blood_only=True`), to fewer links (`depth`), or
-to fewer chains (`max_paths`). A path is plain data, so a Gramplet can
-change any card's label first, or build a path of its own. See the editor's
-**Writing a Gramplet** help.
+person before them, and a label saying how they're related to the first
+person. `relationship_chart(paths)` draws a chain, or several with page
+buttons. Options limit the search to blood relatives (`blood_only=True`),
+to fewer links (`depth`), or to fewer chains (`max_paths`). A path is plain
+data, so a Gramplet can change any card's label first, or build a path of
+its own. See the editor's **Writing a Gramplet** help.
 
 ## The View Gramplets panel
 
