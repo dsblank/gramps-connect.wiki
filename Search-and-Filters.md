@@ -503,7 +503,8 @@ specific person already chosen.
 
 When you open a person, a line under their name says how they're related
 to your home person, e.g. "Home person's second cousin" or "Home person's
-father-in-law". Click it to see the chart of the people in between.
+father-in-law". Click it to open the chart of the people in between in the
+[Relationship window](Data-Model-and-Editing#the-relationship-window).
 
 The line only appears when they're related within 15 links (parents,
 children, siblings and marriages), and not for the home person

@@ -523,14 +523,28 @@ date (e.g. "Birth: 1990").
 With two people selected on People, a line above the two panes says how the
 second one you picked is related to the first, in the same words Gramps
 uses: "Xena Cousin is Hal Home's first cousin once removed". **Show chart**
-below it draws the people in between, the same chart the
-[Relationship to Home Person](Gramplets#the-relationship-chart) Gramplet
-shows, with page buttons when they're connected more than one way.
+opens the Relationship window on the two (see below).
 
 The search runs on gramps-web-api and follows parents, children, siblings
 and marriages up to 15 links, so in-laws and connections through marriages
 count too. When there's nothing within that, the line says they aren't
 related.
+
+### The Relationship window
+
+The chart of how two people are related opens in a floating window, like
+External Search: the sentence, and below it the people in between, the
+same chart the [Relationship to Home Person](Gramplets#the-relationship-chart)
+Gramplet shows, with page buttons when they're connected more than one way.
+Click anyone on the chart to open them, or to see them on the Map,
+Timeline or Tree.
+
+The window stays on the two people it was opened for while you move around
+the app, so you can keep the connection in view while you look into the
+people on it. There is one Relationship window: opening it for another
+pair switches it to them. Drag it by its title bar, resize it from its
+corner, double-click the title to maximize it, or minimize it to a chip
+along the bottom of the screen. Its position and size are remembered.
 
 ### Selecting everything a list shows
 
