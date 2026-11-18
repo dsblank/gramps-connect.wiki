@@ -518,6 +518,20 @@ selected (the first 100, then how many more) with Delete and Tag. Each is
 named as in its own header: a person by name, an event by its type and
 date (e.g. "Birth: 1990").
 
+### How two selected people are related
+
+With two people selected on People, a line above the two panes says how the
+second one you picked is related to the first, in the same words Gramps
+uses: "Xena Cousin is Hal Home's first cousin once removed". **Show chart**
+below it draws the people in between, the same chart the
+[Relationship to Home Person](Gramplets#the-relationship-chart) Gramplet
+shows, with page buttons when they're connected more than one way.
+
+The search runs on gramps-web-api and follows parents, children, siblings
+and marriages up to 15 links, so in-laws and connections through marriages
+count too. When there's nothing within that, the line says they aren't
+related.
+
 ### Selecting everything a list shows
 
 Ctrl/Cmd+A (while you're not typing in a box) selects every row in the

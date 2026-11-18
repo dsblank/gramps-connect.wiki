@@ -498,3 +498,14 @@ Home page and some community add-ons build on it.
 Opening the People list for the first time in a session starts with the
 home person selected instead of the first row, unless you arrived with a
 specific person already chosen.
+
+### Relationship to your home person
+
+When you open a person, a line under their name says how they're related
+to your home person, e.g. "Home person's second cousin" or "Home person's
+father-in-law". Click it to see the chart of the people in between.
+
+The line only appears when they're related within 15 links (parents,
+children, siblings and marriages), and not for the home person
+themselves. It waits a moment after you select someone, so moving quickly
+through the list doesn't search for every row on the way.
