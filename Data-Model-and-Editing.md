@@ -520,14 +520,18 @@ date (e.g. "Birth: 1990").
 
 ### How two selected people are related
 
-The top of the right-hand pane on People has a sentence saying how people
-are related, in the same words Gramps uses. With one person selected it
-relates them to your
+On People, just below the buttons at the top of the right-hand pane, a
+one-line sentence says how people are related, in the same words Gramps
+uses. With one person selected it relates them to your
 [home person](Search-and-Filters#relationship-to-your-home-person). Pick a
-second one (Ctrl/Cmd+click) and the same sentence, in the same place, says
-how the second one you picked is related to the first: "Xena Cousin is Hal
-Home's first cousin once removed". **Show chart** opens the Relationship
-window on the two (see below).
+second one (Ctrl/Cmd+click) and the same line, below Merge, Delete and Tag,
+says how the second one you picked is related to the first: "Xena Cousin
+is Hal Home's first cousin once removed". **Show chart** opens the
+Relationship window on the two (see below).
+
+The line is always the same height, so the buttons above it and the details
+below it stay put as you move through the list. A sentence too long for the
+pane is cut short; hover over it to read the whole thing.
 
 The search runs on gramps-web-api and follows parents, children, siblings
 and marriages up to 15 links, so in-laws and connections through marriages
