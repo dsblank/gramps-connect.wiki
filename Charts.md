@@ -6,7 +6,8 @@
 
 Gramps Connect draws three kinds of family tree chart: ancestor and
 descendant charts, a circular fan chart, and a Generations chart that shows
-whole sibling rows.
+whole sibling rows. A fourth, the Relationship chart, shows how a person is
+related to your home person.
 
 ![George VI in all three charts: the tree dragged along to his ancestors, the fan shaded by age at death and widened by a generation, and the Generations chart revealing his parents with its + button](images/charts.gif)
 
@@ -147,6 +148,30 @@ default:
 
 This keeps a wide sibling row manageable. Uncheck it for the larger
 cards with photos.
+
+## Relationship chart
+
+**Relationship**, the fourth choice beside Tree, Fan and Generations, shows
+how the chart's person is related to your
+[home person](Search-and-Filters#the-home-person): a sentence such as "Mary
+Flora is Douglas Blank's first cousin-in-law five times removed", and below
+it the people in between, drawn as a family tree. It's the same chart the
+[Relationship to Home Person](Gramplets#the-relationship-chart) Gramplet
+shows.
+
+### Comparing with someone else
+
+**Compare with** in the status bar picks a different person to compare
+with, and keeps them while you re-root the chart, so you can check one
+person against several. If you haven't set a home person, or the chart is
+on the home person, the chart asks you to pick someone.
+
+### More than one connection
+
+When the two are connected more than one way (up to five), page buttons
+above the chart step through them, each with what it makes the chart's
+person. The search runs on gramps-web-api and follows parents, children,
+siblings and marriages up to 15 links.
 
 ## Exporting a chart
 
