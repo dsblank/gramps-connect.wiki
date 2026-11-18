@@ -501,12 +501,16 @@ specific person already chosen.
 
 ### Relationship to your home person
 
-When you open a person, a line under their name says how they're related
-to your home person, e.g. "Home person's second cousin" or "Home person's
-father-in-law". Click it to open the chart of the people in between in the
-[Relationship window](Data-Model-and-Editing#the-relationship-window).
+When you select one person on People, a sentence above their details says
+how they're related to your home person, e.g. "Xena Cousin is Hal Home's
+second cousin" or "... father-in-law". **Show chart** opens the chart of
+the people in between in the
+[Relationship window](Data-Model-and-Editing#the-relationship-window). With
+two people selected, the sentence relates them to each other instead (see
+[How two selected people are related](Data-Model-and-Editing#how-two-selected-people-are-related)).
 
-The line only appears when they're related within 15 links (parents,
-children, siblings and marriages), and not for the home person
-themselves. It waits a moment after you select someone, so moving quickly
-through the list doesn't search for every row on the way.
+The search follows parents, children, siblings and marriages up to 15
+links; past that, the sentence says they aren't related. There's no
+sentence for the home person themselves. It waits a moment after you select
+someone, so moving quickly through the list doesn't search for every row on
+the way.
