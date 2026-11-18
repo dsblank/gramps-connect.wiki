@@ -120,8 +120,8 @@ These sit under a list:
 ### The relationship chart
 
 **Relationship to Home Person** says how the selected person is related to
-your Home person, in the same words Gramps Desktop's status bar uses
-("second cousin once removed"). Below that it draws the people the
+your Home person, in the same words Gramps Desktop uses ("second cousin
+once removed", "father-in-law"). Below that it draws the people the
 relationship goes through.
 
 The chart is the usual genealogy "inverted V". The common ancestor is at the
@@ -136,28 +136,48 @@ People, or show them on the Map, Timeline or Tree.
 A spouse shows as two cards joined side by side, and a direct ancestor or
 descendant is a single column.
 
+### Finding the connection
+
+gramps-web-api (3.26 or later) searches for the shortest chain of parents,
+children, siblings and marriages between the two people. It only looks at
+the people near them, so the answer comes in well under a second even on a
+tree of 100,000 people. A chain can be up to 15 links long, which reaches
+about seventh cousins; past that, the Gramplet says no relationship was
+found.
+
+When the two are connected more than one way, the chart shows the shortest.
+The same connection taken the long way round, such as "my father's son"
+for "my brother", isn't counted as another one.
+
 ### In-laws
 
-Gramps' relationship calculator, which gramps-connect asks for the wording,
-only gives blood relatives (including step and half relations) and spouses,
-so Gramps Desktop's status bar shows nothing for your wife's father. Gramps
-Desktop finds in-laws only in its **All Relations** quick view.
+The search goes through marriages as well as blood lines, so it finds your
+spouse's relatives ("father-in-law"), your relatives' spouses
+("sister-in-law") and their relatives. Each person who married in sits
+beside their spouse, joined by rings.
 
-The chart finds them the same way: when there's no blood relationship, it
-looks through a marriage at either end or both. That covers your spouse's
-relatives ("wife's father"), your relatives' spouses ("brother's wife"), and
-your spouse's relatives' spouses ("wife's brother's wife"). Each person who
-married in sits beside their spouse, joined by rings, and the cards beyond a
-marriage say how they're related through it.
+Gramps has no word for some of these, such as your brother-in-law's wife.
+Those cards build the name from the person before them, in your language:
+"brother-in-law's wife".
+
+### Connections through several marriages
+
+Some people are connected only through a marriage in the middle of the
+chain, such as your wife's sister's husband's brother. That doesn't fit one
+family tree, so the chart shows these as a single row of cards, in order,
+with rings at each marriage.
 
 ### Relationship charts in your own Gramplets
 
 The chart is part of the app, not drawn by the Gramplet, so any Gramplet can
-show one. `db.get_relationship_paths()` finds the people between two people,
-each labelled with their relationship to the first, and
-`relationship_chart(path)` draws one of those paths. A path is plain data,
-so a Gramplet can change any card's label first, or build a path of its own.
-See the editor's **Writing a Gramplet** help.
+show one. `db.get_relationship_paths()` finds the chains between two
+people. Each chain lists every person on it, how they're linked to the
+person before them, and their relationship to the first person.
+`relationship_chart(path)` draws one of those chains. Options limit the
+search to blood relatives (`blood_only=True`), to fewer links (`depth`), or
+to fewer chains (`max_paths`). A path is plain data, so a Gramplet can
+change any card's label first, or build a path of its own. See the editor's
+**Writing a Gramplet** help.
 
 ## The View Gramplets panel
 
