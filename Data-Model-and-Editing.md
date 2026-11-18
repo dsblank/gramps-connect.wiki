@@ -513,9 +513,9 @@ one, however far apart they are. Hovering over the list for a moment shows
 a reminder of these.
 
 With two rows selected, the right-hand pane shows both side by side, with
-Merge, Delete and Tag above them. With three or more it lists what's
-selected (the first 100, then how many more) with Delete and Tag. Each is
-named as in its own header: a person by name, an event by its type and
+Merge, Delete, Tag and Privacy above them. With three or more it lists
+what's selected (the first 100, then how many more) with Delete, Tag and
+Privacy. Each is named as in its own header: a person by name, an event by its type and
 date (e.g. "Birth: 1990").
 
 ### How two selected people are related
@@ -562,8 +562,8 @@ when there's none. On a large list that's still loading, the pane shows
 "Selecting… 12,000 of 48,000" and the selection completes once every row
 is in.
 
-This is how to delete or tag everything a filter finds: filter, press
-Ctrl/Cmd+A, then Delete or Tag.
+This is how to delete, tag or make private everything a filter finds:
+filter, press Ctrl/Cmd+A, then Delete, Tag or Privacy.
 
 ### Deleting many records
 
@@ -585,9 +585,26 @@ As with any delete, it [can't be undone from Gramps Connect](#no-undo-yet).
 
 ### Tagging many records
 
-Tagging adds the tag to each selected record one at a time. For more than
-50, the dialog shows how many are done and has a Cancel button; whatever
-was already tagged stays tagged.
+**Tag** adds a tag to every selected record, or, with **Remove tag**,
+takes one off them. Adding also takes a new name, which creates the tag.
+The whole selection is changed as one change on the server: it either all
+happens or none of it does, and it shows as a single entry in the tree's
+history. When it's done, a message says how many records changed and how
+many already had (or didn't have) the tag.
+
+For more than 500 records it runs on the server in the background, and the
+dialog shows how far it has got. It can't be cancelled partway, since it's
+one change.
+
+### Making many records private or public
+
+**Privacy**, beside Tag, makes every selected record private, or public, in
+the same single change. Private records are hidden from users with the
+Guest role. Only each record itself changes, not the references and other
+details inside it, the same as the Private switch in a record's editor.
+
+Tag and Privacy need Gramps Web API 3.26 or later, and aren't offered on the
+Tags list, since a tag can't be tagged or private.
 
 ## Merging duplicate records
 
