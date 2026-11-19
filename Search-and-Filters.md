@@ -499,6 +499,15 @@ Opening the People list for the first time in a session starts with the
 home person selected instead of the first row, unless you arrived with a
 specific person already chosen.
 
+### Going to the home person
+
+The house button at the far right of the People list's header, across from
+**Filters**, jumps straight to your home person: it selects them in the list
+and shows their details, wherever you are in the list.
+
+If you haven't set a home person yet, the button is greyed out; hovering it
+reminds you to set one on the Home page.
+
 ### Relationship to your home person
 
 When you select one person on People, a line just below the buttons at the
