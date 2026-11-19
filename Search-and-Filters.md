@@ -182,6 +182,11 @@ history, so edits you made on another computer show here too. Someone with
 the Guest role sees no edits. **Clear activity** empties the list of steps
 but leaves your edits in the tree's history.
 
+The **Recent activity** card on the Home page shows your last eight steps,
+each with how long ago it was. It leaves out records you opened, since the
+**Recently visited** card already shows those. Click one to go back to it, the same as on
+this page. **See all activity** opens the Activity tab.
+
 ### Bookmarks
 
 The star next to a record's name in its details marks it as a bookmark;
