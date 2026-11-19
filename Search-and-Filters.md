@@ -28,6 +28,23 @@ first page you opened in Gramps Connect instead of taking you off the site.
 In the desktop app, which has no browser toolbar, these arrows are the way
 to go back.
 
+### Links name their tree
+
+Every page's address includes the tree it belongs to, as `#/t/<tree ID>/`
+before the rest of the address. A link you copy and send to someone points
+to that tree, not to whichever tree the person reading it happens to be
+signed in to. Older links without a tree still work: they open in your
+current tree, and the address gets the tree added.
+A server that runs only one tree, like the desktop app today, leaves the
+tree out of addresses.
+
+If you open a link made in a different tree, Gramps Connect doesn't follow
+it, because its records don't exist in the tree you're signed in to.
+Instead, a message says the link is for another tree. A site administrator
+also sees that tree's name. **Stay here** closes the message.
+**Sign in to that tree** signs you out and keeps the link, so it opens
+once you sign in with an account for that tree.
+
 ## Searching the whole tree
 
 One search box looks through every kind of record (people, families,
