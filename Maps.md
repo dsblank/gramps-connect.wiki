@@ -259,6 +259,18 @@ that language, so switching to a German format shows "München" rather than
 "Munich". Search also runs in that first language. A language Wikidata has
 no name for falls back to a language-neutral or English one.
 
+### Reused places get the confirmed parent first
+
+A level marked **Existing** is reused as it is, but applying the lookup
+makes sure it sits inside the level above it, and puts that enclosing
+place *first* in its list. Titles follow the first undated enclosing
+place, so this fixes an existing county that was also linked to the wrong
+state ("Benton County, MO" for a town in Arkansas).
+
+Any other enclosing places it had are kept after the confirmed one, not
+removed, since they may be deliberate, such as a dated boundary change.
+Remove an unwanted one from that place's **Enclosing places** list.
+
 ### Replacing a place's name from Wikidata
 
 Looking up a place that already has a name never changes that name on its
