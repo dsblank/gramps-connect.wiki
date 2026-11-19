@@ -168,6 +168,12 @@ If markers do end up stacked on the same spot (nothing stops two places
 sharing coordinates by hand), clicking their combined number lists the
 places underneath so you can pick one.
 
+## Where the map opens
+
+The map opens where you last left it, in this browser. Each family tree
+remembers its own spot, so switching to a tree whose family lived on
+another continent doesn't open its map over the first tree's places.
+
 ## Arriving from a place
 
 Arriving on the map from a specific place (its own "Map" link, or a
