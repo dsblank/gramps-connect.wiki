@@ -61,6 +61,13 @@ blocked them for this site (allow them in the browser's site settings,
 then turn the switch on again), or the page isn't on a secure `https://`
 connection, where browsers don't offer them at all.
 
+### Gramplet Store news
+
+Owners and Admins also see **Check the Gramplet Store for news** on the
+**General** tab. It's on by default. Once a day it tells you about new
+Gramplets in the Store and updates to installed ones. See
+[Hearing about new Gramplets](Gramplets#hearing-about-new-gramplets).
+
 ### Saving, loading and resetting your settings
 
 At the bottom of the **General** tab, **Settings in this browser** has

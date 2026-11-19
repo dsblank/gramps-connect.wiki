@@ -85,6 +85,22 @@ catalog is static content
 in the repo) that the running app fetches, not part of the app build, so
 new Gramplets can appear without anyone upgrading Gramps Connect.
 
+### Hearing about new Gramplets
+
+Once a day, Gramps Connect checks the Store in the background. It looks
+for Gramplets added since you last opened it, and for newer versions of
+the ones installed in this tree. Only people who can install Gramplets
+(Owners and Admins) are told.
+
+When there's something new, a small notice says so, with an **Open**
+button that goes straight to the Store. A dot also appears on the
+**Gramplets** menu, with a count next to **Gramplet Store…**. Opening the
+Store clears them. The very first check only notes what's already there,
+so you aren't told about every Gramplet at once.
+
+To turn the check off, switch off **Check the Gramplet Store for news** in
+**Preferences → General**. It's a setting for this browser only.
+
 ### Gramplets in the Store
 
 These run from the Gramplets menu:
