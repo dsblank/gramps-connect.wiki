@@ -42,7 +42,8 @@ Every key, in both storages, is defined in one file,
 at runtime (`gramps-connect:blogDraft:<treeId>:<username>`). A test fails
 if any other file spells out a key, so a new one has to be added there and
 marked as either a setting (covered by Preferences' Download / Load /
-Reset settings) or excluded (sign-in, per-tab state, Visited history).
+Reset settings) or excluded (sign-in, per-tab state, Visited and Activity
+history).
 Mantine's light/dark choice is moved there too, as
 `gramps-connect:colorScheme`.
 

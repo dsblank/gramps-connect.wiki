@@ -147,6 +147,41 @@ out of the list. **Clear history** at the top empties it.
 The **Recently visited** card on the Home page shows your last eight, with
 **See all visited** to open this page.
 
+The list above is the **Records** tab. The **Activity** tab, next to it at
+the top of the page, shows your research step by step instead.
+
+### Your research activity
+
+**View > Visited > Activity** lists every step of your research in the
+order you took it, the newest first. It includes the records you open, the
+lists, maps, timelines and graphs you look at, searches in a list or in
+Search all, filters you apply, the sites you open from External Search,
+the Relationship window, reports, Gramplets, and your own edits. Unlike
+the Records tab, a record you open three times shows up three times.
+
+Steps are grouped into sessions. A break of half an hour or more starts a
+new one. Each session's heading shows its day, start and end time, how long
+it lasted, and how many steps it had. Each step shows the time you took it,
+and on the right, roughly how long you spent on it: the time until your
+next step. Time while the app's tab was in the background isn't counted.
+
+Click a step to go back to it. A record or chart opens again, a search runs
+again with the same words, a filter is applied again, and an external site
+opens again with the same search. Reports and Gramplets are listed but
+can't be repeated from here. A record that has since been deleted shows as
+"(deleted)".
+
+Several records of the same kind opened in a row fold into one line, like
+"Opened 5 People", and several edits to one record fold into "Edited ...
+3 changes". Click the line to see each step.
+
+Your steps are kept in this browser only, like the Records tab, with a
+separate list per tree and person signed in. It keeps your last 3,000
+steps. Your edits are different: they come from the tree's own change
+history, so edits you made on another computer show here too. Someone with
+the Guest role sees no edits. **Clear activity** empties the list of steps
+but leaves your edits in the tree's history.
+
 ### Bookmarks
 
 The star next to a record's name in its details marks it as a bookmark;
