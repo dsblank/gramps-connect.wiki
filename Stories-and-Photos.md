@@ -43,7 +43,18 @@ such as postcodes, and a part that only repeats the one before it, so
 ", Florence, , Florence, Italy" reads "Florence, Italy". An event's own
 description is added after the sentence, without the footnote markers
 ("[124]") that text copied from Wikipedia carries, and cut to its first
-sentence when it's long.
+sentence when it's long. It starts with a capital letter even when the
+description doesn't.
+
+### Events without a ready-made sentence
+
+Common events have a sentence of their own ("was born", "were married",
+"retired"). Any other event is named instead, followed by who it belongs
+to: "Cause of death of Abraham Lincoln on 14 Apr 1865 in Ford's Theater,
+Washington DC, USA." Gramps' own event types are written in ordinary
+sentence case there ("Cause of death", not "Cause Of Death"). A custom
+event type keeps the capitals you gave it, since it may contain a name or
+an abbreviation.
 
 Record-keeping that a GEDCOM import leaves behind as events, such as
 "_UPD" (when the record was last changed), an ancestor number, or a

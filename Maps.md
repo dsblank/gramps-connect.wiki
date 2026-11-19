@@ -259,6 +259,25 @@ that language, so switching to a German format shows "München" rather than
 "Munich". Search also runs in that first language. A language Wikidata has
 no name for falls back to a language-neutral or English one.
 
+### Recognizing places already in your tree
+
+Before anything is created, each level of the hierarchy is checked against
+your tree. A place already linked to that Wikidata entry is marked
+**Existing**. Otherwise a place with the same name is offered as a
+**Possible match**, which you can accept or turn down with **Incorrect
+match, create a new one**. Accepting it links the place to Wikidata, so
+the next lookup finds it as Existing.
+
+The names compared include Wikidata's other names for a place, such as
+"KY" for Kentucky and "USA" for the United States, so a tree that uses
+abbreviations still matches instead of getting a second Kentucky.
+
+When the place you're looking up already sits inside other places, those
+enclosing places are checked first, with their alternative names too, and
+capitals and punctuation don't count: "Washington DC" matches
+"Washington, D.C.". Only after that is the rest of the tree searched, and
+there the name has to match exactly.
+
 ### Reused places get the confirmed parent first
 
 A level marked **Existing** is reused as it is, but applying the lookup
