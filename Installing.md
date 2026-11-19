@@ -95,6 +95,26 @@ above, but download `gramps-connect-desktop-macos-intel.zip` instead.
    — same as the `.deb` above. Log in as `admin` / `admin`.
 5. To uninstall: `sudo dnf remove gramps-connect-desktop`.
 
+## More than one tree
+
+The desktop app can hold several family trees, not just the one it
+starts with. Signing in as `admin` makes you the site administrator, so
+**Family Trees → Manage Family Trees…** can create more trees, rename
+them, and turn them on or off. Each tree keeps its photos and other media
+in its own folder (`media/<tree ID>/` inside `.gramps-connect-desktop`),
+so trees never see each other's files.
+
+### Upgrading from an earlier version
+
+Earlier versions ran with exactly one tree, set up differently. The first
+time a newer version starts, it converts your data folder automatically,
+with nothing for you to do. The `admin` login becomes a site
+administrator of your existing tree, any other accounts you added stay on
+that tree with the same roles, and your media files move into the tree's
+own folder. The terminal prints one line saying what was converted. It
+only does this once. If it gets interrupted, it finishes the next time
+you start the app.
+
 ## Configuration
 
 gramps-connect-desktop works with no configuration at all. The one optional

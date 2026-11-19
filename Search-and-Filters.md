@@ -35,8 +35,6 @@ before the rest of the address. A link you copy and send to someone points
 to that tree, not to whichever tree the person reading it happens to be
 signed in to. Older links without a tree still work: they open in your
 current tree, and the address gets the tree added.
-A server that runs only one tree, like the desktop app today, leaves the
-tree out of addresses.
 
 If you open a link made in a different tree, Gramps Connect doesn't follow
 it, because its records don't exist in the tree you're signed in to.
