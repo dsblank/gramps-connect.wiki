@@ -175,6 +175,17 @@ Each association then has its own **Relationship** box on its row.
 Type how the two are connected, for example "Godfather". It's free
 text, and you can change it later the same way.
 
+### Adding children to a family
+
+In a family's **Edit** dialog, the **Children** list sits below the
+father and mother. Search for a child who's already in the tree, or
+click **+ New Person** to add a new one.
+
+A child is added as a **Birth** child of both parents. Under each
+child's name are **Father** and **Mother** dropdowns. Change either one
+for an adopted, step, foster or sponsored child, for example **Birth**
+to the mother and **Stepchild** to the father.
+
 ## What's fully editable today
 
 **Person** and **Family** records are the most complete, with one notable
