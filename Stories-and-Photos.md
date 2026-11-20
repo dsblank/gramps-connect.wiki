@@ -79,13 +79,15 @@ are stacked instead.
 
 Each row in the list shows the slide's first photo, and its title, or its
 event when it has no title of its own. Click a slide to edit it, and
-drag a slide up or down the list to move it. **Story**, at the top of
-the list, holds the story's own settings (see below).
+drag the grip (⋮⋮) at its left up or down the list to move it (see
+[Dragging to reorder](Data-Model-and-Editing#dragging-to-reorder) for
+touch and the keyboard). **Story**, at the top of the list, holds the
+story's own settings (see below).
 
 A slide has a title, an event, its text and its photos. The event decides
 the slide's date and place, and those come from the tree each time the
-story is shown. Beside the slide's heading, ↑ and ↓ move it,
-**Duplicate** makes a copy right after it, and **Delete** removes it.
+story is shown. Beside the slide's heading, **Duplicate** makes a copy
+right after it, and **Delete** removes it.
 **Add slide**, under the list, puts a new, empty slide right after the
 one you're editing.
 
@@ -126,8 +128,8 @@ downloads.
 A slide can show several photos. **Select existing…** picks one from
 your tree's media, and **Upload photo** adds new ones from your
 computer (they become media in your tree straight away, even if you
-then cancel the story). ↑ and ↓ put them in order and **Remove** takes
-one off the slide, leaving it in your tree.
+then cancel the story). Drag a photo by its grip (⋮⋮) to put them in
+order, and **Remove** takes one off the slide, leaving it in your tree.
 
 When the story plays, the slide shows its first photo, with a small
 thumbnail of each photo underneath: click one to show it instead. Downloaded stories

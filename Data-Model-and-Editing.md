@@ -235,7 +235,8 @@ their **Father** and **Mother** relationships when moved.
 ### Dragging to reorder
 
 Lists whose order matters (a record's photos, a family's children, a
-place's enclosing places, and the same lists in the edit dialogs) show a
+place's enclosing places, the same lists in the edit dialogs, and a
+story's slides and each slide's photos) show a
 grip (⋮⋮) at the left of each row when you can edit and there is more
 than one row. Drag the grip up or down and drop the row where it
 belongs; the rest of the row still works as before, so clicking a name
