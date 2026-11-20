@@ -163,6 +163,18 @@ almost every time. Change it on that row, for example to **Witness** or
 **Informant** when linking someone to another person's event. The role
 can be changed the same way on events added earlier.
 
+### Adding associations
+
+**Associations** link a person to someone who isn't family but mattered
+to them, such as a godparent, a teacher or a business partner. They're
+in the same **Details** section of a person's **Edit** dialog, below the
+web links. Search for the other person, or click **+ New Person** if
+they aren't in the tree yet.
+
+Each association then has its own **Relationship** box on its row.
+Type how the two are connected, for example "Godfather". It's free
+text, and you can change it later the same way.
+
 ## What's fully editable today
 
 **Person** and **Family** records are the most complete, with one notable
