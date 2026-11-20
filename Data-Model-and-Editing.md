@@ -185,6 +185,17 @@ almost every time. Change it on that row, for example to **Witness** or
 **Informant** when linking someone to another person's event. The role
 can be changed the same way on events added earlier.
 
+### Events listed by date
+
+Under **Events** in the pane beside a person or family, events are
+listed by date, earliest first, whatever order they were added in. A
+baptism added after a death still shows before it.
+
+An event with no date stays where it is in the list, between the dated
+ones around it. Equal dates keep the order they were added. This only
+changes how the list is shown: the order saved in the tree, which
+Gramps shows in its own Events tab, isn't changed.
+
 ### Adding associations
 
 **Associations** link a person to someone who isn't family but mattered
