@@ -149,6 +149,20 @@ Occupation, …), and **Used in this tree** lists only the custom types
 already used on that kind of record. Sources and citations have their own
 attribute types.
 
+### Adding events to a person or family
+
+In a person's or family's **Edit** dialog, open **Details** and scroll to
+**Events**. Click **+ New Event** to make a new one, such as a graduation
+or an occupation, or search the box to link an event that's already in
+the tree, such as a census shared with other people.
+
+Each event in the list has a **Role** dropdown showing how this person
+or family took part. A new event starts as **Primary** for a person (it's
+their own event) and **Family** for a family, which is what you want
+almost every time. Change it on that row, for example to **Witness** or
+**Informant** when linking someone to another person's event. The role
+can be changed the same way on events added earlier.
+
 ## What's fully editable today
 
 **Person** and **Family** records are the most complete, with one notable
