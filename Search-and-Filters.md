@@ -294,6 +294,77 @@ language for much more specific questions: everyone with a given surname
 born in a certain place before a certain year, say, or every family where
 the mother died before the father.
 
+### Tab completion in GOQL search
+
+In GOQL mode, the empty box's hint ends with "<Tab> completes" as a
+reminder. Press Tab to finish the word you're typing. If only one
+word fits, it's filled in. If several fit, the box fills in the part they
+share and lists them. Keep typing to narrow the list, use the arrow keys
+to move through it, and press Tab or Enter to pick one. Escape closes the
+list.
+
+Suggestions fit where you are in the expression. At the start, or after
+`and`, `or`, `not` or `(`, you get fields and functions. After a field,
+you get what can follow it: `==`, `<`, `in`, `and`, and so on. After
+`==` or another comparison, you get values: fields, `None`, `True`,
+`Date(...)` and named values like `Person.MALE`. A half-typed `<` offers
+`<` and `<=`.
+
+Inside a function, you get only what that argument can be. `Date(`
+offers just `"`, since a date is always written in quotes. `like(` and
+`regex(` offer fields, then `"` for the pattern after the comma.
+`exists(` and `count(` offer only the lists a record has, like `events`
+or `children`. After `for e in` you get things that can be gone through
+one by one. After `gender in` you get `[` to start a list of values. After a list
+field followed by `[`, such as `address_list[`, you get `0` for the first
+item; anything that isn't a list offers nothing there.
+
+If the word you've typed is already complete but something always
+follows it, Tab adds that for you and lists what can come next:
+
+- a `.` after a record, an object or a named-value group:
+  `primary_name.date` + Tab becomes `primary_name.date.` with the date's
+  fields listed.
+- a `[` after a list: `address_list` + Tab becomes `address_list[`.
+- a `(` after a function: `any` + Tab becomes `any(`.
+- a space after `and`, `or`, `not`, `in`, `is` or a comparison like `==`.
+
+`Date` after `==` can be either `Date(` (a date you write out) or
+`Date.` (a named value like `Date.MOD_ABOUT`), so both are listed.
+
+### Values that fit the field
+
+Some fields store a code rather than text: an event's type, a person's
+gender, a citation's confidence, a date's modifier or quality. After
+`==` (or inside `in [...]`) on one of these, Tab offers only the matching
+group of named values. `type.value == ` + Tab becomes
+`type.value == EventType.` and lists the event types (`BIRTH`, `DEATH`,
+...). `birth.date.modifier == ` + Tab becomes `Date.` with only the
+modifiers listed (`MOD_ABOUT`, `MOD_BEFORE`, ...), not the date's other
+named values.
+
+Text and yes/no fields work the same way. After `surname == ` (or any
+other text field), Tab adds the opening `"`, since text is almost always
+compared with something in quotes. Type a letter first if you mean to
+compare with another field instead (`father.surname == mother.su`). After
+`private == `, Tab offers `True` and `False`.
+
+Inside `any(...)`, the variable's type is only known once the
+`for e in events` part has been typed.
+
+Completion knows what comes after a dot. After `birth.` it offers the
+event's fields, after `primary_name.surname_list[0].` a surname's fields,
+and after `Person.` or `EventType.` the named values (`MALE`, `BIRTH`, ...).
+Inside `any(e.date.sortval > 0 for e in events)`, `e.` offers an event's
+fields once the `for e in events` part has been typed. Each suggestion
+says what it is: a field's type, where a relationship leads (`→ Event`),
+or what a list holds (`[Event]`).
+
+Nothing is suggested inside quoted text. In GOQL mode Tab always stays in
+the box, even when there's nothing to complete; use Shift+Tab to move
+out of it. Plain-text search doesn't use completion, so Tab works
+normally there.
+
 ### Your selection stays put
 
 Typing a new search, clearing it, applying a filter, or clicking a column
@@ -521,6 +592,11 @@ This is the one place in Filters that accepts raw query text. A circled
 The snippet runs against your tree in the background as you type, so
 **Create** and **Save** only enable once it's valid. A typo is caught right
 there, not the next time the rule gets used.
+
+The snippet box has the same Tab completion as the GOQL search box (see
+[Tab completion in GOQL search](#tab-completion-in-goql-search)). A
+parameter like `{minAge}` counts as a value, so
+`birth.date.sortval < {minAge} ` + Tab still offers `and` and `or`.
 
 Edit or delete any rule you've made. Each one shows up as an ordinary,
 reusable rule in **+ Add rule** from then on.

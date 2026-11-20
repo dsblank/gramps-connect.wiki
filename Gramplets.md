@@ -270,6 +270,20 @@ For the tree's Owner or a site Admin, the window's title bar has a pencil
 (✎) that opens the Gramplet editor. Saving restarts the window with your
 changes.
 
+### Tab completion in queries
+
+In the Gramplet editor, the query strings you pass to `people()`,
+`families()` and the other record functions, and to `filter("Person",
+...)`, `count(...)` and `db.get_number_of(...)`, get the same Tab
+completion as the GOQL search box (see [Search and
+Filters](Search-and-Filters#tab-completion-in-goql-search)). The
+record type comes from the function, or from `filter()`'s first
+argument. The list opens right at the cursor.
+
+Everywhere else in the code, Tab indents as usual. Inside a `"..."`
+string, a suggested quote comes out as `'`, so it doesn't end your Python
+string. f-string parts like `{surname}` are treated as values.
+
 ### Closing
 
 To run a Gramplet again from the start, close its window and pick it from
