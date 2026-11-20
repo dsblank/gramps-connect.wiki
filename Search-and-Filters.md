@@ -426,9 +426,30 @@ could only show as raw data. The dialog says why and suggests a single
 value instead: one of its fields, one item of a list (`tag_list[0]`), or
 a count (`len(tag_list)`).
 
-These columns can't be sorted, the same as Birth and Death on People:
-sorting by anything inside a record means the server reading every
-record for each page.
+### Sorting by dates and your own columns
+
+People's Birth and Death columns and the Events list's Date column sort
+by date when you click their header. Events with no date, and people with
+no birth or death event, come first in ascending order.
+
+Your own columns sort too once you tick "Sortable" next to them in the
+Columns dialog. Dates sort by date. Names sort the way the People list's
+Name column does: by surname then given name, or the other way round,
+following the tree's name format. Ticking the box costs nothing until you
+click the header.
+
+Types such as an event's type can't be sorted, so the box is greyed out
+for them. Gramps stores a type as a number, and those numbers aren't in
+alphabetical order (Marriage comes before Birth), so sorting by them
+would look wrong.
+
+Sorting by a value inside each record means the server reading every
+record in the list for each page it sends, which on a large tree takes
+minutes and slows the server down for everyone else. So these columns
+only sort while the list has at most 5,000 rows. On a bigger list the
+header doesn't respond, and hovering over it says why; search or filter
+the list down first. If a sorted list grows past that, for example when
+you clear the search, it goes back to its usual order and says so.
 
 ### Keeping your columns up to date
 
