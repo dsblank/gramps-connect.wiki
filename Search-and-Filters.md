@@ -455,13 +455,21 @@ you clear the search, it goes back to its usual order and says so.
 
 A column that reads another record, such as `birth.place.title`, updates
 when that record is edited, the same way the built-in Birth column
-follows an edited birth event.
+follows an edited birth event. So does a count over a record's own
+events, citations, children and so on: `count(events, type.value ==
+EventType.BURIAL)` changes when one of the person's events is edited.
 
-A few expressions read records the list can't watch: counting or testing
-a collection's records (`count(events, ...)`, `any(events, ...)`) and
-references from other records (`backlinks`). The dialog marks these.
-They update when the record itself changes or the list reloads, and can
-lag behind until then.
+If the list is sorted by such a value (Birth, or a sortable column of
+your own), an edit to the linked record also moves the row to its new
+place in the list.
+
+A few expressions read records the list can't watch: references from
+other records (`backlinks`), and a link inside a count's condition, such
+as `count(events, place.title == "Chicago")` (the events are watched,
+their places aren't). The dialog marks these. After those records are
+edited, the column can stay out of date, even after reloading the page,
+until the list is next fetched from the server: when you search, sort or
+save the Columns dialog, or when that row's own record changes.
 
 ### When a column stops working
 
