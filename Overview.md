@@ -88,10 +88,10 @@ have open or selected, or join the Media list if there isn't one.
 
 ### Quick links with "+" and "−"
 
-For smaller, everyday changes, the "+" and "−" buttons attach an existing
-citation, photo or person without opening a full form, or remove one
-that's already linked. They only change what a record is connected to, not
-its own details.
+For smaller, everyday changes, the "+" and "−" buttons attach a citation,
+photo or person without opening a full form, or remove one that's already
+linked. "+" can attach an existing record or create a new one. Either way,
+it doesn't change the record's own details, only what it's connected to.
 
 Each section's "+" sits next to its heading (hover it to see what it adds,
 e.g. "Add a child"), so a record with mostly empty sections stays compact.

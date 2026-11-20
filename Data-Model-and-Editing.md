@@ -111,14 +111,36 @@ parents, for instance.
 ### Quick links with "+" and "−"
 
 For smaller, everyday changes, the "+" and "−" buttons are a shortcut:
-attach an existing citation, photo or person without opening a full form,
-or remove one that's already linked. They only change what a record is
-connected to, not the record's own details.
+attach a citation, photo or person without opening a full form, or remove
+one that's already linked. They only change what a record is connected
+to, not the record's own details.
 
 Each section's "+" sits right next to its heading (hover it to see what it
 adds, e.g. "Add a child"), so a record with mostly empty sections stays
 compact. Tags are shown on their heading's line too, next to their own
 "+".
+
+### Creating a new record from "+"
+
+When what you want to add isn't in the tree yet, the "+" dialog's
+**Create** button makes it. On a person's Notes, click "+" and then
+**Create note**: a New Note dialog opens, and when you save it the note is
+added to that person's notes, all in one step. The same works for
+citations, events, people (associations, children, parents and event
+participants), families, places (including enclosing places), sources,
+repositories and tags. In Tags, whatever you typed in the search box
+becomes the new tag's name.
+
+Under Media, the button is **Upload files**. The files you choose are
+uploaded and added to the record together.
+
+Creating needs permission to add records, as well as to edit the one
+you're on. Without it, "+" only offers records that already exist.
+
+The new record is saved first, then linked, as two separate changes, so
+each appears separately in History and can be undone separately. If the
+link fails, the new record is still saved and a message says so; find it
+in its list and add it with "+".
 
 ### Web link types
 
