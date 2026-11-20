@@ -206,6 +206,13 @@ Person.MALE` or `confidence >= Citation.CONF_HIGH` — pulled straight from
 Gramps itself so they never drift out of sync with what Gramps actually
 stores.
 
+## Showing a value as a column
+
+The same paths that filter can also be shown: a list's Columns dialog
+(the gear beside its title) adds a column for any expression, such as
+`birth.place.title` or `len(citations)`. See [A list's
+columns](Search-and-Filters#a-lists-columns).
+
 ## Things GOQL can't do
 
 GOQL is a small, fixed set of building blocks, not a full programming

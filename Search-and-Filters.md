@@ -383,6 +383,78 @@ So typing "USA" puts the place called USA at the top, instead of behind
 "Albany, NY, USA" and every other place that ends in USA. The count under
 the list still includes all matches.
 
+## A list's columns
+
+The gear at the far right of a list's title row opens its Columns dialog.
+What you choose there is saved in this browser, separately for each tree
+and each list. Nothing in the tree itself changes, so other people's lists
+stay as they were.
+
+### Reordering and hiding columns
+
+Drag a column's grip to move it, and untick it to hide it. Each built-in
+column shows the GOQL it reads, dimmed, next to its name. At least one
+column has to stay visible. Hiding the column the list is sorted by keeps
+that order; you just can't click its header until you show it again.
+
+Reordering and hiding take effect as soon as you save, with nothing
+reloaded.
+
+### Adding a column of your own
+
+"Add column" adds a row with two boxes: a [GOQL](GOQL) expression and an
+optional title. The expression can be anything this list can show for a
+record, such as `birth.place.title`, `primary_name.nick` or
+`len(citations)` (how many citations are on the person themself). Tab
+completes field names, as in the search box. With no title, the column's
+header is the expression itself.
+
+Saving checks each new or changed expression against the server first,
+so a typo shows its error under that row instead of breaking the list.
+Then the list reloads from the server to fetch the new column; on a large
+tree that takes as long as the list's first load did.
+
+A column shows one value per row: text, a number or a yes/no. Dates
+(`birth.date`) and names (`primary_name`) show in the tree's display
+format, and types such as an event's type show their name. A path ending
+in `.change` (`birth.place.change`) shows like the Last changed column:
+how long ago, with the exact time when you hover.
+
+An expression that reaches a whole record (`birth`), a list (`tag_list`)
+or another group of values (`address_list[0]`) isn't accepted, since it
+could only show as raw data. The dialog says why and suggests a single
+value instead: one of its fields, one item of a list (`tag_list[0]`), or
+a count (`len(tag_list)`).
+
+These columns can't be sorted, the same as Birth and Death on People:
+sorting by anything inside a record means the server reading every
+record for each page.
+
+### Keeping your columns up to date
+
+A column that reads another record, such as `birth.place.title`, updates
+when that record is edited, the same way the built-in Birth column
+follows an edited birth event.
+
+A few expressions read records the list can't watch: counting or testing
+a collection's records (`count(events, ...)`, `any(events, ...)`) and
+references from other records (`backlinks`). The dialog marks these.
+They update when the record itself changes or the list reloads, and can
+lag behind until then.
+
+### When a column stops working
+
+An expression that worked on one tree can fail on another, or on a
+different server. The list then loads without that column and says which
+one it left out; the Columns dialog shows the error under it so you can
+fix or remove it.
+
+### Back to the defaults
+
+"Reset to defaults" in the dialog puts back the list's built-in columns
+in their original order, all visible, and removes your own. Like any
+other change there, it takes effect when you save.
+
 ## Filters
 
 A **Filters** button next to every primary list's title (People, Families,
