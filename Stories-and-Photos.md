@@ -351,6 +351,17 @@ can't close the post by accident.
 Place two photos on top of each other. This is useful for "then and now"
 pairs, or comparing photos of the same person at different ages.
 
+### Adding a photo to compare
+
+On a photo's page, click "+" next to **Comparisons**. Search for another
+photo already in the tree, or click **Upload image** to add one from your
+computer, such as a better scan, a restored copy or the same house today.
+
+The uploaded image becomes a new item in the Media list, linked to this
+photo as a comparison and ready for the slider. It isn't added to the
+people or places the original photo is attached to; use "+" on their
+pages if it belongs there too.
+
 ## Tagging photos
 
 Draw a region on a photo to mark who or what's in that part of it. Open the
