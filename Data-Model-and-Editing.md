@@ -208,6 +208,18 @@ child's name are **Father** and **Mother** dropdowns. Change either one
 for an adopted, step, foster or sponsored child, for example **Birth**
 to the mother and **Stepchild** to the father.
 
+### Putting children in order
+
+A family's children are kept in the order they're listed, usually
+oldest first. New children are added at the end, so a child added
+later may need moving. On a family's page, under **Children** in the
+pane beside it, ↑ and ↓ next to each child move them one place. Each
+move is saved right away and can be undone from the family's History.
+
+The family's **Edit** dialog has the same ↑ and ↓ on its **Children**
+list; there the new order is kept when you **Save**. A child keeps
+their **Father** and **Mother** relationships when moved.
+
 ## What's fully editable today
 
 **Person** and **Family** records are the most complete, with one notable
