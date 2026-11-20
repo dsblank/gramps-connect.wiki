@@ -224,12 +224,31 @@ to the mother and **Stepchild** to the father.
 A family's children are kept in the order they're listed, usually
 oldest first. New children are added at the end, so a child added
 later may need moving. On a family's page, under **Children** in the
-pane beside it, ↑ and ↓ next to each child move them one place. Each
-move is saved right away and can be undone from the family's History.
+pane beside it, drag a child by the grip (⋮⋮) at the left of their row
+and drop them in place. Each move is saved right away and can be undone
+from the family's History.
 
-The family's **Edit** dialog has the same ↑ and ↓ on its **Children**
+The family's **Edit** dialog has the same grips on its **Children**
 list; there the new order is kept when you **Save**. A child keeps
 their **Father** and **Mother** relationships when moved.
+
+### Dragging to reorder
+
+Lists whose order matters (a record's photos, a family's children, a
+place's enclosing places, and the same lists in the edit dialogs) show a
+grip (⋮⋮) at the left of each row when you can edit and there is more
+than one row. Drag the grip up or down and drop the row where it
+belongs; the rest of the row still works as before, so clicking a name
+still opens it.
+
+It works with a finger on a phone or tablet too. From the keyboard, Tab
+to a grip, press Space to pick the row up, move it with the arrow keys,
+and press Space again to drop it (Escape puts it back).
+
+In the pane beside a record, the new order is saved as soon as you drop,
+as one change you can undo from the record's History. If someone else
+changed the list in the meantime, the row goes back and you're asked to
+reload.
 
 ## What's fully editable today
 
@@ -263,8 +282,8 @@ Each row has its own **−** to remove it, which doesn't delete the enclosing
 place itself. A place with no enclosing places left becomes a top-level
 place. The **📅** button sets when this place was inside that one ("from
 1820 to 1850"), for places whose boundaries changed over time. When there
-is more than one, **↑** and **↓** reorder them. Titles use the first one
-whose date fits, and an undated one always fits.
+is more than one, drag them by their grips (⋮⋮) to reorder them. Titles
+use the first one whose date fits, and an undated one always fits.
 
 A place can't be put inside itself or inside a place that's already
 within it. If a place's title was still following its name and hierarchy,

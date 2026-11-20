@@ -326,8 +326,8 @@ people and other records, and pictures placed in the text (see
 [Formatting a note](Data-Model-and-Editing#formatting-a-note)).
 
 The first photo under **Media** is shown large at the top of the post and
-the others as a row of thumbnails under the text; ↑ and ↓ next to each
-photo change the order. For a picture in the middle of the story, use
+the others as a row of thumbnails under the text; drag a photo by the
+grip (⋮⋮) at its left to change the order. For a picture in the middle of the story, use
 the editor's image button instead.
 
 ### Previewing a post
@@ -357,14 +357,15 @@ in the boxes on the charts, the photo a generated story uses, and the
 picture Gramps itself shows for them.
 
 To change which comes first, open the record and, under **Media** in the
-pane beside it, click ★ next to a photo to move it to the top. ↑ and ↓
-move a photo one place at a time. These appear when you can edit and
-the record has more than one item under **Media**.
+pane beside it, drag a photo by the grip (⋮⋮) at its left and drop it at
+the top. The grips appear when you can edit and the record has more than
+one item under **Media** (see
+[Dragging to reorder](Data-Model-and-Editing#dragging-to-reorder)).
 
-The record's edit form has ↑ and ↓ on its **Media** list too; there the
-new order is kept when you **Save**. Moving a photo keeps its selected
-region (the crop used for a face), and each move can be undone from the
-record's History like any other change.
+The record's edit form has the same grips on its **Media** list; there
+the new order is kept when you **Save**. Moving a photo keeps its
+selected region (the crop used for a face), and each move can be undone
+from the record's History like any other change.
 
 ## Photo comparisons
 
