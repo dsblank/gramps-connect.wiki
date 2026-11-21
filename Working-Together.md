@@ -69,6 +69,14 @@ a media object in the tree (green **Save**) or not (plain **Don't Save**).
 Save, or just dismissing the dialog, is the safe default. Either way the
 file is a quick regenerate away, so the choice isn't a big deal.
 
+### Deleting an Output item later
+
+Any Output item can be deleted at any time with the **Delete** button at
+the top of its panel, the same one every other view has. It asks for
+confirmation first, and an export's "left out" note (see below) goes with
+it. Like Don't Save, this can't be undone, but the file can always be
+generated again from the tree.
+
 ### Viewing instead of downloading
 
 Most generated files, like any other Media item, can be viewed in the
@@ -94,7 +102,7 @@ Some exports can't hold everything in the tree. The GEDCOM 7 export, for
 example, reports data GEDCOM 7 has no place for. When that happens, a
 yellow "Export ready" notice says so, and the full list is attached to the
 exported file as a note, so anyone who opens it in the Output view sees
-what's missing. Choosing Don't Save removes that note along with the file.
+what's missing. Choosing Don't Save, or deleting the item later, removes that note along with the file.
 This needs gramps-web-api v3.23.0 or later. For a file that goes straight to someone's
 downloads (see above), the notice lists what was left out instead.
 
