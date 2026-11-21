@@ -313,9 +313,9 @@ you get what can follow it: `==`, `<`, `in`, `and`, and so on. After
 Inside a function, you get only what that argument can be. `Date(`
 offers just `"`, since a date is always written in quotes. `like(` and
 `regex(` offer fields, then `"` for the pattern after the comma.
-`exists(` and `count(` offer only the lists a record has, like `events`
-or `children`. After `for e in` you get things that can be gone through
-one by one. After `gender in` you get `[` to start a list of values. After a list
+`len(` offers `[` to start a list comprehension, as well as the lists a
+record has. After `for e in` you get things that can be gone through one
+by one, like `events`, `children` or `alternate_names`. After `gender in` you get `[` to start a list of values. After a list
 field followed by `[`, such as `address_list[`, you get `0` for the first
 item; anything that isn't a list offers nothing there.
 
