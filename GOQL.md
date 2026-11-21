@@ -151,6 +151,13 @@ own father was. The same works for `families[0]`, `children[0]`,
 `citations[0]` and the record's other collections. A person with no
 parent family simply has no value there.
 
+To pick by a condition instead of a position, take an entry of a list
+comprehension: `[a.value for a in attribute_list if a.type.value ==
+AttributeType.OCCUPATION][0] == 'Farmer'` finds people whose first
+Occupation attribute is Farmer, and `[f for f in parent_families if
+f.father.surname == 'Smith'][0].mother.primary_name` goes on into the
+chosen family the same way.
+
 ## Reverse references: `backlinks`
 
 Every collection above reaches *outward* — a family's own children, a

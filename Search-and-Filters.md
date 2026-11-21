@@ -439,6 +439,15 @@ first child in their first family, and `citations[0].source.title` is
 the source of a record's first citation. Tab offers these lists after a
 `.` and `0` after their `[`.
 
+To pick an entry by what it holds rather than by its position, write a
+list comprehension and take an entry of it:
+`[a.value for a in attribute_list if a.type.value == AttributeType.OCCUPATION][0]`
+shows a person's first Occupation attribute, and
+`[f for f in parent_families if f.father.surname == "Smith"][0].mother.primary_name`
+the mother in their first parent family whose father is a Smith. When
+nothing matches, the cell is empty. Tab offers the entry's fields after
+`][0].`.
+
 A count can have a condition, written as a comprehension. On the
 Families list, `len([c for c in child_ref_list if c.frel.value ==
 ChildRefType.BIRTH and c.mrel.value == ChildRefType.BIRTH])` counts the
