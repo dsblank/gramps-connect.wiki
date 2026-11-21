@@ -140,6 +140,10 @@ any(n for n in notes)` finds people with no notes recorded. `len(...)` asks
 "how many" instead of "at least one" — `len([c for c in children]) > 2`
 finds families with more than two children, and `len([c for c in children
 if c.gender == Person.MALE]) > 1` narrows that to counting only the sons.
+Two counts can be compared with each other: `len([c for c in
+child_ref_list if c.frel.value == ChildRefType.BIRTH and c.mrel.value ==
+ChildRefType.BIRTH]) == len(children)` finds families where every child
+is a birth child of both parents.
 
 To follow one entry of a collection, index it: `parent_families[0]` is a
 person's first parent family, which Gramps treats as their main parents,
