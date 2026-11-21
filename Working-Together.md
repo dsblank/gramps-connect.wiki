@@ -106,6 +106,18 @@ The header names the active tree next to the Gramps Connect logo. If you're
 signed into more than one tree, or share a hosted instance with other
 family trees, it's always clear which one you're looking at.
 
+### Links made for Gramps Web
+
+Links written for Gramps Web, such as `https://your-site/media/O0123` or
+`/person/I0044`, also work here. Gramps Connect opens the record with that
+Gramps ID, after you sign in if you need to. This covers links you saved
+from Gramps Web and links other tools write, such as the "Gramps URL" that
+Bifrost puts on Paperless documents.
+
+People, families, events, places, sources, citations, repositories, notes
+and media all work this way. If the tree has no record with that ID, a
+short notice says so and you stay on Home.
+
 ### When the app has been updated
 
 On a hosted instance, a tab you've had open for a while can end up running
