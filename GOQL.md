@@ -203,10 +203,9 @@ father.birth.date.dateval[2] + 10` finds mothers more than ten years
 younger than the father.
 
 A date itself isn't a number, so use its `.sortval` or `.dateval[2]` (the
-year). When a value is missing, such as a death that isn't recorded, the
-result is empty rather than wrong. One trap: an event that exists but has
-no date counts as year 0, so add `birth.date.sortval > 0` when that
-matters.
+year). When a value is missing, such as a death that isn't recorded or
+a birth event entered without a date, the result is empty rather than
+wrong.
 
 ## Dates
 
