@@ -744,8 +744,8 @@ reminds you to set one on the Home page.
 
 When you select one person on People, a line just below the buttons at the
 top of the right-hand pane says how they're related to your home person, e.g. "Xena Cousin is Hal Home's
-second cousin" or "... father-in-law". **Show chart** opens the chart of
-the people in between in the
+second cousin" or "... father-in-law". **Relationship** shows the
+people in between in the
 [Relationship window](Data-Model-and-Editing#the-relationship-window). With
 two people selected, the same sentence relates them to each other instead (see
 [How two selected people are related](Data-Model-and-Editing#how-two-selected-people-are-related)).

@@ -628,7 +628,7 @@ uses. With one person selected it relates them to your
 [home person](Search-and-Filters#relationship-to-your-home-person). Pick a
 second one (Ctrl/Cmd+click) and the same line, below Merge, Delete and Tag,
 says how the second one you picked is related to the first: "Xena Cousin
-is Hal Home's first cousin once removed". **Show chart** opens the
+is Hal Home's first cousin once removed". **Relationship** opens the
 Relationship window on the two (see below).
 
 The line is always the same height, so the buttons above it and the details
