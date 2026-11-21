@@ -152,19 +152,32 @@ cards with photos.
 ## Relationship chart
 
 **Relationship**, the fourth choice beside Tree, Fan and Generations, shows
-how the chart's person is related to your
-[home person](Search-and-Filters#the-home-person): a sentence such as "Mary
-Flora is Douglas Blank's first cousin-in-law five times removed", and below
-it the people in between, drawn as a family tree. It's the same chart the
+how two people are related: a sentence such as "Mary Flora is Douglas
+Blank's first cousin-in-law five times removed", and below it the people in
+between, drawn as a family tree. It's the same chart the
 [Relationship to Home Person](Gramplets#the-relationship-chart) Gramplet
 shows.
 
-### Comparing with someone else
+### Picking the two people
 
-**Compare with** in the status bar picks a different person to compare
-with, and keeps them while you re-root the chart, so you can check one
-person against several. If you haven't set a home person, or the chart is
-on the home person, the chart asks you to pick someone.
+Two boxes across the top hold the people being compared. The first starts
+on your [home person](Search-and-Filters#the-home-person), the second on
+the person the chart is on. Click either box to search for someone else.
+
+The sentence describes the second person in terms of the first. The swap
+button between the boxes turns it around, so you can read the relationship
+from either side.
+
+Picking someone here only changes this chart; the Tree, Fan and
+Generations charts stay on their person. The first box keeps its choice
+while you move the chart to someone new, so you can check one person
+against several. The second box goes back to the chart's new person.
+
+### Comparing from someone in the chart
+
+Click a person in the chart for **Use as first person** or **Use as second
+person**. This puts them in that box and redraws the chart, so you can
+follow a connection one person at a time without searching for each.
 
 ### More than one connection
 
