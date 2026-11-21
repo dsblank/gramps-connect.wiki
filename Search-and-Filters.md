@@ -448,6 +448,12 @@ the mother in their first parent family whose father is a Smith. When
 nothing matches, the cell is empty. Tab offers the entry's fields after
 `][0].`.
 
+A column can also calculate: `death.date.dateval[2] - birth.date.dateval[2]`
+shows each person's age at death by year, and `(death.date.sortval -
+birth.date.sortval) // 365` the whole years between the exact dates. It's
+empty for anyone without a birth or death event (an event with no date
+counts as year 0), and, like any number column, it can be sorted. See [Arithmetic](GOQL#arithmetic).
+
 A count can have a condition, written as a comprehension. On the
 Families list, `len([c for c in child_ref_list if c.frel.value ==
 ChildRefType.BIRTH and c.mrel.value == ChildRefType.BIRTH])` counts the

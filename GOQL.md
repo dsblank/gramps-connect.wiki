@@ -191,6 +191,23 @@ any(bl._class != 'Media' for bl in backlinks)
 
 `len([bl for bl in backlinks])` works exactly like `len(...)` above.
 
+## Arithmetic
+
+Numbers can be added, subtracted, multiplied and divided: `+`, `-`, `*`,
+`/`, and `//` to round down. `death.date.dateval[2] -
+birth.date.dateval[2] > 90` finds people who died more than 90 years
+after the year they were born; `(death.date.sortval - birth.date.sortval)
+// 365` counts whole years between the exact dates instead (`sortval`
+counts days). From the Family view, `mother.birth.date.dateval[2] >
+father.birth.date.dateval[2] + 10` finds mothers more than ten years
+younger than the father.
+
+A date itself isn't a number, so use its `.sortval` or `.dateval[2]` (the
+year). When a value is missing, such as a death that isn't recorded, the
+result is empty rather than wrong. One trap: an event that exists but has
+no date counts as year 0, so add `birth.date.sortval > 0` when that
+matters.
+
 ## Dates
 
 `Date('...')` understands ordinary date text, so `birth.date.sortval >=
