@@ -426,6 +426,25 @@ could only show as raw data. The dialog says why and suggests a single
 value instead: one of its fields, one item of a list (`tag_list[0]`), or
 a count (`len(tag_list)`).
 
+### Columns from linked records
+
+A column can show a value from another record by following a link:
+`birth.place.title` from a person's birth event, `father.primary_name`
+from a family's father. One entry of a list of links works the same way
+when you give its position: `parent_families[0]` is a person's main
+parents (Gramps' first parent family), so `parent_families[0].father.primary_name`
+and `parent_families[0].mother.primary_name` add their father and
+mother to the People list. `families[0].children[0].primary_name` is the
+first child in their first family, and `citations[0].source.title` is
+the source of a record's first citation. Tab offers these lists after a
+`.` and `0` after their `[`.
+
+A count can have a condition, written as a comprehension. On the
+Families list, `len([c for c in child_ref_list if c.frel.value ==
+ChildRefType.BIRTH and c.mrel.value == ChildRefType.BIRTH])` counts the
+children who are a birth child of both parents, leaving out adopted and
+step children.
+
 ### Sorting by dates and your own columns
 
 People's Birth and Death columns and the Events list's Date column sort
@@ -455,9 +474,11 @@ you clear the search, it goes back to its usual order and says so.
 
 A column that reads another record, such as `birth.place.title`, updates
 when that record is edited, the same way the built-in Birth column
-follows an edited birth event. So does a count over a record's own
-events, citations, children and so on: `count(events, type.value ==
-EventType.BURIAL)` changes when one of the person's events is edited.
+follows an edited birth event, and `parent_families[0].father.primary_name`
+follows an edit to the father. So does a count over a record's own
+events, citations, children and so on: `len([e for e in events if
+e.type.value == EventType.BURIAL])` changes when one of the person's
+events is edited.
 
 If the list is sorted by such a value (Birth, or a sortable column of
 your own), an edit to the linked record also moves the row to its new
@@ -465,7 +486,7 @@ place in the list.
 
 A few expressions read records the list can't watch: references from
 other records (`backlinks`), and a link inside a count's condition, such
-as `count(events, place.title == "Chicago")` (the events are watched,
+as `len([e for e in events if e.place.title == "Chicago"])` (the events are watched,
 their places aren't). The dialog marks these. After those records are
 edited, the column can stay out of date, even after reloading the page,
 until the list is next fetched from the server: when you search, sort or

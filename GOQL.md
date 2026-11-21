@@ -141,17 +141,15 @@ any(n for n in notes)` finds people with no notes recorded. `len(...)` asks
 finds families with more than two children, and `len([c for c in children
 if c.gender == Person.MALE]) > 1` narrows that to counting only the sons.
 
-A collection is as far as a single query can reach in that direction,
-though. The chaining described above (`father.birth.place.title`) only
-works through relationships that connect to exactly one record —
-`any`/`len` can tell you whether something *inside* a collection
-matches a condition, but the query can't then keep chaining past that
-match to reach one of *its* own related records. A family's father has
-his own parent family, for instance — but since a person can be recorded
-as a child of more than one family, that link is a collection too, one
-step further than a query can currently follow. So "every family whose
-father and grandfather were born in the same county" isn't something
-GOQL can express yet.
+To follow one entry of a collection, index it: `parent_families[0]` is a
+person's first parent family, which Gramps treats as their main parents,
+and the path carries on from there as it would after `father` or `birth`.
+`parent_families[0].father.primary_name` is a person's father, and from
+the Family view, `father.parent_families[0].father.birth.place.title ==
+father.birth.place.title` finds families whose father was born where his
+own father was. The same works for `families[0]`, `children[0]`,
+`citations[0]` and the record's other collections. A person with no
+parent family simply has no value there.
 
 ## Reverse references: `backlinks`
 
