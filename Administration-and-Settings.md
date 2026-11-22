@@ -313,6 +313,11 @@ title, publication info and (abbreviation), then the page, date and, if it
 isn't Normal, the confidence. **Enhanced**, from the CiteEnhanced addon,
 also starts with the source's first repository and its call number.
 
+Below the choice, a few of the tree's own citations are written out in
+the chosen style, so you can see the difference before saving. Citations
+with their own [pasted text](Data-Model-and-Editing#pasting-a-citation-from-a-website)
+keep it whichever formatter is chosen.
+
 ### Importing settings from Gramps desktop
 
 **Import from Gramps desktop…** copies the same settings, ID formats,

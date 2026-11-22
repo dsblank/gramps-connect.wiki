@@ -54,6 +54,20 @@ The tree's [Citation formatter](Administration-and-Settings#citation-formatter)
 in Preferences chooses the style, Legacy or Enhanced, and dates follow the
 tree's date format.
 
+### Pasting a citation from a website
+
+Many sites hand you a ready-made citation, such as FamilySearch's "Cite
+this record" or Ancestry's source citation, and these are often better
+than anything generated from Gramps' fields. **Paste your own** on a
+Citation's Formatted citation lets you paste that text in. From then on
+it's shown, and copied, in place of the generated text, whatever the
+formatter.
+
+The text is kept as the citation's "Citation text" attribute, so Gramps
+desktop keeps it and shows it among the attributes. **Edit text** changes
+it, and **Use generated text** removes it again. Either way it's one
+change in the citation's History, which can be undone there.
+
 ### Searching other genealogy websites
 
 A person's page has an **External Search** button next to Map, Timeline
