@@ -162,6 +162,12 @@ Occupation attribute is Farmer, and `[f for f in parent_families if
 f.father.surname == 'Smith'][0].mother.primary_name` goes on into the
 chosen family the same way.
 
+For attributes there's a shorthand: `attribute_list['Occupation'].value
+== 'Farmer'` means the same as the comprehension above. It works for
+Gramps' own attribute types and for ones you made up ("Film", "Hair
+color"), on the record itself or one link away
+(`source.attribute_list['Film'].value` from a Citation).
+
 ## Reverse references: `backlinks`
 
 Every collection above reaches *outward* — a family's own children, a

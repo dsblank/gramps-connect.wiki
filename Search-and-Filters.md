@@ -466,6 +466,17 @@ ChildRefType.BIRTH and c.mrel.value == ChildRefType.BIRTH])` counts the
 children who are a birth child of both parents, leaving out adopted and
 step children.
 
+### An attribute by its type
+
+Attributes have a shorthand: put the type's name in the brackets.
+`attribute_list['Occupation'].value` shows a person's first Occupation,
+and in the Citations list `source.attribute_list['Film'].value` shows
+the cited source's "Film" attribute. Gramps' own types (Occupation, Age,
+Nickname, ...) and ones you made up yourself both work, spelled as Gramps
+shows them. The same works in a search, e.g.
+`attribute_list['Occupation'].value == 'Farmer'`. Tab offers the
+attribute's fields after `['Occupation'].`.
+
 ### Sorting by dates, parents and your own columns
 
 People's Birth and Death columns and the Events list's Date column sort
