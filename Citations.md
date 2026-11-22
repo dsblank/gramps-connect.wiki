@@ -148,8 +148,10 @@ template editor. A template has a **name** and two lines:
 - the **source line**, written for the Source, and
 - the **citation line**, written for the Citation.
 
-The editor starts from the format in use; **Start from** puts Legacy or
-Enhanced in its place. While you type, it writes a few of the tree's own
+The editor starts from the format in use; **Start from** replaces it with
+Legacy, Enhanced or one of the
+[starter templates](#starter-templates), which also names a template
+that has no name yet. While you type, it writes a few of the tree's own
 citations with the template, and names any part the server can't read
 (a misspelled field lists the fields that exist). **OK** waits until
 both lines read cleanly. A new template becomes the tree's Citation
@@ -217,23 +219,56 @@ attribute's type is spelled as Gramps shows it, either a type of your own
 ("Film") or one of Gramps' built-in types; see
 [An attribute by its type](Search-and-Filters#an-attribute-by-its-type).
 
-### Example: a census
+### Starter templates
 
-A template for census citations, chosen with **Format** for the census
-sources:
+**Start from** offers five ready-made formats for common kinds of record,
+written in the layered style genealogists use for source citations (the
+style described in Elizabeth Shown Mills' books). They're a starting
+point: pick one, rename or adjust it, and use **Format** to choose it for
+the sources it suits.
 
-```
-`repositories[0].name`[, "`title`"][, `attribute_list['Film'].value`]
-[`attribute_list['Piece'].value`, ]`page`[ (`date`)]
-```
+| Starter | For | Example |
+|---|---|---|
+| **Online record** | a record seen on a website: FamilySearch, Ancestry, FindMyPast, FreeBMD, Find a Grave, an online index | "England and Wales Census, 1881," database with images, *FamilySearch*<br>John Smith household, Leeds, Yorkshire (https://… : accessed 22 November 2026); citing The National Archives, Kew, RG11/4321, folio 56, page 7 |
+| **Archive record** | a census, parish register or civil register seen in an archive or on microfilm | St Peter's Parish, Baptisms 1810-1840, Leeds, Yorkshire; West Yorkshire Archive Service, RDP68/3/1<br>John Smith baptism, p. 12, no. 96 (3 May 1820); microfilm 1,234,567 |
+| **Book** | a printed book | Jane Doe, *A History of Leeds* (London: Smith & Co., 1890)<br>p. 45 |
+| **Newspaper** | an article, in print or in an online archive | *Leeds Mercury* (Leeds, Yorkshire)<br>"Local News," 4 May 1890, p. 3, col. 2 |
+| **Gravestone** | a gravestone or memorial | Beckett Street Cemetery, Leeds, Yorkshire<br>John Smith gravestone, section B, grave 412, photographed 12 June 2019 |
 
-gives, for a source held at The National Archives with a "Film"
-attribute, and a citation with a "Piece" attribute:
+Any part with nothing recorded is left out, so a source without a
+repository or a citation without a URL still reads properly.
 
-```
-The National Archives, "1881 England Census", FHL 1341987
-    RG11/1234, folio 56, page 7 (3 April 1881)
-```
+### Where each part goes
+
+The starters use Gramps' own fields wherever there is one:
+
+| Part of the citation | Where it's kept |
+|---|---|
+| Database, register, book or newspaper title | the Source's **Title** |
+| Author | the Source's **Author** |
+| Publisher, place and year ("London: Smith & Co., 1890") | the Source's **Pub. info** |
+| Website or archive | a **Repository** (its name) |
+| Archive reference or film for the whole source | the repository reference's **Call number** |
+| Volume, page, folio, entry, enumeration district | the Citation's **Volume/Page** |
+| Date of the record (for a gravestone, when photographed) | the Citation's **Date** |
+| A transcription | a **Note** on the Citation |
+
+For what Gramps has no field for, they read these attributes, which you
+add in the Source's or Citation's own Attributes:
+
+| Attribute | On | What it holds | Example |
+|---|---|---|---|
+| **Place** | Source | the place the collection covers, or where a newspaper or cemetery is | Leeds, Yorkshire |
+| **Medium** | Source | the form it takes | database with images |
+| **Original** | Source | the original records an online database was made from | The National Archives, Kew |
+| **Item** | Citation | which record it is | John Smith household |
+| **URL** | Citation | the record's own web address | https://www.familysearch.org/ark:/… |
+| **Accessed** | Citation | when you viewed it online, as you'd write it | 22 November 2026 |
+| **Film** | Citation | a film number, when it differs from record to record | 1,234,567 |
+
+Attributes are kept as written, and Gramps desktop keeps them too. Your
+own templates can use any attribute names you like; these are simply the
+ones the starters read.
 
 ### Private data
 
