@@ -24,26 +24,36 @@ or email keeps any italics and bold, and anywhere else gets the plain
 words. Dates follow the tree's date format (Preferences > Family tree >
 Dates).
 
-### Which format is used
+### Fixed text or auto formatted
 
-Four things can decide how a citation reads. The first one that applies
-wins:
+A citation's text comes about in one of two ways:
 
-1. **Pasted text** on the citation itself (see
-   [Pasting a citation from a website](#pasting-a-citation-from-a-website)).
-2. A format chosen for **only this citation**.
-3. A format chosen for **all citations of its source**.
-4. The tree's own **Citation formatter**, set in Preferences.
+- **Fixed text**: text you typed or pasted in, shown exactly as entered
+  (see [Fixed text](#fixed-text)).
+- **Auto formatted**: written from the source's and citation's fields,
+  using a format. It follows any later edit to those fields.
 
-Steps 2 and 3 are set from the **Format** menu, step 4 in Preferences, as
-the sections below describe. A short grey line under the text says when
-a citation uses pasted text, or a format chosen for it or its source.
+For auto formatting, the first of these that applies decides the format:
+
+1. A format set for **only this citation**.
+2. A format set for **this source**, and so for all its citations.
+3. The tree's own format, the **Citation formatter** in Preferences.
+
+A short grey line under the text always says which it is:
+
+| The line says | Meaning |
+|---|---|
+| Fixed text, shown exactly as entered. | the citation has fixed text |
+| Auto formatted using the tree's format (Legacy). | nothing was set for it or its source |
+| Auto formatted using Enhanced, set for this source. | its source chose a format |
+| Auto formatted using Enhanced, set for this citation only. | this citation chose its own |
+| Set to "…" for this source, which this tree doesn't have, … | the format named there was renamed or deleted, so the tree's is used |
 
 ### Who can change it
 
 Everyone who can see a citation sees its formatted text, **Copy** and
-this (i). **Paste your own** and **Format** change records, so they only
-appear for people who may edit them (Editors, Owners and Admins).
+this (i). **Use fixed text** and **Auto format** change records, so they
+only appear for people who may edit them (Editors, Owners and Admins).
 Choosing the tree's Citation formatter and editing its templates is a
 tree setting, so it needs a tree Owner or Admin, like the other
 Preferences on the Family tree tab.
@@ -89,7 +99,7 @@ quotation marks in French, for example).
 ### A format for one source's citations
 
 A census, a parish register and a book are usually cited differently.
-**Format** on a Citation's or Source's Formatted citation opens a list of
+**Auto format** on a Citation's or Source's Formatted citation opens a list of
 every format the tree has: its own (the default), Legacy, Enhanced and
 any [templates](#your-own-templates). Each one is shown with the record
 you're on already written out in it, so you can see exactly what you'd
@@ -109,29 +119,33 @@ The choice is kept as a **Citation template** attribute on the Source (or
 the Citation) holding the format's name, so Gramps desktop keeps it and
 you can see it among the record's attributes. Names match whatever their
 capitals. If the tree has no format by that name any more (a template was
-renamed or deleted), the tree's own format is used and the panel says
+renamed or deleted), the tree's own format is used and the grey line says
 which name it couldn't find.
 
-### Pasting a citation from a website
+**Auto format** is greyed out on a citation that has fixed text: fixed
+text is shown as it is, whatever the format. Remove the fixed text first
+to format that citation automatically.
 
-Many sites hand you a ready-made citation, such as FamilySearch's "Cite
-this record" or Ancestry's source citation, and these are often better
-than anything written from Gramps' fields. **Paste your own** on a
-Citation's Formatted citation lets you paste that text in. From then on
-it's shown, and copied, in place of the generated text, whatever format
-is chosen.
+### Fixed text
+
+Sometimes you want a citation to read exactly as you write it, for
+example the ready-made citation a website hands you (FamilySearch's "Cite
+this record", Ancestry's source citation). **Use fixed text** on a
+Citation's Formatted citation lets you type or paste it. From then on
+it's shown, and copied, exactly as entered, instead of being formatted
+automatically: it doesn't change when the source or citation is edited,
+or when a different format is chosen.
 
 The text is kept as the citation's **Citation text** attribute, so Gramps
-desktop keeps it too. **Edit text** changes it, and **Use generated
-text** removes it again.
+desktop keeps it too. **Edit fixed text** changes it, and **Remove fixed
+text and format automatically** goes back to auto formatting.
 
-Pasted text stays exactly as pasted: Gramps Connect doesn't try to read
-the author, title or page back out of it, since every site writes
-citations its own way.
+Gramps Connect doesn't try to read the author, title or page back out of
+fixed text, since every site writes citations its own way.
 
 ### Undoing a change
 
-Pasting text and choosing a format each change one record (the Citation,
+Setting fixed text and choosing a format each change one record (the Citation,
 or the Source for all its citations) in a single step, so each shows up
 in that record's **History** and can be undone there like any other
 edit. Templates and the tree's Citation formatter are Preferences: they
@@ -224,7 +238,7 @@ attribute's type is spelled as Gramps shows it, either a type of your own
 **Start from** offers five ready-made formats for common kinds of record,
 written in the layered style genealogists use for source citations (the
 style described in Elizabeth Shown Mills' books). They're a starting
-point: pick one, rename or adjust it, and use **Format** to choose it for
+point: pick one, rename or adjust it, and use **Auto format** to choose it for
 the sources it suits.
 
 | Starter | For | Example |
@@ -289,7 +303,7 @@ it's checked again.
 
 Everything here is stored in ways Gramps desktop keeps:
 
-- Pasted text is the citation's **Citation text** attribute.
+- Fixed text is the citation's **Citation text** attribute.
 - A chosen format is a **Citation template** attribute on the Source or
   Citation.
 - The tree's formatter and templates are part of the tree's Preferences.

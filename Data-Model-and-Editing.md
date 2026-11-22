@@ -50,7 +50,8 @@ the way Gramps prints a report's endnotes. A Source shows the first line
 as **Formatted source**, and **Copy** puts the text on the clipboard.
 
 Editors can choose a different format for a source's citations with
-**Format**, or paste a website's own citation with **Paste your own**.
+**Auto format**, or give a citation text of their own, such as a
+website's citation, with **Use fixed text**.
 Everything about how citations are written, including the tree's own
 templates, is on the [Citations](Citations) page, which the (i) next to
 Formatted citation opens.
