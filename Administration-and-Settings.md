@@ -300,68 +300,16 @@ still counts as living. The Home page's anniversaries use it for **Only
 living**. It's the same setting as Gramps desktop's "Maximum age probably
 alive", and imports from it below.
 
-### Citation formatter
+### Citation formatter and templates
 
-Under **Citations**, the **Citation formatter** decides how a citation is
-written out at the top of each Citation and Source (see
-[Data Model and Editing](Data-Model-and-Editing#formatted-citations)). It
-matches Gramps desktop's own Citation formatter preference, which Gramps
-uses for report endnotes.
-
-**Legacy**, the default, is the format Gramps ships with: author, quoted
-title, publication info and (abbreviation), then the page, date and, if it
-isn't Normal, the confidence. **Enhanced**, from the CiteEnhanced addon,
-also starts with the source's first repository and its call number.
-
-Below the choice, a few of the tree's own citations are written out in
-the chosen style, so you can see the difference before saving. Citations
-with their own [pasted text](Data-Model-and-Editing#pasting-a-citation-from-a-website)
-keep it whichever formatter is chosen.
-
-### Citation templates
-
-A tree can have its own citation formats. **New template** opens an
-editor with a name and two lines: a **source line**, written for the
-Source, and a **citation line**, written for the Citation. It starts from
-the format in use, or from Legacy or Enhanced with **Start from**. A new
-template becomes the one in use; the formatter list offers it by name,
-and **Edit** and **Delete** sit next to it. Deleting the template in use
-goes back to Legacy.
-
-Each line is text with GOQL between backticks, as in a
-[list column](Search-and-Filters#adding-a-column-of-your-own):
-
-```
-`repositories[0].name`[, "`title`"][, `pubinfo`]
-`page`[ - `date`]
-```
-
-`title`, `author`, `pubinfo` and `abbrev` are the source's own fields;
-`repositories[0].name` and `reporef_list[0].call_number` reach its first
-repository; `attribute_list['Film'].value` reads an attribute by type.
-On the citation line, `page`, `date` and `confidence` are the citation's,
-and `source.title` reaches back to its source. Tab completes inside
-backticks.
-
-A part in square brackets is left out when a value in it is empty, so a
-missing field never leaves a stray comma. A separator at the start of a
-part (", ", " - ", "; ") is also left out when nothing comes before it
-on the line. Dates follow the tree's date format, and a confidence of
-Normal shows nothing, as in Gramps' reports. To write a bracket or a
-backtick itself, put a backslash before it: `\[`, `\]`, `` \` ``.
-
-The editor shows the tree's own citations written with the template as
-you type, and names any expression the server can't read (a misspelled
-field lists the ones that exist); **OK** waits until it reads cleanly.
-Like the other tree preferences, templates are kept when you press
-**Save**. The template chosen here is the tree's default; a source can
-use a different one (see
-[A format for one source's citations](Data-Model-and-Editing#a-format-for-one-sources-citations)).
-
-Templates are worked out by the server, so a citation's formatted text
-appears a moment after the rest of its page; Legacy and Enhanced appear
-at once. Private data stays hidden: for someone who can't see private
-records, a private attribute or repository is simply empty.
+Under **Citations**, the **Citation formatter** decides how citations are
+written out at the top of each Citation and Source: **Legacy** (Gramps'
+own format, the default), **Enhanced** (also naming the source's
+repository), or one of the tree's own templates, made with **New
+template**. A few of the tree's citations are written out below the
+choice, so you can see the difference before saving. How formats and
+templates work, and how one source can use a different format, is on the
+[Citations](Citations) page.
 
 ### Importing settings from Gramps desktop
 

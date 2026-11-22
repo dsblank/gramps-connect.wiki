@@ -46,45 +46,14 @@ to edit the tree (see
 
 A selected Citation starts with **Formatted citation**: its source written
 out as a reference, with the page, date and confidence on the line below,
-the way Gramps prints a report's endnotes. A Source shows the same first
-line as **Formatted source**. **Copy** puts the text on the clipboard,
-ready to paste into a story, a note or an email.
+the way Gramps prints a report's endnotes. A Source shows the first line
+as **Formatted source**, and **Copy** puts the text on the clipboard.
 
-The tree's [Citation formatter](Administration-and-Settings#citation-formatter)
-in Preferences chooses the style: Legacy, Enhanced, or one of the tree's own
-[citation templates](Administration-and-Settings#citation-templates).
-Dates follow the tree's date format.
-
-### A format for one source's citations
-
-A census, a parish register and a book are usually cited differently.
-**Format** on a Citation's or Source's Formatted citation chooses the
-format for **all citations of this source**: the tree's own, Legacy,
-Enhanced or one of the tree's
-[citation templates](Administration-and-Settings#citation-templates).
-On a Citation, the same menu can also choose a format for **only this
-citation**, for the rare one that needs it. A line under the text says
-when a format was chosen this way.
-
-The choice is kept as a "Citation template" attribute on the Source (or
-the Citation), naming the format, so Gramps desktop keeps it, and it's
-one change in that record's History. If the tree no longer has a format
-by that name (a template was renamed or deleted), the tree's own format
-is used and the panel says so. Pasted text still comes first.
-
-### Pasting a citation from a website
-
-Many sites hand you a ready-made citation, such as FamilySearch's "Cite
-this record" or Ancestry's source citation, and these are often better
-than anything generated from Gramps' fields. **Paste your own** on a
-Citation's Formatted citation lets you paste that text in. From then on
-it's shown, and copied, in place of the generated text, whatever the
-formatter.
-
-The text is kept as the citation's "Citation text" attribute, so Gramps
-desktop keeps it and shows it among the attributes. **Edit text** changes
-it, and **Use generated text** removes it again. Either way it's one
-change in the citation's History, which can be undone there.
+Editors can choose a different format for a source's citations with
+**Format**, or paste a website's own citation with **Paste your own**.
+Everything about how citations are written, including the tree's own
+templates, is on the [Citations](Citations) page, which the (i) next to
+Formatted citation opens.
 
 ### Searching other genealogy websites
 

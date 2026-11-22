@@ -15,6 +15,7 @@
 - [Maps](Maps)
 - [Stories & Photos](Stories-and-Photos)
 - [Data Model & Editing](Data-Model-and-Editing)
+- [Citations](Citations)
 - [Gramplets & Add-on Store](Gramplets)
 - [Administration & Settings](Administration-and-Settings)
 
