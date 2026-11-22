@@ -300,10 +300,23 @@ still counts as living. The Home page's anniversaries use it for **Only
 living**. It's the same setting as Gramps desktop's "Maximum age probably
 alive", and imports from it below.
 
+### Citation formatter
+
+Under **Citations**, the **Citation formatter** decides how a citation is
+written out at the top of each Citation and Source (see
+[Data Model and Editing](Data-Model-and-Editing#formatted-citations)). It
+matches Gramps desktop's own Citation formatter preference, which Gramps
+uses for report endnotes.
+
+**Legacy**, the default, is the format Gramps ships with: author, quoted
+title, publication info and (abbreviation), then the page, date and, if it
+isn't Normal, the confidence. **Enhanced**, from the CiteEnhanced addon,
+also starts with the source's first repository and its call number.
+
 ### Importing settings from Gramps desktop
 
-**Import from Gramps desktop…** copies the same settings, ID formats and
-living age limit included, from Gramps on your computer:
+**Import from Gramps desktop…** copies the same settings, ID formats,
+living age limit and citation formatter included, from Gramps on your computer:
 
 1. Choose its `gramps.ini` (Linux and macOS: `~/.config/gramps/gramps60/`;
    Windows: `%APPDATA%\gramps\gramps60\`).

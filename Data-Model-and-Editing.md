@@ -42,6 +42,18 @@ bookmarks, which **View > Bookmarks** lists. Changing it needs permission
 to edit the tree (see
 [Search and Filters](Search-and-Filters#bookmarks)).
 
+### Formatted citations
+
+A selected Citation starts with **Formatted citation**: its source written
+out as a reference, with the page, date and confidence on the line below,
+the way Gramps prints a report's endnotes. A Source shows the same first
+line as **Formatted source**. **Copy** puts the text on the clipboard,
+ready to paste into a story, a note or an email.
+
+The tree's [Citation formatter](Administration-and-Settings#citation-formatter)
+in Preferences chooses the style, Legacy or Enhanced, and dates follow the
+tree's date format.
+
 ### Searching other genealogy websites
 
 A person's page has an **External Search** button next to Map, Timeline
