@@ -233,7 +233,9 @@ its manual text, or the format chosen for it, for its source, or for the
 tree (see [Citations](Citations)). A citation with manual text is an entry
 of its own, since its text already names the source. Repeats are listed
 once, a citation the viewer can't see is left out, and **Copy** copies
-the whole list, italics included. The **Bibliography** View Gramplet in
+the whole list, italics included. A source's number and a citation's
+letter are links: click one for the same menu a record in a Gramplet's
+table offers, e.g. **Open in Sources** or **Open in Citations**. The **Bibliography** View Gramplet in
 the Store is a complete example.
 
 ## The View Gramplets panel

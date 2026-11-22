@@ -305,7 +305,8 @@ The **Bibliography** View Gramplet (from the Gramplet Store, for People,
 Families, Events, Places, Media, Sources and Citations) lists every source
 behind the selected record as a numbered bibliography: each source once,
 with its citations lettered below, each written in its own format, and a
-**Copy** for the whole list. For a person it gathers their own citations
+**Copy** for the whole list. Click a number to open its source, or a
+letter to open that citation. For a person it gathers their own citations
 and those on their names, events and families. Gramplet authors can draw
 the same list with `bibliography()`; see
 [Gramplets](Gramplets#bibliographies-in-your-own-gramplets).
