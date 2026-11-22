@@ -51,8 +51,9 @@ line as **Formatted source**. **Copy** puts the text on the clipboard,
 ready to paste into a story, a note or an email.
 
 The tree's [Citation formatter](Administration-and-Settings#citation-formatter)
-in Preferences chooses the style, Legacy or Enhanced, and dates follow the
-tree's date format.
+in Preferences chooses the style: Legacy, Enhanced, or one of the tree's own
+[citation templates](Administration-and-Settings#citation-templates).
+Dates follow the tree's date format.
 
 ### Pasting a citation from a website
 
