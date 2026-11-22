@@ -55,6 +55,23 @@ in Preferences chooses the style: Legacy, Enhanced, or one of the tree's own
 [citation templates](Administration-and-Settings#citation-templates).
 Dates follow the tree's date format.
 
+### A format for one source's citations
+
+A census, a parish register and a book are usually cited differently.
+**Format** on a Citation's or Source's Formatted citation chooses the
+format for **all citations of this source**: the tree's own, Legacy,
+Enhanced or one of the tree's
+[citation templates](Administration-and-Settings#citation-templates).
+On a Citation, the same menu can also choose a format for **only this
+citation**, for the rare one that needs it. A line under the text says
+when a format was chosen this way.
+
+The choice is kept as a "Citation template" attribute on the Source (or
+the Citation), naming the format, so Gramps desktop keeps it, and it's
+one change in that record's History. If the tree no longer has a format
+by that name (a template was renamed or deleted), the tree's own format
+is used and the panel says so. Pasted text still comes first.
+
 ### Pasting a citation from a website
 
 Many sites hand you a ready-made citation, such as FamilySearch's "Cite

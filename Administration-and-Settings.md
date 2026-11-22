@@ -354,7 +354,9 @@ The editor shows the tree's own citations written with the template as
 you type, and names any expression the server can't read (a misspelled
 field lists the ones that exist); **OK** waits until it reads cleanly.
 Like the other tree preferences, templates are kept when you press
-**Save**.
+**Save**. The template chosen here is the tree's default; a source can
+use a different one (see
+[A format for one source's citations](Data-Model-and-Editing#a-format-for-one-sources-citations)).
 
 Templates are worked out by the server, so a citation's formatted text
 appears a moment after the rest of its page; Legacy and Enhanced appear
