@@ -108,6 +108,7 @@ These run from the Gramplets menu:
 | Gramplet | What it does |
 |---|---|
 | Age at Death by Decade | Chart of the median age at death for each decade of birth or death |
+| Attribute Usage | Lists the attribute types in use in the tree. Pick one to see every person, family, event, media, source and citation that has it, with its value and a link to the record |
 | Mark Unsourced People Private | Marks everyone with no source at all as private — changes data, so opening it is a dry run that lists who would change, and **Run** saves it (see [Changing data](#changing-data)) |
 | People Without Sources | Everyone with no citation on themselves or any of their events (a whole-tree scan with a progress bar) |
 | Possible Duplicate People | Same-named people born within a few years of each other, to check and merge |
