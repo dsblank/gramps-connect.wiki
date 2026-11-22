@@ -89,11 +89,15 @@ quotation marks in French, for example).
 ### A format for one source's citations
 
 A census, a parish register and a book are usually cited differently.
-**Format** on a Citation's or Source's Formatted citation chooses the
-format for **all citations of this source**: the tree's own, Legacy,
-Enhanced or one of the tree's templates. On a Citation, the same menu can
-also choose a format for **only this citation**, for the rare one that
-needs it; **Same as its source** takes that back.
+**Format** on a Citation's or Source's Formatted citation opens a list of
+every format the tree has: its own (the default), Legacy, Enhanced and
+any [templates](#your-own-templates). Each one is shown with the record
+you're on already written out in it, so you can see exactly what you'd
+get. Click one to select it, then **Apply**; **Cancel** changes nothing.
+
+On a Citation, the top of the list chooses between **All citations of
+this source** and **Only this citation**, for the rare citation that
+needs its own format; **Same as its source** takes that back.
 
 The choice is kept as a **Citation template** attribute on the Source (or
 the Citation) holding the format's name, so Gramps desktop keeps it and
