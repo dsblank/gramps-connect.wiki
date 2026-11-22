@@ -99,6 +99,12 @@ On a Citation, the top of the list chooses between **All citations of
 this source** and **Only this citation**, for the rare citation that
 needs its own format; **Same as its source** takes that back.
 
+New formats aren't made here: they're the tree's, so they're made in
+Preferences by a tree Owner or Admin (see
+[Making a template](#making-a-template)). For them, the bottom of the
+list has **Make one in Preferences**, which opens Preferences at
+Citations; everyone else sees a note that a tree owner can add more.
+
 The choice is kept as a **Citation template** attribute on the Source (or
 the Citation) holding the format's name, so Gramps desktop keeps it and
 you can see it among the record's attributes. Names match whatever their
