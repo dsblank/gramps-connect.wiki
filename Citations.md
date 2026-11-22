@@ -24,12 +24,12 @@ or email keeps any italics and bold, and anywhere else gets the plain
 words. Dates follow the tree's date format (Preferences > Family tree >
 Dates).
 
-### Fixed text or auto formatted
+### Manual text or auto formatted
 
 A citation's text comes about in one of two ways:
 
-- **Fixed text**: text you typed or pasted in, shown exactly as entered
-  (see [Fixed text](#fixed-text)).
+- **Manual text**: text you typed or pasted in, shown exactly as entered
+  (see [Manual text](#manual-text)).
 - **Auto formatted**: written from the source's and citation's fields,
   using a format. It follows any later edit to those fields.
 
@@ -43,7 +43,7 @@ A short grey line under the text always says which it is:
 
 | The line says | Meaning |
 |---|---|
-| Fixed text, shown exactly as entered. | the citation has fixed text |
+| Written manually, shown exactly as entered. | the citation has manual text |
 | Auto formatted using the tree's format (Legacy). | nothing was set for it or its source |
 | Auto formatted using Enhanced, set for this source. | its source chose a format |
 | Auto formatted using Enhanced, set for this citation only. | this citation chose its own |
@@ -52,7 +52,7 @@ A short grey line under the text always says which it is:
 ### Who can change it
 
 Everyone who can see a citation sees its formatted text, **Copy** and
-this (i). **Use fixed text** and **Auto format** change records, so they
+this (i). **Write manually** and **Auto format** change records, so they
 only appear for people who may edit them (Editors, Owners and Admins).
 Choosing the tree's Citation formatter and editing its templates is a
 tree setting, so it needs a tree Owner or Admin, like the other
@@ -122,30 +122,30 @@ capitals. If the tree has no format by that name any more (a template was
 renamed or deleted), the tree's own format is used and the grey line says
 which name it couldn't find.
 
-**Auto format** is greyed out on a citation that has fixed text: fixed
-text is shown as it is, whatever the format. Remove the fixed text first
+**Auto format** is greyed out on a citation that has manual text: manual
+text is shown as it is, whatever the format. Remove the manual text first
 to format that citation automatically.
 
-### Fixed text
+### Manual text
 
 Sometimes you want a citation to read exactly as you write it, for
 example the ready-made citation a website hands you (FamilySearch's "Cite
-this record", Ancestry's source citation). **Use fixed text** on a
+this record", Ancestry's source citation). **Write manually** on a
 Citation's Formatted citation lets you type or paste it. From then on
 it's shown, and copied, exactly as entered, instead of being formatted
 automatically: it doesn't change when the source or citation is edited,
 or when a different format is chosen.
 
 The text is kept as the citation's **Citation text** attribute, so Gramps
-desktop keeps it too. **Edit fixed text** changes it, and **Remove fixed
+desktop keeps it too. **Edit manual text** changes it, and **Remove manual
 text and format automatically** goes back to auto formatting.
 
 Gramps Connect doesn't try to read the author, title or page back out of
-fixed text, since every site writes citations its own way.
+manual text, since every site writes citations its own way.
 
 ### Undoing a change
 
-Setting fixed text and choosing a format each change one record (the Citation,
+Writing manual text and choosing a format each change one record (the Citation,
 or the Source for all its citations) in a single step, so each shows up
 in that record's **History** and can be undone there like any other
 edit. Templates and the tree's Citation formatter are Preferences: they
@@ -303,7 +303,7 @@ it's checked again.
 
 Everything here is stored in ways Gramps desktop keeps:
 
-- Fixed text is the citation's **Citation text** attribute.
+- Manual text is the citation's **Citation text** attribute.
 - A chosen format is a **Citation template** attribute on the Source or
   Citation.
 - The tree's formatter and templates are part of the tree's Preferences.

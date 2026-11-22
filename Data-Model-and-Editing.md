@@ -51,7 +51,7 @@ as **Formatted source**, and **Copy** puts the text on the clipboard.
 
 Editors can choose a different format for a source's citations with
 **Auto format**, or give a citation text of their own, such as a
-website's citation, with **Use fixed text**.
+website's citation, with **Write manually**.
 Everything about how citations are written, including the tree's own
 templates, is on the [Citations](Citations) page, which the (i) next to
 Formatted citation opens.
