@@ -195,6 +195,14 @@ Legacy, written as a template, is:
   dashes) are also left out when nothing comes before the part on its
   line. So `` `author`[, "`title`"] `` gives `"Title"`, not `, "Title"`,
   when there's no author. A `(` or a quotation mark is kept.
+- **Leftover punctuation is tidied** once the line is written, so an empty
+  field outside `[ ]` doesn't leave stray marks either: a comma, semicolon
+  or colon right after another one, at the very end of the line (even just
+  inside a closing quote), or next to a bracket is left out; empty `()`,
+  `[]` and `""` go; and double spaces become one. So `"Title,"` with
+  nothing after it becomes `"Title"`, and `"Local News," , p. 3` becomes
+  `"Local News," p. 3`. Only punctuation the template wrote is tidied,
+  never anything in a field's own value.
 - **`*italic*` and `**bold**`** work as in Markdown: `` *`title`* ``
   writes the title in italics. Only the template's own text is read for
   these marks, never a field's value, and a mark opened inside a `[ ]`
