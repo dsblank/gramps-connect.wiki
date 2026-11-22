@@ -299,6 +299,17 @@ at once. For a Guest on a very large tree this can take about a second.
 Going back to a citation you've just seen shows its text right away while
 it's checked again.
 
+## A bibliography of a record's sources
+
+The **Bibliography** View Gramplet (from the Gramplet Store, for People,
+Families, Events, Places, Media, Sources and Citations) lists every source
+behind the selected record as a numbered bibliography: each source once,
+with its citations lettered below, each written in its own format, and a
+**Copy** for the whole list. For a person it gathers their own citations
+and those on their names, events and families. Gramplet authors can draw
+the same list with `bibliography()`; see
+[Gramplets](Gramplets#bibliographies-in-your-own-gramplets).
+
 ## Gramps desktop
 
 Everything here is stored in ways Gramps desktop keeps:

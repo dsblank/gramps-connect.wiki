@@ -122,6 +122,7 @@ These sit under a list:
 | Age-at-Death Histogram | Interactive plotly histogram of age at death across the tree (or the current filtered list) |
 | All Relationships to Home Person | Every way the selected person is related to your Home person, with the common ancestors each one goes through |
 | Attributes / Backlinks / Children / Citations / Coordinates / Events / Gallery / Notes | Desktop-Gramplet-style detail panels for the selected record |
+| Bibliography | Every source behind the selected record (its own citations, its names', events' and families'), as a numbered list in the tree's citation formats, with Copy (see [Bibliographies in your own Gramplets](#bibliographies-in-your-own-gramplets)) |
 | Born In | Lookup by birthplace |
 | Crossing Relationships | Queries that reach across records: people born and died in the same place, well-sourced people with no notes, families with more than 4 children |
 | GOQL Query | Type a raw GOQL where clause, and pick field expressions as columns |
@@ -209,6 +210,31 @@ buttons. Options limit the search to blood relatives (`blood_only=True`),
 to fewer links (`depth`), or to fewer chains (`max_paths`). A path is plain
 data, so a Gramplet can change any card's label first, or build a path of
 its own. See the editor's **Writing a Gramplet** help.
+
+### Bibliographies in your own Gramplets
+
+Like the relationship chart, a bibliography is drawn by the app, so any
+Gramplet can show one: `bibliography(citations, title=None)` takes a
+citation or a list of them (Citation objects, records from
+`citations()`, or their handles) and lists them the way Gramps' reports
+print endnotes. Each source appears once, numbered, with its citations
+lettered below it:
+
+```
+1. "St Peter's Parish Register", Leeds
+   a. p. 12, no. 96 - 3 May 1820
+   b. p. 40, no. 311 - 9 June 1823 [High]
+2. Jane Doe, "A History of Leeds", London: Smith & Co., 1890
+   a. p. 45
+```
+
+Every citation is written exactly as its own Formatted citation shows it:
+its manual text, or the format chosen for it, for its source, or for the
+tree (see [Citations](Citations)). A citation with manual text is an entry
+of its own, since its text already names the source. Repeats are listed
+once, a citation the viewer can't see is left out, and **Copy** copies
+the whole list, italics included. The **Bibliography** View Gramplet in
+the Store is a complete example.
 
 ## The View Gramplets panel
 
