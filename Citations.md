@@ -19,7 +19,9 @@ Smith, John, "Parish Registers", London, 1890, (PR)
 
 A Source shows the same first line as **Formatted source**. **Copy** puts
 the text on the clipboard, ready to paste into a story, a note or an
-email. Dates follow the tree's date format (Preferences > Family tree >
+email. It copies formatted text and plain text together: a word processor
+or email keeps any italics and bold, and anywhere else gets the plain
+words. Dates follow the tree's date format (Preferences > Family tree >
 Dates).
 
 ### Which format is used
@@ -167,8 +169,13 @@ Legacy, written as a template, is:
   dashes) are also left out when nothing comes before the part on its
   line. So `` `author`[, "`title`"] `` gives `"Title"`, not `, "Title"`,
   when there's no author. A `(` or a quotation mark is kept.
+- **`*italic*` and `**bold**`** work as in Markdown: `` *`title`* ``
+  writes the title in italics. Only the template's own text is read for
+  these marks, never a field's value, and a mark opened inside a `[ ]`
+  part must be closed in that same part.
 - **A backslash** makes the next character plain text: `\[` and `\]` for
-  square brackets, `` \` `` for a backtick, `\\` for a backslash.
+  square brackets, `` \` `` for a backtick, `\*` for an asterisk, `\\`
+  for a backslash.
 
 ### Fields you can use
 
