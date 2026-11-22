@@ -287,6 +287,12 @@ On the People list, a word also matches a surname's group, so searching
 for "Smith" finds a Smyth grouped as Smith. See [Surname
 groups](Administration-and-Settings#surname-groups).
 
+On the Events list, a word matches the event's place by its title or by
+its own name. Trees using Gramps' "Automate Place Format" leave place
+titles empty, so the name is what finds them, the same way the Places
+list's search does. Only the place's own name is matched: searching for a
+state doesn't find events in that state's towns.
+
 ### GOQL search
 
 A checkbox next to the box switches it into [GOQL](GOQL), a small query
@@ -460,11 +466,16 @@ ChildRefType.BIRTH and c.mrel.value == ChildRefType.BIRTH])` counts the
 children who are a birth child of both parents, leaving out adopted and
 step children.
 
-### Sorting by dates and your own columns
+### Sorting by dates, parents and your own columns
 
 People's Birth and Death columns and the Events list's Date column sort
 by date when you click their header. Events with no date, and people with
 no birth or death event, come first in ascending order.
+
+The Families list's Father and Mother columns sort by name, the way the
+People list's Name column does: by surname then given name, or the other
+way round, following the tree's name format. Families with no father (or
+no mother) come first in ascending order.
 
 Your own columns sort too once you tick "Sortable" next to them in the
 Columns dialog. Dates sort by date. Names sort the way the People list's
@@ -495,8 +506,8 @@ events, citations, children and so on: `len([e for e in events if
 e.type.value == EventType.BURIAL])` changes when one of the person's
 events is edited.
 
-If the list is sorted by such a value (Birth, or a sortable column of
-your own), an edit to the linked record also moves the row to its new
+If the list is sorted by such a value (Birth, Father, or a sortable
+column of your own), an edit to the linked record also moves the row to its new
 place in the list.
 
 A few expressions read records the list can't watch: references from
