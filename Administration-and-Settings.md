@@ -61,12 +61,21 @@ blocked them for this site (allow them in the browser's site settings,
 then turn the switch on again), or the page isn't on a secure `https://`
 connection, where browsers don't offer them at all.
 
-### Gramplet Store news
+### Gramps Connect news
 
-Owners and Admins also see **Check the Gramplet Store for news** on the
-**General** tab. It's on by default. Once a day it tells you about new
-Gramplets in the Store and updates to installed ones. See
-[Hearing about new Gramplets](Gramplets#hearing-about-new-gramplets).
+**Check for Gramps Connect news** on the **General** tab is on by
+default. Once a day, Gramps Connect looks at the project's own sites and
+lets you know what's new:
+
+- New posts on the Gramps Connect blog, shown as a dot on the **Help**
+  menu (see [The Gramps Connect blog](#the-gramps-connect-blog)).
+- For Owners and Admins, who can install Gramplets: new Gramplets in the
+  Store and updates to installed ones (see
+  [Hearing about new Gramplets](Gramplets#hearing-about-new-gramplets)).
+
+Switching it off stops both checks and hides their dots and counts. If
+you had switched off the older **Check the Gramplet Store for news**, this
+switch starts off too.
 
 ### Saving, loading and resetting your settings
 
@@ -463,6 +472,9 @@ When a new post comes out, a small dot appears on the **Help** menu and
 there clears it. Gramps Connect looks for new posts once a day. The first
 time it looks, it only notes the posts already there, so you aren't told
 about old ones. What you've seen is remembered in this browser.
+
+To stop it, switch off **Check for Gramps Connect news** in
+**Preferences → General** (see [Gramps Connect news](#gramps-connect-news)).
 
 ### This wiki, inside the app
 

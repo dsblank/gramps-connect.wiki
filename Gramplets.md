@@ -98,8 +98,9 @@ button that goes straight to the Store. A dot also appears on the
 Store clears them. The very first check only notes what's already there,
 so you aren't told about every Gramplet at once.
 
-To turn the check off, switch off **Check the Gramplet Store for news** in
-**Preferences → General**. It's a setting for this browser only.
+To turn the check off, switch off **Check for Gramps Connect news** in
+**Preferences → General**. It also turns off the blog check on the Help
+menu, and is a setting for this browser only.
 
 ### Gramplets in the Store
 
