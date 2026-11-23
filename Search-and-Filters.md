@@ -533,16 +533,16 @@ the Media list's Type column and the titles of discussions and stories.
 In the Columns dialog, a column of your own that shows a type says it
 can't be sorted.
 
-### How ties are ordered
+### Records with the same value
 
 When several records share the value you sorted by, they keep the list's
 usual order among themselves. On the People list, people born on the
 same date are listed by name; on the Events list, events at the same
-place are listed by Gramps ID. A few columns use a
-closer tiebreak first: the Events list's Date column puts events on the
-same date in order of description, and the Citations list's Source column
-puts citations of the same source in order of page. Reversing the order
-reverses the tiebreak too.
+place are listed by Gramps ID. A few columns sort by a second value
+first: the Events list's Date column puts events on the same date in
+order of description, and the Citations list's Source column puts
+citations of the same source in order of page. Reversing the order
+reverses the second value's order too.
 
 ### Sorting by two things at once
 
@@ -553,8 +553,8 @@ by one thing and order each group by another. On the People list, a
 `birth.place.title` column with `birth.date` as its "then sort by" lists
 everyone born in each place together, oldest first. A
 `len(citations)` column with `surname` lists people by how many
-citations they have, alphabetically within each count. Anything still
-tied after that keeps the list's usual order.
+citations they have, alphabetically within each count. Records that
+match on both keep the list's usual order.
 
 Dates sort by date and names follow the tree's name format, as they do in
 a column. Tab completes field names, as in the expression box. The
