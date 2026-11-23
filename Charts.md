@@ -41,6 +41,19 @@ Collapsing only folds the box you clicked. If the same person shows up
 twice in the tree (for example through a cousin marriage), the other copy
 stays as it is.
 
+### Coloring the boxes
+
+The colored bar on the left edge of each box shows gender by default. The
+**Color** menu in the status bar can switch it to **Tag** or **Attribute**,
+which work as they do in the fan chart (see
+[Coloring by tag or attribute](#coloring-by-tag-or-attribute)): the bar
+takes the person's tag color or attribute value, and a legend appears
+above the controls. The rest of the box stays as it is, so photos and
+names are as easy to read as before.
+
+If you've picked an attribute in one chart, switching between Tree and
+Fan keeps it.
+
 ## Fan chart
 
 A circular "fan" of a person's ancestors.
@@ -222,6 +235,10 @@ export. The dialog remembers your last choices.
 By default it exports the whole chart, however far you've zoomed or panned
 on screen. You can choose just the current view instead. Exports use light,
 print-friendly colors, even in dark mode.
+
+When a chart is colored by tag or attribute, its legend goes along: a row
+of colors and labels under the chart, so a printed copy still says what
+the colors mean.
 
 ### Size and paper
 
