@@ -67,6 +67,15 @@ No — `~/.gramps-connect-desktop` is separate from the app binary, so
 installing a newer version reuses whatever's already there. Delete that
 folder yourself if you want a clean slate.
 
+## What should I back up with gramps-connect-desktop?
+
+Copy the `~/.gramps-connect-desktop` folder while the app is closed (it
+holds the trees, media, user accounts and tree Preferences), and use
+Preferences → General → **Download settings** for the settings kept in
+your browser. **Family Trees → Make Backup…** makes a `.gramps` file of
+the tree for **Restore from Backup** or desktop Gramps. See
+[Backups](Administration-and-Settings#backups) for what each one covers.
+
 ## Can gramps-web (the other Gramps web frontend) run against the same backend?
 
 Yes, for the server deployment. The backend in [Deploying](Deploying) is a

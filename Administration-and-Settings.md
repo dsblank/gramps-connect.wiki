@@ -5,8 +5,8 @@
 # Administration and Settings
 
 This page covers your preferences, the settings a tree's owner manages,
-the keys that let other programs open your tree, and what's on the Help
-menu.
+backups, the keys that let other programs open your tree, and what's on
+the Help menu.
 
 ## Administration (tree owners)
 
@@ -362,6 +362,54 @@ On a server older than gramps-web-api 3.23.0, the dialog instead offers to
 copy your current session's key. That key has full access, never expires
 and can't be removed later; on those servers not even changing your
 password ends it.
+
+## Backups
+
+### Make Backup
+
+**Family Trees → Make Backup…** saves the whole tree as a Gramps XML
+(`.gramps`) file, including private records and living people, whatever
+the Export dialog was last set to. It's the file **Restore from Backup**
+reads, and desktop Gramps can import it too. Like any export, the
+finished file appears in Output, where you can download it.
+
+### What a backup file leaves out
+
+A `.gramps` file holds the tree's records, but not everything around them.
+The Make Backup dialog lists what's missing, with a download button for
+each part that can be downloaded:
+
+- **Media files**: photos and documents, and also the contents of Saved
+  Filters, Custom Rules, Gramplets and map overlays, which are kept as
+  media files. **Download media** saves them all as one `.zip`.
+- **Settings in this browser**: layout, column widths, window positions,
+  search sites and drafts. **Download settings** saves the same file as
+  Preferences → General (see
+  [Saving, loading and resetting your settings](#saving-loading-and-resetting-your-settings)).
+- **The tree's Preferences** (date and place formats, citation templates)
+  and **user accounts** are kept on the server and aren't in any download.
+
+### Restore from Backup
+
+**Family Trees → Restore from Backup…** resets the whole tree to match a
+`.gramps` backup file: records not in the file are deleted, and the rest
+are overwritten. It previews what would be added, overwritten and deleted
+before anything changes, and it can't be undone. Media files come back
+separately, with **Family Trees → Import → Media…** and the `.zip` from
+Download media.
+
+### Backing up Gramps Connect Desktop
+
+On Gramps Connect Desktop, everything the app keeps on your computer is in
+the `~/.gramps-connect-desktop` folder: the trees, media, user accounts
+and each tree's Preferences. Copying that folder while the app is closed
+is the most complete backup, and copying it back restores all of it.
+
+The settings in your browser may not be in that folder (on Linux the app
+opens in your normal browser, which keeps them in its own profile), so
+also use **Download settings**. Together, the folder and the settings
+file cover what desktop Gramps users back up as their database,
+`custom_filters.xml` and `.ini` files.
 
 ## Updating the local cache
 
