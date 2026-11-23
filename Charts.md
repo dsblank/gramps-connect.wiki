@@ -56,10 +56,15 @@ The **Color** menu in the status bar can also color each person by
 something recorded about them. **Tag** uses each person's tag color, so
 people you've tagged "ToDo" or "Brick wall" stand out. If someone has
 several tags, the tag with the lowest "Order priority" wins, as in Gramps,
-and hovering a wedge lists all of them.
+and hovering a wedge lists all of them. A tag with no color of its own
+(such as Gramps' ToDo) shows as dark grey, so its people still stand out
+from the untagged ones.
 
 **Attribute** colors people by one of their attributes; a second menu
-picks which type, from the ones people in the fan actually have. Numbers
+picks which type, from the ones people in the fan actually have. Types
+that only hold an ID, a different text value for every person (like an
+imported _UID or RIN), aren't offered, since there's nothing to compare.
+Numbers
 shade from light to dark, which suits a research level such as 1 to 6 for
 how fully each ancestor has been researched. Other values, such as an
 occupation, each get their own color: the eight most common ones, with the
