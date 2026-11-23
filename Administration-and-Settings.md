@@ -452,14 +452,14 @@ talk over a problem before filing a bug report.
 
 ### The Gramps Connect blog
 
-**Help → Blog** opens the
+**Help → Gramps Connect Blog** opens the
 [Gramps Connect blog](https://dsblank.github.io/gramps-connect/blog/) in a
 new browser tab. Release news and write-ups of new features are posted
 there. This is the project's own blog, not your tree's Blog in the View
 menu.
 
 When a new post comes out, a small dot appears on the **Help** menu and
-**Blog** shows how many posts you haven't seen. Opening the blog from
+**Gramps Connect Blog** shows how many posts you haven't seen. Opening the blog from
 there clears it. Gramps Connect looks for new posts once a day. The first
 time it looks, it only notes the posts already there, so you aren't told
 about old ones. What you've seen is remembered in this browser.
