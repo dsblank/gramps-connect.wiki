@@ -387,8 +387,6 @@ list out of all of that type in the tree.
 
 After a search or filter, the first number drops to just the matches, so
 "showing 42 / 9,500" tells you how much the search narrowed things down.
-If the list was already filtered from the moment it opened, the tree's
-total isn't known and only "showing 42" appears.
 
 ### Picking a record: names that start with your words first
 
