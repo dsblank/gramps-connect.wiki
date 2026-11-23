@@ -271,7 +271,7 @@ their **Father** and **Mother** relationships when moved.
 
 ### Dragging to reorder
 
-Lists whose order matters (a record's photos, a family's children, a
+Lists whose order matters (a record's photos and notes, a family's children, a
 place's enclosing places, the same lists in the edit dialogs, a
 record's notes and citations in its edit dialog, and a story's slides
 and each slide's photos) show a
@@ -296,6 +296,13 @@ listed, which is the order Gramps' reports and exports print them in.
 In any edit dialog (a person, a family, an event, a place, and so on),
 drag a note or citation by its grip (⋮⋮) to move it. The new order is
 kept when you **Save**.
+
+Notes can also be reordered in the pane beside a record, under
+**Notes**, **Discussions** and **Stories**. Each list is reordered on its
+own, and each move is saved as soon as you drop it, like Children and
+Media there. Citations can't be reordered in the pane, because it groups
+them by source and also shows citations from the record's events and
+names, so the list there isn't in the stored order.
 
 A **Tags** field has no grips: a record's tags are always listed in tag
 order (see below).
