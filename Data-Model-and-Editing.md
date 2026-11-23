@@ -756,6 +756,13 @@ is in.
 This is how to delete, tag or make private everything a filter finds:
 filter, press Ctrl/Cmd+A, then Delete, Tag or Privacy.
 
+### When the record you're looking at is deleted
+
+If the record shown in the side panel is deleted, whether by you or by
+someone else working on the same tree, the panel says "This item has been
+deleted." instead of showing an error. The list then reloads without it and
+the panel moves on.
+
 ### Deleting many records
 
 The dialog says how many records it will delete. For more than 500, it
