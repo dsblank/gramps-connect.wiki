@@ -378,6 +378,18 @@ header to sort all keep the record you had selected, as long as it's still
 in the results. If it isn't, the selection moves to the first row of what's
 now showing.
 
+### How many records you're seeing
+
+The bar along the bottom of the window counts the current list. While
+rows are still arriving it reads "loaded 2,000 / 9,500". Once the whole
+list is in, it changes to "showing 9,500 / 9,500": the records in the
+list out of all of that type in the tree.
+
+After a search or filter, the first number drops to just the matches, so
+"showing 42 / 9,500" tells you how much the search narrowed things down.
+If the list was already filtered from the moment it opened, the tree's
+total isn't known and only "showing 42" appears.
+
 ### Picking a record: names that start with your words first
 
 The search boxes for choosing an existing record (an enclosing place, an
