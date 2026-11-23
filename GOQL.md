@@ -145,6 +145,17 @@ child_ref_list if c.frel.value == ChildRefType.BIRTH and c.mrel.value ==
 ChildRefType.BIRTH]) == len(children)` finds families where every child
 is a birth child of both parents.
 
+The list can collect a field of each entry instead, and `distinct(...)`
+around it counts each different value once:
+`len(distinct([f.father for f in parent_families])) > 1` finds people
+with more than one father across their parent families (a man who is
+father in two of them counts once), and
+`len(distinct([e.place for e in events])) > 1` people whose events
+happened in more than one place. Entries where the field is empty are
+left out, so `len([f.father for f in parent_families])` counts the
+families that have a father. `distinct` can only be counted so far, and
+needs GOQL 0.5.19 or newer on the server.
+
 To follow one entry of a collection, index it: `parent_families[0]` is a
 person's first parent family, which Gramps treats as their main parents,
 and the path carries on from there as it would after `father` or `birth`.

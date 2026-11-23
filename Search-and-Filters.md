@@ -466,6 +466,30 @@ ChildRefType.BIRTH and c.mrel.value == ChildRefType.BIRTH])` counts the
 children who are a birth child of both parents, leaving out adopted and
 step children.
 
+### Counting different values
+
+`distinct(...)` counts each different value once. On the People list,
+`len(distinct([f.father for f in parent_families]))` is how many
+different fathers a person has across their parent families. A man
+recorded as father in two of them counts once, and a family with no
+father recorded doesn't count at all. Subtract one,
+`len(distinct([f.father for f in parent_families])) - 1`, for "other
+fathers" besides one; it shows -1 for someone with no father recorded.
+
+The same works for any field: `len(distinct([e.place for e in events]))`
+is how many different places a person's events happened in. Without
+`distinct`, `len([f.father for f in parent_families])` counts the
+families that have a father, so subtracting the two,
+`len([f.father for f in parent_families]) - len(distinct([f.father for f in parent_families]))`,
+finds a father recorded in more than one of someone's parent families,
+which is often a duplicate family. Both work in a search too, e.g.
+`len(distinct([f.father for f in parent_families])) > 1`.
+
+`distinct` needs a field to compare (`f.father`, not just `f`), and so
+far it can only be counted, inside `len(...)`. Tab offers `distinct`
+after `len(`. It needs a server with GOQL 0.5.19 or newer; an older one
+shows an error for the column.
+
 ### An attribute by its type
 
 Attributes have a shorthand: put the type's name in the brackets.
@@ -524,7 +548,10 @@ place in the list.
 A few expressions read records the list can't watch: references from
 other records (`backlinks`), and a link inside a count's condition, such
 as `len([e for e in events if e.place.title == "Chicago"])` (the events are watched,
-their places aren't). The dialog marks these. After those records are
+their places aren't). Counting `f.father` across parent families is
+watched (it's stored on the families), but
+`len(distinct([f.father.primary_name.first_name for f in parent_families]))`
+reads the fathers' own records, which aren't. The dialog marks these. After those records are
 edited, the column can stay out of date, even after reloading the page,
 until the list is next fetched from the server: when you search, sort or
 save the Columns dialog, or when that row's own record changes.
