@@ -49,6 +49,18 @@ A short grey line under the text always says which it is:
 | Auto formatted using Enhanced, set for this citation only. | this citation chose its own |
 | Set to "…" for this source, which this tree doesn't have, … | the format named there was renamed or deleted, so the tree's is used |
 
+### Citation dates in lists
+
+The Citations list has a **Date** column, the date recorded on each
+citation (for example the date of the entry in a register), shown in the
+tree's date format. Click its header to sort by it.
+
+A Source's **Referenced by** lists its citations with their page and
+date, so several citations of the same source are easy to tell apart. The
+source's own title is left off those rows, since it's the record you are
+looking at. Citations listed under **Referenced by** elsewhere (on a Note
+or a Media item) show their date after the source title and page.
+
 ### Who can change it
 
 Everyone who can see a citation sees its formatted text, **Copy** and
