@@ -69,11 +69,22 @@ folder yourself if you want a clean slate.
 
 ## What should I back up with gramps-connect-desktop?
 
-Copy the `~/.gramps-connect-desktop` folder while the app is closed (it
-holds the trees, media, user accounts and tree Preferences), and use
-Preferences → General → **Download settings** for the settings kept in
-your browser. **Family Trees → Make Backup…** makes a `.gramps` file of
-the tree for **Restore from Backup** or desktop Gramps. See
+Two things, much as desktop Gramps users back up their database plus
+`custom_filters.xml` and `.ini` files:
+
+1. **The `~/.gramps-connect-desktop` folder**, copied while the app is
+   closed. It holds your trees, media, user accounts and each tree's own
+   preferences (date and place formats, citation templates). Your Saved
+   Filters and Custom Rules are stored with the media, so they're in it
+   too.
+2. **Your preference settings**, from Preferences → General →
+   **Download settings**. Colour scheme, language, column layouts, window
+   positions, search sites and the like are kept in your browser, not in
+   that folder, so the folder copy alone misses them. **Load settings…**
+   in the same place puts them back.
+
+Separately, **Family Trees → Make Backup…** makes a `.gramps` file of the
+tree for **Restore from Backup** or desktop Gramps. See
 [Backups](Administration-and-Settings#backups) for what each one covers.
 
 ## Can gramps-web (the other Gramps web frontend) run against the same backend?
