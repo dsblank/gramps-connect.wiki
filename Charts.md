@@ -44,15 +44,16 @@ stays as it is.
 ### Coloring the boxes
 
 The colored bar on the left edge of each box shows gender by default. The
-**Color** menu in the status bar can switch it to **Tag** or **Attribute**,
-which work as they do in the fan chart (see
-[Coloring by tag or attribute](#coloring-by-tag-or-attribute)): the bar
-takes the person's tag color or attribute value, and a legend appears
+**Color** menu in the status bar can switch it to **Tag**, **Attribute** or
+**Filter**, which work as they do in the fan chart (see
+[Coloring by tag or attribute](#coloring-by-tag-or-attribute) and
+[Coloring by a filter](#coloring-by-a-filter)): the bar takes the
+person's tag color, attribute value or filter match, and a legend appears
 above the controls. The rest of the box stays as it is, so photos and
 names are as easy to read as before.
 
-If you've picked an attribute in one chart, switching between Tree and
-Fan keeps it.
+If you've picked an attribute or filter in one chart, switching between
+Tree and Fan keeps it.
 
 ## Fan chart
 
@@ -77,8 +78,7 @@ from the untagged ones.
 picks which type, from the ones people in the fan actually have. Types
 that only hold an ID, a different text value for every person (like an
 imported _UID or RIN), aren't offered, since there's nothing to compare.
-Numbers
-shade from light to dark, which suits a research level such as 1 to 6 for
+Numbers shade from light to dark, which suits a research level such as 1 to 6 for
 how fully each ancestor has been researched. Other values, such as an
 occupation, each get their own color: the eight most common ones, with the
 rest shown as "Other".
@@ -87,6 +87,27 @@ A legend above the controls shows each color and how many people in the
 fan have it, plus a grey "No tag" or "Not recorded" for everyone else. The
 names in each wedge switch between dark and light text to stay readable on
 whatever color a tag uses.
+
+### Coloring by a filter
+
+**Filter** in the **Color** menu highlights the people a filter matches:
+they turn blue and everyone else grey, with a legend counting
+"Matches" and "Others". A second menu lists the tree's saved Person
+filters (see [Search and Filters](Search-and-Filters)), so any filter
+you've built for the People list, such as "no birth date" or "born in
+Ohio", can be shown on the chart as well. A filter that can't be used
+right now (for example, one using a rule that has since been deleted) is
+greyed out in the menu.
+
+The last choice in that menu, **GOQL…**, opens a box for typing a query
+instead, such as `birth.date.sortval < Date('1850')` for everyone born
+before 1850. <Tab> completes field names as in the list search box. The
+chart updates when you press Enter or leave the box. If the query has a
+mistake, the box says what's wrong and the chart keeps its last good
+coloring.
+
+The chart only asks the server about the people it's showing, and asks
+again when you show more generations.
 
 ### More or fewer generations
 
