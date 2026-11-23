@@ -223,6 +223,7 @@ On the **source line**, fields belong to the Source:
 | `` `gramps_id` `` | its Gramps ID, e.g. S0012 |
 | `` `repositories[0].name` `` | the name of the first repository holding it |
 | `` `reporef_list[0].call_number` `` | its call number there |
+| `` `reporef_list[0].media_type` `` | its media type there (Book, Film, Electronic, ...) |
 | `` `attribute_list['Film'].value` `` | the value of its "Film" attribute |
 
 On the **citation line**, fields belong to the Citation:
