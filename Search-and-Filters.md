@@ -511,35 +511,53 @@ shows them. The same works in a search, e.g.
 `attribute_list['Occupation'].value == 'Farmer'`. Tab offers the
 attribute's fields after `['Occupation'].`.
 
-### Sorting by dates, parents and your own columns
+### Sorting a list
 
-People's Birth and Death columns and the Events list's Date column sort
-by date when you click their header. Events with no date, and people with
-no birth or death event, come first in ascending order.
+Click any column's header to sort the list by it, and click again to
+reverse the order. That works for your own columns too.
 
-The Families list's Father and Mother columns sort by name, the way the
-People list's Name column does: by surname then given name, or the other
-way round, following the tree's name format. Families with no father (or
-no mother) come first in ascending order.
+Dates sort by date. Events with no date, and people with no birth or
+death event, come first in ascending order. Names sort the way the People
+list's Name column does: by surname then given name, or the other way
+round, following the tree's name format. That covers the Families list's
+Father and Mother columns and any name column of your own. An event's
+Place sorts the way the Places list does, by the place's own name and
+then its title.
 
-Your own columns sort too once you tick "Sortable" next to them in the
-Columns dialog. Dates sort by date. Names sort the way the People list's
-Name column does: by surname then given name, or the other way round,
-following the tree's name format. Ticking the box costs nothing until you
-click the header.
+A few columns can't be sorted, and clicking their header does nothing.
+Types, such as an event's type, are among them. Gramps stores a type as a
+number, and those numbers aren't in alphabetical order (Marriage comes
+before Birth), so sorting by them would look wrong. The same goes for
+the Media list's Type column and the titles of discussions and stories.
+In the Columns dialog, a column of your own that shows a type says it
+can't be sorted.
 
-Types such as an event's type can't be sorted, so the box is greyed out
-for them. Gramps stores a type as a number, and those numbers aren't in
-alphabetical order (Marriage comes before Birth), so sorting by them
-would look wrong.
+### How ties are ordered
+
+When several records share the value you sorted by, they keep the list's
+usual order among themselves. On the People list, people born on the
+same date are listed by name; on the Events list, events at the same
+place are listed by Gramps ID. A few columns use a
+closer tiebreak first: the Events list's Date column puts events on the
+same date in order of description, and the Citations list's Source column
+puts citations of the same source in order of page. Reversing the order
+reverses the tiebreak too.
+
+### Sorting big lists
 
 Sorting by a value inside each record means the server reading every
 record in the list for each page it sends, which on a large tree takes
-minutes and slows the server down for everyone else. So these columns
-only sort while the list has at most 5,000 rows. On a bigger list the
-header doesn't respond, and hovering over it says why; search or filter
-the list down first. If a sorted list grows past that, for example when
-you clear the search, it goes back to its usual order and says so.
+minutes and slows the server down for everyone else. So columns such as
+dates, parents, an event's place, a citation's source, a note's text and
+most of your own columns only sort while the list has at most 5,000 rows. On a
+bigger list the header doesn't respond, and hovering over it says why;
+search or filter the list down first. If a sorted list grows past that,
+for example when you clear the search, it goes back to its usual order
+and says so.
+
+Columns stored as their own field on each record, such as Gramps ID,
+Description, Page or Last changed, sort at any size, and so does the
+column a list is normally in order by (People's Name, Places' Title).
 
 ### Keeping your columns up to date
 
@@ -551,8 +569,8 @@ events, citations, children and so on: `len([e for e in events if
 e.type.value == EventType.BURIAL])` changes when one of the person's
 events is edited.
 
-If the list is sorted by such a value (Birth, Father, or a sortable
-column of your own), an edit to the linked record also moves the row to its new
+If the list is sorted by such a value (Birth, Father, or a column of
+your own), an edit to the linked record also moves the row to its new
 place in the list.
 
 A few expressions read records the list can't watch: references from
