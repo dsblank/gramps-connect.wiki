@@ -272,8 +272,9 @@ their **Father** and **Mother** relationships when moved.
 ### Dragging to reorder
 
 Lists whose order matters (a record's photos, a family's children, a
-place's enclosing places, the same lists in the edit dialogs, and a
-story's slides and each slide's photos) show a
+place's enclosing places, the same lists in the edit dialogs, a
+record's notes and citations in its edit dialog, and a story's slides
+and each slide's photos) show a
 grip (⋮⋮) at the left of each row when you can edit and there is more
 than one row. Drag the grip up or down and drop the row where it
 belongs; the rest of the row still works as before, so clicking a name
@@ -287,6 +288,17 @@ In the pane beside a record, the new order is saved as soon as you drop,
 as one change you can undo from the record's History. If someone else
 changed the list in the meantime, the row goes back and you're asked to
 reload.
+
+### Ordering notes and citations
+
+A record's **Notes** and **Citations** are kept in the order they're
+listed, which is the order Gramps' reports and exports print them in.
+In any edit dialog (a person, a family, an event, a place, and so on),
+drag a note or citation by its grip (⋮⋮) to move it. The new order is
+kept when you **Save**.
+
+A **Tags** field has no grips: a record's tags are always listed in tag
+order (see below).
 
 ### Ordering tags
 
