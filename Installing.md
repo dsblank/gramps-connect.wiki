@@ -115,6 +115,39 @@ own folder. The terminal prints one line saying what was converted. It
 only does this once. If it gets interrupted, it finishes the next time
 you start the app.
 
+### Keeping a tree's media somewhere else
+
+Like desktop Gramps' "Base path for relative media paths", each tree can
+use its own media folder anywhere on your computer, for example the
+folder desktop Gramps already uses for that tree. Replace the tree's
+folder inside `.gramps-connect-desktop/media/` with a link to the folder
+you want:
+
+1. Close the app.
+2. In `.gramps-connect-desktop/media/`, find the tree's folder. Each
+   folder there is named after a tree's ID (in a browser, the ID also
+   shows in the address after `#/t/`). Move anything in it into your
+   other folder, then delete the empty folder.
+3. Make a link with the same name. On Linux or macOS:
+   `ln -s /path/to/your/media ~/.gramps-connect-desktop/media/<tree ID>`.
+   On Windows, in a Command Prompt:
+   `mklink /J "%USERPROFILE%\.gramps-connect-desktop\media\<tree ID>" "D:\Your\Media"`.
+4. Start the app again.
+
+The link has to be the tree's folder itself. Links to other places
+*inside* the tree's folder don't work: for safety, the server refuses to
+open files that turn out to be outside the tree's folder. Media paths
+in the tree must be relative to the linked folder, as they are when desktop
+Gramps' base path points there. If yours are absolute paths, change them
+first in desktop Gramps with **Tools → Utilities → Media Manager →
+Convert paths from absolute to relative**.
+
+Anything you add in Gramps Connect (photos, saved filters, gramplets,
+reports) is saved in the linked folder too, as files with long
+checksum names. If the folder is on a drive that isn't connected, the
+app still starts. It prints a warning, and the tree's media shows as
+missing until the drive is back.
+
 ## Configuration
 
 gramps-connect-desktop works with no configuration at all. The one optional
