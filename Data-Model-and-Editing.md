@@ -56,6 +56,29 @@ Everything about how citations are written, including the tree's own
 templates, is on the [Citations](Citations) page, which the (i) next to
 Formatted citation opens.
 
+### Citations on a record
+
+**Citations**, in the pane beside a record, lists the record's own
+citations and the citations on the things that belong to it. For a person
+that means their names, events, addresses, attributes, associations, LDS
+ordinances and photos. For a family it means its events and its children.
+This is the same set Gramps desktop's Citations gramplet shows.
+
+Citations are grouped under their source, so you can see which records
+back up what you know. Each one shows its page, its date, and its
+confidence unless that's Normal. A citation that isn't on the record
+itself says where it is, for example "on Birth: 1850", and that link
+opens the event. The **−** that removes a citation is only on the
+record's own citations. To remove one from an event, open that event.
+
+The section starts closed, showing only how many citations there are.
+Opening it loads them. It stays open or closed for every record you view
+afterwards, in this browser, until you change it.
+
+Each event under **Events** shows a count such as "2 citations, 1 note".
+The count includes what's on the event itself, as well as anything on the
+person's or family's link to it.
+
 ### Searching other genealogy websites
 
 A person's page has an **External Search** button next to Map, Timeline
