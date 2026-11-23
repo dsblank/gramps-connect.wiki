@@ -450,6 +450,20 @@ section listing any deprecated server settings and what to use instead.
 in a new browser tab. That's the place to ask questions, share tips, or
 talk over a problem before filing a bug report.
 
+### The Gramps Connect blog
+
+**Help → Blog** opens the
+[Gramps Connect blog](https://dsblank.github.io/gramps-connect/blog/) in a
+new browser tab. Release news and write-ups of new features are posted
+there. This is the project's own blog, not your tree's Blog in the View
+menu.
+
+When a new post comes out, a small dot appears on the **Help** menu and
+**Blog** shows how many posts you haven't seen. Opening the blog from
+there clears it. Gramps Connect looks for new posts once a day. The first
+time it looks, it only notes the posts already there, so you aren't told
+about old ones. What you've seen is remembered in this browser.
+
 ### This wiki, inside the app
 
 **Help → Documentation** opens this wiki's pages inside the app, with
@@ -479,13 +493,13 @@ written. Press Esc to clear it.
 
 ### Help before signing in
 
-The sign-in page has three links under the form: **Documentation**,
-**Discussion Forum** and **About**. They open the same things as their
-Help menu entries, so someone who hasn't signed in yet, or can't, can
-still read this wiki, ask on the forum, or see what this site is and which
-server it talks to.
+The sign-in page has one link under the form, **About Gramps Connect**.
+It opens the [project's home page](https://dsblank.github.io/gramps-connect/)
+in a new tab, which leads on to the documentation, the forum, the blog
+and the downloads. Someone who hasn't signed in yet, or can't, can still
+find out what Gramps Connect is and where to ask for help.
 
-They show on every server, self-hosted ones included, and are kept
+It shows on every server, self-hosted ones included, and is kept
 deliberately small: the sign-in page is your server's front door, not a
 homepage for the project.
 
