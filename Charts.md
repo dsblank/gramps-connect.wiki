@@ -50,6 +50,26 @@ A circular "fan" of a person's ancestors.
 An option shades each person's slice by how long they actually lived, so
 long and short lives are visible at a glance.
 
+### Coloring by tag or attribute
+
+The **Color** menu in the status bar can also color each person by
+something recorded about them. **Tag** uses each person's tag color, so
+people you've tagged "ToDo" or "Brick wall" stand out. If someone has
+several tags, the tag with the lowest "Order priority" wins, as in Gramps,
+and hovering a wedge lists all of them.
+
+**Attribute** colors people by one of their attributes; a second menu
+picks which type, from the ones people in the fan actually have. Numbers
+shade from light to dark, which suits a research level such as 1 to 6 for
+how fully each ancestor has been researched. Other values, such as an
+occupation, each get their own color: the eight most common ones, with the
+rest shown as "Other".
+
+A legend above the controls shows each color and how many people in the
+fan have it, plus a grey "No tag" or "Not recorded" for everyone else. The
+names in each wedge switch between dark and light text to stay readable on
+whatever color a tag uses.
+
 ### More or fewer generations
 
 The status bar has "+" and "−" buttons to grow or shrink how many
