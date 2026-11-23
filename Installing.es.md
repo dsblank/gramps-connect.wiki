@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2e3eb6d89e8c -->
+<!-- translated-from-sha: 16514efac7f7 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Installing) · [Deutsch](Installing.de) · [Français](Installing.fr) · [Nederlands](Installing.nl) · [简体中文](Installing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,9 +13,10 @@ probar Gramps Connect hoy, y una alternativa real a Gramps Desktop para el
 trabajo diario en su propio árbol, no una vista previa limitada de otra
 cosa.
 
-Es de un solo usuario por diseño: solo escucha en `127.0.0.1`, así que no
-es accesible en absoluto a través de una red, y siempre tiene exactamente
-un inicio de sesión fijo, `admin` / `admin`. Si quiere que toda una
+Es de un solo usuario por diseño: de forma predeterminada solo escucha en
+`127.0.0.1`, así que no es accesible en absoluto a través de una red
+(consulte [Configuración](#choosing-the-port-or-reaching-it-from-another-computer) para cambiarlo), y siempre tiene
+exactamente un inicio de sesión fijo, `admin` / `admin`. Si quiere que toda una
 familia trabaje en un árbol compartido, o ver en acción las funciones de
 colaboración en vivo, consulte en cambio [Despliegue](Deploying.es): en la
 versión independiente no hay ediciones de nadie más que ver aparecer.
@@ -102,6 +103,65 @@ Los mismos pasos que para Apple Silicon, pero descargue
    `admin` / `admin`.
 5. Para desinstalar: `sudo dnf remove gramps-connect-desktop`.
 
+## Más de un árbol <a id="more-than-one-tree"></a>
+
+La aplicación de escritorio puede contener varios árboles genealógicos,
+no solo aquel con el que empieza. Iniciar sesión como `admin` le
+convierte en administrador del sitio, así que en **Árboles genealógicos →
+Administrar árboles genealógicos…** puede crear más árboles, cambiarles
+el nombre y activarlos o desactivarlos. Cada árbol guarda sus fotos y
+demás medios en su propia carpeta (`media/<ID del árbol>/` dentro de
+`.gramps-connect-desktop`), así que los árboles nunca ven los archivos
+de los demás.
+
+### Actualizar desde una versión anterior <a id="upgrading-from-an-earlier-version"></a>
+
+Las versiones anteriores funcionaban con exactamente un árbol,
+configurado de otra manera. La primera vez que se inicia una versión más
+reciente, convierte su carpeta de datos automáticamente, sin que usted
+tenga que hacer nada. El inicio de sesión `admin` pasa a ser
+administrador del sitio de su árbol existente, las demás cuentas que haya
+creado se quedan en ese árbol con los mismos roles, y sus archivos de
+medios se mueven a la carpeta propia del árbol. La terminal muestra una
+línea que dice qué se convirtió. Solo lo hace una vez. Si se interrumpe,
+termina la próxima vez que inicie la aplicación.
+
+### Guardar los medios de un árbol en otro lugar <a id="keeping-a-trees-media-somewhere-else"></a>
+
+Como la «Ruta base para las rutas relativas a objetos» de Gramps de
+escritorio, cada árbol puede usar su propia carpeta de medios en
+cualquier lugar de su equipo, por ejemplo la carpeta que Gramps de
+escritorio ya usa para ese árbol. Sustituya la carpeta del árbol dentro
+de `.gramps-connect-desktop/media/` por un enlace a la carpeta que
+quiera:
+
+1. Cierre la aplicación.
+2. En `.gramps-connect-desktop/media/`, busque la carpeta del árbol.
+   Cada carpeta ahí lleva el nombre del ID de un árbol (en un navegador,
+   el ID también aparece en la dirección después de `#/t/`). Mueva lo que
+   contenga a su otra carpeta y luego borre la carpeta vacía.
+3. Cree un enlace con el mismo nombre. En Linux o macOS:
+   `ln -s /ruta/a/sus/medios ~/.gramps-connect-desktop/media/<ID del árbol>`.
+   En Windows, en un Símbolo del sistema:
+   `mklink /J "%USERPROFILE%\.gramps-connect-desktop\media\<ID del árbol>" "D:\Sus\Medios"`.
+4. Vuelva a iniciar la aplicación.
+
+El enlace tiene que ser la carpeta del árbol en sí. Los enlaces a otros
+lugares *dentro* de la carpeta del árbol no funcionan: por seguridad, el
+servidor se niega a abrir archivos que resultan estar fuera de la carpeta
+del árbol. Las rutas de los medios del árbol deben ser relativas a la
+carpeta enlazada, como lo son cuando la ruta base de Gramps de escritorio
+apunta allí. Si las suyas son rutas absolutas, cámbielas primero en
+Gramps de escritorio con **Herramientas → Utilidades → Gestor de objetos
+audiovisuales → Convertir rutas de absolutas a relativas**.
+
+Todo lo que añada en Gramps Connect (fotos, filtros guardados,
+gramplets, informes) también se guarda en la carpeta enlazada, como
+archivos con nombres largos de suma de comprobación. Si la carpeta está
+en una unidad que no está conectada, la aplicación arranca igualmente.
+Muestra un aviso, y los medios del árbol aparecen como ausentes hasta que
+la unidad vuelva a estar disponible.
+
 ## Configuración <a id="configuration"></a>
 
 gramps-connect-desktop funciona sin ninguna configuración. El único ajuste
@@ -151,6 +211,29 @@ nativa cuando algo parece ir mal:
 ./gramps-connect-desktop --browser
 ```
 
+### Elegir el puerto o acceder desde otro equipo <a id="choosing-the-port-or-reaching-it-from-another-computer"></a>
+
+De forma predeterminada la aplicación escucha en `127.0.0.1:5050`, así
+que solo el equipo en el que se ejecuta puede abrirla. `--port` elige
+otro puerto, por ejemplo cuando otra cosa ya usa el 5050:
+
+```bash
+./gramps-connect-desktop --port 8080
+```
+
+`--host 0.0.0.0` acepta también conexiones de otros equipos de su red,
+por ejemplo para ejecutarla en su PC principal y usarla desde un portátil
+en otra habitación. La terminal muestra entonces la dirección que hay que
+abrir en el otro equipo, como `http://192.168.1.20:5050`. Puede que su
+cortafuegos tenga que permitir ese puerto.
+
+Cualquiera que pueda llegar a esa dirección puede iniciar sesión, así
+que cambie primero la contraseña de `admin` (menú de usuario →
+**Perfil**). Hágalo solo en una red de confianza. La conexión es HTTP sin
+cifrar, y un portátil en una red Wi-Fi pública no es un lugar seguro para
+ello. Para compartir un árbol como es debido, consulte
+[Despliegue](Deploying.es).
+
 ## Solución de problemas <a id="troubleshooting"></a>
 
 - **SmartScreen de Windows («Windows protegió su PC»)**: es lo esperado,
@@ -179,15 +262,17 @@ nativa cuando algo parece ir mal:
 - **No aparece ninguna ventana ni pestaña del navegador en ninguna
   plataforma**: la aplicación siempre intenta abrir una automáticamente
   cuando su servidor está en marcha; si por algún motivo falla, abra usted
-  mismo `http://127.0.0.1:5050`. Si allí tampoco escucha nada, algo falló
+  mismo `http://127.0.0.1:5050` (o el puerto que indicó con `--port`).
+  Si allí tampoco escucha nada, algo falló
   antes de llegar a ese punto: revise la salida de la terminal (en
   Windows, ejecute `gramps-connect-desktop.exe` desde una ventana de
   `cmd`/PowerShell en lugar de hacer doble clic, para poder verla) en
   busca de un error, y considere abrir una incidencia con esa salida.
 - **La aplicación no arranca / el puerto ya está en uso**: solo puede
-  haber una instancia en ejecución a la vez (está fijada a
-  `127.0.0.1:5050`). Cierre cualquier otra copia en ejecución, o
-  cualquier otra cosa que use el puerto 5050, y vuelva a intentarlo.
+  haber una instancia en ejecución por puerto (`5050` salvo que haya
+  indicado `--port`). Cierre cualquier otra copia en ejecución, o
+  cualquier otra cosa que use ese puerto, y vuelva a intentarlo, o inicie
+  esta en otro puerto con `--port`.
 - **Se abre una pestaña del navegador en lugar de una ventana nativa**:
   la aplicación siempre intenta primero una ventana nativa y, si no
   puede, recurre automáticamente al navegador: no se pudo acceder a

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2e3eb6d89e8c -->
+<!-- translated-from-sha: 16514efac7f7 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Installing) · [Deutsch](Installing.de) · [Español](Installing.es) · [Français](Installing.fr) · [简体中文](Installing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,9 +13,10 @@ uit te proberen, en een echt alternatief voor Gramps Desktop voor het
 dagelijkse werk aan uw eigen stamboom — geen beperkte voorproef van iets
 anders.
 
-Het is bewust voor één gebruiker: het luistert alleen op `127.0.0.1`,
-dus niets ervan is via een netwerk bereikbaar, en er is altijd precies
-één hardgecodeerde login, `admin` / `admin`. Als u een hele familie op
+Het is bewust voor één gebruiker: standaard luistert het alleen op
+`127.0.0.1`, dus niets ervan is via een netwerk bereikbaar (zie
+[Configuratie](#choosing-the-port-or-reaching-it-from-another-computer) om dat te veranderen), en er is altijd precies één
+hardgecodeerde login, `admin` / `admin`. Als u een hele familie op
 één gedeelde stamboom wilt laten inloggen, of de functies voor live
 samenwerken in actie wilt zien, zie dan in plaats daarvan
 [Implementeren](Deploying.nl) — in de zelfstandige versie zijn er geen
@@ -103,6 +104,62 @@ stappen als bij Apple Silicon hierboven, maar download in plaats daarvan
    `admin` / `admin`.
 5. Verwijderen: `sudo dnf remove gramps-connect-desktop`.
 
+## Meer dan één stamboom <a id="more-than-one-tree"></a>
+
+De desktop-app kan meerdere stambomen bevatten, niet alleen de stamboom
+waarmee hij begint. Inloggen als `admin` maakt u sitebeheerder, dus via
+**Stambomen → Stambomen beheren…** kunt u meer stambomen aanmaken, ze
+een andere naam geven en ze aan- of uitzetten. Elke stamboom bewaart zijn
+foto's en andere media in een eigen map (`media/<stamboom-ID>/` in
+`.gramps-connect-desktop`), zodat stambomen nooit elkaars bestanden zien.
+
+### Bijwerken vanaf een eerdere versie <a id="upgrading-from-an-earlier-version"></a>
+
+Eerdere versies draaiden met precies één stamboom en waren anders
+ingericht. De eerste keer dat een nieuwere versie start, zet die uw
+gegevensmap automatisch om, zonder dat u iets hoeft te doen. De
+`admin`-login wordt sitebeheerder van uw bestaande stamboom, alle andere
+accounts die u had toegevoegd blijven met dezelfde rollen bij die
+stamboom, en uw mediabestanden worden naar de eigen map van de stamboom
+verplaatst. De terminal toont één regel met wat er is omgezet. Dit
+gebeurt maar één keer. Wordt het onderbroken, dan wordt het afgemaakt
+wanneer u de app de volgende keer start.
+
+### De media van een stamboom ergens anders bewaren <a id="keeping-a-trees-media-somewhere-else"></a>
+
+Net als het "Basispad voor relatieve mediapaden" van Gramps desktop kan
+elke stamboom een eigen mediamap gebruiken, waar dan ook op uw computer,
+bijvoorbeeld de map die Gramps desktop al voor die stamboom gebruikt.
+Vervang de map van de stamboom in `.gramps-connect-desktop/media/` door
+een koppeling (link) naar de map die u wilt:
+
+1. Sluit de app.
+2. Zoek in `.gramps-connect-desktop/media/` de map van de stamboom. Elke
+   map daar is genoemd naar de ID van een stamboom (in een browser staat
+   de ID ook in het adres na `#/t/`). Verplaats de inhoud naar uw andere
+   map en verwijder daarna de lege map.
+3. Maak een koppeling met dezelfde naam. Op Linux of macOS:
+   `ln -s /pad/naar/uw/media ~/.gramps-connect-desktop/media/<stamboom-ID>`.
+   Op Windows, in een opdrachtprompt:
+   `mklink /J "%USERPROFILE%\.gramps-connect-desktop\media\<stamboom-ID>" "D:\Uw\Media"`.
+4. Start de app opnieuw.
+
+De koppeling moet de map van de stamboom zelf zijn. Koppelingen naar
+andere plekken *binnen* de map van de stamboom werken niet: om
+veiligheidsredenen weigert de server bestanden te openen die buiten de
+map van de stamboom blijken te liggen. Mediapaden in de stamboom moeten
+relatief zijn ten opzichte van de gekoppelde map, zoals ze zijn wanneer
+het basispad van Gramps desktop daarnaar wijst. Zijn uw paden absoluut,
+zet ze dan eerst om in Gramps desktop met **Hulpmiddelen → Gereedschap →
+Mediabeheer → Paden van absoluut naar relatief omzetten**.
+
+Alles wat u in Gramps Connect toevoegt (foto's, opgeslagen filters,
+gramplets, rapporten) wordt ook in de gekoppelde map opgeslagen, als
+bestanden met lange checksum-namen. Staat de map op een schijf die niet
+is aangesloten, dan start de app toch. Hij toont een waarschuwing, en de
+media van de stamboom worden als ontbrekend getoond tot de schijf er weer
+is.
+
 ## Configuratie <a id="configuration"></a>
 
 gramps-connect-desktop werkt helemaal zonder configuratie. De enige
@@ -152,6 +209,28 @@ lijkt:
 ./gramps-connect-desktop --browser
 ```
 
+### De poort kiezen, of de app vanaf een andere computer bereiken <a id="choosing-the-port-or-reaching-it-from-another-computer"></a>
+
+Standaard luistert de app op `127.0.0.1:5050`, zodat alleen de computer
+waarop hij draait hem kan openen. `--port` kiest een andere poort,
+bijvoorbeeld als iets anders 5050 al gebruikt:
+
+```bash
+./gramps-connect-desktop --port 8080
+```
+
+`--host 0.0.0.0` accepteert ook verbindingen van andere apparaten in uw
+netwerk, bijvoorbeeld om de app op uw hoofd-pc te draaien en te gebruiken
+vanaf een laptop in een andere kamer. De terminal toont dan het adres om
+op het andere apparaat te openen, zoals `http://192.168.1.20:5050`. Uw
+firewall moet die poort misschien toestaan.
+
+Iedereen die dat adres kan bereiken, kan inloggen, dus wijzig eerst het
+`admin`-wachtwoord (gebruikersmenu → **Profiel**). Doe dit alleen op een
+netwerk dat u vertrouwt. De verbinding is onversleuteld HTTP, en een
+laptop op openbare wifi is daar geen veilige plek voor. Om een stamboom
+echt te delen, zie [Implementeren](Deploying.nl).
+
 ## Problemen oplossen <a id="troubleshooting"></a>
 
 - **Windows SmartScreen ("Windows heeft uw pc beschermd")** — te
@@ -181,15 +260,16 @@ lijkt:
 - **Er verschijnt op geen enkel platform een venster of browsertabblad** —
   de app probeert er altijd automatisch een te openen zodra de server
   draait; als dat op de een of andere manier mislukt, open dan zelf
-  `http://127.0.0.1:5050`. Als daar ook niets luistert, is er iets
+  `http://127.0.0.1:5050` (of de poort die u met `--port` opgaf). Als
+  daar ook niets luistert, is er iets
   gecrasht voordat het zover kwam — bekijk de terminaluitvoer (Windows:
   start `gramps-connect-desktop.exe` vanuit een `cmd`-/PowerShell-venster
   in plaats van te dubbelklikken, zodat u die kunt zien) op een
   foutmelding, en overweeg een issue te openen met die uitvoer.
 - **De app start niet / poort al in gebruik** — er kan maar één instantie
-  tegelijk draaien (ze is hardgecodeerd op `127.0.0.1:5050`). Sluit elke
-  andere draaiende kopie, of iets anders dat poort 5050 gebruikt, en
-  probeer het opnieuw.
+  per poort draaien (`5050`, tenzij u `--port` opgaf). Sluit elke andere
+  draaiende kopie, of iets anders dat die poort gebruikt, en probeer het
+  opnieuw, of start deze op een andere poort met `--port`.
 - **Er opent een browsertabblad in plaats van een native venster** — de
   app probeert altijd eerst een native venster en valt automatisch terug
   als dat niet lukt: WebView2 op Windows (standaard aanwezig op Windows

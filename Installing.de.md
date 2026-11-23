@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2e3eb6d89e8c -->
+<!-- translated-from-sha: 16514efac7f7 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Installing) · [Español](Installing.es) · [Français](Installing.fr) · [Nederlands](Installing.nl) · [简体中文](Installing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,9 +13,11 @@ Connect heute auszuprobieren, und eine echte Alternative zu Gramps
 Desktop für die tägliche Arbeit am eigenen Stammbaum — keine
 eingeschränkte Vorschau von irgendetwas anderem.
 
-Es ist absichtlich für einen einzelnen Benutzer ausgelegt: es lauscht nur
-auf `127.0.0.1`, sodass nichts davon über ein Netzwerk erreichbar ist,
-und es hat immer genau einen fest eingebauten Login, `admin` / `admin`.
+Es ist absichtlich für einen einzelnen Benutzer ausgelegt: standardmäßig
+lauscht es nur auf `127.0.0.1`, sodass nichts davon über ein Netzwerk
+erreichbar ist (wie man das ändert, steht unter
+[Konfiguration](#choosing-the-port-or-reaching-it-from-another-computer)), und es hat immer genau einen fest eingebauten
+Login, `admin` / `admin`.
 Wer eine ganze Familie in einen gemeinsamen Stammbaum einloggen oder die
 Live-Zusammenarbeits-Funktionen in Aktion sehen möchte, findet das
 stattdessen unter [Bereitstellung](Deploying.de) — die eigenständige Version
@@ -107,6 +109,66 @@ wie oben bei Apple Silicon, aber stattdessen
    `admin` / `admin`.
 5. Zum Deinstallieren: `sudo dnf remove gramps-connect-desktop`.
 
+## Mehr als ein Stammbaum <a id="more-than-one-tree"></a>
+
+Die Desktop-App kann mehrere Stammbäume enthalten, nicht nur den, mit dem
+sie startet. Die Anmeldung als `admin` macht Sie zum Site-Administrator,
+sodass Sie unter **Stammbäume → Stammbäume verwalten…** weitere
+Stammbäume anlegen, umbenennen und ein- oder ausschalten können. Jeder
+Stammbaum hat für seine Fotos und anderen Medien einen eigenen Ordner
+(`media/<Stammbaum-ID>/` in `.gramps-connect-desktop`), sodass
+Stammbäume nie die Dateien der anderen sehen.
+
+### Aktualisieren von einer früheren Version <a id="upgrading-from-an-earlier-version"></a>
+
+Frühere Versionen liefen mit genau einem Stammbaum und waren anders
+eingerichtet. Beim ersten Start einer neueren Version wird Ihr
+Datenordner automatisch umgestellt, ohne dass Sie etwas tun müssen. Der
+`admin`-Login wird Site-Administrator Ihres bestehenden Stammbaums, alle
+anderen Konten, die Sie angelegt haben, bleiben mit denselben Rollen bei
+diesem Stammbaum, und Ihre Mediendateien werden in den eigenen Ordner des
+Stammbaums verschoben. Das Terminal gibt eine Zeile aus, die sagt, was
+umgestellt wurde. Das geschieht nur einmal. Wird es unterbrochen, wird es
+beim nächsten Start der App abgeschlossen.
+
+### Die Medien eines Stammbaums woanders aufbewahren <a id="keeping-a-trees-media-somewhere-else"></a>
+
+Wie beim „Basispfad für relative Medienpfade“ von Gramps Desktop kann
+jeder Stammbaum einen eigenen Medienordner irgendwo auf Ihrem Rechner
+verwenden, zum Beispiel den Ordner, den Gramps Desktop für diesen
+Stammbaum bereits nutzt. Ersetzen Sie den Ordner des Stammbaums in
+`.gramps-connect-desktop/media/` durch eine Verknüpfung (Link) auf den
+gewünschten Ordner:
+
+1. Schließen Sie die App.
+2. Suchen Sie in `.gramps-connect-desktop/media/` den Ordner des
+   Stammbaums. Jeder Ordner dort ist nach der ID eines Stammbaums benannt
+   (im Browser steht die ID auch in der Adresse nach `#/t/`). Verschieben
+   Sie seinen Inhalt in Ihren anderen Ordner und löschen Sie dann den
+   leeren Ordner.
+3. Legen Sie einen Link mit demselben Namen an. Unter Linux oder macOS:
+   `ln -s /pfad/zu/ihren/medien ~/.gramps-connect-desktop/media/<Stammbaum-ID>`.
+   Unter Windows, in einer Eingabeaufforderung:
+   `mklink /J "%USERPROFILE%\.gramps-connect-desktop\media\<Stammbaum-ID>" "D:\Ihre\Medien"`.
+4. Starten Sie die App wieder.
+
+Der Link muss der Ordner des Stammbaums selbst sein. Links an andere Orte
+*innerhalb* des Stammbaum-Ordners funktionieren nicht: Aus
+Sicherheitsgründen öffnet der Server keine Dateien, die sich als
+außerhalb des Stammbaum-Ordners liegend herausstellen. Die Medienpfade
+im Stammbaum müssen relativ zum verknüpften Ordner sein, wie sie es sind,
+wenn der Basispfad von Gramps Desktop dorthin zeigt. Sind Ihre Pfade
+absolut, ändern Sie sie zuerst in Gramps Desktop mit **Werkzeuge →
+Dienstprogramme → Medienverwaltung → Pfade von absolut in relativ
+umwandeln**.
+
+Alles, was Sie in Gramps Connect hinzufügen (Fotos, gespeicherte Filter,
+Gramplets, Berichte), wird ebenfalls im verknüpften Ordner gespeichert,
+als Dateien mit langen Prüfsummen-Namen. Liegt der Ordner auf einem
+Laufwerk, das nicht angeschlossen ist, startet die App trotzdem. Sie gibt
+eine Warnung aus, und die Medien des Stammbaums werden als fehlend
+angezeigt, bis das Laufwerk wieder da ist.
+
 ## Konfiguration <a id="configuration"></a>
 
 gramps-connect-desktop funktioniert ganz ohne Konfiguration. Der einzige
@@ -157,6 +219,30 @@ ausschließen möchte, wenn etwas seltsam aussieht:
 ./gramps-connect-desktop --browser
 ```
 
+### Den Port wählen oder von einem anderen Rechner zugreifen <a id="choosing-the-port-or-reaching-it-from-another-computer"></a>
+
+Standardmäßig lauscht die App auf `127.0.0.1:5050`, sodass nur der
+Rechner, auf dem sie läuft, sie öffnen kann. `--port` wählt einen anderen
+Port, zum Beispiel wenn 5050 schon von etwas anderem belegt ist:
+
+```bash
+./gramps-connect-desktop --port 8080
+```
+
+`--host 0.0.0.0` nimmt auch Verbindungen von anderen Geräten in Ihrem
+Netzwerk an, zum Beispiel um die App auf Ihrem Haupt-PC laufen zu lassen
+und sie von einem Laptop in einem anderen Zimmer aus zu benutzen. Das
+Terminal gibt dann die Adresse aus, die auf dem anderen Gerät zu öffnen
+ist, etwa `http://192.168.1.20:5050`. Möglicherweise muss Ihre Firewall
+diesen Port zulassen.
+
+Wer diese Adresse erreichen kann, kann sich anmelden, also ändern Sie
+zuerst das `admin`-Passwort (Benutzermenü → **Profil**). Tun Sie das nur
+in einem Netzwerk, dem Sie vertrauen. Die Verbindung ist unverschlüsseltes
+HTTP, und ein Laptop in einem öffentlichen WLAN ist dafür kein sicherer
+Ort. Um einen Stammbaum richtig zu teilen, siehe
+[Bereitstellung](Deploying.de).
+
 ## Fehlerbehebung <a id="troubleshooting"></a>
 
 - **Windows SmartScreen („Windows hat den Computer geschützt“)** —
@@ -186,16 +272,18 @@ ausschließen möchte, wenn etwas seltsam aussieht:
   (siehe den `.deb`-Abschnitt oben).
 - **Auf keiner Plattform erscheint ein Fenster oder Browser-Tab** — die
   App versucht immer, automatisch eines zu öffnen, sobald ihr Server
-  läuft; scheitert das irgendwie, `http://127.0.0.1:5050` selbst öffnen.
+  läuft; scheitert das irgendwie, `http://127.0.0.1:5050` selbst öffnen
+(oder den mit `--port` angegebenen Port).
   Läuft dort auch nichts, ist etwas vorher abgestürzt — die
   Terminal-Ausgabe prüfen (Windows: `gramps-connect-desktop.exe` aus
   einem `cmd`-/PowerShell-Fenster statt per Doppelklick starten, um sie
   zu sehen) auf eine Fehlermeldung, und in Betracht ziehen, mit dieser
   Ausgabe ein Issue zu eröffnen.
-- **Die App startet nicht / Port bereits belegt** — es kann immer nur
-  eine Instanz gleichzeitig laufen (fest auf `127.0.0.1:5050`
-  eingestellt). Jede andere laufende Kopie schließen, oder was auch
-  immer sonst Port 5050 belegt, und erneut versuchen.
+- **Die App startet nicht / Port bereits belegt** — pro Port kann nur
+  eine Instanz laufen (`5050`, sofern nicht `--port` angegeben wurde).
+  Jede andere laufende Kopie schließen, oder was auch immer sonst diesen
+  Port belegt, und erneut versuchen, oder diese Instanz mit `--port` auf
+  einem anderen Port starten.
 - **Ein Browser-Tab öffnet sich statt eines nativen Fensters** — die App
   versucht immer zuerst ein natives Fenster und weicht automatisch aus,
   wenn das nicht geht: WebView2 unter Windows (auf Windows 10/11

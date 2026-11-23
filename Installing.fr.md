@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2e3eb6d89e8c -->
+<!-- translated-from-sha: 16514efac7f7 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Installing) · [Deutsch](Installing.de) · [Español](Installing.es) · [Nederlands](Installing.nl) · [简体中文](Installing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,9 +13,10 @@ simple d'essayer Gramps Connect dès aujourd'hui, et une véritable
 alternative à Gramps Desktop pour le travail quotidien sur votre propre
 arbre — pas un aperçu limité d'autre chose.
 
-Elle est conçue pour un seul utilisateur : elle n'écoute que sur
-`127.0.0.1`, donc rien n'est accessible via un réseau, et elle a
-toujours exactement un identifiant fixé en dur, `admin` / `admin`. Pour
+Elle est conçue pour un seul utilisateur : par défaut, elle n'écoute que
+sur `127.0.0.1`, donc rien n'est accessible via un réseau (voir
+[Configuration](#choosing-the-port-or-reaching-it-from-another-computer) pour changer cela), et elle a toujours exactement
+un identifiant fixé en dur, `admin` / `admin`. Pour
 connecter toute une famille à un même arbre partagé, ou pour voir les
 fonctionnalités de collaboration en direct en action, voir plutôt
 [Déploiement](Deploying.fr) — la version autonome n'a personne d'autre
@@ -106,6 +107,65 @@ pour Apple Silicon ci-dessus, mais télécharger plutôt
    avec `admin` / `admin`.
 5. Pour désinstaller : `sudo dnf remove gramps-connect-desktop`.
 
+## Plus d'un arbre <a id="more-than-one-tree"></a>
+
+L'application de bureau peut contenir plusieurs arbres généalogiques, pas
+seulement celui avec lequel elle démarre. Se connecter en tant
+qu'`admin` fait de vous l'administrateur du site, donc **Arbres
+généalogiques → Gérer les arbres généalogiques…** permet de créer
+d'autres arbres, de les renommer et de les activer ou les désactiver.
+Chaque arbre garde ses photos et autres médias dans son propre dossier
+(`media/<ID de l'arbre>/` dans `.gramps-connect-desktop`), donc les
+arbres ne voient jamais les fichiers des autres.
+
+### Mise à jour depuis une version antérieure <a id="upgrading-from-an-earlier-version"></a>
+
+Les versions antérieures fonctionnaient avec exactement un arbre,
+configuré différemment. La première fois qu'une version plus récente
+démarre, elle convertit automatiquement votre dossier de données, sans
+rien à faire de votre part. L'identifiant `admin` devient administrateur
+du site de votre arbre existant, les autres comptes que vous avez ajoutés
+restent sur cet arbre avec les mêmes rôles, et vos fichiers médias sont
+déplacés dans le dossier propre à l'arbre. Le terminal affiche une ligne
+indiquant ce qui a été converti. Cela ne se fait qu'une fois. Si c'est
+interrompu, cela se termine au prochain démarrage de l'application.
+
+### Garder les médias d'un arbre ailleurs <a id="keeping-a-trees-media-somewhere-else"></a>
+
+Comme le « chemin relatif de base pour les media » de
+Gramps de bureau, chaque arbre peut utiliser son propre dossier de médias
+n'importe où sur votre ordinateur, par exemple le dossier que Gramps de
+bureau utilise déjà pour cet arbre. Remplacez le dossier de l'arbre dans
+`.gramps-connect-desktop/media/` par un lien vers le dossier voulu :
+
+1. Fermez l'application.
+2. Dans `.gramps-connect-desktop/media/`, trouvez le dossier de l'arbre.
+   Chaque dossier y porte l'ID d'un arbre (dans un navigateur, l'ID
+   apparaît aussi dans l'adresse après `#/t/`). Déplacez son contenu dans
+   votre autre dossier, puis supprimez le dossier vide.
+3. Créez un lien du même nom. Sous Linux ou macOS :
+   `ln -s /chemin/vers/vos/medias ~/.gramps-connect-desktop/media/<ID de l'arbre>`.
+   Sous Windows, dans une invite de commandes :
+   `mklink /J "%USERPROFILE%\.gramps-connect-desktop\media\<ID de l'arbre>" "D:\Vos\Medias"`.
+4. Relancez l'application.
+
+Le lien doit être le dossier de l'arbre lui-même. Les liens vers d'autres
+endroits *à l'intérieur* du dossier de l'arbre ne fonctionnent pas : par
+sécurité, le serveur refuse d'ouvrir les fichiers qui se trouvent en
+réalité hors du dossier de l'arbre. Les chemins des médias de l'arbre
+doivent être relatifs au dossier lié, comme c'est le cas quand le chemin
+de base de Gramps de bureau pointe vers lui. Si vos chemins sont
+absolus, changez-les d'abord dans Gramps de bureau avec **Outils →
+Utilitaires → Gérer les media → Convertir les chemins absolus en
+chemins relatifs**.
+
+Tout ce que vous ajoutez dans Gramps Connect (photos, filtres
+enregistrés, gramplets, rapports) est aussi enregistré dans le dossier
+lié, sous forme de fichiers aux longs noms de somme de contrôle. Si le
+dossier est sur un disque qui n'est pas branché, l'application démarre
+quand même. Elle affiche un avertissement, et les médias de l'arbre
+apparaissent comme manquants jusqu'au retour du disque.
+
 ## Configuration
 
 gramps-connect-desktop fonctionne sans aucune configuration. Le seul
@@ -156,6 +216,30 @@ la webview native quand quelque chose semble anormal :
 ./gramps-connect-desktop --browser
 ```
 
+### Choisir le port, ou y accéder depuis un autre ordinateur <a id="choosing-the-port-or-reaching-it-from-another-computer"></a>
+
+Par défaut, l'application écoute sur `127.0.0.1:5050`, donc seul
+l'ordinateur sur lequel elle tourne peut l'ouvrir. `--port` choisit un
+autre port, par exemple quand quelque chose d'autre utilise déjà le 5050 :
+
+```bash
+./gramps-connect-desktop --port 8080
+```
+
+`--host 0.0.0.0` accepte aussi les connexions d'autres machines de votre
+réseau, par exemple pour la faire tourner sur votre PC principal et
+l'utiliser depuis un portable dans une autre pièce. Le terminal affiche
+alors l'adresse à ouvrir sur l'autre machine, comme
+`http://192.168.1.20:5050`. Votre pare-feu devra peut-être autoriser ce
+port.
+
+Toute personne qui peut atteindre cette adresse peut se connecter, donc
+changez d'abord le mot de passe `admin` (menu utilisateur → **Profil**).
+Ne le faites que sur un réseau de confiance. La connexion est en HTTP
+non chiffré, et un portable sur un Wi-Fi public n'est pas un endroit sûr
+pour cela. Pour partager un arbre correctement, voir
+[Déploiement](Deploying.fr).
+
 ## Dépannage <a id="troubleshooting"></a>
 
 - **Windows SmartScreen (« Windows a protégé votre ordinateur »)** —
@@ -185,16 +269,18 @@ la webview native quand quelque chose semble anormal :
 - **Aucune fenêtre ni onglet de navigateur n'apparaît, sur aucune
   plateforme** — l'application essaie toujours d'en ouvrir un
   automatiquement une fois son serveur prêt ; si cela échoue d'une
-  façon ou d'une autre, ouvrir soi-même `http://127.0.0.1:5050`. Si
+  façon ou d'une autre, ouvrir soi-même `http://127.0.0.1:5050` (ou le port passé avec
+  `--port`). Si
   rien n'écoute là non plus, quelque chose a planté avant d'atteindre
   ce point — vérifier la sortie du terminal (Windows : lancer
   `gramps-connect-desktop.exe` depuis une fenêtre `cmd`/PowerShell
   plutôt que par double-clic, pour pouvoir la voir) pour une erreur, et
   envisager d'ouvrir un ticket avec cette sortie.
 - **L'application ne démarre pas / port déjà utilisé** — une seule
-  instance peut tourner à la fois (elle est fixée en dur sur
-  `127.0.0.1:5050`). Fermer toute autre copie en cours d'exécution, ou
-  tout ce qui utilise le port 5050, et réessayer.
+  instance peut tourner par port (`5050` sauf si `--port` a été passé).
+  Fermer toute autre copie en cours d'exécution, ou tout ce qui utilise
+  ce port, et réessayer, ou démarrer celle-ci sur un autre port avec
+  `--port`.
 - **Un onglet de navigateur s'ouvre à la place d'une fenêtre native** —
   l'application essaie toujours d'abord une fenêtre native et bascule
   automatiquement si ce n'est pas possible : WebView2 sous Windows
