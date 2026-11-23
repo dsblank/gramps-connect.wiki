@@ -108,7 +108,7 @@ These run from the Gramplets menu:
 | Gramplet | What it does |
 |---|---|
 | Age at Death by Decade | Chart of the median age at death for each decade of birth or death |
-| Attribute Usage | Lists the attribute types in use in the tree, with how many records have each. Click one to see, beside the list, every person, family, event, media, source and citation that has it, with its value and a link to the record |
+| Attribute Usage | Lists the attribute types in use in the tree, with how many records have each. Click one to see, beside the list, every person, family, event, media, source and citation that has it, with its value and a link to the record. Click a column title to sort by record or by value |
 | Mark Unsourced People Private | Marks everyone with no source at all as private — changes data, so opening it is a dry run that lists who would change, and **Run** saves it (see [Changing data](#changing-data)) |
 | People Without Sources | Everyone with no citation on themselves or any of their events (a whole-tree scan with a progress bar) |
 | Possible Duplicate People | Same-named people born within a few years of each other, to check and merge |
@@ -238,6 +238,32 @@ the whole list, italics included. A source's number and a citation's
 letter are links: click one for the same menu a record in a Gramplet's
 table offers, e.g. **Open in Sources** or **Open in Citations**. The **Bibliography** View Gramplet in
 the Store is a complete example.
+
+## Result tables
+
+Many Gramplets show their result as a table. These work the same in a
+View Gramplet tab and in a Gramplet's own window.
+
+### Links to records
+
+A record in a table is a link, labeled the same way as everywhere else in
+the app, for example in a record's **Referenced by** list: its Gramps ID
+first, then a person's name, a family's parents, an event's type and date,
+or a citation's source and page. Names and dates follow the tree's
+**Preferences**.
+
+Click the link for a menu that opens the record in its list, or shows it on
+the Map, Timeline or Tree.
+
+### Sorting
+
+Click a column title to sort the table by that column. Click it again to
+reverse the order, and a third time to go back to the order the Gramplet
+gave. A ▲ or ▼ marks the column the table is sorted by.
+
+Rows that match in that column are put in order by the other columns, left
+to right. Numbers sort as numbers (9 before 10), records sort by name rather
+than by Gramps ID, and empty cells go last.
 
 ## The View Gramplets panel
 
