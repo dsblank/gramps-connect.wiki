@@ -418,8 +418,9 @@ reloaded.
 
 ### Adding a column of your own
 
-"Add column" adds a row with two boxes: a [GOQL](GOQL) expression and an
-optional title. The expression can be anything this list can show for a
+"Add column" adds a row with three boxes: a [GOQL](GOQL) expression, an
+optional title, and an optional "Then sort by" (see
+[How ties are ordered](#how-ties-are-ordered)). The expression can be anything this list can show for a
 record, such as `birth.place.title`, `primary_name.nick` or
 `len(citations)` (how many citations are on the person themself). Tab
 completes field names, as in the search box. With no title, the column's
@@ -542,6 +543,22 @@ closer tiebreak first: the Events list's Date column puts events on the
 same date in order of description, and the Citations list's Source column
 puts citations of the same source in order of page. Reversing the order
 reverses the tiebreak too.
+
+### Choosing the tiebreak for your own columns
+
+Your own columns have a "Then sort by" box in the Columns dialog. Put a
+GOQL expression there, and rows that tie on the column are ordered by it
+before the list's usual order. For example, a `len(citations)` column on
+the People list with `birth.date` as its tiebreak lists people with the
+same number of citations from earliest born to latest. Dates order by
+date and names follow the tree's name format, as they do in a column.
+Tab completes field names, as in the expression box.
+
+The tiebreak always runs the same way as the column: reversing the
+column reverses it too. Types can't be used, for the same reason they
+can't be sorted, and neither can a whole record or a list; the box says
+why when you save. If the tiebreak reads something no column shows yet,
+such as `birth.place.title`, saving reloads the list to fetch it.
 
 ### Sorting big lists
 
