@@ -79,8 +79,9 @@ Two things, much as desktop Gramps users back up their database plus
    too.
 2. **Your preference settings**, from Preferences → General →
    **Download settings**. Colour scheme, language, column layouts, window
-   positions, search sites and the like are kept in your browser, not in
-   that folder, so the folder copy alone misses them. **Load settings…**
+   positions, search sites and the like are kept by your browser, which
+   on Linux isn't part of that folder, so the folder copy alone can miss
+   them. **Load settings…**
    in the same place puts them back.
 
 Separately, **Family Trees → Make Backup…** makes a `.gramps` file of the
