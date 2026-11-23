@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4490afeec50e -->
+<!-- translated-from-sha: d91343c316e0 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](GOQL) · [Deutsch](GOQL.de) · [Español](GOQL.es) · [Nederlands](GOQL.nl) · [简体中文](GOQL.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -163,19 +163,49 @@ notes)` trouve les personnes sans note enregistrée. `len(...)` demande
 children if c.gender == Person.MALE]) > 1` restreint cela au compte
 des fils seulement.
 
-Une collection est cependant aussi loin qu'une seule requête peut
-aller dans cette direction. L'enchaînement décrit ci-dessus
-(`father.birth.place.title`) ne fonctionne qu'à travers des relations
-qui mènent à exactement une fiche — `any`/`len` peuvent dire si quelque
-chose *à l'intérieur* d'une collection correspond à une condition, mais
-la requête ne peut alors pas continuer à enchaîner au-delà de cette
-correspondance pour atteindre l'une de *ses* propres fiches liées. Le
-père d'une famille a sa propre famille parentale, par exemple — mais
-puisqu'une personne peut être enregistrée comme enfant de plus d'une
-famille, ce lien est aussi une collection, un pas de plus qu'une
-requête ne peut actuellement suivre. « Chaque famille dont le père et
-le grand-père sont nés dans le même comté » n'est donc pas quelque
-chose que GOQL peut encore exprimer.
+Deux comptages peuvent être comparés entre eux : `len([c for c in
+child_ref_list if c.frel.value == ChildRefType.BIRTH and c.mrel.value ==
+ChildRefType.BIRTH]) == len(children)` trouve les familles dont chaque
+enfant est un enfant biologique des deux parents.
+
+La liste peut aussi recueillir un champ de chaque entrée, et
+`distinct(...)` autour d'elle compte chaque valeur différente une seule
+fois : `len(distinct([f.father for f in parent_families])) > 1` trouve
+les personnes qui ont plus d'un père parmi leurs familles parentales (un
+homme qui est père dans deux d'entre elles compte une fois), et
+`len(distinct([e.place for e in events])) > 1` les personnes dont les
+événements ont eu lieu en plus d'un endroit. Les entrées dont le champ
+est vide sont ignorées, donc `len([f.father for f in parent_families])`
+compte les familles qui ont un père. Pour l'instant, `distinct` ne peut
+qu'être compté, et nécessite GOQL 0.5.19 ou plus récent sur le serveur.
+
+Pour suivre une seule entrée d'une collection, indiquez sa position :
+`parent_families[0]` est la première famille parentale d'une personne,
+que Gramps traite comme ses parents principaux, et le chemin continue à
+partir de là comme après `father` ou `birth`.
+`parent_families[0].father.primary_name` est le père d'une personne, et
+depuis la vue Familles,
+`father.parent_families[0].father.birth.place.title ==
+father.birth.place.title` trouve les familles dont le père est né là où
+est né son propre père. Il en va de même pour `families[0]`,
+`children[0]`, `citations[0]` et les autres collections de la fiche. Une
+personne sans famille parentale n'a simplement pas de valeur à cet
+endroit.
+
+Pour choisir selon une condition plutôt qu'une position, prenez une
+entrée d'une compréhension de liste : `[a.value for a in attribute_list
+if a.type.value == AttributeType.OCCUPATION][0] == 'Farmer'` trouve les
+personnes dont le premier attribut Profession est Farmer, et `[f for f
+in parent_families if f.father.surname ==
+'Smith'][0].mother.primary_name` continue de la même façon dans la
+famille choisie.
+
+Pour les attributs, il existe un raccourci :
+`attribute_list['Occupation'].value == 'Farmer'` signifie la même chose
+que la compréhension ci-dessus. Il fonctionne pour les types d'attributs
+propres à Gramps et pour ceux que vous avez créés (« Film », « Couleur
+des cheveux »), sur la fiche elle-même ou à un lien de distance
+(`source.attribute_list['Film'].value` depuis une citation).
 
 ## Références inverses : `backlinks` <a id="reverse-references-backlinks"></a>
 
@@ -215,6 +245,23 @@ any(bl._class != 'Media' for bl in backlinks)
 `len([bl for bl in backlinks])` fonctionne exactement comme `len(...)`
 ci-dessus.
 
+## Calculs <a id="arithmetic"></a>
+
+Les nombres peuvent être additionnés, soustraits, multipliés et divisés
+: `+`, `-`, `*`, `/`, et `//` pour arrondir à l'entier inférieur.
+`death.date.dateval[2] - birth.date.dateval[2] > 90` trouve les
+personnes décédées plus de 90 ans après leur année de naissance ;
+`(death.date.sortval - birth.date.sortval) // 365` compte plutôt les
+années entières entre les dates exactes (`sortval` compte des jours).
+Depuis la vue Familles, `mother.birth.date.dateval[2] >
+father.birth.date.dateval[2] + 10` trouve les mères de plus de dix ans
+plus jeunes que le père.
+
+Une date n'est pas un nombre en soi : utilisez donc son `.sortval` ou
+son `.dateval[2]` (l'année). Lorsqu'une valeur manque, comme un décès
+non enregistré ou un événement de naissance saisi sans date, le résultat
+est vide plutôt que faux.
+
 ## Dates
 
 `Date('...')` comprend le texte de date ordinaire, `birth.date.sortval
@@ -235,6 +282,14 @@ citation, se comparent à une constante nommée plutôt qu'à un nombre
 brut — `gender == Person.MALE` ou `confidence >= Citation.CONF_HIGH` —
 tirées directement de Gramps lui-même pour qu'elles ne dérivent jamais
 de ce que Gramps stocke réellement.
+
+## Afficher une valeur dans une colonne <a id="showing-a-value-as-a-column"></a>
+
+Les mêmes chemins qui filtrent peuvent aussi être affichés : la boîte de
+dialogue Colonnes d'une liste (l'engrenage à côté de son titre) ajoute
+une colonne pour n'importe quelle expression, comme `birth.place.title`
+ou `len(citations)`. Voir [Les colonnes d'une
+liste](Search-and-Filters.fr#a-lists-columns).
 
 ## Ce que GOQL ne peut pas faire <a id="things-goql-cant-do"></a>
 

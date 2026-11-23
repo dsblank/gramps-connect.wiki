@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4490afeec50e -->
+<!-- translated-from-sha: d91343c316e0 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](GOQL) · [Deutsch](GOQL.de) · [Español](GOQL.es) · [Français](GOQL.fr) · [Nederlands](GOQL.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -61,7 +61,15 @@ surname == 'Smith'
 
 一个人只有一个出生事件，但可以有任意数量的子女、摘录、引用或附加的媒体——这些需要另一种检查方式。`any(c.given_name == 'Steve' for c in children)` 只要*任意一个*子女满足条件，就匹配该家庭；省略条件（`any(n for n in notes)`）则只是询问是否附加了任何东西，这就是 `not any(n for n in notes)` 找出没有记录任何摘录的人的方式。`len(...)` 问的是“有多少个”而不是“至少一个”——`len([c for c in children]) > 2` 找出有两个以上子女的家庭，而 `len([c for c in children if c.gender == Person.MALE]) > 1` 则把范围缩小到只数儿子。
 
-不过，单个查询在这个方向上最远只能到达集合。上面描述的连写（`father.birth.place.title`）只能通过恰好连接到一条记录的关系来实现——`any`/`len` 可以告诉您集合*内部*是否有某项满足条件，但查询无法再越过这个匹配项，继续连写到它自己的相关记录。比如，一个家庭的父亲有他自己的父母家庭——但由于一个人可以被记录为多个家庭的子女，这个链接本身也是一个集合，比查询目前能跟随的范围又多了一步。因此，“父亲和祖父出生在同一个县的所有家庭”目前还无法用 GOQL 表达。
+两个计数可以相互比较：`len([c for c in child_ref_list if c.frel.value == ChildRefType.BIRTH and c.mrel.value == ChildRefType.BIRTH]) == len(children)` 会找出每个子女都是父母双方亲生子女的家庭。
+
+列表也可以收集每个条目的某个字段，再用 `distinct(...)` 包住，每个不同的值只计一次：`len(distinct([f.father for f in parent_families])) > 1` 会找出在其各个父母家庭中有不止一位父亲的人（同一个人在其中两个家庭里都是父亲，只计一次），`len(distinct([e.place for e in events])) > 1` 则找出事件发生在不止一个地点的人。字段为空的条目会被略去，所以 `len([f.father for f in parent_families])` 统计的是有父亲的家庭数。目前 `distinct` 只能用于计数，并且需要服务器上的 GOQL 为 0.5.19 或更新版本。
+
+要沿着集合中的某一个条目继续，给出它的位置即可：`parent_families[0]` 是一个人的第一个父母家庭，Gramps 将其视为此人的主要父母，路径可以像在 `father` 或 `birth` 之后那样继续。`parent_families[0].father.primary_name` 就是一个人的父亲；在家庭视图中，`father.parent_families[0].father.birth.place.title == father.birth.place.title` 会找出父亲与其本人父亲出生在同一地点的家庭。`families[0]`、`children[0]`、`citations[0]` 以及记录的其他集合同样适用。没有父母家庭的人在这里就没有值。
+
+若要按条件而不是按位置挑选，就取列表推导式中的一个条目：`[a.value for a in attribute_list if a.type.value == AttributeType.OCCUPATION][0] == 'Farmer'` 会找出第一个“职业”属性为 Farmer 的人，`[f for f in parent_families if f.father.surname == 'Smith'][0].mother.primary_name` 则以同样的方式进入所选的家庭。
+
+属性有一种简写：`attribute_list['Occupation'].value == 'Farmer'` 与上面的推导式含义相同。它适用于 Gramps 自带的属性类型，也适用于您自己创建的类型（“Film”、“发色”），可以用在记录本身，也可以隔一个链接使用（在引用中用 `source.attribute_list['Film'].value`）。
 
 ## 反向引用：`backlinks` <a id="reverse-references-backlinks"></a>
 
@@ -84,6 +92,12 @@ any(bl._class != 'Media' for bl in backlinks)
 
 `len([bl for bl in backlinks])` 的用法与上面的 `len(...)` 完全相同。
 
+## 算术 <a id="arithmetic"></a>
+
+数字可以相加、相减、相乘和相除：`+`、`-`、`*`、`/`，以及向下取整的 `//`。`death.date.dateval[2] - birth.date.dateval[2] > 90` 会找出在出生年份之后 90 多年才去世的人；`(death.date.sortval - birth.date.sortval) // 365` 则计算两个确切日期之间的整年数（`sortval` 以天计）。在家庭视图中，`mother.birth.date.dateval[2] > father.birth.date.dateval[2] + 10` 会找出比父亲年轻十岁以上的母亲。
+
+日期本身不是数字，所以要用它的 `.sortval` 或 `.dateval[2]`（年份）。当某个值缺失时，例如没有记录死亡，或出生事件没有填写日期，结果为空，而不会是错误的数值。
+
 ## 日期 <a id="dates"></a>
 
 `Date('...')` 能理解普通的日期文本，所以 `birth.date.sortval >= Date('Jan 1, 1968')` 会找出所有在那一天或之后出生的人。有一点值得了解：`sortval` 始终是单一的时间点，不附带任何“大约”“之前”或“估计”之类的限定——输入为“1968 年之前”的出生日期与普通的“Jan 1, 1968”具有*相同*的 `sortval`，所以 `>=` 比较会把这个人算作在截止日期当天或之后出生，尽管“之前”的意思恰恰相反。当这种区别很重要时，请改为将 `birth.date.modifier` 与一个命名常量（例如 `Date.MOD_ABOUT`）进行比较。
@@ -91,6 +105,10 @@ any(bl._class != 'Media' for bl in backlinks)
 ## 命名常量 <a id="named-constants"></a>
 
 有些字段，比如一个人的性别或一条引用的可信度，是与命名常量而不是原始数字进行比较——`gender == Person.MALE` 或 `confidence >= Citation.CONF_HIGH`——这些常量直接取自 Gramps 本身，因此永远不会与 Gramps 实际存储的内容脱节。
+
+## 将值显示为一列 <a id="showing-a-value-as-a-column"></a>
+
+用来筛选的路径同样可以显示出来：列表的“列”对话框（标题旁的齿轮）可以为任意表达式添加一列，例如 `birth.place.title` 或 `len(citations)`。参见[列表的列](Search-and-Filters.zh_CN#a-lists-columns)。
 
 ## GOQL 做不到的事 <a id="things-goql-cant-do"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4490afeec50e -->
+<!-- translated-from-sha: d91343c316e0 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](GOQL) · [Deutsch](GOQL.de) · [Español](GOQL.es) · [Français](GOQL.fr) · [简体中文](GOQL.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -160,18 +160,46 @@ dan twee kinderen, en
 `len([c for c in children if c.gender == Person.MALE]) > 1` beperkt dat
 tot het tellen van alleen de zonen.
 
-Een verzameling is wel zo ver als één query in die richting kan reiken.
-Het hierboven beschreven ketenen (`father.birth.place.title`) werkt
-alleen via relaties die met precies één record verbonden zijn —
-`any`/`len` kunnen u vertellen of iets *binnen* een verzameling aan een
-voorwaarde voldoet, maar de query kan daarna niet verder ketenen voorbij
-die overeenkomst om een van *diens* eigen gerelateerde records te
-bereiken. De vader van een gezin heeft bijvoorbeeld zijn eigen
-oudergezin — maar omdat een persoon als kind van meer dan één gezin kan
-zijn vastgelegd, is die koppeling ook een verzameling, één stap verder
-dan een query momenteel kan volgen. Dus "elk gezin waarvan vader en
-grootvader in dezelfde provincie zijn geboren" kan GOQL nog niet
-uitdrukken.
+Twee tellingen kunnen met elkaar worden vergeleken: `len([c for c in
+child_ref_list if c.frel.value == ChildRefType.BIRTH and c.mrel.value ==
+ChildRefType.BIRTH]) == len(children)` vindt gezinnen waarin elk kind
+een biologisch kind van beide ouders is.
+
+De lijst kan ook een veld van elk item verzamelen, en `distinct(...)`
+eromheen telt elke verschillende waarde maar één keer:
+`len(distinct([f.father for f in parent_families])) > 1` vindt personen
+met meer dan één vader over hun oudergezinnen heen (een man die in twee
+daarvan vader is, telt één keer), en `len(distinct([e.place for e in
+events])) > 1` personen van wie de gebeurtenissen op meer dan één plaats
+plaatsvonden. Items waarin het veld leeg is, worden overgeslagen, dus
+`len([f.father for f in parent_families])` telt de gezinnen die een
+vader hebben. `distinct` kan voorlopig alleen worden geteld, en vereist
+GOQL 0.5.19 of nieuwer op de server.
+
+Om één item van een verzameling te volgen, geef je zijn positie op:
+`parent_families[0]` is het eerste oudergezin van een persoon, dat
+Gramps als de hoofdouders behandelt, en het pad gaat vanaf daar verder
+zoals na `father` of `birth`. `parent_families[0].father.primary_name`
+is de vader van een persoon, en vanuit de gezinnenweergave vindt
+`father.parent_families[0].father.birth.place.title ==
+father.birth.place.title` gezinnen waarvan de vader geboren is waar zijn
+eigen vader geboren werd. Hetzelfde werkt voor `families[0]`,
+`children[0]`, `citations[0]` en de andere verzamelingen van het record.
+Een persoon zonder oudergezin heeft daar gewoon geen waarde.
+
+Om op een voorwaarde te kiezen in plaats van op positie, neem je een
+item uit een lijst-comprehension: `[a.value for a in attribute_list if
+a.type.value == AttributeType.OCCUPATION][0] == 'Farmer'` vindt personen
+van wie het eerste Beroep-attribuut Farmer is, en `[f for f in
+parent_families if f.father.surname == 'Smith'][0].mother.primary_name`
+gaat op dezelfde manier verder in het gekozen gezin.
+
+Voor attributen is er een verkorte vorm:
+`attribute_list['Occupation'].value == 'Farmer'` betekent hetzelfde als
+de comprehension hierboven. Hij werkt voor de eigen attribuuttypen van
+Gramps en voor zelfgemaakte („Film”, „Haarkleur”), op het record zelf of
+één koppeling verder (`source.attribute_list['Film'].value` vanuit een
+citaat).
 
 ## Omgekeerde verwijzingen: `backlinks` <a id="reverse-references-backlinks"></a>
 
@@ -209,6 +237,22 @@ any(bl._class != 'Media' for bl in backlinks)
 
 `len([bl for bl in backlinks])` werkt precies zoals `len(...)` hierboven.
 
+## Rekenen <a id="arithmetic"></a>
+
+Getallen kunnen worden opgeteld, afgetrokken, vermenigvuldigd en
+gedeeld: `+`, `-`, `*`, `/`, en `//` om naar beneden af te ronden.
+`death.date.dateval[2] - birth.date.dateval[2] > 90` vindt personen die
+meer dan 90 jaar na hun geboortejaar overleden; `(death.date.sortval -
+birth.date.sortval) // 365` telt in plaats daarvan de hele jaren tussen
+de exacte datums (`sortval` telt dagen). Vanuit de gezinnenweergave
+vindt `mother.birth.date.dateval[2] > father.birth.date.dateval[2] + 10`
+moeders die meer dan tien jaar jonger zijn dan de vader.
+
+Een datum zelf is geen getal, dus gebruik zijn `.sortval` of
+`.dateval[2]` (het jaar). Als een waarde ontbreekt, zoals een overlijden
+dat niet is vastgelegd of een geboortegebeurtenis zonder datum, is het
+resultaat leeg in plaats van fout.
+
 ## Datums <a id="dates"></a>
 
 `Date('...')` begrijpt gewone datumtekst, dus
@@ -230,6 +274,14 @@ constante in plaats van een ruw getal — `gender == Person.MALE` of
 `confidence >= Citation.CONF_HIGH` — rechtstreeks uit Gramps zelf
 gehaald, zodat ze nooit uit de pas lopen met wat Gramps werkelijk
 opslaat.
+
+## Een waarde als kolom tonen <a id="showing-a-value-as-a-column"></a>
+
+Dezelfde paden waarmee je filtert, kun je ook tonen: het
+Kolommen-dialoogvenster van een lijst (het tandwiel naast de titel)
+voegt een kolom toe voor elke expressie, zoals `birth.place.title` of
+`len(citations)`. Zie [De kolommen van een
+lijst](Search-and-Filters.nl#a-lists-columns).
 
 ## Wat GOQL niet kan <a id="things-goql-cant-do"></a>
 
