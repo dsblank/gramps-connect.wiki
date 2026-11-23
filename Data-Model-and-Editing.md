@@ -309,6 +309,18 @@ you're asked to try again. Only editing a tag's name or color, without
 moving it, leaves the other tags alone. A new tag goes at the bottom of
 the list unless you move it. Only editors can change the order.
 
+### A record's tags, in tag order
+
+A record's tags are listed in that same tag order, both in the pane
+beside the record and in its edit dialog's **Tags** field. The first tag
+shown is the one that wins, for example for the record's color in
+charts. A tag you've just created in the dialog shows last until it's
+saved.
+
+There's no way to reorder the tags on one record. Their order on a
+record means nothing, in Gramps or here. To change which tag comes
+first, move it in the tag list (see above).
+
 ## What's fully editable today
 
 **Person** and **Family** records are the most complete, with one notable
