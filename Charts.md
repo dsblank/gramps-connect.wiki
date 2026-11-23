@@ -53,7 +53,9 @@ above the controls. The rest of the box stays as it is, so photos and
 names are as easy to read as before.
 
 If you've picked an attribute or filter in one chart, switching between
-Tree and Fan keeps it.
+Tree, Fan and Generations keeps it. Each chart's Color choice is also
+remembered in this browser, so it's still there the next time you open
+Graphs.
 
 ## Fan chart
 
@@ -207,6 +209,16 @@ default:
 
 This keeps a wide sibling row manageable. Uncheck it for the larger
 cards with photos.
+
+### Coloring the cards
+
+Generations cards are plain by default. The **Color** menu next to
+**Compact** can add a thin colored bar to the left edge of every card,
+by **Tag**, **Attribute** or **Filter**, the same choices as the fan chart
+(see [Coloring by tag or attribute](#coloring-by-tag-or-attribute) and
+[Coloring by a filter](#coloring-by-a-filter)), with a legend above the
+controls. Hovering a card says why it has its color. Set it back to
+**None** for plain cards.
 
 ## Relationship chart
 
