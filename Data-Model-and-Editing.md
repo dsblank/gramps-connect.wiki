@@ -288,6 +288,27 @@ as one change you can undo from the record's History. If someone else
 changed the list in the meantime, the row goes back and you're asked to
 reload.
 
+### Ordering tags
+
+When a record has several tags, the one higher in the tag list wins,
+for example for the record's color in charts. In a tag's **Edit**
+dialog, under **Details**, **Order priority** lists every tag in that
+order, with the tag you're editing highlighted. Drag it up or down by its
+grip (⋮⋮) to where it belongs, then **Save**.
+
+Each row shows the tag's number (Gramps' "priority"; 0 is the top).
+Several tags can share a number. They're then listed by name. Once you
+move a tag, every tag is renumbered 0, 1, 2, … in the new order, and a
+row whose number changes shows the old and new number, for example
+"5 → 1". This is how Gramps' own Organize Tags dialog renumbers them.
+
+The tag and every renumbered tag are saved together as one change,
+"Reorder tags", which can be undone in one step from History. If someone
+else changed one of those tags in the meantime, nothing is saved and
+you're asked to try again. Only editing a tag's name or color, without
+moving it, leaves the other tags alone. A new tag goes at the bottom of
+the list unless you move it. Only editors can change the order.
+
 ## What's fully editable today
 
 **Person** and **Family** records are the most complete, with one notable

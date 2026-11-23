@@ -71,7 +71,8 @@ long and short lives are visible at a glance.
 The **Color** menu in the status bar can also color each person by
 something recorded about them. **Tag** uses each person's tag color, so
 people you've tagged "ToDo" or "Brick wall" stand out. If someone has
-several tags, the tag with the lowest "Order priority" wins, as in Gramps,
+several tags, the one highest in the tag order wins (see
+[Ordering tags](Data-Model-and-Editing#ordering-tags)), as in Gramps,
 and hovering a wedge lists all of them. A tag with no color of its own
 (such as Gramps' ToDo) shows as dark grey, so its people still stand out
 from the untagged ones.
