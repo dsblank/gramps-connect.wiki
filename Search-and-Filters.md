@@ -420,7 +420,7 @@ reloaded.
 
 "Add column" adds a row with three boxes: a [GOQL](GOQL) expression, an
 optional title, and an optional "Then sort by" (see
-[How ties are ordered](#how-ties-are-ordered)). The expression can be anything this list can show for a
+[Sorting by two things at once](#sorting-by-two-things-at-once)). The expression can be anything this list can show for a
 record, such as `birth.place.title`, `primary_name.nick` or
 `len(citations)` (how many citations are on the person themself). Tab
 completes field names, as in the search box. With no title, the column's
@@ -544,21 +544,27 @@ same date in order of description, and the Citations list's Source column
 puts citations of the same source in order of page. Reversing the order
 reverses the tiebreak too.
 
-### Choosing the tiebreak for your own columns
+### Sorting by two things at once
 
 Your own columns have a "Then sort by" box in the Columns dialog. Put a
-GOQL expression there, and rows that tie on the column are ordered by it
-before the list's usual order. For example, a `len(citations)` column on
-the People list with `birth.date` as its tiebreak lists people with the
-same number of citations from earliest born to latest. Dates order by
-date and names follow the tree's name format, as they do in a column.
-Tab completes field names, as in the expression box.
+GOQL expression there, and clicking the column's header sorts by the
+column first and then by that expression. That's how you group records
+by one thing and order each group by another. On the People list, a
+`birth.place.title` column with `birth.date` as its "then sort by" lists
+everyone born in each place together, oldest first. A
+`len(citations)` column with `surname` lists people by how many
+citations they have, alphabetically within each count. Anything still
+tied after that keeps the list's usual order.
 
-The tiebreak always runs the same way as the column: reversing the
-column reverses it too. Types can't be used, for the same reason they
-can't be sorted, and neither can a whole record or a list; the box says
-why when you save. If the tiebreak reads something no column shows yet,
-such as `birth.place.title`, saving reloads the list to fetch it.
+Dates sort by date and names follow the tree's name format, as they do in
+a column. Tab completes field names, as in the expression box. The
+second sort runs the same way as the column: reversing the column
+reverses it too.
+
+Types can't be used, for the same reason they can't be sorted, and
+neither can a whole record or a list; the box says why when you save. If
+the expression reads something no column shows yet, such as
+`birth.place.title`, saving reloads the list to fetch it.
 
 ### Sorting big lists
 
