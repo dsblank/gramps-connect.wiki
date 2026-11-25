@@ -692,47 +692,42 @@ change there, it takes effect when you save.
 
 A **Filters** button next to every primary list's title (People, Families,
 Events, Places, Repositories, Sources, Citations, Media, Notes; every list
-except Tags) opens a dialog for picking a saved filter or building your
-own.
+except Tags) opens a dialog for narrowing the list down.
+
+A filter is made of **rules**, such as "Females", "People with media" or
+"Birth date between". Every rule works as a filter on its own: pick it and
+press Apply. When one rule isn't enough, a filter can combine several with
+AND, OR and NOT, and you can save that combination under a name to use
+again.
 
 ![Building a filter on the People list from two rules, Females and People with media: applying it narrows the list to 34 people and the header names the filter, and clearing it brings the whole list back](images/filters.gif)
 
-### Picking a saved filter
+### Picking a filter
 
-**Choose a filter…** at the top of the dialog lists the filters you saved
-before, under "Saved filters". Pick one and press Apply. Its first entry,
-"New Filter", starts fresh. You can type in the box to search the list.
+**Choose a filter…** at the top of the dialog lists everything you can
+apply to the list you're on:
 
-The rest of the dialog stays tucked behind a collapsed **▸ Edit options**
-toggle, so picking a saved filter and pressing Apply takes two clicks, with
-the full editor one click away.
+- **Saved filters**: the combinations saved on this tree
+- every **rule** for this list, grouped by category (Dates, Properties,
+  Associations, Tags, Privacy)
+- **Custom Rules**: rules written for this tree
 
-### Using a single rule
-
-You don't have to build a filter to use one rule. The same **Choose a
-filter…** list also has every rule for the list you're on, grouped by
-category (Dates, Properties, Associations, ...), with your Custom Rules
-last. Type a few letters to find one.
-
-Pick a rule such as "Females" or "People with media" and press Apply, the
-same as for a saved filter.
+Type a few letters in the box to find one, pick it, and press Apply. Nothing
+changes in the list until you press Apply. The first entry, "New Filter",
+starts over with nothing picked.
 
 A rule that needs something from you, such as "Birth date between" or
-"Tagged", shows its boxes right under the list, ready for typing. Fill
-them in, then press Apply. To combine the rule with others, open **Edit
-options**: it's already there as the first rule, and you can add more and
-save the result as a filter.
+"Tagged", shows its boxes right under the list, ready for typing. Fill them
+in, then press Apply.
 
-### Building a filter
+The rest of the dialog stays tucked behind a collapsed **▸ Edit options**
+toggle, so picking something and pressing Apply is all most people need.
+The full editor for combining rules is one click away.
 
-Opening **Edit options** reveals the **Custom Rules** button and, under a
-small "Filter Builder" heading, a rule editor.
+### The built-in rules
 
-#### Built-in rules
-
-**+ Add rule** opens a searchable list of everyday rules grouped by
-category; click a rule to add it. When the filter is empty the list is already open, so applying a
-single rule needs no extra click. Examples:
+There are dozens of built-in rules, matching the desktop app's Custom
+Filter rules. Examples for People:
 
 - Females / Males
 - no recorded birth date
@@ -741,9 +736,6 @@ single rule needs no extra click. Examples:
 - tagged with a name you type in (any tag on the tree)
 - born or died between two dates you type in (any date Gramps understands,
   not just a bare year)
-
-There are dozens more for People, matching the desktop app's Custom
-Filter rules.
 
 #### Built-in rules on every list
 
@@ -842,8 +834,8 @@ type:
   It's greyed out until you've set one. The desktop app's version of this
   rule uses the database's default person instead, which can be someone
   else.
-- **Matches saved filter "…"** appears under **Saved filters**, once for
-  each saved filter of the same kind. It matches whatever that filter
+- **Matches saved filter "…"** appears in **+ Add rule** under **Saved
+  filters**, once for each saved filter of the same kind. It matches whatever that filter
   matches, so you can build on a filter you've already saved, or use NOT
   to find everyone it leaves out. A saved filter can use another one. The
   filter you're editing is greyed out in the list, since a filter can't
@@ -853,7 +845,25 @@ These rules use the bookmarks, home person and saved filters as they are
 when you click **Apply**. If a bookmark or a saved filter changes later,
 apply the filter again to pick that up.
 
-#### When there are no rules to pick
+### Combining rules into a filter
+
+Open **Edit options** to see the **Filter Builder**. Whatever you picked in
+**Choose a filter…** is already there, so you can start from one rule and
+add more.
+
+**+ Add rule** opens a searchable list of the same rules, grouped the same
+way; click one to add it. When the filter is empty the list is already
+open.
+
+Combine several rules with AND or OR, and nest a rule group inside another
+to mix the two. Negate any single rule or whole group with its own **NOT**
+checkbox. There's no separate "not" filter to create, unlike the desktop
+app.
+
+Under the hood the dialog builds the same GOQL the search box's GOQL mode
+uses, shown read-only underneath the Filter Builder.
+
+#### When there are no rules to add
 
 If a list ever has nothing to pick, with no built-in rules and no Custom
 Rules for it, **+ Add rule** doesn't show an empty search box. It says
@@ -861,24 +871,15 @@ there are no rules for this list yet and points you to the **Custom
 Rules** button just above the Filter Builder. Once you save a Custom Rule
 there, it appears in **+ Add rule** with the usual search box.
 
-#### Combining rules: AND, OR and NOT
-
-Combine several rules with AND or OR, and nest a rule group inside another
-to mix the two. Negate any single rule or whole group with its own
-checkbox. There's no separate "not" filter to create, unlike the desktop
-app.
-
-Under the hood the dialog builds the same GOQL the search box's GOQL mode
-uses, shown read-only underneath, inside Edit options.
-
 ### Changing a saved filter
 
-To change a saved filter, load it and edit its rules inside Edit options.
+To change a saved filter, pick it and edit its rules inside Edit options.
 An "Unsaved changes" note appears next to the dropdown while you do.
 
-Switching to a different saved filter (or back to empty) while that note
-is showing asks you to confirm first, so an edit in progress is never
-thrown away by picking something else from the dropdown.
+Picking something else from **Choose a filter…** while that note is
+showing asks you to confirm first, so an edit in progress is never thrown
+away. Switching from one single rule to another doesn't ask, since picking
+the rule again is one click.
 
 ### Saving a filter
 
@@ -886,7 +887,9 @@ thrown away by picking something else from the dropdown.
   to the loaded filter.
 - **Copy…** leaves the original untouched and makes a separate filter,
   named "that filter's name (copy)" to start with.
-- **Save…** (when nothing is loaded) names a new filter for the first time.
+- **Save…** (when no saved filter is picked) names a new filter for the
+  first time, so a single rule with its values filled in can be saved
+  too.
 
 Copy and Save reject a name already used by another saved filter in the
 same list, right in the naming dialog, so a second filter can't shadow the
@@ -894,9 +897,10 @@ first.
 
 ### Deleting a filter
 
-**Delete** removes the loaded saved filter and empties the Filter Builder.
+**Delete** removes the picked saved filter and empties the Filter Builder.
 It sits in the button row at the bottom, next to Clear, Save and Apply, and
-is disabled when nothing is loaded ("New Filter").
+is disabled unless a saved filter is picked. Built-in rules and Custom
+Rules can't be deleted from here.
 
 ### Closing without saving
 
@@ -920,8 +924,9 @@ The snippet box has the same Tab completion as the GOQL search box (see
 parameter like `{minAge}` counts as a value, so
 `birth.date.sortval < {minAge} ` + Tab still offers `and` and `or`.
 
-Edit or delete any rule you've made. Each one shows up as an ordinary,
-reusable rule in **+ Add rule** from then on.
+Edit or delete any rule you've made. From then on it's in **Choose a
+filter…**, under Custom Rules, to use on its own, and in **+ Add rule** to
+combine with others.
 
 #### Column names in rules
 
@@ -941,8 +946,8 @@ the rule says which rule and which column.
 
 A custom rule can take its own named, typed parameters, as the built-in
 tag and date rules do. Add one or more parameters (String or Integer) and
-reference each as `{name}` in the GOQL. Once saved, the rule shows a
-fill-in-the-value field in **+ Add rule**.
+reference each as `{name}` in the GOQL. Once saved, picking the rule
+shows a box for each value, the same as a built-in rule that needs one.
 
 ### Seeing the active filter
 
