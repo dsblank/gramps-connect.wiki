@@ -15,6 +15,16 @@ and sources. Click into any of those and its own details open below, while
 the list and your original selection stay exactly where they were, however
 deep you go.
 
+### Sizing the two detail panes
+
+While the lower pane is open, drag the top edge of the bar between the two
+panes up or down to give either one more room. Double-click that edge to
+split them evenly again. Clicking the bar itself still opens and closes
+the lower pane.
+
+Each list remembers its own split in this browser, the same way it
+remembers how wide the detail side is.
+
 ### Back and Forward
 
 The two arrows next to the Gramps Connect name at the top of every page
