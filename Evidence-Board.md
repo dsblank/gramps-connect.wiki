@@ -82,7 +82,9 @@ person, a map for a place, a photo print for a photo, a typed sheet for a
 source. Each card has three sizes, **Icon**, **Card** and **Dossier**,
 chosen at the top of its sidebar. Double-clicking a card switches to the
 next size. The Dossier size shows more details, and a place's Dossier has
-a small map when the place has coordinates.
+a small map when the place has coordinates. A family's Dossier is a family
+group sheet: it lists the father, the mother and every child, whether or
+not they're pinned up on the board.
 
 A card's sidebar shows the record's main facts. A photo, or a person with
 a photo, also shows the picture. For a person, it's just the part of the
