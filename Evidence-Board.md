@@ -100,6 +100,22 @@ people**, to see the whole photo.
 - **date?**, pencilled at the bottom: a photo with no date.
 - A paperclip instead of a pin, and a dashed outline: a record made on the
   board that isn't saved yet.
+- A red circled number at the top right of a person or family: how many
+  of their events nothing supports yet. See below.
+
+### Events with no evidence
+
+A person's or family's card shows a red circled number when some of their
+events (a birth, a marriage, a census) have no citation tied to them. It's
+a quick way to see where a case still needs research. Hover over it to
+read what it counts.
+
+Select the card to see those events in its sidebar, under **Events with no
+evidence**, with each one's date. **Pin** puts an event up on the board,
+stamped UNPROVEN, so you can tie a source or a citation to it. Once every
+event has evidence, the number goes away.
+
+Only events the tree lets you see are counted.
 
 ### Yarn
 
@@ -245,8 +261,8 @@ the board. **Remove** takes it out, with anything that depends on it.
 Ctrl+Z (⌘+Z) takes out the last one.
 
 Case notes also has the case's name, question and notes, and **Open
-questions**: cards not tied to anything, unproven events, and photos with
-no date.
+questions**: cards not tied to anything, unproven events, people and
+families with events that have no evidence, and photos with no date.
 
 ### Saving the board
 
