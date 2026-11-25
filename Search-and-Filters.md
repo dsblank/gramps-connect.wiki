@@ -365,6 +365,15 @@ compared with something in quotes. Type a letter first if you mean to
 compare with another field instead (`father.surname == mother.su`). After
 `private == `, Tab offers `True` and `False`.
 
+A type can also be compared with its name (see
+[Comparing a type with its name](GOQL#comparing-a-type-with-its-name)).
+After `type == ` or `type in [`, Tab offers the opening `"`, and inside
+the quotes it lists that type's names, matching what you've typed whatever
+the capitals: `type == "cen` + Tab becomes `type == "Census"`. The
+closing quote is added unless it's already there. This works for every
+field that holds a type: `birth.type`, `primary_name.type`, or `c.frel`
+inside `any(... for c in child_ref_list)`.
+
 Inside `any(...)`, the variable's type is only known once the
 `for e in events` part has been typed.
 
@@ -376,7 +385,7 @@ fields once the `for e in events` part has been typed. Each suggestion
 says what it is: a field's type, where a relationship leads (`→ Event`),
 or what a list holds (`[Event]`).
 
-Nothing is suggested inside quoted text. In GOQL mode Tab always stays in
+Apart from a type's names, nothing is suggested inside quoted text. In GOQL mode Tab always stays in
 the box, even when there's nothing to complete; use Shift+Tab to move
 out of it. Plain-text search doesn't use completion, so Tab works
 normally there.

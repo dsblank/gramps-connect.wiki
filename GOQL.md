@@ -248,6 +248,23 @@ Person.MALE` or `confidence >= Citation.CONF_HIGH` — pulled straight from
 Gramps itself so they never drift out of sync with what Gramps actually
 stores.
 
+### Comparing a type with its name
+
+A type, such as an event's type, a family's relationship type or a child's
+relationship to a parent, can be compared with its name: `type ==
+'Census'` on Events, `type in ['Birth', 'Baptism']`, `birth.type ==
+'Baptism'` on People, or `any(c.frel == 'Adopted' for c in
+child_ref_list)` on Families. Capital letters don't matter. The name can
+be Gramps' English one or the one in the language Gramps runs in on the
+server.
+
+A name Gramps doesn't have built in is taken as a custom type you made
+up, so `type == 'Tax list'` finds events whose type was typed in as "Tax
+list". This is the only way to ask for a particular custom type; the
+named constants above only cover Gramps' own.
+
+Comparing a type with its name needs GOQL 0.5.20 or newer on the server.
+
 ## Showing a value as a column
 
 The same paths that filter can also be shown: a list's Columns dialog
