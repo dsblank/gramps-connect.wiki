@@ -251,6 +251,14 @@ Click a person in the chart for **Use as first person** or **Use as second
 person**. This puts them in that box and redraws the chart, so you can
 follow a connection one person at a time without searching for each.
 
+### Names for distant in-laws
+
+When Gramps has no single word for someone, for example someone related
+through two marriages, the sentence and the cards name them from the
+last person Gramps could name: "granduncle-in-law's third cousin twice
+removed". Each marriage after that adds one step, so the name stays
+short however many generations the line goes through.
+
 ### More than one connection
 
 When the two are connected more than one way (up to five), page buttons

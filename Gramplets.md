@@ -184,8 +184,14 @@ spouse's relatives ("father-in-law"), your relatives' spouses
 beside their spouse, joined by rings.
 
 Gramps has no word for some of these, such as your brother-in-law's wife.
-Those cards build the name from the person before them, in your language:
-"brother-in-law's wife".
+Those cards build the name from the last person Gramps did name, in your
+language: "brother-in-law's wife".
+
+Past that person, blood relatives are named the way Gramps would name
+them from there, so a long line reads "granduncle-in-law's third cousin
+twice removed" rather than "granduncle-in-law's father's mother's ...
+son's son". Each further marriage adds one more step to the name:
+"daughter-in-law's brother's partner's grandfather".
 
 ### Connections through several marriages
 
