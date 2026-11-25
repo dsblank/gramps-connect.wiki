@@ -310,6 +310,25 @@ language for much more specific questions: everyone with a given surname
 born in a certain place before a certain year, say, or every family where
 the mother died before the father.
 
+### Using a column's name in GOQL
+
+Instead of writing out the GOQL behind a column, you can name the column
+in backticks. On Families, `` "Fred" in `Father` `` finds every family whose
+father's name contains "Fred". On People, with a column titled
+"Grandchildren", `` `Grandchildren` > 5 `` finds people with more than five.
+Names ignore upper and lower case.
+
+Any column of the list works: the built-in ones (`Father`, `Birth`,
+`Gramps ID`), the tree's shared columns even if your list doesn't show
+them, and columns kept in this browser. Just before the search runs, each
+name is replaced with that column's GOQL, so a search always uses the
+column as it is now. When the column is a plain path, you can read on
+from it: `` `Birth`.sortval `` is `birth.date.sortval`.
+
+A name that matches no column stops the search and says which one. Tab
+completion offers the list's column names wherever a field could go, and
+after a backtick it offers only column names.
+
 ### Tab completion in GOQL search
 
 In GOQL mode, the empty box's hint ends with "<Tab> completes" as a
@@ -421,9 +440,10 @@ the list still includes all matches.
 ## A list's columns
 
 The gear at the far right of a list's title row opens its Columns dialog.
-What you choose there is saved in this browser, separately for each tree
-and each list. Nothing in the tree itself changes, so other people's lists
-stay as they were.
+Which columns a list shows, their order and which are hidden are saved in
+this browser, separately for each tree and each list, so other people's
+lists stay as they were. The columns you add are shared with the tree
+(see [Columns shared with the tree](#columns-shared-with-the-tree)).
 
 ### Reordering and hiding columns
 
@@ -445,6 +465,11 @@ record, such as `birth.place.title`, `primary_name.nick` or
 completes field names, as in the search box. With no title, the column's
 header is the expression itself.
 
+Because a column's name can be used in GOQL (see
+[Using a column's name in GOQL](#using-a-columns-name-in-goql)), two
+columns of a list can't have the same name, and a title or expression
+can't contain a backtick (`` ` ``). Saving says which name is taken.
+
 Saving checks each new or changed expression against the server first,
 so a typo shows its error under that row instead of breaking the list.
 Then the list reloads from the server to fetch the new column; on a large
@@ -461,6 +486,29 @@ or another group of values (`address_list[0]`) isn't accepted, since it
 could only show as raw data. The dialog says why and suggests a single
 value instead: one of its fields, one item of a list (`tag_list[0]`), or
 a count (`len(tag_list)`).
+
+### Columns shared with the tree
+
+A column you add is saved in the tree, for everyone on it, if you can edit
+the tree. Other people don't see it in their lists straight away: it
+appears under "Add column" in their Columns dialog, below "New column…",
+and they pick it if they want it. Your own list keeps exactly the columns
+you chose.
+
+Changing a shared column's expression, title or "Then sort by" changes it
+for everyone who shows it; the dialog says so before you save. Their lists
+pick up the change on their own, a few seconds later. Removing a shared
+column from your list (the ✕) only takes it off your list; it stays in the
+tree for others.
+
+Each shared column is a Media object tagged "List Column", so it appears in
+the Media list. Deleting it there removes it from the tree and from
+everyone's lists, and like any other change it can be undone from History.
+
+If you can't edit the tree, columns you add are kept in this browser only
+and marked "Only in this browser". Columns made in a browser before columns
+were shared are added to the tree the next time someone who can edit it
+saves that list's Columns dialog in that browser.
 
 ### Columns from linked records
 
@@ -636,8 +684,9 @@ fix or remove it.
 ### Back to the defaults
 
 "Reset to defaults" in the dialog puts back the list's built-in columns
-in their original order, all visible, and removes your own. Like any
-other change there, it takes effect when you save.
+in their original order, all visible, and takes your own columns off the
+list. Shared columns stay in the tree, under "Add column". Like any other
+change there, it takes effect when you save.
 
 ## Filters
 
@@ -856,6 +905,20 @@ parameter like `{minAge}` counts as a value, so
 
 Edit or delete any rule you've made. Each one shows up as an ordinary,
 reusable rule in **+ Add rule** from then on.
+
+#### Column names in rules
+
+A rule can name a column in backticks, as in the search box (see
+[Using a column's name in GOQL](#using-a-columns-name-in-goql)). The rule
+stays linked to the column: change the column's expression, and every
+rule that names it, and every saved filter using those rules, follows the
+next time it runs. Renaming the column doesn't break the rule; editing
+the rule shows the new name.
+
+Rules are shared with everyone on the tree, so a rule can only name
+built-in columns and columns shared with the tree, not ones kept in your
+browser only. If a column a rule names is deleted from the tree, using
+the rule says which rule and which column.
 
 #### Rules with parameters
 
