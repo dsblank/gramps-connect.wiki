@@ -148,6 +148,20 @@ an event's type, date, place and description, a place's name, a source's
 title and author, a note's text. Each edit becomes a loose end. The
 editors elsewhere in the app are still where everything else is changed.
 
+### Opening a record in its list
+
+A card's sidebar has a link to the record's own list, such as **Open in
+People** or **Open in Places**, with the record already selected. There
+you'll find its full editor, everything that refers to it, and its history.
+The board stays as you left it, so **Back** in the header brings you
+straight back. Ctrl+click (⌘+click on a Mac) opens the list in a new tab
+instead.
+
+The list shows the record as it is in the tree. If you've changed it on the
+board and haven't saved yet, a note under the link says your changes won't
+show there yet. A new record that hasn't been saved has no link, because
+it isn't in the tree yet.
+
 ### What changes the tree
 
 A small tree mark appears on every button that will change the tree when
