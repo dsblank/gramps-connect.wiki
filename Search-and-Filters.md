@@ -699,12 +699,29 @@ own.
 
 ### Picking a saved filter
 
-**Load a saved filter…** reloads a named filter you saved before. Its empty
-first entry starts fresh.
+**Choose a filter…** at the top of the dialog lists the filters you saved
+before, under "Saved filters". Pick one and press Apply. Its first entry,
+"New Filter", starts fresh. You can type in the box to search the list.
 
 The rest of the dialog stays tucked behind a collapsed **▸ Edit options**
 toggle, so picking a saved filter and pressing Apply takes two clicks, with
 the full editor one click away.
+
+### Using a single rule
+
+You don't have to build a filter to use one rule. The same **Choose a
+filter…** list also has every rule for the list you're on, grouped by
+category (Dates, Properties, Associations, ...), with your Custom Rules
+last. Type a few letters to find one.
+
+Pick a rule such as "Females" or "People with media" and press Apply, the
+same as for a saved filter.
+
+A rule that needs something from you, such as "Birth date between" or
+"Tagged", shows its boxes right under the list, ready for typing. Fill
+them in, then press Apply. To combine the rule with others, open **Edit
+options**: it's already there as the first rule, and you can add more and
+save the result as a filter.
 
 ### Building a filter
 
