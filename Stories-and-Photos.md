@@ -390,3 +390,23 @@ pages if it belongs there too.
 Draw a region on a photo to mark who or what's in that part of it. Open the
 photo full-screen and click a tagged face or object to jump straight to
 that person's or record's page.
+
+### Identifying people in a photo
+
+In the full-size view of a photo, the round button beside the zoom
+buttons, **Identify someone in this photo**, lets you mark who's in it. It's
+there for anyone who can change the tree.
+
+With it on, the button turns yellow and dragging draws a box instead of
+moving the photo. You can still zoom in first to reach a small face. Draw a
+box around someone's face, and **Who is this?** opens under it. Type a name
+to find them in the tree, or choose **New person** to add someone who isn't
+in it yet; their first name and surname are filled in from what you typed,
+and you can change them before adding.
+
+It stays on, so you can box several people in a row. Esc drops the box
+you're drawing, then turns it off, then closes the photo.
+
+Each person is saved as soon as you name them, with a notice that has
+**Undo**. On the [Evidence Board](Evidence-Board#photos-and-the-people-in-them)
+it waits as a loose end until the board is saved instead.

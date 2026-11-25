@@ -1,0 +1,254 @@
+# Evidence Board
+
+The Evidence Board is a detective's corkboard for working on one research
+question. You pin up the people and records it involves, tie them together
+with yarn, and save when the case holds up. It shows only the main details
+of each record and the connections between them, with the evidence front
+and centre. Full editing stays in the usual editors and list views.
+
+Nothing you do on the board goes into the tree until you save. Until then
+every change waits as a *loose end*, and you can look at the whole list,
+take things out of it, or throw it all away.
+
+## Case files
+
+### Starting a case
+
+Each board belongs to a *case file*. Open **Case Files** from the navigation
+rail and click **New case file**. Give the case a name and, if you like, the
+question it's trying to answer ("Who were Ruth Carter's parents?"). Both
+show at the top of the board, after **Evidence Board**. Click either one to
+change it.
+
+A new board shows a card with two ways to begin: **Find someone in the
+tree**, which pins existing records, and **Got a lead?**, which starts
+from a photo or document (see [Got a lead?](#got-a-lead) below).
+
+### Opening a case
+
+Select a case in the Case Files list and click **Open Evidence Board** in
+its details. The list shows each case's name, question, number of cards,
+who started it, and when it last changed.
+
+### Closing a case
+
+**Close**, at the right of the toolbar, takes you back to Case Files. If
+there's unsaved work, it asks first:
+
+- **Save…** opens the Save dialog.
+- **Keep for later** closes the board and keeps your unsaved work in this
+  browser, so it's all there when you reopen the case here. Nobody else
+  sees it, and it isn't on your other computers.
+- **Discard changes** throws the unsaved work away.
+
+The board also keeps your unsaved work in the browser as you go, so a
+closed tab or a crash doesn't lose it.
+
+## On the board
+
+### Pinning records
+
+**Add…** searches the whole tree. Pick a person, event, place, source or
+any other record to pin its card on the board. The same dialog can create
+a new record (**New person**, **New event**, ...), which goes on the board
+as a draft until you save.
+
+When a card is selected, its sidebar lists the records it leads to (a
+person's parents' family, a photo's people, an event's place). **Pin** puts
+one on the board beside it. **Unpin**, at the top of the sidebar, takes a
+card off the board. Unpinning never changes the tree.
+
+### Cards and their sizes
+
+Every kind of record is a different piece of paper: an index card for a
+person, a map for a place, a photo print for a photo, a typed sheet for a
+source. Each card has three sizes, **Icon**, **Card** and **Dossier**,
+chosen at the top of its sidebar. Double-clicking a card switches to the
+next size. The Dossier size shows more details, and a place's Dossier has
+a small map when the place has coordinates.
+
+A card's sidebar shows the record's main facts. A photo, or a person with
+a photo, also shows the picture. For a person, it's just the part of the
+photo identified as them. Click it, or **View full size and identify
+people**, to see the whole photo.
+
+### What the marks on a card mean
+
+- A red **UNPROVEN** stamp: an event that nothing in the tree supports yet.
+  Tie a citation or a source to it.
+- **updated**, pencilled at the top: the record changed in the tree since
+  this case was last saved.
+- **date?**, pencilled at the bottom: a photo with no date.
+- A paperclip instead of a pin, and a dashed outline: a record made on the
+  board that isn't saved yet.
+
+### Yarn
+
+Yarn shows how records are connected in the tree, and its colour says how:
+
+- **Red**: family (parents, children, partners).
+- **Blue**: when and where (a person's or family's events, an event's
+  place).
+- **Green**: evidence. Only citations, sources and repositories are green.
+- **Grey**: a photo or a note.
+
+To tie two records together, drag from one card's pin to another card,
+and choose what the connection is ("Anna is a child of John and Ruth",
+"It's evidence for the wedding", ...). Drop the yarn on an empty part of
+the board instead to make a new record already tied to the first one.
+
+Click a piece of yarn to see what it says. **Remove connection** takes it
+away when you save. Both records stay in the tree, and **Put it back**
+undoes it before you save.
+
+### Moving around
+
+Drag the empty board to move around, and use the mouse wheel or a pinch to
+zoom. **Fit** shows every card at once. **Clean up** straightens the cards
+and moves them closer together.
+
+The sidebar on the right can be made wider or narrower by dragging its left
+edge. Double-click the edge to put it back.
+
+### Sticky notes
+
+A sticky note is a hunch you want to keep in sight, such as "Could the Mary
+in the 1880 census be Ruth's mother?". Add one from **Add…**, under **On
+this board only**, and type in the sidebar. Drag notes around like cards.
+**Throw it away** removes one.
+
+Sticky notes are saved with the case file, so anyone who opens the case
+sees them. They never go into the tree, and yarn can't be tied to them.
+
+## Working on the records
+
+### Editing on a card
+
+A card's sidebar can change a record's main facts: a person's name and sex,
+an event's type, date, place and description, a place's name, a source's
+title and author, a note's text. Each edit becomes a loose end. The
+editors elsewhere in the app are still where everything else is changed.
+
+### What changes the tree
+
+A small tree mark appears on every button that will change the tree when
+you save: adding a connection, removing one, a new record, an edit, a face
+identified in a photo. Buttons without it, such as **Pin**, **Unpin**,
+moving a card or a sticky note, only change the board.
+
+Each time something is added to your loose ends, a short notice says so,
+and the loose-ends count in the toolbar flashes.
+
+### Photos and the people in them
+
+A photo's sidebar lists **In this photo**: everyone the tree has in it,
+with a crop of each face, plus anyone you've added on the board and not
+saved yet. A dashed **?** means the person is in the photo but where isn't
+marked yet. The **⋯** beside a person has **Identify in the photo…** (or
+**Change where they are…**) and **Not in this photo**.
+
+A person's sidebar has a **Photo** section: the photo on their card, with
+the same choices. If they're in other photos too, **Use on the card**
+makes one of those the photo their card shows.
+
+To add someone to a photo, open it with **View full size and identify
+people** and draw a box around their face (see
+[Identifying people in a photo](Stories-and-Photos#identifying-people-in-a-photo)).
+On the board, that becomes a loose end like everything else.
+
+### How two people are related
+
+Select one person, then **Ctrl+click** (**⌘+click** on a Mac) another. Both
+cards get a red circle, and the sidebar says how they're related, with a
+chart of the path between them. You can also choose **How is … related
+to…** in a person's sidebar and pick someone else on the board.
+
+**Pin the people in between** puts everyone on that path on the board, with
+the families joining them, laid out between the two cards so the yarn
+shows the whole chain. **Graph** opens the same chart in its own window.
+
+The search uses the saved tree. While there are loose ends, the sidebar
+says so: save to include connections you've just made on the board.
+
+## Got a lead?
+
+**Got a lead?**, in the toolbar, turns one document or photo into records
+that cite it, by asking a few plain questions in the sidebar. You can stop
+at any point and finish on the board by hand, because each answer is added
+to the board as you go.
+
+1. **Start with the evidence itself.** Choose a scan or photo, or click
+   **I don't have a copy**. The file goes into the tree's Media as soon as
+   you choose it. Everything else waits for Save.
+2. **What is it?** Pick a kind (a photo, a birth certificate, a census
+   page, ...) and give it a short title. This becomes the source, and a
+   citation of it, that every fact from the document will cite.
+3. **Where did you get it?** An archive, a library, or somewhere new like
+   "Aunt Martha's collection". This can be skipped.
+4. **Who is in it, or named in it?** Your close family is offered first,
+   worked out from your Home person (the guide asks who you are if you
+   haven't set one). You can also search the tree or add someone new. For
+   someone new, **How are they related?** ties them in ("Anna's parent",
+   "John's sibling") or leaves it for later with **Not sure yet**.
+5. **What's the occasion?** A wedding, birth, baptism, graduation, funeral,
+   census, reunion or something else. If the tree already has it, the
+   guide asks **Is this the same one?**. If so, the document becomes
+   evidence for it. If not, give the date (a year is fine) and the place.
+6. **What part did the others play?** Witness, bridesmaid, best man, guest,
+   officiant, family member, or something else.
+
+When it's done, **Save…**, start **Another document**, or **Close**.
+
+If you discard the case before saving, the Close dialog offers to delete
+the files you uploaded for it too.
+
+## Saving
+
+### Loose ends
+
+**Case notes**, shown in the sidebar when nothing is selected, lists your
+loose ends: every change waiting to be saved, in order. **Show** finds it on
+the board. **Remove** takes it out, with anything that depends on it.
+Ctrl+Z (⌘+Z) takes out the last one.
+
+Case notes also has the case's name, question and notes, and **Open
+questions**: cards not tied to anything, unproven events, and photos with
+no date.
+
+### Saving the board
+
+**Save** shows every loose end with a tick box. Untick any you're not sure
+of yet; they stay on the board for later. **Save** puts the ticked ones in
+the tree all together, as one change in the tree's History, so one **Undo**
+takes all of it back. The notice after saving has that Undo too. The case
+file itself (its name, notes, cards and sticky notes) is saved with it.
+
+If someone else changed one of these records since you opened the board,
+nothing is saved and the board says so, rather than overwriting their
+change. Reopen the board to see it.
+
+Saving needs Editor rights. Anyone who can view the tree can open a case,
+pin records and arrange the board. Their arrangement is kept in their own
+browser.
+
+### When the tree changes under a case
+
+When you open a case, a yellow bar says if any of its cards changed in the
+tree since it was last saved, or were deleted (**Unpin them** clears those
+away), or if an unsaved change needs a second look because its record
+changed since.
+
+## Sharing a case
+
+### Discussing a case
+
+**Discuss this case**, in Case notes, starts a discussion about it in
+[Messaging](Messaging). Once one exists the button says **Discuss Evidence
+Board**, and the discussion has a link back to the board. A case has to be
+saved before it can be discussed.
+
+### Downloading a case
+
+**Download this case file**, in Case notes, saves the case to a file: the
+board, its notes, and a copy of every pinned record, to keep or to share.
+Loose ends that aren't saved yet are only listed.

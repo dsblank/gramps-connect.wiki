@@ -37,6 +37,16 @@ you to them.
 
 See [Stories and Photos](Stories-and-Photos).
 
+## Working on a research question
+
+The Evidence Board is a detective's corkboard for one question, such as
+"Who were Ruth Carter's parents?". Pin the people and records it involves,
+tie them together with yarn, turn a photo or document into records that
+cite it, and save when the case holds up. Nothing goes into the tree
+until then.
+
+See [Evidence Board](Evidence-Board).
+
 ## Exploring your tree
 
 - **Browse and search.** Drill down from a list into everything related to

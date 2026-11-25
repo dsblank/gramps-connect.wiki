@@ -77,6 +77,12 @@ merges client-side instead) — see
   each need their own place, since a place's date lives on its (primary)
   name.
 
+- On the [Evidence Board](Evidence-Board): a clue sheet that dates a photo
+  from what's in it (the kind of photo, clothes, cars); importing a
+  downloaded case file; discussing a single card; dropping a scan straight
+  onto the board; "How do you know this?" from an unproven card; and a
+  sidebar that works on a phone.
+
 ## CI and build gating
 
 A `CI` workflow now runs on every push and pull request: tests, type

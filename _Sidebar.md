@@ -16,6 +16,7 @@
 - [Stories & Photos](Stories-and-Photos)
 - [Data Model & Editing](Data-Model-and-Editing)
 - [Citations](Citations)
+- [Evidence Board](Evidence-Board)
 - [Gramplets & Add-on Store](Gramplets)
 - [Administration & Settings](Administration-and-Settings)
 
