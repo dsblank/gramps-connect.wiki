@@ -30,6 +30,23 @@ Select a case in the Case Files list and click **Open Evidence Board** in
 its details. The list shows each case's name, question, number of cards,
 who started it, and when it last changed.
 
+### What's in a case
+
+You don't have to open the board to see what a case holds. Select it in
+the Case Files list, and its details list **On the board**, the records
+pinned on it grouped by type, and its **Sticky notes**.
+
+Click a record to see its details in the pane below, as you would for a
+record linked from anywhere else. The names are the records' names as
+they are now, not as they were when the case was saved. A record that
+someone has changed since then is marked **Changed since the case was
+saved**. A record that has been deleted is listed, crossed out, under
+**No longer in the tree**. If you can't see private records, any you
+can't see are only counted.
+
+This shows the case as it was last saved. Unsaved work you kept in this
+browser only shows when you open the board.
+
 ### Closing a case
 
 **Close**, at the right of the toolbar, takes you back to Case Files. If
