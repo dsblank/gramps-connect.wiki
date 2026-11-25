@@ -96,9 +96,10 @@ whatever color a tag uses.
 **Filter** in the **Color** menu highlights the people a filter matches:
 they turn blue and everyone else grey, with a legend counting
 "Matches" and "Others". A second menu lists the tree's saved Person
-filters (see [Search and Filters](Search-and-Filters)), so any filter
-you've built for the People list, such as "no birth date" or "born in
-Ohio", can be shown on the chart as well. A filter that can't be used
+filters and the built-in ones, such as "Research gaps" (see [Search and
+Filters](Search-and-Filters)), so any filter you've built for the People
+list, such as "no birth date" or "born in Ohio", can be shown on the chart
+as well. A filter that can't be used
 right now (for example, one using a rule that has since been deleted) is
 greyed out in the menu.
 

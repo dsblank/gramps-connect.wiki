@@ -708,6 +708,8 @@ again.
 apply to the list you're on:
 
 - **Saved filters**: the combinations saved on this tree
+- **Built-in filters**: ready-made combinations that come with Gramps
+  Connect
 - every **rule** for this list, grouped by category (Dates, Properties,
   Associations, Tags, Privacy)
 - **Custom Rules**: rules written for this tree
@@ -723,6 +725,48 @@ in, then press Apply.
 The rest of the dialog stays tucked behind a collapsed **▸ Edit options**
 toggle, so picking something and pressing Apply is all most people need.
 The full editor for combining rules is one click away.
+
+### Built-in filters
+
+Every tree starts with a few ready-made filters, under "Built-in filters"
+in **Choose a filter…**:
+
+- **Research gaps**: people with no birth date, missing a parent, or with
+  no sources
+- **People without sources**
+- **Incomplete people**: people with an incomplete name, no birth date, or
+  an event missing its date or place
+- **Families without sources** and **Events without sources**, on those
+  lists
+
+They come with the app rather than being stored in your tree, so everyone
+sees them, including guests, and they can improve in later versions.
+
+### Changing a built-in filter
+
+Pick a built-in filter, change its rules under **Edit options**, and press
+**Save**. That saves your version in the tree, where it takes the
+built-in's place for everyone. It's listed as "(edited)" after its name.
+Anything that uses it, such as a "Matches saved filter" rule, uses your
+version from then on.
+
+**Restore original**, at the bottom of the dialog, deletes your version
+and brings back the one that came with the app. A notice offers **Undo**
+right afterwards, in case you change your mind.
+
+If a later version of Gramps Connect changes a built-in filter you've
+edited, picking it shows a note saying so. **Keep mine** keeps your
+version and the note goes away; **Use the new version** restores the
+original.
+
+To start a separate filter from a built-in instead, use **Copy…**.
+
+### Hiding a built-in filter
+
+A built-in filter can't be deleted, but **Hide** (where Delete usually is)
+takes it out of the list. Hiding is only for you, in this browser, and
+doesn't change the tree. **Show hidden built-in filters**, next to the
+list, brings them all back. A filter that uses a hidden one keeps working.
 
 ### The built-in rules
 
@@ -900,7 +944,9 @@ first.
 **Delete** removes the picked saved filter and empties the Filter Builder.
 It sits in the button row at the bottom, next to Clear, Save and Apply, and
 is disabled unless a saved filter is picked. Built-in rules and Custom
-Rules can't be deleted from here.
+Rules can't be deleted from here. For a built-in filter the button is
+**Hide** instead, or **Restore original** if it has been edited (see
+[Built-in filters](#built-in-filters)).
 
 ### Closing without saving
 
