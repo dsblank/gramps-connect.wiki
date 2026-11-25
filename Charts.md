@@ -268,9 +268,21 @@ siblings and marriages up to 15 links.
 
 ## Exporting a chart
 
-The fan chart and the ancestor/descendant chart have an export icon that
-saves the chart as PNG, JPEG, SVG or PDF, like Gramps desktop's own chart
-export. The dialog remembers your last choices.
+Every chart in the Graphs view (Tree, Fan, Generations and Relationship)
+has an export icon (⭳) that saves the chart as PNG, JPEG, SVG or PDF,
+like Gramps desktop's own chart export. The dialog remembers your last
+choices.
+
+### Generations and Relationship charts
+
+These two charts are often bigger than the screen, so exporting is the
+easiest way to see one all at once or print it. As on the other charts,
+the icon is at the right end of the row under the chart.
+
+The image looks like the chart on screen: the same cards, names, dates,
+photos and lines, without the "+" and "−" buttons. When two people are
+connected more than one way, the export shows the connection currently
+on screen.
 
 ### What gets exported
 
