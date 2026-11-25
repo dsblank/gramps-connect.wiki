@@ -350,12 +350,12 @@ follows it, Tab adds that for you and lists what can come next:
 
 ### Values that fit the field
 
-Some fields store a code rather than text: an event's type, a person's
-gender, a citation's confidence, a date's modifier or quality. After
+Some fields store a code rather than text: a person's gender, a
+citation's confidence, a date's modifier or quality. After
 `==` (or inside `in [...]`) on one of these, Tab offers only the matching
-group of named values. `type.value == ` + Tab becomes
-`type.value == EventType.` and lists the event types (`BIRTH`, `DEATH`,
-...). `birth.date.modifier == ` + Tab becomes `Date.` with only the
+group of named values. `gender == ` + Tab becomes
+`gender == Person.` and lists the genders (`MALE`, `FEMALE`, ...).
+`birth.date.modifier == ` + Tab becomes `Date.` with only the
 modifiers listed (`MOD_ABOUT`, `MOD_BEFORE`, ...), not the date's other
 named values.
 
@@ -477,7 +477,7 @@ the source of a record's first citation. Tab offers these lists after a
 
 To pick an entry by what it holds rather than by its position, write a
 list comprehension and take an entry of it:
-`[a.value for a in attribute_list if a.type.value == AttributeType.OCCUPATION][0]`
+`[a.value for a in attribute_list if a.type == "Occupation"][0]`
 shows a person's first Occupation attribute, and
 `[f for f in parent_families if f.father.surname == "Smith"][0].mother.primary_name`
 the mother in their first parent family whose father is a Smith. When
@@ -491,8 +491,8 @@ empty for anyone without a dated birth and death, and, like any number
 column, it can be sorted. See [Arithmetic](GOQL#arithmetic).
 
 A count can have a condition, written as a comprehension. On the
-Families list, `len([c for c in child_ref_list if c.frel.value ==
-ChildRefType.BIRTH and c.mrel.value == ChildRefType.BIRTH])` counts the
+Families list, `len([c for c in child_ref_list if c.frel ==
+"Birth" and c.mrel == "Birth"])` counts the
 children who are a birth child of both parents, leaving out adopted and
 step children.
 
@@ -608,7 +608,7 @@ when that record is edited, the same way the built-in Birth column
 follows an edited birth event, and `parent_families[0].father.primary_name`
 follows an edit to the father. So does a count over a record's own
 events, citations, children and so on: `len([e for e in events if
-e.type.value == EventType.BURIAL])` changes when one of the person's
+e.type == "Burial"])` changes when one of the person's
 events is edited.
 
 If the list is sorted by such a value (Birth, Father, or a column of

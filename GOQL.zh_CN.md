@@ -61,13 +61,13 @@ surname == 'Smith'
 
 一个人只有一个出生事件，但可以有任意数量的子女、摘录、引用或附加的媒体——这些需要另一种检查方式。`any(c.given_name == 'Steve' for c in children)` 只要*任意一个*子女满足条件，就匹配该家庭；省略条件（`any(n for n in notes)`）则只是询问是否附加了任何东西，这就是 `not any(n for n in notes)` 找出没有记录任何摘录的人的方式。`len(...)` 问的是“有多少个”而不是“至少一个”——`len([c for c in children]) > 2` 找出有两个以上子女的家庭，而 `len([c for c in children if c.gender == Person.MALE]) > 1` 则把范围缩小到只数儿子。
 
-两个计数可以相互比较：`len([c for c in child_ref_list if c.frel.value == ChildRefType.BIRTH and c.mrel.value == ChildRefType.BIRTH]) == len(children)` 会找出每个子女都是父母双方亲生子女的家庭。
+两个计数可以相互比较：`len([c for c in child_ref_list if c.frel == "Birth" and c.mrel == "Birth"]) == len(children)` 会找出每个子女都是父母双方亲生子女的家庭。
 
 列表也可以收集每个条目的某个字段，再用 `distinct(...)` 包住，每个不同的值只计一次：`len(distinct([f.father for f in parent_families])) > 1` 会找出在其各个父母家庭中有不止一位父亲的人（同一个人在其中两个家庭里都是父亲，只计一次），`len(distinct([e.place for e in events])) > 1` 则找出事件发生在不止一个地点的人。字段为空的条目会被略去，所以 `len([f.father for f in parent_families])` 统计的是有父亲的家庭数。目前 `distinct` 只能用于计数，并且需要服务器上的 GOQL 为 0.5.19 或更新版本。
 
 要沿着集合中的某一个条目继续，给出它的位置即可：`parent_families[0]` 是一个人的第一个父母家庭，Gramps 将其视为此人的主要父母，路径可以像在 `father` 或 `birth` 之后那样继续。`parent_families[0].father.primary_name` 就是一个人的父亲；在家庭视图中，`father.parent_families[0].father.birth.place.title == father.birth.place.title` 会找出父亲与其本人父亲出生在同一地点的家庭。`families[0]`、`children[0]`、`citations[0]` 以及记录的其他集合同样适用。没有父母家庭的人在这里就没有值。
 
-若要按条件而不是按位置挑选，就取列表推导式中的一个条目：`[a.value for a in attribute_list if a.type.value == AttributeType.OCCUPATION][0] == 'Farmer'` 会找出第一个“职业”属性为 Farmer 的人，`[f for f in parent_families if f.father.surname == 'Smith'][0].mother.primary_name` 则以同样的方式进入所选的家庭。
+若要按条件而不是按位置挑选，就取列表推导式中的一个条目：`[a.value for a in attribute_list if a.type == 'Occupation'][0] == 'Farmer'` 会找出第一个“职业”属性为 Farmer 的人，`[f for f in parent_families if f.father.surname == 'Smith'][0].mother.primary_name` 则以同样的方式进入所选的家庭。
 
 属性有一种简写：`attribute_list['Occupation'].value == 'Farmer'` 与上面的推导式含义相同。它适用于 Gramps 自带的属性类型，也适用于您自己创建的类型（“Film”、“发色”），可以用在记录本身，也可以隔一个链接使用（在引用中用 `source.attribute_list['Film'].value`）。
 

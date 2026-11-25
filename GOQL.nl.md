@@ -161,8 +161,8 @@ dan twee kinderen, en
 tot het tellen van alleen de zonen.
 
 Twee tellingen kunnen met elkaar worden vergeleken: `len([c for c in
-child_ref_list if c.frel.value == ChildRefType.BIRTH and c.mrel.value ==
-ChildRefType.BIRTH]) == len(children)` vindt gezinnen waarin elk kind
+child_ref_list if c.frel == "Birth" and c.mrel ==
+"Birth"]) == len(children)` vindt gezinnen waarin elk kind
 een biologisch kind van beide ouders is.
 
 De lijst kan ook een veld van elk item verzamelen, en `distinct(...)`
@@ -189,7 +189,7 @@ Een persoon zonder oudergezin heeft daar gewoon geen waarde.
 
 Om op een voorwaarde te kiezen in plaats van op positie, neem je een
 item uit een lijst-comprehension: `[a.value for a in attribute_list if
-a.type.value == AttributeType.OCCUPATION][0] == 'Farmer'` vindt personen
+a.type == 'Occupation'][0] == 'Farmer'` vindt personen
 van wie het eerste Beroep-attribuut Farmer is, en `[f for f in
 parent_families if f.father.surname == 'Smith'][0].mother.primary_name`
 gaat op dezelfde manier verder in het gekozen gezin.

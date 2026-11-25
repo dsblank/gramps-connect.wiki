@@ -141,9 +141,9 @@ any(n for n in notes)` finds people with no notes recorded. `len(...)` asks
 finds families with more than two children, and `len([c for c in children
 if c.gender == Person.MALE]) > 1` narrows that to counting only the sons.
 Two counts can be compared with each other: `len([c for c in
-child_ref_list if c.frel.value == ChildRefType.BIRTH and c.mrel.value ==
-ChildRefType.BIRTH]) == len(children)` finds families where every child
-is a birth child of both parents.
+child_ref_list if c.frel == "Birth" and c.mrel == "Birth"]) ==
+len(children)` finds families where every child is a birth child of
+both parents.
 
 The list can collect a field of each entry instead, and `distinct(...)`
 around it counts each different value once:
@@ -167,8 +167,8 @@ own father was. The same works for `families[0]`, `children[0]`,
 parent family simply has no value there.
 
 To pick by a condition instead of a position, take an entry of a list
-comprehension: `[a.value for a in attribute_list if a.type.value ==
-AttributeType.OCCUPATION][0] == 'Farmer'` finds people whose first
+comprehension: `[a.value for a in attribute_list if a.type ==
+'Occupation'][0] == 'Farmer'` finds people whose first
 Occupation attribute is Farmer, and `[f for f in parent_families if
 f.father.surname == 'Smith'][0].mother.primary_name` goes on into the
 chosen family the same way.

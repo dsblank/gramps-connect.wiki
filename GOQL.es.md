@@ -152,8 +152,8 @@ familias con más de dos hijos, y `len([c for c in children if c.gender ==
 Person.MALE]) > 1` lo restringe a contar solo los hijos varones.
 
 Dos recuentos se pueden comparar entre sí: `len([c for c in
-child_ref_list if c.frel.value == ChildRefType.BIRTH and c.mrel.value ==
-ChildRefType.BIRTH]) == len(children)` encuentra las familias en las que
+child_ref_list if c.frel == "Birth" and c.mrel ==
+"Birth"]) == len(children)` encuentra las familias en las que
 cada hijo es hijo biológico de ambos padres.
 
 La lista también puede recoger un campo de cada entrada, y
@@ -181,7 +181,7 @@ persona sin familia de origen simplemente no tiene valor ahí.
 
 Para elegir por una condición en lugar de por posición, tome una entrada
 de una comprensión de lista: `[a.value for a in attribute_list if
-a.type.value == AttributeType.OCCUPATION][0] == 'Farmer'` encuentra a
+a.type == 'Occupation'][0] == 'Farmer'` encuentra a
 las personas cuyo primer atributo de Ocupación es Farmer, y `[f for f in
 parent_families if f.father.surname == 'Smith'][0].mother.primary_name`
 continúa del mismo modo dentro de la familia elegida.

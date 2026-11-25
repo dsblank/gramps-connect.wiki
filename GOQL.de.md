@@ -157,8 +157,8 @@ c.gender == Person.MALE]) > 1` schränkt das auf das Zählen nur der Söhne
 ein.
 
 Zwei Zählungen lassen sich miteinander vergleichen: `len([c for c in
-child_ref_list if c.frel.value == ChildRefType.BIRTH and c.mrel.value ==
-ChildRefType.BIRTH]) == len(children)` findet Familien, in denen jedes
+child_ref_list if c.frel == "Birth" and c.mrel ==
+"Birth"]) == len(children)` findet Familien, in denen jedes
 Kind ein leibliches Kind beider Eltern ist.
 
 Die Liste kann stattdessen ein Feld jedes Eintrags sammeln, und
@@ -188,7 +188,7 @@ Wert.
 
 Um nach einer Bedingung statt nach einer Position auszuwählen, nimmt man
 einen Eintrag einer Listen-Comprehension: `[a.value for a in
-attribute_list if a.type.value == AttributeType.OCCUPATION][0] ==
+attribute_list if a.type == 'Occupation'][0] ==
 'Farmer'` findet Personen, deren erstes Beruf-Attribut „Farmer“ ist, und
 `[f for f in parent_families if f.father.surname ==
 'Smith'][0].mother.primary_name` geht auf dieselbe Weise in die gewählte

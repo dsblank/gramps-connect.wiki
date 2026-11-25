@@ -164,8 +164,8 @@ children if c.gender == Person.MALE]) > 1` restreint cela au compte
 des fils seulement.
 
 Deux comptages peuvent être comparés entre eux : `len([c for c in
-child_ref_list if c.frel.value == ChildRefType.BIRTH and c.mrel.value ==
-ChildRefType.BIRTH]) == len(children)` trouve les familles dont chaque
+child_ref_list if c.frel == "Birth" and c.mrel ==
+"Birth"]) == len(children)` trouve les familles dont chaque
 enfant est un enfant biologique des deux parents.
 
 La liste peut aussi recueillir un champ de chaque entrée, et
@@ -194,7 +194,7 @@ endroit.
 
 Pour choisir selon une condition plutôt qu'une position, prenez une
 entrée d'une compréhension de liste : `[a.value for a in attribute_list
-if a.type.value == AttributeType.OCCUPATION][0] == 'Farmer'` trouve les
+if a.type == 'Occupation'][0] == 'Farmer'` trouve les
 personnes dont le premier attribut Profession est Farmer, et `[f for f
 in parent_families if f.father.surname ==
 'Smith'][0].mother.primary_name` continue de la même façon dans la
