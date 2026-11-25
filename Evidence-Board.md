@@ -117,6 +117,22 @@ event has evidence, the number goes away.
 
 Only events the tree lets you see are counted.
 
+### What's next?
+
+Like Gramps' What's Next gramplet, the board points out gaps, but only
+for the records in this case. A card's sidebar shows **What's next?**
+when something is missing, and a card at the Dossier size lists the same
+at the bottom:
+
+- for a person: a first name, a surname, a birth (or baptism), parents,
+  and a death for someone born more than 110 years ago;
+- for a family: the other partner, and a marriage (unless the family is
+  marked Unmarried);
+- for an event: a date and a place.
+
+It counts the board's unsaved changes, so connecting someone to their
+parents on the board takes "parents" off at once.
+
 ### Yarn
 
 Yarn shows how records are connected in the tree, and its colour says how:
@@ -261,8 +277,11 @@ the board. **Remove** takes it out, with anything that depends on it.
 Ctrl+Z (⌘+Z) takes out the last one.
 
 Case notes also has the case's name, question and notes, and **Open
-questions**: cards not tied to anything, unproven events, people and
-families with events that have no evidence, and photos with no date.
+questions**: cards not tied to anything, events with no evidence yet,
+what's next, and photos with no date. **No evidence yet** lists each event
+once, whether it's pinned up itself or belongs to a person or family on the
+board. **Pin** puts one that isn't on the board up, so you can tie a source
+to it.
 
 ### Saving the board
 
