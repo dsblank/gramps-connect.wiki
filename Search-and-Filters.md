@@ -409,6 +409,26 @@ the box, even when there's nothing to complete; use Shift+Tab to move
 out of it. Plain-text search doesn't use completion, so Tab works
 normally there.
 
+### Completion for an event's people and a child's family
+
+In the Events list, `event_refs` is the people and families an event
+belongs to, each with a role. After `for r in event_refs`, `r.` offers
+the role and the link's other fields, plus `referrer`, the person or
+family itself. After `r.referrer.`, Tab lists what a person or a family
+has (`primary_name`, `birth`, `father`, `children[`, ...), and the next
+dot follows whichever of the two the name belongs to:
+`r.referrer.primary_name.` offers a name's fields.
+
+Values fit here too. `r.role == "` lists the roles (`Primary`, `Witness`,
+`Family`, ...), and `r.referrer.gender == ` offers `Person.`. In the
+People list, `child_refs` works the same way, and its `c.referrer.` is
+the family the person is a child in.
+
+A loop over one type of entry completes as well: after
+`for a in attribute_list['Occupation']`, `a.` offers an attribute's
+fields, and `for r in event_refs['Primary']` offers what `event_refs`
+does.
+
 ### Your selection stays put
 
 Typing a new search, clearing it, applying a filter, or clicking a column
