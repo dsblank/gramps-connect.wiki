@@ -194,6 +194,20 @@ board and haven't saved yet, a note under the link says your changes won't
 show there yet. A new record that hasn't been saved has no link, because
 it isn't in the tree yet.
 
+### Searching other websites
+
+A person's sidebar has an **External Search** button. It opens the same
+floating window as **External Search** on a person's page (see
+[Searching other genealogy websites](Data-Model-and-Editing#searching-other-genealogy-websites)),
+with links to that person on FamilySearch, Ancestry, WikiTree and other
+sites. The window stays up while you work on the board, so you can keep
+checking leads as you pin and connect records.
+
+The search uses the person as they are on the board, including changes
+you haven't saved yet: a corrected name, or a birth event you've just
+added with its date and place. Selecting another person and clicking
+**External Search** again switches the window to them.
+
 ### What changes the tree
 
 A small tree mark appears on every button that will change the tree when

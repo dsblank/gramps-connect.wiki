@@ -82,7 +82,8 @@ person's or family's link to it.
 ### Searching other genealogy websites
 
 A person's page has an **External Search** button next to Map, Timeline
-and Graphs. It opens a list of websites, each a link that opens that
+and Graphs, and so does a person's sidebar on the
+[Evidence Board](Evidence-Board#searching-other-websites). It opens a list of websites, each a link that opens that
 site's own search results for this person in a new tab:
 
 - record collections: FamilySearch, Ancestry, MyHeritage and Findmypast
