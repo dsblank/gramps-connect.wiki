@@ -257,9 +257,10 @@ at any point and finish on the board by hand, because each answer is added
 to the board as you go.
 
 1. **Start with the evidence itself.** Choose a scan or photo, drag the
-   file from your computer onto the dashed box, or click **I don't have a
-   copy**. The file goes into the tree's Media as soon as you choose or
-   drop it. Everything else waits for Save.
+   file from your computer onto the dashed box, find one that's already in
+   the tree's Media by typing part of its title or path, or click **I
+   don't have a copy**. A new file goes into the tree's Media as soon as
+   you choose or drop it. Everything else waits for Save.
 2. **What is it?** Pick a kind (a photo, a birth certificate, a census
    page, ...) and give it a short title. This becomes the source, and a
    citation of it, that every fact from the document will cite.
