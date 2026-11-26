@@ -166,6 +166,14 @@ own father was. The same works for `families[0]`, `children[0]`,
 `citations[0]` and the record's other collections. A person with no
 parent family simply has no value there.
 
+Once you've followed a link like this, a collection on the far side can
+only be indexed too: `parent_families[0].children[0].gender` works, but
+`len(parent_families[0].children)` doesn't, so Tab completion offers it
+as `children[`. To count, use the family's own list of children
+instead: `len(parent_families[0].child_ref_list) - 1` is a person's
+number of siblings in their main parent family. Arithmetic on a count
+like this, after a link, needs GOQL 0.5.21 or newer on the server.
+
 To pick by a condition instead of a position, take an entry of a list
 comprehension: `[a.value for a in attribute_list if a.type ==
 'Occupation'][0] == 'Farmer'` finds people whose first
