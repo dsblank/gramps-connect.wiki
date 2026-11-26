@@ -594,6 +594,30 @@ far it can only be counted, inside `len(...)`. Tab offers `distinct`
 after `len(`. It needs a server with GOQL 0.5.19 or newer; an older one
 shows an error for the column.
 
+### An event's people
+
+An event doesn't store who it belongs to: each person or family lists
+the event, with a role (Primary, Witness, Family, ...). In the Events
+list, `event_refs` turns that around, and `referrer` is the person or
+family on each link. `event_refs['Primary'].referrer.primary_name` is
+the event's main person, the same person Gramps shows as Main
+Participants.
+
+That makes a column for the person's age at the event:
+`(date.sortval - event_refs['Primary'].referrer.birth.date.sortval) // 365`.
+Search for `type == 'Death'` to see it as age at death, or add
+`and (date.sortval - event_refs['Primary'].referrer.birth.date.sortval) // 365 > 90`
+to find everyone who died over 90. The age counts 365-day years, so
+near a birthday it can be a year high; dividing by `365.25` is closer.
+The cell is empty when the person has no dated birth, or when the event
+belongs to a family.
+
+With several Primary people, the column picks one of them, always the
+same one. Use `event_refs`, not `backlinks['Person']`, for this:
+`backlinks` includes witnesses and anyone else linked to the event,
+without telling them apart. It needs a server with GOQL 0.5.21 or
+newer; an older one shows an error for the column.
+
 ### An attribute by its type
 
 Attributes have a shorthand: put the type's name in the brackets.
