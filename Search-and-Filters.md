@@ -429,6 +429,12 @@ A loop over one type of entry completes as well: after
 fields, and `for r in event_refs['Primary']` offers what `event_refs`
 does.
 
+`backlinks['Person']` is the people pointing at a record (a note, a
+source, an event, ...), and any other kind of record works the same way
+in the brackets. After `for p in backlinks['Person']`, `p.` offers a
+person's fields, and so does `backlinks['Person'].`, which reads one of
+them.
+
 ### Your selection stays put
 
 Typing a new search, clearing it, applying a filter, or clicking a column
@@ -522,7 +528,7 @@ column from your list (the ✕) only takes it off your list; it stays in the
 tree for others.
 
 Each shared column is a Media object tagged "List Column", so it appears in
-the Media list. Deleting it there removes it from the tree and from
+the Media list, with "List Column" as its Type. Deleting it there removes it from the tree and from
 everyone's lists, and like any other change it can be undone from History.
 
 If you can't edit the tree, columns you add are kept in this browser only
@@ -1014,6 +1020,18 @@ A custom rule can take its own named, typed parameters, as the built-in
 tag and date rules do. Add one or more parameters (String or Integer) and
 reference each as `{name}` in the GOQL. Once saved, picking the rule
 shows a box for each value, the same as a built-in rule that needs one.
+
+### Where filters and rules are kept
+
+Saved filters and Custom Rules are kept in the tree, so everyone on it
+can use them. Each one is a Media item, tagged "Saved Filter" or
+"Custom Rule", which is how it appears in the Media list. Its Type column
+says "Saved Filter" or "Custom Rule" rather than "Document", so they're
+easy to tell apart from real documents.
+
+Change them in Filters, as described above, not from the Media list.
+Deleting one in the Media list removes it for everyone, and like any other
+change it can be undone from History.
 
 ### Seeing the active filter
 
