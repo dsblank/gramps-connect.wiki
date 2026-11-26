@@ -409,6 +409,28 @@ the box, even when there's nothing to complete; use Shift+Tab to move
 out of it. Plain-text search doesn't use completion, so Tab works
 normally there.
 
+### Completion for loops inside loops
+
+After `for x in`, Tab also follows a path down to a list, not just the
+lists a record has itself. In the Families list, `for s in father.`
+offers what leads to a list from the father, and
+`father.primary_name.` then offers `surname_list`. `[` is offered too,
+since a loop can go over a list comprehension:
+`any(s.given_name == "Ann" for s in [c for c in children if ...])`.
+
+When one loop follows another, the second goes over something belonging
+to the first. In `any(... for f in parent_families for c in f.`, Tab
+offers only `f`'s lists, such as `children`, and after that `c.` offers a
+person's fields.
+
+Tab only suggests the loop variable you can use at that spot. Inside the
+part before `for`, that's the last loop's variable. Inside an `if`, it's
+the variable of the `for` just before it. Outside every loop, no loop
+variable is suggested.
+
+`backlinks[` offers `"`, and inside the quotes it lists the kinds of
+record: `backlinks["Pe` + Tab becomes `backlinks["Person"]`.
+
 ### Completion for an event's people and a child's family
 
 In the Events list, `event_refs` is the people and families an event
