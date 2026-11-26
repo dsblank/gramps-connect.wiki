@@ -485,6 +485,19 @@ So typing "USA" puts the place called USA at the top, instead of behind
 "Albany, NY, USA" and every other place that ends in USA. The count under
 the list still includes all matches.
 
+### Pickers search the way their list does
+
+Every box for choosing an existing record finds the same records as the
+plain-text search on that record's list. A media picker matches the Gramps
+ID, description or path; a place picker matches the place's title or
+name; a person picker matches names the way the People list does,
+surname groups included.
+
+Part of a word is enough. Typing "229" finds a photo whose description is
+"229749789_1756fe7d.jpg", and "Smi" finds Smith. This includes the quick
+pickers on the Evidence Board and the "Who is this?" box for a face on a
+photo.
+
 ## A list's columns
 
 The gear at the far right of a list's title row opens its Columns dialog.
