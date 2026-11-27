@@ -212,6 +212,19 @@ this board only**, and type in the sidebar. Drag notes around like cards.
 Sticky notes are saved with the case file, so anyone who opens the case
 sees them. They never go into the tree, and yarn can't be tied to them.
 
+### What a sticky note is about
+
+A note can point to the cards it's about, such as "Signatures don't seem
+to match?" next to two signed documents. Drag from the tape at the top of
+the note to a card, and a pencilled dashed line joins them. Do it again
+for each card. Or pick the cards in the note's **About** list in the
+sidebar, which is also where you take one off.
+
+The lines are only marks on the board, not connections in the tree, so
+they look nothing like yarn. Selecting the note, or one of its cards,
+darkens its lines. Unpinning a card takes its lines away too. In the Case
+Files list, each note shows what it's about under its text.
+
 ## Working on the records
 
 ### Editing on a card
