@@ -146,6 +146,16 @@ that record's own details (a name, a date, a description) or its
 connections to other records: exactly how a child relates to their
 parents, for instance.
 
+### Gramps ID at the end of Details
+
+In every new-record and edit form, the **Gramps ID** box is the last one
+under **Details**, not the first field. Gramps Connect fills it in for you
+when you save, so most people never need it, and it shouldn't be the first
+thing someone new to Gramps has to figure out.
+
+Leave it empty to get the next ID automatically, or open **Details** and
+type one if you want a specific ID.
+
 ### Quick links with "+" and "−"
 
 For smaller, everyday changes, the "+" and "−" buttons are a shortcut:

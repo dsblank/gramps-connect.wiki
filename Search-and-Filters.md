@@ -516,6 +516,19 @@ that order; you just can't click its header until you show it again.
 Reordering and hiding take effect as soon as you save, with nothing
 reloaded.
 
+### Columns that start hidden
+
+**Gramps ID** and **Last changed** are hidden at first in the lists of
+people, families, events, places, sources, citations, repositories, media,
+notes and tags. That leaves more room for names, dates and places. A
+record's Gramps ID is still shown in the pane on the right when you select
+it.
+
+To show either column, tick it in the Columns dialog. **Reset to
+defaults** hides them again. Lists where the date is the point, such as
+Blog, Topics, Stories, Case files and Generated items, still show **Last
+changed**.
+
 ### Adding a column of your own
 
 "Add column" adds a row with three boxes: a [GOQL](GOQL) expression, an
