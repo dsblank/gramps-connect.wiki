@@ -351,6 +351,14 @@ There's no way to reorder the tags on one record. Their order on a
 record means nothing, in Gramps or here. To change which tag comes
 first, move it in the tag list (see above).
 
+### Tag labels stay readable
+
+Each tag beside a record is shown as a small label in the tag's own
+color. The text on it is black on a light color (yellow, pale blue) and
+white on a dark one, so a tag stays readable whatever color it was given.
+Charts colored by tag do the same for the names and dates in each wedge
+(see [Charts](Charts#coloring-by-tag-or-attribute)).
+
 ## What's fully editable today
 
 **Person** and **Family** records are the most complete, with one notable
