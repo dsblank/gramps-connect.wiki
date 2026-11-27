@@ -98,6 +98,11 @@ a small map when the place has coordinates. A family's Dossier is a family
 group sheet: it lists the father, the mother and every child, whether or
 not they're pinned up on the board.
 
+A family is named after both partners, each with their own surname, such
+as "John Miller & Ruth Carter". Only when both have the same surname
+recorded is it written once, as in "John & Ruth Miller". The board never
+gives one partner the other's surname.
+
 A card's sidebar shows the record's main facts. A photo, or a person with
 a photo, also shows the picture. For a person, it's just the part of the
 photo identified as them. Click it, or **View full size and identify
