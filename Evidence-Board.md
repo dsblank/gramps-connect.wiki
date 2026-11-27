@@ -134,6 +134,18 @@ event has evidence, the number goes away.
 
 Only events the tree lets you see are counted.
 
+### A card's evidence
+
+A card's sidebar has an **Evidence** section that counts the citations
+behind the record. For a person or a family, citations on their own events
+count too: a family whose marriage is cited is supported, even if nothing
+is cited on the family itself. The count says how many of them are on its
+events.
+
+When nothing about the record is cited, the section says **Unproven**. If
+some of its events are ones you can't see, it just says nothing you can
+see is cited, since there may be evidence on the rest.
+
 ### What's next?
 
 Like Gramps' What's Next gramplet, the board points out gaps, but only
