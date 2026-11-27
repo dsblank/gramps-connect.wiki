@@ -75,6 +75,18 @@ person's parents' family, a photo's people, an event's place). **Pin** puts
 one on the board beside it. **Unpin**, at the top of the sidebar, takes a
 card off the board. Unpinning never changes the tree.
 
+### How a family's children are related
+
+When a family card is selected, its Leads list each child with the word
+**child** beside them when they're the birth child of both parents, which
+is the usual case.
+
+When they aren't, the relationship to each parent is shown instead, father
+first and mother second: **Birth/Stepchild** for someone's stepchild, or
+**Adopted/Adopted** for a child adopted by both. Hover over it to see which
+parent is which. These come from the child's relationship to each parent in
+the family's record.
+
 ### A person's associations
 
 A person's sidebar also lists their **Associations**: people tied to them
