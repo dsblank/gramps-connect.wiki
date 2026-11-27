@@ -150,9 +150,10 @@ title-like tag if you go looking for it there.
 
 Every discussion and message note is marked `private` so it stays hidden
 from Guest-role accounts, the same flag an ordinary sensitive note would
-use. Because of that, the sidebar's **Discussions** icon doesn't appear at
-all for a Guest-role account — there'd be nothing but an always-empty list
-behind it. That's the only access control there is: it's not truly private in a
+use. Because of that, Discussions doesn't appear anywhere for a Guest-role
+account — not the sidebar icon, the Home page's Discussions card, or the
+**View** menu's Discussions item — since there'd be nothing but an
+always-empty list behind it. That's the only access control there is: it's not truly private in a
 stronger sense, since anyone with regular note-viewing permission (any
 non-Guest role) can still read one via the API if they went looking — a
 one-on-one discussion is just an ordinary discussion with a
