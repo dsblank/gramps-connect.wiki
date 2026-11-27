@@ -79,6 +79,25 @@ Each event under **Events** shows a count such as "2 citations, 1 note".
 The count includes what's on the event itself, as well as anything on the
 person's or family's link to it.
 
+### Who an event is about, in Referenced by
+
+**Referenced by**, at the bottom of the pane beside a record, lists the
+records that point to it. Events in that list name the people the event
+is about, after its type and date, for example "Birth: 1850 · Smith,
+John". A family event names the couple, each by their own name. Witnesses
+and others with a minor role aren't listed; open the event to see
+everyone in it.
+
+The names take a moment to appear: they are looked up for all the
+events in the list at once, after the rest of the pane has loaded.
+
+### Associations in Referenced by
+
+When someone has an association with the person you're viewing, they
+appear under **Referenced by** with what the association is in
+parentheses, for example "Doe, Jane (Godmother)". An association with no
+description shows just the name.
+
 ### Searching other genealogy websites
 
 A person's page has an **External Search** button next to Map, Timeline
