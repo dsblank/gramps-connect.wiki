@@ -61,6 +61,13 @@ source's own title is left off those rows, since it's the record you are
 looking at. Citations listed under **Referenced by** elsewhere (on a Note
 or a Media item) show their date after the source title and page.
 
+### Confidence
+
+When editing a citation, **Confidence** is a list of Gramps' five levels:
+Very Low, Low, Normal, High and Very High. A new citation starts at
+Normal, as in Gramps desktop. Normal is left out of the formatted text,
+and any other level is shown in brackets after the page and date.
+
 ### Who can change it
 
 Everyone who can see a citation sees its formatted text, **Copy** and
