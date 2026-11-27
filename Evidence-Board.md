@@ -75,6 +75,18 @@ person's parents' family, a photo's people, an event's place). **Pin** puts
 one on the board beside it. **Unpin**, at the top of the sidebar, takes a
 card off the board. Unpinning never changes the tree.
 
+### A person's associations
+
+A person's sidebar also lists their **Associations**: people tied to them
+in the tree by a relationship other than family, such as a godparent, a
+witness, a neighbor or a business partner, with that relationship beside
+each name. These are often the best leads when the family itself has gone
+quiet.
+
+**Pin** puts that person on the board beside them, and **Show** finds one
+already there. When more than one isn't on the board yet, **Pin them all**
+pins every one. Pinning never changes the tree.
+
 ### Cards and their sizes
 
 Every kind of record is a different piece of paper: an index card for a
