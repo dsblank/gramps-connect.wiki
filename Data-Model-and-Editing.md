@@ -879,6 +879,23 @@ This is the after-the-fact complement to live sync (see
 [Architecture](Architecture#live-sync)), which only shows edits as they
 arrive. Both read from the same `gramps-web-api` transaction log.
 
+### Changes from before Gramps Connect
+
+Records that came in through an import, such as a Gramps backup or a
+GEDCOM file, have no entries in History for the import itself. Instead,
+the last row of History shows when the record was last changed before
+Gramps Connect started keeping track: "Last changed before Gramps
+Connect history began", with the date.
+
+For a Gramps backup this is the record's own last-changed date from the
+file. If the file had no such date, it's the time of the import. The row
+stays the same after later edits, so you can still see the date the
+record had when it came in, and you don't need to show the Last changed
+column to find it.
+
+The row doesn't appear for records that were added in Gramps Connect,
+because their history already begins with "Added".
+
 ### Added and removed items
 
 When an edit adds a whole item to a list or removes one (a web link, an
