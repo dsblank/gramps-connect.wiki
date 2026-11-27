@@ -623,10 +623,26 @@ a note opens its media record.
 
 #### What you can edit
 
-Description, date and privacy are editable with an Edit button. The file
-itself, its type and its checksum stay as the server derived them from
-the upload. Attributes, citations, notes and tags are editable through the
-same related-records sections every other record type uses.
+The **Edit** button opens the Edit media dialog, with the item's path,
+description, date, privacy and attributes. The file's type and checksum
+stay as the server worked them out from the upload. Citations, notes and
+tags are editable through the same related-records sections every other
+record type uses.
+
+#### Media path
+
+The path says where the file is stored, relative to the tree's media
+folder, as in Gramps desktop. Changing it points the media item at a
+different file; it doesn't move or rename the file itself. Use it to fix
+an item whose file was moved or renamed on the server. If nothing is
+stored at the new path, the item shows no picture.
+
+#### Media attributes
+
+Attributes are extra facts about the file as type/value pairs, such as a
+photographer, a copyright or an archive reference. Add, change or remove
+them in the Edit media dialog with **+ Add attribute**. Saved attributes
+show in the Attributes section of the media item's side panel.
 
 #### Shrinking large images
 
