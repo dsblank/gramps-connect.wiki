@@ -16,6 +16,19 @@ editable, not fixed.
 
 ![Editing George VI's story: picking the slide for his birth, adding a sentence to its text, then playing it full screen with Present, where the new sentence shows under the photo of York Cottage](images/stories.gif)
 
+### Starting a new story
+
+There are two ways to start one:
+
+- **From the Stories page:** click **New story**, choose **A person** or
+  **A family**, and find them by name or Gramps ID.
+- **From the person or family:** use the **+** in the Stories section of
+  their details.
+
+Either way, the story is made from their events and is added to their
+Stories, so it's listed both on the Stories page and with them. **New
+story** is offered to anyone who can add to and edit the tree.
+
 ### Options when generating a story
 
 Generating a story offers a couple of options first:
