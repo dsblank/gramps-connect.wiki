@@ -447,3 +447,74 @@ you're drawing, then turns it off, then closes the photo.
 Each person is saved as soon as you name them, with a notice that has
 **Undo**. On the [Evidence Board](Evidence-Board#photos-and-the-people-in-them)
 it waits as a loose end until the board is saved instead.
+
+## Folders for photos and documents
+
+The Media list can show your photos and documents in folders, the way a
+file manager on your computer does. Folders are kept in the family tree,
+so everyone working on it sees the same ones.
+
+### Showing media as folders
+
+At the top right of the Media list, the switch beside **Columns** changes
+the list into folders. The folder tree is on the left, with **Media** at
+the top holding every other folder. The open folder's folders and files
+are in the middle, as pictures. The pane on the right shows the file you
+click, just as it does in the list. The app remembers which way you left
+it, and which folders you had open.
+
+Click a folder to open it; the arrow beside a folder opens or closes it
+without leaving the folder you're in. With the folder tree focused, the
+arrow keys move around it and Enter opens a folder.
+
+A file is in a folder because someone put it there. Files that came from
+Gramps on a computer with their own folders show up in those folders, and
+new uploads start in **Media** at the top.
+
+Searching or filtering the list shows the matches in the open folder and
+the folders inside it. Open **Media** to search everywhere.
+
+### The System folder
+
+Some media records aren't family photos or documents: they're things the
+app keeps for you, such as Gramplets, saved filters, custom rules, list
+columns, map overlays, and reports and exports. These go in **System**, in
+a folder for each kind, each with its own small picture, so they stay out
+of the way of the family's files. Each kind is still used from its usual
+place (the Gramplets menu, the Filters dialog, the Output list and so on).
+
+Files in System can't be moved, and nothing can be moved into it. In the
+list view they're shown as before.
+
+### Moving files into folders
+
+Drag a file onto a folder: in the folder tree, in the path above the
+files, or a folder among the files. Dragging one of several selected files
+moves them all. While you drag, a closed folder opens if you hold the
+files over it for a moment.
+
+You can also select files and use **Move to folder…**, which works
+without a mouse and on a phone or tablet. Click one file, Ctrl-click (Cmd
+on a Mac) to add more, Shift-click to take every file in between, or press
+Ctrl+A (Cmd+A) to take every file in the folder.
+
+The pane on the right shows a file's **Folder** under its date, in the
+list as well as in folders. **Move…** beside it moves just that file,
+without switching to folders.
+
+A move is saved as one change with a notice that has **Undo**, however
+many files it moved. Moving needs Editor rights or above.
+
+### New folders
+
+**New folder** makes a folder inside the open one. **Move to folder…**
+can also make one: pick a folder, then type a name for a new folder inside
+it. A new folder is only kept once you move files into it.
+
+### What a folder changes
+
+Putting a file in a folder doesn't move the file on the server or on
+anyone's computer, and the file stays attached to the same people, places
+and events. Gramps keeps the folder as an attribute on the media record
+called **Folder**, so it also shows in the media editor's attributes, in
+Gramps Connect and in Gramps.
