@@ -458,7 +458,13 @@ everyone working on it sees the same ones.
 
 The folder tree is on the left, with **Media** at the top holding every
 other folder. The open folder's folders and files are in the middle, as
-pictures. The pane on the right shows the file you click.
+pictures.
+
+Opening a folder shows its details in the pane on the right: how many
+files are in it, how many folders are inside it and how many files there
+are in all, and what kinds of files they are. **Add media here** adds
+files to it, and **Select the files** selects every file in it, ready to
+move together. Click a file to see that file in the pane instead.
 
 The switch at the top right of the Media list changes between folders and
 a list with columns, like the other lists; **Columns** is there while it
@@ -528,6 +534,19 @@ back that original name.
 **New folder** makes a folder inside the open one. **Move to folder…**
 can also make one: pick a folder, then type a name for a new folder inside
 it. A new folder is only kept once you move files into it.
+
+### Renaming and removing folders
+
+With a folder open, the pane on the right has **Rename folder…** and
+**Remove folder…** for anyone who can change the tree.
+
+Renaming keeps everything inside the folder in its place, folders inside
+it included. If a folder with the new name is already there, the files are
+put together with its files.
+
+Removing a folder doesn't delete any files: what was in it moves up into
+the folder above, and so do the folders inside it. Either way it's saved
+as one change with a notice that has **Undo**.
 
 ### What a folder changes
 
