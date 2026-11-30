@@ -367,8 +367,8 @@ can't close the post by accident.
 
 A person, family, place or other record can have several photos, and
 the first one is the picture used for that record: it's a person's photo
-in the boxes on the charts, the photo a generated story uses, and the
-picture Gramps itself shows for them.
+in the boxes on the charts and on the Home page, the photo a generated
+story uses, and the picture Gramps itself shows for them.
 
 To change which comes first, open the record and, under **Media** in the
 pane beside it, drag a photo by the grip (⋮⋮) at its left and drop it at
@@ -380,6 +380,18 @@ The record's edit form has the same grips on its **Media** list; there
 the new order is kept when you **Save**. Moving a photo keeps its
 selected region (the crop used for a face), and each move can be undone
 from the record's History like any other change.
+
+### Photos on the Home page
+
+The Home page shows each record's first photo beside it: your home
+person, and the people, families, places and other records listed under
+Recently visited, Change Log, Bookmarks, Anniversaries and Blog. A photo
+uses the same region (the crop chosen for a face) as on the charts. A
+record without a photo shows its usual icon instead, as do discussions
+and stories.
+
+Clicking the photo opens the record, just like clicking its name. From
+there you can go on to its charts, map and so on.
 
 ## Photo comparisons
 
