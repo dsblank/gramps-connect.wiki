@@ -1127,6 +1127,13 @@ Opening the People list for the first time in a session starts with the
 home person selected instead of the first row, unless you arrived with a
 specific person already chosen.
 
+### Changing or clearing the home person
+
+On the Home page, the pencil next to your home person's name picks someone
+else. The same dialog has **No home person**, which clears it, leaving the
+Home page, the charts and the People list as they are for someone who
+never set one.
+
 ### Going to the home person
 
 The house button at the far right of the People list's header, across from

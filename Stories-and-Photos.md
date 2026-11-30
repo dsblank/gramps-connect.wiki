@@ -338,6 +338,18 @@ the editor's image button instead.
 post exactly as readers will see it: the title, byline, lead photo,
 text and thumbnails, in the same layout as **View**.
 
+### Editing a post
+
+Select a post in the Blog view and click **Edit**, next to **View**. The
+post opens in the same full-screen page used for writing it, with its
+title, author, photos and text as they are now. **Save** puts your
+changes back into the same post; a photo you keep stays as it was,
+including any crop.
+
+An edit isn't kept as a draft the way a new post is. **Close** with
+unsaved changes asks before throwing them away. **Edit** is only offered
+to someone who's allowed to edit the tree.
+
 ### Drafts of a post
 
 What you write is kept in your browser as you go, so **Close**, a reload

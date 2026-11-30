@@ -325,10 +325,14 @@ to the board as you go.
    haven't set one). You can also search the tree or add someone new. For
    someone new, **How are they related?** ties them in ("Anna's parent",
    "John's sibling") or leaves it for later with **Not sure yet**.
-5. **What's the occasion?** A wedding, birth, baptism, graduation, funeral,
-   census, reunion or something else. If the tree already has it, the
-   guide asks **Is this the same one?**. If so, the document becomes
-   evidence for it. If not, give the date (a year is fine) and the place.
+5. **What's the occasion?** A wedding, birth, baptism, graduation, death,
+   funeral, census, reunion or something else. The kind of document you
+   picked in step 2 chooses one to start with (a census page starts on
+   Census, a death certificate on Death), which you can change. If the
+   tree already has it, the guide asks **Is this the same one?**. If so,
+   the document becomes evidence for it. If not, give the date (a year is
+   fine) and the place. For something else, **What was it?** names it if
+   you know; left empty, it's saved as an event of unknown type.
 6. **What part did the others play?** Witness, bridesmaid, best man, guest,
    officiant, family member, or something else.
 
