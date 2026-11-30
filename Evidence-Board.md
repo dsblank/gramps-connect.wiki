@@ -174,6 +174,23 @@ at the bottom:
 It counts the board's unsaved changes, so connecting someone to their
 parents on the board takes "parents" off at once.
 
+### Acting on what's next
+
+The gaps are buttons, both on a card's sidebar and under **What's next?**
+in Case notes. Clicking one adds what's missing, already tied to the card,
+and selects it so you can fill it in:
+
+- **+ birth**, **+ death** or **+ marriage** adds that event;
+- **+ parents** adds the parents' family, with the person as its child,
+  above their card;
+- **+ other partner** adds a new person as the family's other partner.
+
+Like anything else on the board, each is a loose end until you save, and
+**Remove** takes it back. A gap that's filled in on the card itself (a
+name, or an event's date or place) is shown on the card's own fields; in
+Case notes, clicking it selects that card. The buttons only appear for
+someone who can save the board.
+
 ### Yarn
 
 Yarn shows how records are connected in the tree, and its colour says how:
