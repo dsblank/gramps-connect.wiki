@@ -493,8 +493,6 @@ columns, map overlays, and reports and exports. These go in **System**, in
 a folder for each kind, each with its own small picture, so they stay out
 of the way of the family's files. Each kind is still used from its usual
 place (the Gramplets menu, the Filters dialog, the Output list and so on).
-Older map overlays saved as KML or GPX files go in **Map overlays** too,
-next to the ones the app makes now.
 
 Files in System can't be moved, and nothing can be moved into it. In the
 list view they're shown as before.
