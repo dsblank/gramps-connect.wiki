@@ -450,18 +450,23 @@ it waits as a loose end until the board is saved instead.
 
 ## Folders for photos and documents
 
-The Media list can show your photos and documents in folders, the way a
-file manager on your computer does. Folders are kept in the family tree,
-so everyone working on it sees the same ones.
+The Media list shows your photos and documents in folders, the way a file
+manager on your computer does. Folders are kept in the family tree, so
+everyone working on it sees the same ones.
 
 ### Showing media as folders
 
-At the top right of the Media list, the switch beside **Columns** changes
-the list into folders. The folder tree is on the left, with **Media** at
-the top holding every other folder. The open folder's folders and files
-are in the middle, as pictures. The pane on the right shows the file you
-click, just as it does in the list. The app remembers which way you left
-it, and which folders you had open.
+The folder tree is on the left, with **Media** at the top holding every
+other folder. The open folder's folders and files are in the middle, as
+pictures. The pane on the right shows the file you click.
+
+The switch at the top right of the Media list changes between folders and
+a list with columns, like the other lists; **Columns** is there while it
+shows the list. The app remembers which way you left it, and which
+folders you had open.
+
+Going to a file from somewhere else, such as a person's photos or
+History, opens the folder it's in and shows it.
 
 Click a folder to open it; the arrow beside a folder opens or closes it
 without leaving the folder you're in. With the folder tree focused, the
@@ -531,3 +536,28 @@ anyone's computer, and the file stays attached to the same people, places
 and events. Gramps keeps the folder as an attribute on the media record
 called **Folder**, so it also shows in the media editor's attributes, in
 Gramps Connect and in Gramps.
+
+### Checking media files
+
+**Tools → Check Media Files…** looks over every media record, like
+Gramps' Media Verify tool, and lists what needs attention, each with a way
+to fix it. It's for anyone who can change the tree, and it only checks when
+you open it, since finding missing files means looking for every file.
+
+- **Files that can't be found**: the record is there but the server has
+  no file for it. **Upload the file** puts the same file back where the
+  record expects it; a different file is refused. **Restore several from a
+  ZIP…** does many at once.
+- **Files saved with a full computer location**, such as
+  *C:\Users\…*, which the server can't reach. If the files were copied
+  into the tree's media folder, or a folder of files has moved, give the
+  start of their locations and what it should become: **Change N
+  records** changes them all as one change, then checks again and says
+  how many files are now found, with **Undo**. Files that aren't in a
+  folder of their own then show in the folder their new location names.
+- **The same file added twice**: records holding exactly the same file.
+  **Compare and merge** keeps one record and moves everything attached to
+  the other onto it.
+
+Click a record's title to go to it in the Media list. A file that can't be
+found also says so in the pane on the right, with a link to this check.
