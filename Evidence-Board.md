@@ -353,9 +353,14 @@ to the board as you go.
    "Aunt Martha's collection". This can be skipped.
 4. **Who is in it, or named in it?** Your close family is offered first,
    worked out from your Home person (the guide asks who you are if you
-   haven't set one). You can also search the tree or add someone new. For
-   someone new, **How are they related?** ties them in ("Anna's parent",
-   "John's sibling") or leaves it for later with **Not sure yet**.
+   haven't set one). Once someone from the tree is named, their own close
+   family (parents, brothers and sisters, partners, children) is offered
+   too, under **Their families**. You can also search the tree or add
+   someone new. For someone new, **How are they related?** ties them in:
+   choose what they are (**A child of**, **A parent of**, **A sibling
+   of**, **A partner of**) and whose, from anyone else in the document,
+   you, or your parents, then **Tie**. A child of someone with a partner
+   goes into that couple's family. **Not sure yet** leaves it for later.
 5. **What's the occasion?** A wedding, birth, baptism, graduation, death,
    funeral, census, reunion or something else. The kind of document you
    picked in step 2 chooses one to start with (a census page starts on
