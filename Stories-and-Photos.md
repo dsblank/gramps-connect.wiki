@@ -505,6 +505,19 @@ without switching to folders.
 A move is saved as one change with a notice that has **Undo**, however
 many files it moved. Moving needs Editor rights or above.
 
+### Adding files to a folder
+
+While the Media list shows folders, new files go into the open folder:
+**Add media** in the pane on the right, **Add → Media…**, and files
+dragged onto the window from your computer all land there, and the notice
+says which folder they went to. Files added while **System** is open go
+to the top, **Media**, instead.
+
+Every file you add keeps its own name, such as *grandma 1923.jpg*, as its
+title and as an attribute called **File name**, even though the server
+stores it under a name of its own. Downloading the file later gives it
+back that original name.
+
 ### New folders
 
 **New folder** makes a folder inside the open one. **Move to folder…**
