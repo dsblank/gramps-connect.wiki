@@ -498,6 +498,19 @@ Part of a word is enough. Typing "229" finds a photo whose description is
 pickers on the Evidence Board and the "Who is this?" box for a face on a
 photo.
 
+### Years beside people's names in pickers
+
+A person picker shows each person's birth and death years after the name,
+for example "Brady, Peter (? – 1870)", so two people with the same name
+can be told apart without knowing their Gramps IDs. A "?" stands for a year
+that isn't recorded. Signs show uncertain dates: "~1820" for about (or
+estimated or calculated), "<1820" for before, ">1820" for after, and
+"1870/1871" for between two years. A date range within one year shows just
+that year.
+
+A place's picker likewise shows the place's name when its stored title is
+empty, as it is for places with automatic titles.
+
 ## A list's columns
 
 The gear at the far right of a list's title row opens its Columns dialog.
