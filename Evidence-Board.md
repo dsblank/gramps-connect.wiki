@@ -349,6 +349,14 @@ to the board as you go.
 2. **What is it?** Pick a kind (a photo, a birth certificate, a census
    page, ...) and give it a short title. This becomes the source, and a
    citation of it, that every fact from the document will cite.
+
+   If it's part of a source that's already in the tree, such as another
+   page of the same census, choose that source under **Or part of a
+   source already in the tree** instead: the sources already on the board
+   and ones you visited recently are offered, or search for one. Then
+   say **Where in it?** (a page, an entry). Only a new citation of that
+   source is added, with the file attached to the citation, and the next
+   question is skipped since the source already says where it's kept.
 3. **Where did you get it?** An archive, a library, or somewhere new like
    "Aunt Martha's collection". This can be skipped.
 4. **Who is in it, or named in it?** Your close family is offered first,
