@@ -99,6 +99,19 @@ quiet.
 already there. When more than one isn't on the board yet, **Pin them all**
 pins every one. Pinning never changes the tree.
 
+### Associations as yarn
+
+When both people are on the board, their association is purple yarn,
+labelled with what it is ("Godfather", "DNA match"), or "associated" when
+that isn't recorded. It's useful for connections you're not yet sure how
+to place, such as grandchildren named in an obituary whose parents aren't
+known yet.
+
+To add one, drag from one person's pin to the other's and choose **…are
+associated**. Click the yarn to say what the second person is to the
+first, in the box **What … is to …**. **Remove connection** takes the
+association away when you save, like any other yarn.
+
 ### Cards and their sizes
 
 Every kind of record is a different piece of paper: an index card for a
@@ -199,6 +212,7 @@ Yarn shows how records are connected in the tree, and its colour says how:
 - **Blue**: when and where (a person's or family's events, an event's
   place).
 - **Green**: evidence. Only citations, sources and repositories are green.
+- **Purple**: an association (a godparent, a DNA match, ...).
 - **Grey**: a photo or a note.
 
 To tie two records together, drag from one card's pin to another card,
