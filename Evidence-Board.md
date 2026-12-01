@@ -144,6 +144,15 @@ a small map when the place has coordinates. A family's Dossier is a family
 group sheet: it lists the father, the mother and every child, whether or
 not they're pinned up on the board.
 
+### Place maps fit the place
+
+A place's map, on its Dossier card and in the sidebar, is zoomed to suit
+the place's type. A country shows the whole country, a county the county,
+and a town, farm or building its streets.
+
+A place with no type, or a custom type, is shown at about a town's scale.
+To get a better view, set the place's type in its editor.
+
 A family is named after both partners, each with their own surname, such
 as "John Miller & Ruth Carter". Only when both have the same surname
 recorded is it written once, as in "John & Ruth Miller". The board never

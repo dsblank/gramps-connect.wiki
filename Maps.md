@@ -174,6 +174,18 @@ The map opens where you last left it, in this browser. Each family tree
 remembers its own spot, so switching to a tree whose family lived on
 another continent doesn't open its map over the first tree's places.
 
+## A map picture in a place's side panel
+
+A place with coordinates shows a small map picture under its name in the
+side panel, with a pin on the spot, so you can see where it is without
+opening Maps. Click the
+picture to open the place in Maps.
+
+The picture is zoomed to suit the place's type, the same way as on the
+Evidence Board: a country shows the whole country, a town its streets. A
+place with no type, or a custom one, is shown at about a town's scale.
+Places without coordinates don't show a picture.
+
 ## Arriving from a place
 
 Arriving on the map from a specific place (its own "Map" link, or a
