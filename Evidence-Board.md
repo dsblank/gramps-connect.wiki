@@ -160,7 +160,8 @@ people**, to see the whole photo.
   Tie a citation or a source to it.
 - **updated**, pencilled at the top: the record changed in the tree since
   this case was last saved.
-- **date?**, pencilled at the bottom: a photo with no date.
+- **date?**, pencilled at the bottom: a photo or document with no date.
+  See [Undated photos and documents](#undated-photos-and-documents).
 - A paperclip instead of a pin, and a dashed outline: a record made on the
   board that isn't saved yet.
 - A red circled number at the top right of a person or family: how many
@@ -556,10 +557,21 @@ Ctrl+Z (⌘+Z) takes out the last one.
 
 Case notes also has the case's name, question and notes, and **Open
 questions**: cards not tied to anything, events with no evidence yet,
-what's next, and photos with no date. **No evidence yet** lists each event
-once, whether it's pinned up itself or belongs to a person or family on the
-board. **Pin** puts one that isn't on the board up, so you can tie a source
-to it.
+what's next, and photos and documents with no date. **No evidence yet**
+lists each event once, whether it's pinned up itself or belongs to a person
+or family on the board. **Pin** puts one that isn't on the board up, so you
+can tie a source to it.
+
+### Undated photos and documents
+
+A photo, scan or other file pinned up with no date of its own is listed
+under **When was it taken?** if it's a picture, and **When is it from?**
+for anything else, such as a book, a letter or a recording.
+
+A file attached to a dated event or citation isn't listed: its date comes
+from there. Only events and citations the board has loaded count, so one
+attached to an event elsewhere in the tree may still be listed until that
+event is on the board or belongs to a person or family on it.
 
 ### Saving the board
 
