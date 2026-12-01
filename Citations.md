@@ -323,7 +323,24 @@ template is left out.
 
 Templates are filled in by the server, so a citation's formatted text
 appears a moment after the rest of its page; Legacy and Enhanced appear
-at once. For a Guest on a very large tree this can take about a second.
+at once.
+
+Some places fill templates in themselves, in the browser, so they show
+at once:
+
+- The **Auto format** dialog writes this record out in every format as
+  soon as it opens.
+- The template editor's **Examples from this tree** change as you type.
+  The server still checks the template when you stop typing, and names
+  any part it can't read.
+- The Evidence Board and **Got a lead?** fill templates in from the
+  records on the board, so citations that aren't saved yet show in the
+  tree's own format too.
+
+These read the same fields, `[0]` positions, `['Name']` attributes,
+`source.` and `repositories[0].` that the server does. A template that
+uses anything more (a GOQL function such as `len()`) is still filled in
+by the server. For a Guest on a very large tree this can take about a second.
 Going back to a citation you've just seen shows its text right away while
 it's checked again.
 

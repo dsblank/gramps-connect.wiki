@@ -201,9 +201,12 @@ where in it and when. If a source or citation has its own format, or its
 own manual text, that's used instead. **Copy** in the sidebar copies it,
 with any italics, to paste into a document.
 
-Edits on the board show at once in the standard formats. If the tree uses
-its own citation template, a citation you've changed on the board or
-haven't saved yet is shown in the standard format until you save.
+Edits on the board show at once, in the standard formats and in the
+tree's own citation templates alike, so a citation you haven't saved yet
+already looks the way it will. A template that does more than read
+fields (a GOQL function such as `len()`) is filled in by the server
+instead: until you save, a citation using one is shown in the standard
+format.
 
 ### What's next?
 
@@ -440,7 +443,9 @@ to the board as you go.
    page, ...) and give it a short title. This becomes the source, and a
    citation of it, that every fact from the document will cite. If you
    chose a file, **Attach the file to** says which records it goes on
-   (see [Where the file goes](#where-the-file-goes) below).
+   (see [Where the file goes](#where-the-file-goes) below). **More
+   details for the citation** lets you fill in the rest of the citation
+   now (see [below](#more-details-for-the-citation)).
 
    If it's part of a source that's already in the tree, such as another
    page of the same census, choose that source under **Or part of a
@@ -487,6 +492,30 @@ the citation and the people in it.
 To change that, tick or untick **The source**, **This citation**, **The
 occasion** and **The people in it** under **Attach the file to** on **What
 is it?**. Your choice counts for the rest of that document.
+
+### More details for the citation
+
+Under **What is it?**, **More details for the citation** opens the fields
+your citation format writes out, so you can fill them in as you go
+instead of adding them to the source and citation one at a time later.
+It stays closed unless you open it, and once opened it stays open next
+time.
+
+The fields come from the format itself. With Gramps' standard format,
+that's the source's author, publication info and abbreviation, and the
+citation's page and date. With one of the tree's own templates (see
+[Citations](Citations)), it's whatever that template uses, such as
+**Place** on the source and **Item** and **Film** on the citation of an
+archive record. Fill in what you know and leave the rest empty.
+
+Below the fields, the guide shows the citation as it will be written,
+updating as you type. For a new source, when the tree has its own
+templates, **Citation format** shows the citation written in each of them
+side by side, so you can pick by how it looks. Picking one asks for what
+that format writes out. Picking one other than the tree's own records it
+on the source, so all its citations use it. For a page of a source that's
+already in the tree, the guide uses that source's format and asks only
+about this citation; the source itself isn't changed.
 
 ### Going back, and picking up later
 
