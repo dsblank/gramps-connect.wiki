@@ -27,8 +27,28 @@ from a photo or document (see [Got a lead?](#got-a-lead) below).
 ### Opening a case
 
 Select a case in the Case Files list and click **Open Evidence Board** in
-its details. The list shows each case's name, question, number of cards,
-who started it, and when it last changed.
+its details. The list shows each case's name, question, status, number of
+cards, who started it, and when it last changed.
+
+### Where a case stands
+
+Each case has a status: **Open** while you're working on it, **Cold
+case** when it's stuck for now and waiting for new evidence, or
+**Closed** once it's answered. Set it in **Case notes** on the board. A
+new case starts out open, and a cold or closed case can be set back to
+Open at any time to pick it up again.
+
+**Case notes** also has a **Conclusion** box, kept apart from **Notes on
+the case**: the notes are for working things out, and the conclusion is
+what the evidence shows, and why. Like the rest of the case, both are
+kept when you save.
+
+The status is a column in the Case Files list, and the selected case's
+details show its status, notes and conclusion.
+
+Changing the status doesn't close the board. **Close**, at the right of
+the toolbar, only takes you back to the list (see
+[Closing the board](#closing-the-board) below).
 
 ### What's in a case
 
@@ -47,7 +67,7 @@ can't see are only counted.
 This shows the case as it was last saved. Unsaved work you kept in this
 browser only shows when you open the board.
 
-### Closing a case
+### Closing the board
 
 **Close**, at the right of the toolbar, takes you back to Case Files. If
 there's unsaved work, it asks first:
@@ -73,7 +93,8 @@ as a draft until you save.
 When a card is selected, its sidebar lists the records it leads to (a
 person's parents' family, a photo's people, an event's place). **Pin** puts
 one on the board beside it. **Unpin**, at the top of the sidebar, takes a
-card off the board. Unpinning never changes the tree.
+card off the board. Unpinning never changes the tree, and **Undo** in the
+notice that follows puts the card back where it was.
 
 ### How a family's children are related
 
@@ -171,6 +192,19 @@ When nothing about the record is cited, the section says **Unproven**. If
 some of its events are ones you can't see, it just says nothing you can
 see is cited, since there may be evidence on the rest.
 
+### How a citation is written
+
+A citation's card, at the Dossier size, and its sidebar show the citation
+written out in the tree's citation format, the same text as **Formatted
+citation** on the citation's own page: the source on the first line, then
+where in it and when. If a source or citation has its own format, or its
+own manual text, that's used instead. **Copy** in the sidebar copies it,
+with any italics, to paste into a document.
+
+Edits on the board show at once in the standard formats. If the tree uses
+its own citation template, a citation you've changed on the board or
+haven't saved yet is shown in the standard format until you save.
+
 ### What's next?
 
 Like Gramps' What's Next gramplet, the board points out gaps, but only
@@ -227,11 +261,55 @@ undoes it before you save.
 ### Moving around
 
 Drag the empty board to move around, and use the mouse wheel or a pinch to
-zoom. **Fit** shows every card at once. **Clean up** straightens the cards
-and moves them closer together.
+zoom. **Fit** shows every card and sticky note at once. **Clean up**
+straightens the cards and sticky notes and moves them closer together.
+**Undo** in the notice that follows puts them back where they were.
 
 The sidebar on the right can be made wider or narrower by dragging its left
 edge. Double-click the edge to put it back.
+
+### Selecting several cards
+
+To work with several cards at once, hold **Ctrl** (**⌘** on a Mac) or
+**Shift** and click each one. Clicking a selected card again that way
+takes it out. Or hold **Shift** and drag across the empty board to draw a
+box: everything it touches is selected. Sticky notes can be selected the
+same way.
+
+Drag any of the selected cards and they all move together, keeping their
+places relative to each other.
+
+The sidebar lists what's selected. There you can set all the cards to
+**Icon**, **Card** or **Dossier** at once, **Arrange as tree** to lay out
+just those cards (see below), or **Unpin all** to take them off the board
+together. Unpinning leaves selected sticky notes on the board. As with one
+card, unpinning never changes the tree, and **Undo** in the notice puts
+them all back.
+
+Select exactly two people and the sidebar shows how they're related
+instead (see [How two people are related](#how-two-people-are-related)).
+You can still drag them together.
+
+### Arranging as a family tree
+
+**Arrange as tree** lays the board out as a family tree. People go in
+rows, one generation to a row, with each family on a row of its own
+between the parents and their children. Someone who married into the
+family goes on their partner's row.
+
+The other cards go in a column beside the person or family they're tied
+to: an event beside its person, and that event's place and citations
+beside the person too. A sticky note goes at the bottom of the column of
+the card it's about (the first one, if its lines go to several). Cards
+and sticky notes tied to nothing go in rows underneath. Within each row,
+cards keep their left-to-right order where the tree allows.
+
+The toolbar button always arranges the whole board. To arrange just some
+of the cards, select them (see
+[Selecting several cards](#selecting-several-cards)) and use **Arrange as
+tree** in the sidebar instead: those cards, and any sticky notes selected
+with them, are laid out where they are, and the rest of the board stays
+put. **Undo** in the notice that follows puts everything back.
 
 ### Sticky notes
 
