@@ -438,15 +438,18 @@ to the board as you go.
    you choose or drop it. Everything else waits for Save.
 2. **What is it?** Pick a kind (a photo, a birth certificate, a census
    page, ...) and give it a short title. This becomes the source, and a
-   citation of it, that every fact from the document will cite.
+   citation of it, that every fact from the document will cite. If you
+   chose a file, **Attach the file to** says which records it goes on
+   (see [Where the file goes](#where-the-file-goes) below).
 
    If it's part of a source that's already in the tree, such as another
    page of the same census, choose that source under **Or part of a
    source already in the tree** instead: the sources already on the board
    and ones you visited recently are offered, or search for one. Then
    say **Where in it?** (a page, an entry). Only a new citation of that
-   source is added, with the file attached to the citation, and the next
-   question is skipped since the source already says where it's kept.
+   source is added, and the next question is skipped since the source
+   already says where it's kept. The file never goes on that source,
+   which stands for the whole census or register, not this page.
 3. **Where did you get it?** An archive, a library, or somewhere new like
    "Aunt Martha's collection". This can be skipped.
 4. **Who is in it, or named in it?** Your close family is offered first,
@@ -471,6 +474,41 @@ to the board as you go.
    officiant, family member, or something else.
 
 When it's done, **Save…**, start **Another document**, or **Close**.
+
+### Where the file goes
+
+The kind of document you pick decides which records the file is attached
+to. A photo goes on the source, the citation, the occasion and everyone in
+it, so it shows in their galleries and can be their picture. A census page,
+a certificate or a newspaper clipping goes on its citation only, so a
+census page doesn't become everyone's photo. A letter goes on the source,
+the citation and the people in it.
+
+To change that, tick or untick **The source**, **This citation**, **The
+occasion** and **The people in it** under **Attach the file to** on **What
+is it?**. Your choice counts for the rest of that document.
+
+### Going back, and picking up later
+
+**← Back**, next to the progress bar, goes to the step before. You can also
+click any part of the progress bar you've already been through to go
+straight there, and click again to come back.
+
+On a step you've already answered (the file, what it is, where you got it,
+the occasion), the guide shows **Your answer**. **Continue** goes on
+without changing anything. **Answer again** takes back what that answer
+added, so you can answer it differently. It says how many loose ends it
+will take back first, counting anything added on top of it since: answering
+**What is it?** again also takes back the people who cite it. The steps for
+who's in it and what part they played just let you add more or change a
+part.
+
+If you leave the board part way through, the guide is kept with the case's
+unsaved work in your browser. Open the case again and it's where you left
+it. Taking a loose end back from Case notes or with Ctrl+Z (⌘+Z) takes its
+answer out of the guide too. Once saved, an answer is in the tree, so the
+guide shows it but doesn't offer to answer it again; change it in the tree
+instead.
 
 If you discard the case before saving, the Close dialog offers to delete
 the files you uploaded for it too.
