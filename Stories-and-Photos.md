@@ -524,6 +524,10 @@ dragged onto the window from your computer all land there, and the notice
 says which folder they went to. Files added while **System** is open go
 to the top, **Media**, instead.
 
+On the Evidence Board, **Got a lead?** asks which folder a new scan or
+photo goes in, under **Put it in folder**, and remembers it for the next
+one.
+
 Every file you add keeps its own name, such as *grandma 1923.jpg*, as its
 title and as an attribute called **File name**, even though the server
 stores it under a name of its own. Downloading the file later gives it

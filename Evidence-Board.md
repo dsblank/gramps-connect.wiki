@@ -438,7 +438,10 @@ to the board as you go.
    file from your computer onto the dashed box, find one that's already in
    the tree's Media by typing part of its title or path, or click **I
    don't have a copy**. A new file goes into the tree's Media as soon as
-   you choose or drop it. Everything else waits for Save.
+   you choose or drop it. Everything else waits for Save. **Put it in
+   folder** files it in one of the Media list's folders (see
+   [Folders](Stories-and-Photos#folders-for-photos-and-documents)), or a new one you type, such as
+   `Census/1900`. The guide remembers the folder for next time.
 2. **What is it?** Pick a kind (a photo, a birth certificate, a census
    page, ...) and give it a short title. This becomes the source, and a
    citation of it, that every fact from the document will cite. If you
