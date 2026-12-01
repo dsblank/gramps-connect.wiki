@@ -511,6 +511,26 @@ changed since.
 Board**, and the discussion has a link back to the board. A case has to be
 saved before it can be discussed.
 
+### Writing up the case
+
+**Write up the case**, in Case notes, turns the board into a short document
+you can keep editing somewhere else. It starts with the case's name, its
+question, its status and conclusion, and your notes on the case. Then come
+**Who's involved** (the people and families pinned up), **What happened**
+(their events in date order, with dates and places), **Evidence** (the
+sources, citations, photos and notes pinned up) and your sticky notes.
+
+Each fact is followed by a small number for each citation that supports
+it, and the numbered endnotes at the end write those citations out in the
+tree's citation format. Only citations pinned on the board get endnotes,
+unless you tick **Endnotes for every citation on these records**.
+
+The write-up shows the board as it is now, including loose ends not saved
+yet. **Copy** puts it on the clipboard with its headings and italics, ready
+to paste into a word processor or an e-mail. **Save as a note** adds it to
+the tree as a note pinned on the board; like any loose end, it goes into
+the tree when you save, and you can take it back until then.
+
 ### Downloading a case
 
 **Download this case file**, in Case notes, saves the case to a file: the
