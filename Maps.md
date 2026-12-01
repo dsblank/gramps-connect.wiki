@@ -186,6 +186,28 @@ Evidence Board: a country shows the whole country, a town its streets. A
 place with no type, or a custom one, is shown at about a town's scale.
 Places without coordinates don't show a picture.
 
+## A map of the places inside a place
+
+A place with other places inside it shows a map of those places
+instead: a pin for each one that has coordinates, with the place's own
+spot (when it has one) as a blue ring. It's in the place's side panel,
+and above the tiles when you open the place in the Places hierarchy.
+The pins only show where the places are; click the picture to open the
+place in Maps.
+
+The map is fitted to the pins, but doesn't zoom in further than the
+broadest of the places needs: a county with only one town that has
+coordinates still shows the county's area, not one street.
+
+A line under the map tells you what's missing or odd:
+
+- how many of the places have no coordinates, so you know what to fill
+  in;
+- any place far from all the others, which is often a coordinate typed
+  with the wrong sign (a town in Indiana that lands in China);
+- with more than 300 places, the pins are left out and the map just
+  shows the area they cover.
+
 ## Arriving from a place
 
 Arriving on the map from a specific place (its own "Map" link, or a

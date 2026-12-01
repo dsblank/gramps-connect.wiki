@@ -475,6 +475,10 @@ its enclosing places. If most of your places aren't inside any other
 place yet, the tree says so. Adding enclosing places by hand, or with
 the Wikidata lookup, builds the tree up.
 
+When the open place has places inside it with coordinates, a map above
+the tiles shows a pin for each (see
+[Maps](Maps#a-map-of-the-places-inside-a-place)).
+
 For now the tree is for looking around. Change where a place belongs in
 its side panel's **Enclosing places** list.
 
