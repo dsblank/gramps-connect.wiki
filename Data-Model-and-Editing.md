@@ -432,6 +432,47 @@ click at a time. The tree follows the first enclosing place at each
 level. A place with more than one enclosing place shows only that first
 branch here, and the full list stays in **Enclosing places** below.
 
+#### Places as a hierarchy
+
+The Places list can also be shown as a hierarchy, like folders in a file
+manager. Switch with the buttons at the top right of the list: **Show as
+hierarchy**, or **Show as a list**. The list is still the default, and your choice is remembered in this browser.
+
+A place that has other places inside it is shown as a folder. The tree
+on the left starts from the top-level places (countries, for example,
+then states and counties) and lists every place: first the single
+places, each with a pin, then the folders. The tiles are in the same
+order. Click a folder to open it, or a single place to see it among the
+places next to it. A level with a great many single places
+lists the first 200 and a "more places" row that opens the folder.
+Drag the line between the tree and the tiles to make the tree wider or
+narrower, and double-click it to put it back. The
+place itself comes first inside, marked "This place", followed by the
+places inside it. Places with places of their own are folders again, and
+the rest are tiles with a small map of where each one is (when it has
+coordinates). The breadcrumbs above lead back up.
+
+Clicking a place's tile shows it in the side panel, as clicking a row
+does in the list. Opening a folder shows that place there too.
+
+A place inside more than one place (a town in one county until 1850 and
+another after) is listed under each one, with the dates of that link
+under its name.
+
+A search keeps the hierarchy: the places that match are shown inside
+the places they're in, and the tree opens down to them. Enclosing
+places that don't match are dimmed, since they're only there to show
+where the matches are. Clear the search to see every place again.
+
+If a place is stored inside a place that's inside it (a loop), it's
+listed at the top level, marked "In a loop", so you can find it and fix
+its enclosing places. If most of your places aren't inside any other
+place yet, the tree says so. Adding enclosing places by hand, or with
+the Wikidata lookup, builds the tree up.
+
+For now the tree is for looking around. Change where a place belongs in
+its side panel's **Enclosing places** list.
+
 #### Place types
 
 Each level's Type field is guessed from Wikidata too, from a table of

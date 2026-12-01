@@ -478,6 +478,10 @@ Click a folder to open it; the arrow beside a folder opens or closes it
 without leaving the folder you're in. With the folder tree focused, the
 arrow keys move around it and Enter opens a folder.
 
+Drag the line between the folder tree and the files to make the tree
+wider or narrower. Double-click the line to put it back. The width is
+remembered in this browser, separately from the Places tree's.
+
 A file is in a folder because someone put it there. Files that came from
 Gramps on a computer with their own folders show up in those folders, and
 new uploads start in **Media** at the top.
