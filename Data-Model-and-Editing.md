@@ -455,6 +455,11 @@ coordinates). The breadcrumbs above lead back up.
 Clicking a place's tile shows it in the side panel, as clicking a row
 does in the list. Opening a folder shows that place there too.
 
+To pick several places, for example two to merge, hold Ctrl (Cmd on a
+Mac) and click each one. This works on folders too, in the tiles and in
+the tree: with Ctrl held, a folder is added to the selection instead of
+opening. Shift-click picks a run of tiles, as in the list.
+
 A place inside more than one place (a town in one county until 1850 and
 another after) is listed under each one, with the dates of that link
 under its name.
@@ -933,6 +938,21 @@ When merging places, each choice shows the place's stored Title exactly
 as it is, not the title built from its enclosing places. Two duplicates
 usually build the same title from their hierarchy, so the stored Title
 (with the ID) is what tells them apart.
+
+### The other place's name
+
+Gramps keeps the name of the place that goes away as an alternate name
+of the one that stays. That's right when it's a real other name for the
+place, but not when it's a misspelling ("Kentuky") or the same name
+written differently ("indiana", ", , Indiana"), which would then stay
+for good.
+
+So when the names differ, the merge dialog asks: **Keep "…" as an
+alternate name**. It starts unticked when the two names are the same
+apart from capitals, spaces and punctuation, and ticked otherwise.
+Untick it and the name is taken back out of the alternate names straight
+after the merge. That's a second change, so History lists it separately
+from the merge.
 
 ### References to the merged record
 
