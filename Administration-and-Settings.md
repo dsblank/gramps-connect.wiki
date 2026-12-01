@@ -49,7 +49,8 @@ keeps their own. They used to sit directly in the user menu.
 In Dark mode, buttons and the highlighted row use a brighter blue than
 they once did, so they stand out clearly against the dark background. In
 both modes, secondary text such as dates, captions and hints is a little
-darker (lighter in Dark mode) than before, so it stays easy to read.
+darker (lighter in Dark mode) than before, so it stays easy to read,
+in stories too.
 Headings now use the same font as the rest of the app.
 
 ### Desktop notifications
