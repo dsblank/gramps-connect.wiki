@@ -53,12 +53,12 @@ merges client-side instead) — see
   among other things, this could open the door to translations through
   Gramps' existing Weblate infrastructure.
 - Recently-visited items.
-- **Undo**, now that per-object change history (see
-  [Data Model and Editing](Data-Model-and-Editing#viewing-edit-history)) gives
-  a UI a place to offer it from — a real implementation would still need its
-  own review of correctness and conflict handling (what "undo" means once
-  someone else has edited the record since), not just a button wired to the
-  existing diff data.
+- **Undo for more changes.** Deleting one record and moving files between
+  folders can be undone right after (see
+  [Data Model and Editing](Data-Model-and-Editing#undoing-a-delete)); edits,
+  bulk deletes, merges and tagging can't yet. Each needs its change to be one
+  transaction the server can reverse, and an answer for when someone else
+  has edited the record since.
 - Real `<a href>` links for in-app navigation (a record's title, "Open in
   its list page", ...) instead of today's button-styled clicks, so a
   browser's native right-click "Open in new tab" / middle-click work on

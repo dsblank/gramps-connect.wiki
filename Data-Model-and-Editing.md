@@ -810,6 +810,21 @@ is in.
 This is how to delete, tag or make private everything a filter finds:
 filter, press Ctrl/Cmd+A, then Delete, Tag or Privacy.
 
+### Undoing a delete
+
+After you delete a record with its **Delete** button, a notice at the
+bottom of the screen says what was deleted, with an **Undo** link. It stays
+for about 12 seconds. Undo brings the record back along with every link to
+it that the delete cleaned up, and any record deleted with it (such as the
+citations of a deleted source), all in one step.
+
+Undoing a deleted place also puts back the places it enclosed, which the
+delete had moved up to its parent. If someone changed one of those records
+in the meantime, the undo doesn't go through and the notice says so.
+
+Discussions and Outputs don't offer Undo: their messages and report notes
+are deleted separately. Their delete dialog says so.
+
 ### When the record you're looking at is deleted
 
 If the record shown in the side panel is deleted, whether by you or by
@@ -833,7 +848,8 @@ left.
 Deleting places reattaches any place they enclosed to the nearest place
 that's still there, however many are deleted at once.
 
-As with any delete, it [can't be undone from Gramps Connect](#no-undo-yet).
+Unlike deleting one record, a bulk delete [can't be undone from Gramps
+Connect](#what-cant-be-undone-yet) yet.
 
 ### Tagging many records
 
@@ -932,12 +948,13 @@ line by its filled-in fields, for example `path: https://en.wikipedia.org/wiki/G
 Empty fields are left out, types and dates are shown by name, and a private
 item is marked Private.
 
-### No undo yet
+### What can't be undone yet
 
-Reverting a change means editing the record back by hand. A deleted
-record can't be brought back from Gramps Connect either. The server still
-keeps every change, deletes included, in the tree's history, which is
-why delete dialogs say "This cannot be undone from here." See
+Deleting one record and moving files between folders can be undone right
+after (see [Undoing a delete](#undoing-a-delete)). Other changes can't yet:
+reverting an edit means editing the record back by hand, and a bulk delete
+can't be brought back from Gramps Connect. The server still keeps every
+change, deletes included, in the tree's history. See
 [Roadmap and Known Limitations](Roadmap) for where that stands.
 
 ## Cross-cutting gaps

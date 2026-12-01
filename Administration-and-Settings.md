@@ -46,12 +46,21 @@ away, with no Save.
 These are just for you, in this browser: someone else using the same tree
 keeps their own. They used to sit directly in the user menu.
 
-In Dark mode, buttons and the highlighted row use a brighter blue than
-they once did, so they stand out clearly against the dark background. In
-both modes, secondary text such as dates, captions and hints is a little
-darker (lighter in Dark mode) than before, so it stays easy to read,
-in stories too.
-Headings now use the same font as the rest of the app.
+### Colors and text
+
+Gramps Connect uses one set of colors, the same in the app, its stories,
+the blog and the project's design system, chosen so text stays readable
+in both Light and Dark mode.
+
+- In Dark mode, buttons and the highlighted row use a brighter blue, so
+  they stand out against the dark background.
+- Secondary text such as dates, captions and hints is dark enough (light
+  enough in Dark mode) to read comfortably, in stories too.
+- Red buttons such as Delete use a deeper red, so their white text is easy
+  to read. Colored buttons and badges pick black or white text to suit
+  their color.
+- Every blue in the app is the same blue, and headings use the same font
+  as everything else.
 
 ### Desktop notifications
 
