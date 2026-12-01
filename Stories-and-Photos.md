@@ -531,7 +531,9 @@ one.
 Every file you add keeps its own name, such as *grandma 1923.jpg*, as its
 title and as an attribute called **File name**, even though the server
 stores it under a name of its own. Downloading the file later gives it
-back that original name.
+back that original name. A file added before names were kept downloads
+under its title instead, such as *Grandma 1923.jpg*, rather than the
+string of letters and numbers the server stored it as.
 
 ### New folders
 
