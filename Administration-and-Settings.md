@@ -46,6 +46,11 @@ away, with no Save.
 These are just for you, in this browser: someone else using the same tree
 keeps their own. They used to sit directly in the user menu.
 
+In Dark mode, buttons and the highlighted row use a brighter blue than
+they once did, so they stand out clearly against the dark background. In
+both modes, secondary text such as dates, captions and hints is a little
+darker (lighter in Dark mode) than before, so it stays easy to read.
+
 ### Desktop notifications
 
 Also on the **General** tab, **Desktop notifications** shows alerts as
