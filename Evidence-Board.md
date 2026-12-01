@@ -280,8 +280,8 @@ Drag any of the selected cards and they all move together, keeping their
 places relative to each other.
 
 The sidebar lists what's selected. There you can set all the cards to
-**Icon**, **Card** or **Dossier** at once, **Arrange as tree** to lay out
-just those cards (see below), or **Unpin all** to take them off the board
+**Icon**, **Card** or **Dossier** at once, **Arrange** to lay out just
+those cards (see below), or **Unpin all** to take them off the board
 together. Unpinning leaves selected sticky notes on the board. As with one
 card, unpinning never changes the tree, and **Undo** in the notice puts
 them all back.
@@ -290,9 +290,12 @@ Select exactly two people and the sidebar shows how they're related
 instead (see [How two people are related](#how-two-people-are-related)).
 You can still drag them together.
 
-### Arranging as a family tree
+### Arranging the board
 
-**Arrange as tree** lays the board out as a family tree. People go in
+**Arrange** in the toolbar lays out the board for you, in one of two ways:
+**As a family tree** or **In circles**.
+
+**As a family tree**: people go in
 rows, one generation to a row, with each family on a row of its own
 between the parents and their children. Someone who married into the
 family goes on their partner's row.
@@ -304,10 +307,19 @@ the card it's about (the first one, if its lines go to several). Cards
 and sticky notes tied to nothing go in rows underneath. Within each row,
 cards keep their left-to-right order where the tree allows.
 
+**In circles**: the card with the most ties goes in the middle. The cards
+tied to it go in a ring around it, the cards tied to those in the next
+ring out, and so on. Every tie counts: yarn, a family's parents and
+children, and a sticky note's lines to the cards it's about. Each card
+sits on the side of its ring nearest the card it's tied to inside, so a
+citation ends up just outside the event it supports. Groups of cards not
+tied to each other get circles of their own, side by side, and cards tied
+to nothing go in rows underneath.
+
 The toolbar button always arranges the whole board. To arrange just some
 of the cards, select them (see
-[Selecting several cards](#selecting-several-cards)) and use **Arrange as
-tree** in the sidebar instead: those cards, and any sticky notes selected
+[Selecting several cards](#selecting-several-cards)) and use **Arrange**
+in the sidebar instead: those cards, and any sticky notes selected
 with them, are laid out where they are, and the rest of the board stays
 put. **Undo** in the notice that follows puts everything back.
 
