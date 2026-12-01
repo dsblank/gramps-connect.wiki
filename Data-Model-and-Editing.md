@@ -936,6 +936,9 @@ depending on type) are kept and the other's are discarded, while
 list-shaped things like notes, citations, media and attributes are
 combined from both.
 
+After the merge, the record that survived is selected, so its side
+panel shows the merged result.
+
 ### Telling two places apart
 
 When merging places, each choice shows the place's stored Title exactly
