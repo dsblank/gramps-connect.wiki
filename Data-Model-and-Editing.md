@@ -482,7 +482,8 @@ the tiles shows a pin for each (see
 #### Moving places in the hierarchy
 
 Drag places to move them: select one or more tiles (Ctrl/Cmd-click),
-then drag them onto a folder tile, a place in the tree on the left, or a
+then drag them onto another place's tile (a folder, or a single place,
+which then becomes a folder), a place in the tree on the left, or a
 place in the breadcrumbs above the tiles. Drop on **Places** to make them
 top-level places. Hover over a closed place in the tree for a moment and
 it opens, so you can drop deeper down.
@@ -501,11 +502,15 @@ A move is one change, however many places you move, with an **Undo**
 right after it. A place can't be moved inside itself, or inside a place
 that's inside it.
 
-Titles that were built from the hierarchy are rebuilt, both for the
-moved places and for the places below them (move a county, and its
-towns' titles name the new state). A title you typed yourself, a blank
-one, or one that's just the place's name is left alone. The notice says
-how many titles below were updated, and Undo puts them back too.
+Titles follow the move. A moved place whose title was built from the
+hierarchy, blank, or just its name gets a title built from its new
+place, unless its name already lists its places, as imported names often
+do ("17 Bruton St., London, England"); that one is left alone rather
+than repeated. Below the moved places, titles that were built from the
+hierarchy are rebuilt too (move a county, and its towns' titles name the
+new state); a title you typed yourself, a blank one, or one that's just
+the name is left alone there. The notice says how many titles below were
+updated, and Undo puts them back too.
 Moving needs Editor rights or above. You can also change where a place
 belongs in its side panel's **Enclosing places** list.
 
