@@ -479,8 +479,30 @@ When the open place has places inside it with coordinates, a map above
 the tiles shows a pin for each (see
 [Maps](Maps#a-map-of-the-places-inside-a-place)).
 
-For now the tree is for looking around. Change where a place belongs in
-its side panel's **Enclosing places** list.
+#### Moving places in the hierarchy
+
+Drag places to move them: select one or more tiles (Ctrl/Cmd-click),
+then drag them onto a folder tile, a place in the tree on the left, or a
+place in the breadcrumbs above the tiles. Drop on **Places** to make them
+top-level places. Hover over a closed place in the tree for a moment and
+it opens, so you can drop deeper down.
+
+Moving changes each place's enclosing place: the one it was shown in is
+replaced by the one you dropped it on, keeping that link's dates. Places
+it's also inside stay as they are. Hold Ctrl (Cmd on a Mac) while
+dropping to keep it where it is and add the new place as another
+enclosing place instead.
+
+**Move to place…** above the tiles does the same without dragging: pick
+the place from a search, or choose the top level. **New place here**
+opens a new place's editor already inside the open place.
+
+A move is one change, however many places you move, with an **Undo**
+right after it. A place can't be moved inside itself, or inside a place
+that's inside it. Titles that were built from the hierarchy are rebuilt
+for the moved places; places below them keep their stored titles.
+Moving needs Editor rights or above. You can also change where a place
+belongs in its side panel's **Enclosing places** list.
 
 #### Place types
 
