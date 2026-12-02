@@ -939,6 +939,18 @@ combined from both.
 After the merge, the record that survived is selected, so its side
 panel shows the merged result.
 
+### Undoing a merge
+
+A notice after the merge says what was merged into what, with an
+**Undo** link. Undo puts both records back as they were, with everything
+that pointed at the removed one pointing at it again, as one step. When
+the merge also took the other place's name out of the alternate names,
+that's undone with it.
+
+If one of the records was changed after the merge (by you or someone
+else), Undo stops and says so instead of overwriting that change. Merging
+tags has no Undo yet.
+
 ### Telling two places apart
 
 When merging places, each choice shows the place's stored Title exactly
