@@ -499,8 +499,13 @@ opens a new place's editor already inside the open place.
 
 A move is one change, however many places you move, with an **Undo**
 right after it. A place can't be moved inside itself, or inside a place
-that's inside it. Titles that were built from the hierarchy are rebuilt
-for the moved places; places below them keep their stored titles.
+that's inside it.
+
+Titles that were built from the hierarchy are rebuilt, both for the
+moved places and for the places below them (move a county, and its
+towns' titles name the new state). A title you typed yourself, a blank
+one, or one that's just the place's name is left alone. The notice says
+how many titles below were updated, and Undo puts them back too.
 Moving needs Editor rights or above. You can also change where a place
 belongs in its side panel's **Enclosing places** list.
 
@@ -970,8 +975,7 @@ the merge also took the other place's name out of the alternate names,
 that's undone with it.
 
 If one of the records was changed after the merge (by you or someone
-else), Undo stops and says so instead of overwriting that change. Merging
-tags has no Undo yet.
+else), Undo stops and says so instead of overwriting that change.
 
 ### Telling two places apart
 
@@ -1009,7 +1013,8 @@ that happens you're asked, per role (father/mother), which side to keep.
 
 Tags have no merge route in Gramps itself, so merging two tags is handled
 in the app instead: everything tagged with the discarded tag is retagged
-with the survivor, which is then deleted.
+with the survivor, which is then deleted. It's still one change, done
+all at once or not at all, with the same **Undo** as other merges.
 
 ## Viewing edit history
 
