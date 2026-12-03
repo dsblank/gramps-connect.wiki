@@ -1034,6 +1034,29 @@ This is the after-the-fact complement to live sync (see
 [Architecture](Architecture#live-sync)), which only shows edits as they
 arrive. Both read from the same `gramps-web-api` transaction log.
 
+### Undoing a change from History
+
+Editors and above see an **Undo** button on each entry in a record's
+History. It takes back the whole change that entry was part of, not only
+this record's part of it: undoing "Move 15 places into London" from one
+of those places puts all 15 back. Before anything happens, a short
+dialog says what the change was, who made it and when, and how many
+records it covered.
+
+A change can only be undone while its records still hold what it left.
+In one record's History that usually means the newest entry: every entry
+below it changed the same record, and a newer change came after it. Undo
+the newer ones first, newest first, and each one below becomes undoable
+in turn. When a change can't be undone yet, the dialog names the records
+that changed since and the Undo button stays off.
+
+Undoing a change that added a record deletes that record again, so it's
+refused when other records point at it by now, for example a family that
+added the new person as a child. The dialog names them.
+
+The undo is itself a change in History, and the notice after it has its
+own Undo, which puts the change back again.
+
 ### Changes from before Gramps Connect
 
 Records that came in through an import, such as a Gramps backup or a
@@ -1062,10 +1085,12 @@ item is marked Private.
 
 ### What can't be undone yet
 
-Deleting one record and moving files between folders can be undone right
-after (see [Undoing a delete](#undoing-a-delete)). Other changes can't yet:
-reverting an edit means editing the record back by hand, and a bulk delete
-can't be brought back from Gramps Connect. The server still keeps every
+Most changes can be undone right after they're made, from the notice
+that follows them, or later from a record's History (see
+[Undoing a change from History](#undoing-a-change-from-history)). A
+record that was deleted has no History button to start from, so a bulk
+delete can't be brought back from Gramps Connect yet, and neither can a
+single delete once its notice has gone. The server still keeps every
 change, deletes included, in the tree's history. See
 [Roadmap and Known Limitations](Roadmap) for where that stands.
 
