@@ -259,6 +259,10 @@ first, then a person's name, a family's parents, an event's type and date,
 or a citation's source and page. Names and dates follow the tree's
 **Preferences**.
 
+A family link shows its parents' names even when the Gramplet only looked up
+the family itself. The app finds the names when the Gramplet finishes, so a
+long run's partial results may show just "Family" until then.
+
 Click the link for a menu that opens the record in its list, or shows it on
 the Map, Timeline or Tree.
 
