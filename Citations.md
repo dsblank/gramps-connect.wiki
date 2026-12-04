@@ -1,8 +1,15 @@
 # Citations
 
-How Gramps Connect writes a citation out as text, where each choice about
-that is made, and how to make your own formats. The circled (i) next to
-a Citation's or Source's **Formatted citation** opens this page.
+How Gramps Connect writes a citation out as text, how a citation copied
+from a website becomes a Source and a Citation, and how to make your own
+templates. The circled (i) next to a Citation's or Source's **Formatted
+citation** opens this page.
+
+A **citation template** does two jobs. It *writes* a citation from the
+Source's and Citation's fields, and it *reads* a citation pasted from a
+website back into those fields. One template per website does both, so
+adding one teaches Gramps Connect to show and to recognise that site's
+citations.
 
 ## What you see
 
@@ -21,33 +28,34 @@ A Source shows the same first line as **Formatted source**. **Copy** puts
 the text on the clipboard, ready to paste into a story, a note or an
 email. It copies formatted text and plain text together: a word processor
 or email keeps any italics and bold, and anywhere else gets the plain
-words. Dates follow the tree's date format (Preferences > Family tree >
-Dates).
+words. Dates follow the tree's date format (Preferences > **Dates**).
 
-### Manual text or auto formatted
+### Written with a template, or as pasted
 
 A citation's text comes about in one of two ways:
 
-- **Manual text**: text you typed or pasted in, shown exactly as entered
-  (see [Manual text](#manual-text)).
-- **Auto formatted**: written from the source's and citation's fields,
-  using a format. It follows any later edit to those fields.
+- **With a template**: written from the source's and citation's fields.
+  It follows any later edit to those fields.
+- **As pasted**: the text the citation was pasted from, shown exactly as
+  it was (see [As pasted](#as-pasted)).
 
-For auto formatting, the first of these that applies decides the format:
+The first of these that applies decides which:
 
-1. A format set for **only this citation**.
-2. A format set for **this source**, and so for all its citations.
-3. The tree's own format, the **Citation formatter** in Preferences.
+1. A choice made for **only this citation** (a template, or As pasted).
+2. A template chosen for **this source**, and so for all its citations.
+3. A citation that has pasted text and nothing chosen is shown **as
+   pasted**.
+4. The tree's **Default display template**, in Preferences.
 
 A short grey line under the text always says which it is:
 
 | The line says | Meaning |
 |---|---|
-| Written manually, shown exactly as entered. | the citation has manual text |
-| Auto formatted using the tree's format (Legacy). | nothing was set for it or its source |
-| Auto formatted using Enhanced, set for this source. | its source chose a format |
-| Auto formatted using Enhanced, set for this citation only. | this citation chose its own |
-| Set to "…" for this source, which this tree doesn't have, … | the format named there was renamed or deleted, so the tree's is used |
+| As pasted: shown exactly as entered, for this citation only. | the citation is shown as its pasted text |
+| Written with the tree's template (Legacy). | nothing was chosen for it or its source |
+| Written with the Find a Grave template, set for this source. | its source chose a template |
+| Written with the Find a Grave template, set for this citation only. | this citation chose its own |
+| Set to "…" for this source, which this tree doesn't have, … | the template named there was renamed or deleted, so the tree's is used |
 
 ### Citation dates in lists
 
@@ -71,30 +79,148 @@ and any other level is shown in brackets after the page and date.
 ### Who can change it
 
 Everyone who can see a citation sees its formatted text, **Copy** and
-this (i). **Write manually** and **Auto format** change records, so they
-only appear for people who may edit them (Editors, Owners and Admins).
-Choosing the tree's Citation formatter and editing its templates is a
-tree setting, so it needs a tree Owner or Admin, like the other
-Preferences on the Family tree tab.
+this (i). **Template**, **Paste its text** and pasting a new citation
+change records, so they only appear for people who may edit them
+(Editors, Owners and Admins). The default display template, the tree's
+own templates, the citation elements and how pasted citations are
+recognised are tree settings, on the **Citations** tab of Preferences:
+everyone can see them, and a tree Owner or Admin can change them.
 
-## Choosing a format
+## Pasting a citation from a website
 
-### The tree's Citation formatter
+### Paste a citation
 
-Preferences > Family tree > **Citations** > **Citation formatter** sets
-the format every citation uses unless it or its source chose another.
-It matches Gramps desktop's own Citation formatter preference, which
-Gramps uses for report endnotes, and **Import from Gramps desktop…**
-reads it from your `gramps.ini`.
+Websites such as FamilySearch and Find a Grave hand you a ready-made
+citation ("Copy Citation"). To turn one into a Source and a Citation:
 
-The choices are Legacy, Enhanced and any
-[templates](#your-own-templates) the tree has. Below the choice, a few of
-the tree's own citations are written out in it, so you can see the
-difference before pressing **Save**.
+- In a new citation's editor, click **Paste a citation…** at the top
+  ("Copied one from a website? Paste it to fill this in."). The editor
+  opens from **Add a Citation** on the Citations list, from the Add menu,
+  or from a record's Citations **+** > **Create citation**.
+- Or, in a record's Citations **+**, choose **Paste a citation…** next to
+  **Create citation**.
+
+Paste the citation into the box. Nothing is marked yet; the line under
+the box says what it looks like (see below).
+
+### Marking its elements
+
+The pasted text works like a highlighter: you mark each piece with the
+[citation element](#citation-elements) it is, such as **Title**, **Web
+address** or **What the record is**. Marks on the Source are blue, and
+marks on the Citation orange, each with its element's name above it.
+
+- **Mark a piece**: select it, then click its element in the toolbar.
+  Spaces and commas at either end of the selection are left out.
+- **Change a mark**: click inside it, then choose another element or
+  **Remove mark**. Each element holds one piece, so marking it again
+  moves it.
+- **Edit the text** right in the box. Marks follow: typing inside a mark
+  grows it, typing before one moves it, and an edit across a mark's edge
+  removes that mark.
+- **Clear marks** starts over.
+
+### Looks like, and Split into elements
+
+As you paste or type, the line under the box says which template the text
+looks like, for example **Looks like Find a Grave 23%**. The percentage is
+how much of the text that template's own words match. Nothing is marked
+until you click **Split into elements**, which marks the text the way that
+template reads it. Clicking it again after editing marks it afresh.
+
+The list has two groups:
+
+- **Recognised**: the template it was recognised as (at most one), and
+  **Plain text**. Plain text is chosen when no template is recognised: you
+  mark the pieces by hand. Choosing it and clicking Split into elements
+  removes a template's marks.
+- **Also fits**: every other template the text fits, to choose by hand
+  when the guess is wrong or missing. The tree's own default display
+  template comes first here; for text copied from a Gramps report, that's
+  usually Legacy.
+
+When the text has a line break, as text copied from a report often does,
+it's taken as where the source ends and the citation begins.
+
+### How a template is recognised
+
+Almost any text fits some template loosely, because commas, quotes and
+brackets count as a template's own words. A template is recognised, and
+chosen without asking, only when all three hold:
+
+1. its own words are at least **5%** of the text (**Fixed words needed**);
+2. that's at least **3 times** the share of the next template that splits
+   the text differently (**Ahead of the next template**): a template
+   written for a citation stands far above the rest, while one that only
+   fits loosely has close rivals;
+3. it splits the text only one way.
+
+Both numbers are on the Citations tab of Preferences. Templates that fit
+but aren't recognised are still offered under **Also fits**.
+
+### Saving it
+
+Below the text, two boxes show where things go: the **Source** and the
+**Citation**. If the tree already has a source with the marked title
+(ignoring capitals), it says **Already in your tree** with its ID, and the
+new citation is added to it; nothing on that source changes. **Make a new
+source instead** keeps them apart. Paste ten Find a Grave citations and
+you get one "Find a Grave" source with ten citations.
+
+**Continue** fills in the citation editor: the source (an existing one,
+or a new one shown as its new source), the page, date and attributes.
+The pasted text is kept on the citation as its **Citation text**. Saving
+the editor creates the citation, and any new source and repository, in
+one change that History can undo. A citation started from a record's
+**+** is linked to that record too.
+
+### Fixing a pasted citation later
+
+On a citation with pasted text, **Edit pasted text** opens the same
+dialog with its saved elements marked again (only the text is kept; the
+marks are found again from the saved fields). A field edited since, and
+so no longer in the text, simply isn't marked. **Paste its text** does the
+same on a citation without any.
+
+**Save** writes the changes as one step, with an Undo notice:
+
+- An element you unmark is cleared; a field the text never had (edited
+  since, or added by hand) is left alone.
+- Marking a different source title moves the citation to that source, or
+  to a new one. The old source never changes, since other citations may
+  use it.
+- Emptying the text removes it, and the citation goes back to its
+  source's template.
+
+### When a template writes it exactly
+
+Under a citation shown as pasted, when a template writes the very same
+text from the citation's fields, a line says so: "**Find a Grave** writes
+this citation exactly as pasted." **Use it for all citations of …** sets
+that template for the source and makes this citation follow it, as one
+change with an Undo; **only this citation** sets it for this one. The
+pasted text stays on the citation either way.
+
+## Choosing a template
+
+### The default display template
+
+Preferences > **Citations** > **Default display template** sets the
+template every citation uses unless it or its source chose another. It
+only decides how citations are shown: reading a pasted citation tries
+every template. It matches Gramps desktop's own Citation formatter
+preference, which Gramps uses for report endnotes, and **Import from
+Gramps desktop…** reads it from your `gramps.ini`.
+
+The choices are grouped: **Gramps' own** (Legacy, Enhanced), **This
+tree's** templates, **Websites** and **General**. The description below
+the choice says what the chosen one is, and a few of the tree's own
+citations are written out in it, so you can see the difference before
+pressing **Save**.
 
 ### Legacy and Enhanced
 
-**Legacy**, the default, is the format Gramps ships with:
+**Legacy**, the default, is the template Gramps ships with:
 
 ```
 Author, "Title", Publication info, (Abbreviation)
@@ -115,97 +241,126 @@ Both are written from the record already on screen, so they appear at
 once, and they use Gramps' own translations of their punctuation (French
 quotation marks in French, for example).
 
-### A format for one source's citations
+### Templates that come with Gramps Connect
+
+Besides Legacy and Enhanced, Gramps Connect comes with templates for
+websites and for common kinds of record. They're always available, in the
+Default display template, the **Template** dialog and when reading pasted
+citations, with nothing to add to the tree first:
+
+- **Websites**: **Find a Grave** and **FamilySearch**, each written from
+  real citations copied from that site, so they write citations the way
+  the site does and recognise them when pasted.
+- **General**: the [starter templates](#starter-templates), for records
+  seen online, in an archive, in a book, in a newspaper or on a
+  gravestone.
+
+They can improve with new versions of Gramps Connect, and citations using
+them change too. To change one for this tree, make a **New template** that
+starts from it, with the same name: the tree's own template takes its
+place, and deleting it brings the built-in one back.
+
+### A template for one source's citations
 
 A census, a parish register and a book are usually cited differently.
-**Auto format** on a Citation's or Source's Formatted citation opens a list of
-every format the tree has: its own (the default), Legacy, Enhanced and
-any [templates](#your-own-templates). Each one is shown with the record
-you're on already written out in it, so you can see exactly what you'd
-get. Click one to select it, then **Apply**; **Cancel** changes nothing.
+**Template** on a Citation's or Source's Formatted citation opens a list
+of every template: the tree's default, **As pasted**, the tree's own,
+Legacy, Enhanced, and the website and general ones. Each is shown with
+the record you're on already written out in it. Click one to select it,
+then **Apply**; **Cancel** changes nothing.
 
 On a Citation, the top of the list chooses between **All citations of
 this source** and **Only this citation**, for the rare citation that
-needs its own format; **Same as its source** takes that back.
+needs its own; **Same as its source** takes that back. **As pasted** is
+only offered for one citation, since the text belongs to it.
 
-New formats aren't made here: they're the tree's, so they're made in
+New templates aren't made here: they're the tree's, so they're made in
 Preferences by a tree Owner or Admin (see
 [Making a template](#making-a-template)). For them, the bottom of the
 list has **Make one in Preferences**, which opens Preferences at
 Citations; everyone else sees a note that a tree owner can add more.
 
 The choice is kept as a **Citation template** attribute on the Source (or
-the Citation) holding the format's name, so Gramps desktop keeps it and
+the Citation) holding the template's name, so Gramps desktop keeps it and
 you can see it among the record's attributes. Names match whatever their
-capitals. If the tree has no format by that name any more (a template was
-renamed or deleted), the tree's own format is used and the grey line says
-which name it couldn't find.
+capitals. If the tree has no template by that name any more, the tree's
+default is used and the grey line says which name it couldn't find.
 
-**Auto format** is greyed out on a citation that has manual text: manual
-text is shown as it is, whatever the format. Remove the manual text first
-to format that citation automatically.
+### As pasted
 
-### Manual text
+A citation's pasted text is kept as its **Citation text** attribute, so
+Gramps desktop keeps it too. Choosing **As pasted** shows it exactly as
+entered, instead of writing it from the fields: it doesn't change when
+the source or citation is edited. A citation that has pasted text and
+nothing chosen is shown as pasted, as citations with manual text were
+before.
 
-Sometimes you want a citation to read exactly as you write it, for
-example the ready-made citation a website hands you (FamilySearch's "Cite
-this record", Ancestry's source citation). **Write manually** on a
-Citation's Formatted citation lets you type or paste it. From then on
-it's shown, and copied, exactly as entered, instead of being formatted
-automatically: it doesn't change when the source or citation is edited,
-or when a different format is chosen.
-
-The text is kept as the citation's **Citation text** attribute, so Gramps
-desktop keeps it too. **Edit manual text** changes it, and **Remove manual
-text and format automatically** goes back to auto formatting.
-
-Gramps Connect doesn't try to read the author, title or page back out of
-manual text, since every site writes citations its own way.
+Choosing **Same as its source** or another template keeps the text on the
+citation, so it can be split again or shown as pasted later.
 
 ### Undoing a change
 
-Writing manual text and choosing a format each change one record (the Citation,
-or the Source for all its citations) in a single step, so each shows up
-in that record's **History** and can be undone there like any other
-edit. Templates and the tree's Citation formatter are Preferences: they
-change when you press **Save**, and **Revert** before that drops your
-changes, but saved Preferences have no history of their own.
+Pasting a citation, editing its pasted text and choosing a template each
+change records in a single step, so each shows up in **History** and can
+be undone there like any other edit. Templates, citation elements and the
+default display template are Preferences: they change when you press
+**Save**, and **Revert** before that drops your changes, but saved
+Preferences have no history of their own.
 
 ## Your own templates
 
 ### Making a template
 
-Preferences > Family tree > Citations > **New template** opens the
-template editor. A template has a **name** and two lines:
+Preferences > **Citations** > **New template** opens the template editor.
+A template has a **name** and two lines, in a bordered box:
 
 - the **source line**, written for the Source, and
 - the **citation line**, written for the Citation.
 
-The editor starts from the format in use; **Start from** replaces it with
-Legacy, Enhanced or one of the
-[starter templates](#starter-templates), which also names a template
-that has no name yet. While you type, it writes a few of the tree's own
-citations with the template, and names any part the server can't read
-(a misspelled field lists the fields that exist). **OK** waits until
-both lines read cleanly. A new template becomes the tree's Citation
-formatter; **Edit** and **Delete** sit next to each template. Deleting
-the one in use goes back to Legacy, and any source that named it falls
-back to the tree's format. Templates are kept when you press **Save**.
+**Start from** fills both lines with Legacy, Enhanced, a starter or a
+website template; a starter or website template also gives its name if
+the template has none yet. At the top of the box, "<Tab> completes inside
+backticks." has an (i) that opens a short list of how a template is
+written. While you type, it writes a few of the tree's own citations with
+the template, and names any part the server can't read. **OK** waits until
+both lines read cleanly. A new template becomes the tree's default
+display template; **Edit** and **Delete** sit next to each of the tree's
+templates. Deleting the default goes back to Legacy. Templates are kept
+when you press **Save**.
+
+### Trying it on a pasted citation
+
+Below the examples, **Try it on a pasted citation** takes a citation
+copied from a website and shows how the template reads it: the text with
+its elements marked, and whether the template writes the text back
+exactly. If it doesn't fit, it says why: its own words aren't all in the
+text, or it fits only by putting nearly all of the text in one element.
+A template whose blank calculates something (a function, for example)
+still writes citations, but can't read pasted ones, and it says which
+blank. Writing a template for a website is easiest from three or four of
+that site's real citations, adjusting the template until each splits the
+way you want.
 
 ### How a template is written
 
-A template is ordinary text, with a field to fill in between backticks.
-Legacy, written as a template, is:
+A template is ordinary text, with a citation element to fill in between
+backticks. The Online record starter's citation line, for example, is:
 
 ```
-`author`[, "`title`"][, `pubinfo`][, (`abbrev`)]
-`page`[ - `date`][ \[`confidence`\]]
+[`What the record is`][ (`Web address`[ : accessed `Date looked at`])][; citing `Where the original is`][, `Page or number`]
 ```
 
-- **`` `field` ``** is replaced by that field's value. What goes between
-  the backticks is a [GOQL](GOQL) expression, the same as in a
-  [list column](Search-and-Filters#adding-a-column-of-your-own), so it
-  can follow links to other records. Tab completes inside backticks.
+- **`` `Element name` ``** is replaced by that element's value: any name
+  listed under [Citation elements](#citation-elements). Tab completes the
+  names, each shown with where it's kept.
+- **Anything else** between backticks is a [GOQL](GOQL) expression, the
+  same as in a [list column](Search-and-Filters#adding-a-column-of-your-own),
+  so it can follow links to other records: an attribute with no element
+  name, such as `` `attribute_list['Film'].value` ``, or a function such
+  as `` `len(notes)` `` (see [Fields you can use](#fields-you-can-use)).
+- **Templates are stored with field paths**, not element names, so older
+  versions of Gramps Connect and the server read them unchanged, and
+  renaming an element never breaks a template.
 - **`[ ... ]`** is an optional part: it's left out when any field inside
   it is empty, so a missing author or page never leaves a stray comma or
   dash. Optional parts can sit inside each other; an inner part being
@@ -230,9 +385,42 @@ Legacy, written as a template, is:
   square brackets, `` \` `` for a backtick, `\*` for an asterisk, `\\`
   for a backslash.
 
+### Citation elements
+
+The pieces a citation is made of, as Evidence Explained calls them:
+templates are written with their names, and pasted citations are split
+into them. Preferences > **Citations** > **Citation elements** lists each
+with where it's kept. Blue elements are on the Source, shared by all its
+citations; orange ones on the Citation.
+
+| Element | Kept in |
+|---|---|
+| Title | the Source's title |
+| Author | the Source's author |
+| Publisher, year | the Source's pub. info |
+| Short title | the Source's abbreviation |
+| Kind of record | the Source's **Medium** attribute |
+| Website or archive | the name of the Source's first Repository |
+| Call number | its call number there |
+| Where the original is | the Source's **Original** attribute |
+| What the record is | the Citation's **Item** attribute |
+| Page or number | the Citation's Volume/Page |
+| Web address | the Citation's **URL** attribute |
+| Date looked at | the Citation's **Accessed** attribute |
+| Date of the record | the Citation's date |
+| Original record | the Citation's **Original** attribute |
+| Contributor | the Citation's **Contributor** attribute |
+| Confidence | the Citation's confidence |
+
+Rename them, change their order (the marking toolbar follows it), remove
+them, or **Add an element** for another attribute, such as "Cemetery".
+**Reset to the defaults** puts the list back. An attribute without a name
+here is shown by its own name.
+
 ### Fields you can use
 
-On the **source line**, fields belong to the Source:
+Besides element names, a template can use any field by its path. On the
+**source line**, fields belong to the Source:
 
 | Field | What it is |
 |---|---|
@@ -263,11 +451,11 @@ attribute's type is spelled as Gramps shows it, either a type of your own
 
 ### Starter templates
 
-**Start from** offers five ready-made formats for common kinds of record,
+Gramps Connect comes with five templates for common kinds of record,
 written in the layered style genealogists use for source citations (the
-style described in Elizabeth Shown Mills' books). They're a starting
-point: pick one, rename or adjust it, and use **Auto format** to choose it for
-the sources it suits.
+style described in Elizabeth Shown Mills' books). Choose one with
+**Template** for the sources it suits, or start a template of your own
+from it with **Start from**.
 
 | Starter | For | Example |
 |---|---|---|
@@ -328,14 +516,14 @@ at once.
 Some places fill templates in themselves, in the browser, so they show
 at once:
 
-- The **Auto format** dialog writes this record out in every format as
+- The **Template** dialog writes this record out in every template as
   soon as it opens.
 - The template editor's **Examples from this tree** change as you type.
   The server still checks the template when you stop typing, and names
   any part it can't read.
 - The Evidence Board and **Got a lead?** fill templates in from the
   records on the board, so citations that aren't saved yet show in the
-  tree's own format too.
+  tree's own template too.
 
 These read the same fields, `[0]` positions, `['Name']` attributes,
 `source.` and `repositories[0].` that the server does. A template that
@@ -360,10 +548,11 @@ the same list with `bibliography()`; see
 
 Everything here is stored in ways Gramps desktop keeps:
 
-- Manual text is the citation's **Citation text** attribute.
-- A chosen format is a **Citation template** attribute on the Source or
-  Citation.
-- The tree's formatter and templates are part of the tree's Preferences.
+- Pasted text is the citation's **Citation text** attribute.
+- A chosen template, or As pasted, is a **Citation template** attribute
+  on the Source or Citation.
+- The tree's default display template, templates and citation elements
+  are part of the tree's Preferences.
 
 Gramps desktop doesn't use them to write its reports, though: its
 reports follow desktop's own Citation formatter preference. The

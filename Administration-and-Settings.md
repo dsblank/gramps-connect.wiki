@@ -32,9 +32,10 @@ still there, Help → System Information lists them with a warning.
 
 ## Preferences
 
-**Preferences** is the first item in the user menu, for everyone. It has
-two tabs: **General** for your own choices, and **Family tree** for the
-tree's shared settings.
+**Preferences** is the first item in the user menu, for everyone. Its
+**General** tab holds your own choices; the other tabs (**Dates**,
+**Names**, **Places**, **Citations**, **Living people** and **New
+records**) hold the tree's shared settings.
 
 ### Light/dark mode and language
 
@@ -106,7 +107,7 @@ and pane sizes, where the map and floating windows were, your External
 Search sites, chart export choices, which views show each Gramplet, your
 home person and any unsent blog post draft. It doesn't include your
 sign-in, your Visited history, or the family tree's own preferences on the
-**Family tree** tab, which are kept on the server.
+other tabs, which are kept on the server.
 
 Loading adds to what you have: a setting that isn't in the file stays as
 it is. Both Load and Reset ask before changing anything, then reload the
@@ -114,12 +115,24 @@ page so every setting takes effect; you stay signed in.
 
 ## Tree preferences
 
-The **Family tree** tab of Preferences sets how this tree's dates, names
-and places are written, for everyone using it in Gramps Connect, and the
-IDs new records get. Everyone can see these settings, but only the tree's owner (or a site
-admin) can change them. For anyone else the tab is read-only.
+Preferences' tree tabs set how this tree's dates, names, places and
+citations are written, for everyone using it in Gramps Connect, and the
+IDs new records get. Everyone can see these settings, but only the tree's
+owner (or a site admin) can change them; for anyone else they're
+read-only, and each tab says so.
 
-This tab used to be **Administration → Preferences**.
+### One tab per part
+
+There's a tab for each part: **Dates**, **Names**, **Places**,
+**Citations**, **Living people** and **New records**. What they are, and
+**Import from Gramps desktop…**, is said once, under **This tree** at the
+end of the **General** tab, rather than on every tab.
+
+Edits stay when you switch tabs. A tab with unsaved changes shows a dot
+("Citations •"), the Save bar lists them ("Unsaved changes: Dates,
+Citations"), and one **Save** keeps them all together. These tabs used to
+be one **Family tree** tab, and before that **Administration →
+Preferences**.
 
 ### Dates
 
@@ -325,21 +338,32 @@ still counts as living. The Home page's anniversaries use it for **Only
 living**. It's the same setting as Gramps desktop's "Maximum age probably
 alive", and imports from it below.
 
-### Citation formatter and templates
+### Citation templates
 
-Under **Citations**, the **Citation formatter** decides how citations are
-written out at the top of each Citation and Source: **Legacy** (Gramps'
-own format, the default), **Enhanced** (also naming the source's
-repository), or one of the tree's own templates, made with **New
-template**. A few of the tree's citations are written out below the
-choice, so you can see the difference before saving. How formats and
-templates work, and how one source can use a different format, is on the
+The **Citations** tab has, in order:
+
+- **Default display template**: how citations are written out at the top
+  of each Citation and Source, unless one asks for another: **Legacy**
+  (Gramps' own, the default), **Enhanced**, one of the tree's own, or one
+  that comes with Gramps Connect (Find a Grave, FamilySearch, and general
+  ones for online records, archives, books, newspapers and gravestones).
+  A description of the chosen one, and a few of the tree's citations
+  written out in it, sit below the choice.
+- **Citation elements**: the names templates are written with, and that
+  pasted citations are split into.
+- **Templates**: every template with its two lines, the default marked
+  **Default**, and **New template**.
+- **Recognising pasted citations**: how sure a match must be before a
+  pasted citation is split without asking.
+
+How templates, elements and pasting work is on the
 [Citations](Citations) page.
 
 ### Importing settings from Gramps desktop
 
-**Import from Gramps desktop…** copies the same settings, ID formats,
-living age limit and citation formatter included, from Gramps on your computer:
+**Import from Gramps desktop…**, under **This tree** on the General tab,
+copies the same settings, ID formats, living age limit and citation
+formatter included, from Gramps on your computer:
 
 1. Choose its `gramps.ini` (Linux and macOS: `~/.config/gramps/gramps60/`;
    Windows: `%APPDATA%\gramps\gramps60\`).
