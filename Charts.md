@@ -192,6 +192,23 @@ A person with children from more than one marriage gets a separate
 children box per marriage, each with its own connector line drawn up to
 that marriage's two parents.
 
+### Who the other parent is
+
+When only one of a couple's cards is on the chart, the line runs from that
+person down to the children's box. The box then says who the other parent
+is across its top, for example "with Jane Brown \*1850 †1910", so you can
+tell several marriages apart without expanding anyone's spouses.
+
+Once you use **Expand spouses** and the other parent gets a card of their
+own, the caption goes away, since both lines now lead to the box.
+
+### The details card
+
+Clicking a card opens that person's details in the lower left. When moving
+around the chart takes that person off it, for example by making someone
+else the root or folding their branch with "−", the details card closes
+too, so it never shows someone who's no longer on the chart.
+
 ### Relationship badges
 
 Any card whose tie to its parent isn't a plain birth relationship, sibling
