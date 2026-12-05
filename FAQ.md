@@ -44,7 +44,11 @@ you deliberately set it up.
 
 ## Can I import my real family tree into gramps-connect-desktop?
 
-Yes — Family Trees → Import... takes a Gramps XML (`.gramps`) or GEDCOM
+If it's in Gramps 6.0, you don't have to import it: Gramps Connect Desktop
+can use the tree's own files in place, so Gramps and Gramps Connect share
+it. See [Using a family tree from desktop Gramps](Installing#using-a-family-tree-from-desktop-gramps).
+
+Otherwise, Family Trees → Import... takes a Gramps XML (`.gramps`) or GEDCOM
 (`.ged`) file, same as the real deployment. Its preview step lists what
 the file contains and, if the importer had trouble with any of it (most
 often GEDCOM lines it doesn't understand), shows that report — with the

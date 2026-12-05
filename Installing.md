@@ -115,6 +115,52 @@ own folder. The terminal prints one line saying what was converted. It
 only does this once. If it gets interrupted, it finishes the next time
 you start the app.
 
+### Using a family tree from desktop Gramps
+
+If you already keep your family tree in Gramps 6.0, Gramps Connect Desktop
+can use it as it is: the same database and the same media folder, with
+nothing exported, imported or copied. Changes you make in either program
+are in the other one too.
+
+Sign in as `admin`, open **Family Trees → Manage Family Trees…** and click
+**From Gramps…**. The list shows the trees Gramps keeps in its usual place.
+For a tree kept somewhere else, type the folder Gramps keeps it in (the one
+holding `sqlite.db`). The media folder starts as the tree's own "Base path
+for relative media paths" from Gramps, and you can change it. Before
+anything is done, the dialog says how many of the tree's media files can be
+shown. Click **Use this tree**, then select it like any other tree. In the
+list, a **Gramps** label marks the trees used this way.
+
+Only one program can change the tree at a time. While Gramps has the tree
+open, Gramps Connect shows **Read-only: open in Gramps** at the top and
+nothing can be changed there. Close the tree in Gramps (or quit Gramps)
+to make changes in Gramps Connect again. When you change the tree in
+Gramps, Gramps Connect notices once Gramps closes it, brings its search
+up to date, and offers to reload so you see the changes. Changes made in
+Gramps don't appear in Gramps Connect's **History**, and can't be undone
+there; use Gramps' own Undo for those.
+
+The tree has to be stored in SQLite, the Gramps 6 default, and made by the
+same version of Gramps that Gramps Connect uses (6.0). Gramps Connect never
+upgrades your tree. If Gramps later upgrades it, for example after you
+install a newer Gramps, Gramps Connect shows **Can't open this tree** and
+says why, and you can keep using it in Gramps.
+
+Photos and other files appear when their path in Gramps is relative to the
+media folder, such as `photos\grandma.jpg`. Files stored with a full path
+(`D:\media\grandma.jpg`), and files outside the media folder, show as
+missing. Gramps Connect doesn't change your paths. If you want those files
+to appear, Gramps' **Tools → Utilities → Media Manager → Convert paths from
+absolute to relative** rewrites full paths inside the media folder; it
+changes only the paths stored in the tree, and moves no files.
+
+Gramps Connect adds a few files of its own: `undo.db` in the tree's folder
+(its History), and any photos you add in Gramps Connect, in the media
+folder. Gramps ignores both. **Stop using…** in the same dialog removes
+the tree from Gramps Connect and leaves every file exactly as it is. If
+the tree's folder is on a drive that isn't connected, the app still
+starts and the tree shows as unavailable until the drive is back.
+
 ### Keeping a tree's media somewhere else
 
 Like desktop Gramps' "Base path for relative media paths", each tree can
