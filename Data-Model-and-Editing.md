@@ -165,6 +165,24 @@ that record's own details (a name, a date, a description) or its
 connections to other records: exactly how a child relates to their
 parents, for instance.
 
+### Closing a form without losing your work
+
+Clicking outside a window never closes it. A stray click beside an
+editing form, the paste box or any other window does nothing, so what
+you've typed stays put. To close a window, use its **×**, **Cancel** or
+**Close**, or press **Escape**.
+
+If a form has anything you haven't saved, closing it first asks
+**Discard your changes?** (or **Discard this new record?** for a new
+one). **Keep editing** takes you back to the form as it was; **Discard**
+closes it. Forms opened from inside it count too: a new source you
+started from a citation's Source field is part of that citation's work.
+A form you opened and didn't change closes straight away, and so does a
+change you typed and then took back.
+
+**Paste a citation** asks the same way once it has text in it, so the
+text and the marks you've made aren't lost to one key press.
+
 ### Gramps ID at the end of Details
 
 In every new-record and edit form, the **Gramps ID** box is the last one
