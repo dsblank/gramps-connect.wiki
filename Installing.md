@@ -245,6 +245,16 @@ something looks wrong:
 ./gramps-connect-desktop --browser
 ```
 
+### Keeping the app's data somewhere else
+
+Everything gramps-connect-desktop stores lives in
+`.gramps-connect-desktop` in your home folder. To keep it somewhere else,
+for example to try a new version without touching your own data, set
+`GRAMPS_CONNECT_DESKTOP_DIR` to another folder before starting the app:
+`GRAMPS_CONNECT_DESKTOP_DIR=~/gc-test gramps-connect-desktop`. Folder
+dialogs and the search for desktop Gramps' trees still use your home
+folder.
+
 ### Choosing the port, or reaching it from another computer
 
 By default the app listens on `127.0.0.1:5050`, so only the computer it's
