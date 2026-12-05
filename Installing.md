@@ -124,9 +124,14 @@ are in the other one too.
 
 Sign in as `admin`, open **Family Trees → Manage Family Trees…** and click
 **From Gramps…**. The list shows the trees Gramps keeps in its usual place.
-For a tree kept somewhere else, type the folder Gramps keeps it in (the one
-holding `sqlite.db`). The media folder starts as the tree's own "Base path
-for relative media paths" from Gramps, and you can change it. Before
+For a tree kept somewhere else, click **Choose…** beside **Family tree
+folder** and pick the folder Gramps keeps it in (the one holding
+`sqlite.db`), or type its path. The media folder starts as the tree's own "Base path
+for relative media paths" from Gramps, and its own **Choose…** button
+changes it. **Choose…** opens your computer's folder dialog, so it only
+appears on the computer Gramps Connect Desktop runs on. On Linux it needs
+`zenity` or `kdialog`, which most desktops already have; without them, type
+the path. Before
 anything is done, the dialog says how many of the tree's media files can be
 shown. Click **Use this tree**, then select it like any other tree. In the
 list, a **Gramps** label marks the trees used this way.
