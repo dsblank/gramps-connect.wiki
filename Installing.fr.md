@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 16514efac7f7 -->
+<!-- translated-from-sha: 3a0e7ec83033 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Installing) · [Deutsch](Installing.de) · [Español](Installing.es) · [Nederlands](Installing.nl) · [简体中文](Installing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -130,6 +130,83 @@ déplacés dans le dossier propre à l'arbre. Le terminal affiche une ligne
 indiquant ce qui a été converti. Cela ne se fait qu'une fois. Si c'est
 interrompu, cela se termine au prochain démarrage de l'application.
 
+### Utiliser un arbre familial de Gramps bureau <a id="using-a-family-tree-from-desktop-gramps"></a>
+
+Si vous tenez déjà votre arbre familial dans Gramps 6.0, Gramps Connect
+Desktop peut l'utiliser tel quel : la même base de données et le même
+dossier de médias, sans rien exporter, importer ni copier. Ce que vous
+changez dans l'un des deux programmes se retrouve aussi dans l'autre.
+
+Connectez-vous en tant qu'`admin`, ouvrez **Arbres familiaux → Gestion des
+arbres familiaux…** et cliquez sur **Depuis Gramps…**. La liste montre
+les arbres que Gramps garde à son emplacement habituel. Pour un arbre
+gardé ailleurs, cliquez sur **Choisir…** à côté de **Dossier de l'arbre
+familial** et choisissez le dossier où Gramps le garde (celui qui contient
+`sqlite.db`), ou tapez son chemin. Le dossier de médias est d'abord le
+propre « chemin de base pour les chemins relatifs des médias » de l'arbre
+dans Gramps, et son propre bouton **Choisir…** le change. **Choisir…**
+ouvre la boîte de dialogue de dossiers de votre ordinateur ; il n'apparaît
+donc que sur l'ordinateur où tourne Gramps Connect Desktop. Sous Linux, il
+lui faut `zenity` ou `kdialog`, que la plupart des bureaux ont déjà ; sans
+eux, tapez le chemin. Avant de faire quoi que ce soit, la boîte de
+dialogue indique combien des fichiers médias de l'arbre peuvent être
+affichés. Si le dossier de médias est introuvable, ou si l'arbre n'en a
+pas, vous pouvez quand même utiliser l'arbre ; ses photos et documents
+apparaissent simplement comme manquants. Cliquez sur **Utiliser cet
+arbre**, puis sélectionnez-le comme n'importe quel autre arbre. Dans la
+liste, une étiquette **Gramps** marque les arbres utilisés de cette façon.
+
+Un seul programme à la fois peut modifier l'arbre. Tant que Gramps a
+l'arbre ouvert, il le verrouille, et Gramps Connect affiche **Lecture
+seule : verrouillé par Gramps** en haut ; rien ne peut y être modifié.
+Fermez l'arbre dans Gramps (ou quittez Gramps) pour pouvoir de nouveau
+faire des modifications dans Gramps Connect.
+
+Il arrive qu'un verrou reste en place : quand Gramps, ou un script, s'est
+arrêté sans fermer l'arbre. Gramps Connect ne peut pas faire la
+différence avec un arbre que Gramps a réellement ouvert ; un tel arbre
+reste donc **Verrouillé** dans la liste **Depuis Gramps…** et en lecture
+seule à l'usage. Ouvrir puis fermer l'arbre dans Gramps enlève le verrou.
+L'administrateur du site peut aussi cliquer sur **Déverrouiller…** (dans
+la liste, ou sur l'étiquette de lecture seule en haut), qui indique qui a
+verrouillé l'arbre et quand, et demande d'abord confirmation, comme le
+« Enlever le verrou » de Gramps. Ne déverrouillez qu'un arbre que Gramps
+n'utilise pas : sinon, les deux programmes pourraient le modifier en même
+temps.
+
+Quand vous modifiez l'arbre dans Gramps, Gramps Connect s'en aperçoit dès
+que Gramps le ferme, met sa recherche à jour et propose de recharger pour
+que vous voyiez les changements. Les modifications faites dans Gramps
+n'apparaissent pas dans l'**Historique** de Gramps Connect et ne peuvent
+pas y être annulées ; utilisez pour cela le propre Annuler de Gramps.
+
+L'arbre doit être stocké dans SQLite, le format par défaut de Gramps 6,
+et avoir été créé par la même version de Gramps que celle qu'utilise
+Gramps Connect (6.0). Gramps Connect ne met jamais votre arbre à niveau.
+Si Gramps le met à niveau plus tard, par exemple après l'installation
+d'un Gramps plus récent, Gramps Connect affiche **Impossible d'ouvrir cet
+arbre** et explique pourquoi, et vous pouvez continuer à l'utiliser dans
+Gramps.
+
+Les photos et autres fichiers apparaissent quand leur chemin dans Gramps
+est relatif au dossier de médias, comme `photos\grandma.jpg`. Les fichiers
+enregistrés avec un chemin complet (`D:\media\grandma.jpg`), et les
+fichiers hors du dossier de médias, apparaissent comme manquants. Gramps
+Connect ne modifie pas vos chemins. Si vous voulez que ces fichiers
+apparaissent, **Outils → Utilitaires → Gérer les media → Convertir les
+chemins absolus en chemins relatifs** de Gramps réécrit les chemins
+complets situés dans le dossier de médias ; il ne change que les chemins
+enregistrés dans l'arbre et ne déplace aucun fichier.
+
+Gramps Connect ajoute quelques fichiers à lui : `undo.db` dans le dossier
+de l'arbre (son Historique), et les photos que vous ajoutez dans Gramps
+Connect, dans le dossier de médias. Gramps ignore les deux. **Ne plus
+utiliser…**, dans la même boîte de dialogue, retire l'arbre de Gramps
+Connect et laisse chaque fichier exactement tel qu'il est. Si le dossier
+de l'arbre se trouve sur un disque qui n'est pas branché, l'application
+démarre quand même et l'arbre apparaît comme indisponible jusqu'au retour
+du disque.
+
 ### Garder les médias d'un arbre ailleurs <a id="keeping-a-trees-media-somewhere-else"></a>
 
 Comme le « chemin relatif de base pour les media » de
@@ -215,6 +292,17 @@ la webview native quand quelque chose semble anormal :
 ```bash
 ./gramps-connect-desktop --browser
 ```
+
+### Garder les données de l'application ailleurs <a id="keeping-the-apps-data-somewhere-else"></a>
+
+Tout ce que gramps-connect-desktop enregistre se trouve dans
+`.gramps-connect-desktop`, dans votre dossier personnel. Pour le garder
+ailleurs, par exemple pour essayer une nouvelle version sans toucher à vos
+propres données, définissez `GRAMPS_CONNECT_DESKTOP_DIR` sur un autre
+dossier avant de lancer l'application :
+`GRAMPS_CONNECT_DESKTOP_DIR=~/gc-test gramps-connect-desktop`. Les boîtes
+de dialogue de dossiers et la recherche des arbres de Gramps bureau
+utilisent toujours votre dossier personnel.
 
 ### Choisir le port, ou y accéder depuis un autre ordinateur <a id="choosing-the-port-or-reaching-it-from-another-computer"></a>
 

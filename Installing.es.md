@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 16514efac7f7 -->
+<!-- translated-from-sha: 3a0e7ec83033 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Installing) · [Deutsch](Installing.de) · [Français](Installing.fr) · [Nederlands](Installing.nl) · [简体中文](Installing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -126,6 +126,79 @@ medios se mueven a la carpeta propia del árbol. La terminal muestra una
 línea que dice qué se convirtió. Solo lo hace una vez. Si se interrumpe,
 termina la próxima vez que inicie la aplicación.
 
+### Usar un árbol genealógico de Gramps de escritorio <a id="using-a-family-tree-from-desktop-gramps"></a>
+
+Si ya lleva su árbol genealógico en Gramps 6.0, Gramps Connect Desktop
+puede usarlo tal cual: la misma base de datos y la misma carpeta de
+medios, sin exportar, importar ni copiar nada. Los cambios que haga en
+cualquiera de los dos programas aparecen también en el otro.
+
+Inicie sesión como `admin`, abra **Árboles genealógicos → Administrar
+árboles genealógicos…** y pulse **Desde Gramps…**. La lista muestra los
+árboles que Gramps guarda en su lugar habitual. Para un árbol guardado en
+otro sitio, pulse **Elegir…** junto a **Carpeta del árbol genealógico** y
+escoja la carpeta donde Gramps lo guarda (la que contiene `sqlite.db`), o
+escriba su ruta. La carpeta de medios empieza siendo la propia «ruta base
+para rutas de medios relativas» del árbol en Gramps, y su propio botón
+**Elegir…** la cambia. **Elegir…** abre el diálogo de carpetas de su
+equipo, así que solo aparece en el equipo donde se ejecuta Gramps Connect
+Desktop. En Linux necesita `zenity` o `kdialog`, que la mayoría de los
+escritorios ya traen; sin ellos, escriba la ruta. Antes de hacer nada, el
+diálogo indica cuántos archivos de medios del árbol se pueden mostrar. Si
+la carpeta de medios no se encuentra, o el árbol no tiene ninguna, puede
+usar el árbol igualmente; sus fotos y documentos simplemente aparecen
+como que faltan. Pulse **Usar este árbol** y luego selecciónelo como
+cualquier otro árbol. En la lista, una etiqueta **Gramps** marca los
+árboles usados de esta forma.
+
+Solo un programa puede cambiar el árbol a la vez. Mientras Gramps tiene
+el árbol abierto, lo bloquea, y Gramps Connect muestra **Solo lectura:
+bloqueado por Gramps** arriba; ahí no se puede cambiar nada. Cierre el
+árbol en Gramps (o salga de Gramps) para volver a hacer cambios en Gramps
+Connect.
+
+A veces queda un bloqueo olvidado: cuando Gramps, o un script, se detuvo
+sin cerrar el árbol. Gramps Connect no puede distinguirlo de que Gramps
+lo tenga abierto de verdad, así que ese árbol sigue **Bloqueado** en la
+lista **Desde Gramps…** y en solo lectura al usarlo. Abrir y cerrar el
+árbol en Gramps quita el bloqueo. El administrador del sitio también
+puede pulsar **Desbloquear…** (en la lista, o en la etiqueta de solo
+lectura de arriba), que indica quién bloqueó el árbol y cuándo, y
+pregunta antes, como el propio «Saltar el bloqueo» de Gramps. Desbloquee
+solo un árbol que Gramps no esté usando: si no, los dos programas podrían
+cambiarlo a la vez.
+
+Cuando cambia el árbol en Gramps, Gramps Connect lo nota en cuanto Gramps
+lo cierra, pone al día su búsqueda y ofrece recargar para que vea los
+cambios. Los cambios hechos en Gramps no aparecen en la **Historia** de
+Gramps Connect y no se pueden deshacer allí; para eso use el propio
+Deshacer de Gramps.
+
+El árbol tiene que estar guardado en SQLite, el formato predeterminado de
+Gramps 6, y creado por la misma versión de Gramps que usa Gramps Connect
+(6.0). Gramps Connect nunca actualiza su árbol. Si Gramps lo actualiza
+más adelante, por ejemplo después de instalar un Gramps más reciente,
+Gramps Connect muestra **No se puede abrir este árbol** y explica por
+qué, y usted puede seguir usándolo en Gramps.
+
+Las fotos y otros archivos aparecen cuando su ruta en Gramps es relativa
+a la carpeta de medios, como `photos\grandma.jpg`. Los archivos guardados
+con una ruta completa (`D:\media\grandma.jpg`) y los archivos fuera de la
+carpeta de medios aparecen como que faltan. Gramps Connect no cambia sus
+rutas. Si quiere que esos archivos aparezcan, **Herramientas →
+Utilidades → Gestor de objetos audiovisuales → Convertir rutas de
+absolutas a relativas** de Gramps reescribe las rutas completas dentro de
+la carpeta de medios; solo cambia las rutas guardadas en el árbol y no
+mueve ningún archivo.
+
+Gramps Connect añade algunos archivos propios: `undo.db` en la carpeta
+del árbol (su Historia) y las fotos que añada en Gramps Connect, en la
+carpeta de medios. Gramps ignora ambos. **Dejar de usar…** en el mismo
+diálogo quita el árbol de Gramps Connect y deja todos los archivos
+exactamente como están. Si la carpeta del árbol está en una unidad que no
+está conectada, la aplicación arranca igualmente y el árbol aparece como
+no disponible hasta que la unidad vuelva.
+
 ### Guardar los medios de un árbol en otro lugar <a id="keeping-a-trees-media-somewhere-else"></a>
 
 Como la «Ruta base para las rutas relativas a objetos» de Gramps de
@@ -210,6 +283,17 @@ nativa cuando algo parece ir mal:
 ```bash
 ./gramps-connect-desktop --browser
 ```
+
+### Guardar los datos de la aplicación en otro lugar <a id="keeping-the-apps-data-somewhere-else"></a>
+
+Todo lo que guarda gramps-connect-desktop está en
+`.gramps-connect-desktop` dentro de su carpeta personal. Para guardarlo en
+otro sitio, por ejemplo para probar una versión nueva sin tocar sus
+propios datos, defina `GRAMPS_CONNECT_DESKTOP_DIR` con otra carpeta antes
+de iniciar la aplicación:
+`GRAMPS_CONNECT_DESKTOP_DIR=~/gc-test gramps-connect-desktop`. Los
+diálogos de carpetas y la búsqueda de los árboles de Gramps de escritorio
+siguen usando su carpeta personal.
 
 ### Elegir el puerto o acceder desde otro equipo <a id="choosing-the-port-or-reaching-it-from-another-computer"></a>
 

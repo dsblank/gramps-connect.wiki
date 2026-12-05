@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 16514efac7f7 -->
+<!-- translated-from-sha: 3a0e7ec83033 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Installing) · [Deutsch](Installing.de) · [Español](Installing.es) · [Français](Installing.fr) · [Nederlands](Installing.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -56,6 +56,24 @@
 
 早期版本只运行一棵家谱，设置方式也不同。较新版本首次启动时，会自动转换您的数据文件夹，您无需做任何事。`admin` 登录账号会成为您现有家谱的站点管理员，您添加的其他账号会以相同的角色留在该家谱中，您的媒体文件会移入该家谱自己的文件夹。终端会打印一行，说明转换了什么。此操作只进行一次。如果中途被打断，会在您下次启动应用时完成。
 
+### 使用 Gramps 桌面版中的家谱 <a id="using-a-family-tree-from-desktop-gramps"></a>
+
+如果您已经在 Gramps 6.0 中维护家谱，Gramps Connect Desktop 可以直接按原样使用它：同一个数据库、同一个媒体文件夹，无需导出、导入或复制任何内容。您在任一程序中所做的更改，在另一个程序中也会看到。
+
+以 `admin` 登录，打开 **家谱 → 管理家谱…**，然后点击 **从 Gramps…**。列表中显示 Gramps 在其常用位置保存的家谱。对于保存在别处的家谱，点击 **家谱文件夹** 旁边的 **选择…**，选取 Gramps 保存它的文件夹（包含 `sqlite.db` 的那个），或输入它的路径。媒体文件夹一开始是该家谱在 Gramps 中自己的“相对媒体路径的基本路径”，用它旁边的 **选择…** 按钮可以更改。**选择…** 会打开您电脑自己的文件夹对话框，因此只会出现在运行 Gramps Connect Desktop 的那台电脑上。在 Linux 上它需要 `zenity` 或 `kdialog`，大多数桌面环境已经自带；没有它们时，请输入路径。在执行任何操作之前，对话框会告诉您该家谱有多少媒体文件可以显示。如果找不到媒体文件夹，或家谱没有设置媒体文件夹，您仍然可以使用这棵家谱；它的照片和文档只是显示为缺失。点击 **使用这棵家谱**，然后像选择其他家谱一样选择它。在列表中，以这种方式使用的家谱带有 **Gramps** 标签。
+
+同一时间只能有一个程序修改家谱。Gramps 打开家谱时会将其锁定，Gramps Connect 会在顶部显示 **只读：已被 Gramps 锁定**，此时在这里无法修改任何内容。在 Gramps 中关闭这棵家谱（或退出 Gramps），即可在 Gramps Connect 中重新进行修改。
+
+有时锁会残留下来：当 Gramps 或某个脚本在没有关闭家谱的情况下停止运行时。Gramps Connect 无法把这种情况与 Gramps 确实打开着家谱区分开来，因此这样的家谱在 **从 Gramps…** 列表中会一直显示为 **已锁定**，使用时也是只读的。在 Gramps 中打开再关闭这棵家谱即可解除锁定。站点管理员也可以点击 **解锁…**（在列表中，或点击顶部的只读标签），它会说明是谁、在什么时候锁定了这棵家谱，并先询问确认，就像 Gramps 自己的“解除锁定”一样。只解锁 Gramps 没有在使用的家谱：否则两个程序可能同时修改它。
+
+当您在 Gramps 中修改家谱时，Gramps Connect 会在 Gramps 关闭它后察觉到，更新自己的搜索，并提示重新加载，以便您看到这些更改。在 Gramps 中所做的更改不会出现在 Gramps Connect 的 **历史** 中，也无法在那里撤销；请使用 Gramps 自己的撤销功能。
+
+家谱必须以 SQLite（Gramps 6 的默认格式）存储，并且由 Gramps Connect 所使用的同一版本 Gramps（6.0）创建。Gramps Connect 从不升级您的家谱。如果 Gramps 之后升级了它，例如在您安装了更新版本的 Gramps 之后，Gramps Connect 会显示 **无法打开这棵家谱** 并说明原因，而您仍可以在 Gramps 中继续使用它。
+
+当照片和其他文件在 Gramps 中的路径是相对于媒体文件夹的路径时（例如 `photos\grandma.jpg`），它们就会显示出来。以完整路径保存的文件（`D:\media\grandma.jpg`）以及位于媒体文件夹之外的文件会显示为缺失。Gramps Connect 不会更改您的路径。如果您希望这些文件显示出来，Gramps 的 **工具 → 实用程序 → 媒体管理器 → 从绝对路径转换到相对路径** 会改写媒体文件夹内的完整路径；它只更改家谱中保存的路径，不会移动任何文件。
+
+Gramps Connect 会添加一些自己的文件：家谱文件夹中的 `undo.db`（它的历史），以及您在 Gramps Connect 中添加的照片（放在媒体文件夹中）。Gramps 会忽略这两者。同一对话框中的 **停止使用…** 会把这棵家谱从 Gramps Connect 中移除，并让每个文件保持原样。如果家谱文件夹位于未连接的驱动器上，应用仍会启动，该家谱会显示为不可用，直到驱动器重新连接。
+
 ### 把家谱的媒体放在别处 <a id="keeping-a-trees-media-somewhere-else"></a>
 
 就像 Gramps 桌面版的“相对路径的基础路径”一样，每棵家谱都可以使用电脑上任意位置的自己的媒体文件夹，例如 Gramps 桌面版已经为该家谱使用的文件夹。把 `.gramps-connect-desktop/media/` 中该家谱的文件夹替换为指向您想要的文件夹的链接：
@@ -101,6 +119,10 @@ GRAMPSWEB_DEFAULT_FROM_EMAIL=you@gmail.com \
 ```bash
 ./gramps-connect-desktop --browser
 ```
+
+### 把应用的数据放在别处 <a id="keeping-the-apps-data-somewhere-else"></a>
+
+gramps-connect-desktop 保存的所有内容都位于您主文件夹中的 `.gramps-connect-desktop`。若要把它放在别处，例如在不碰自己数据的情况下试用新版本，请在启动应用之前把 `GRAMPS_CONNECT_DESKTOP_DIR` 设为另一个文件夹：`GRAMPS_CONNECT_DESKTOP_DIR=~/gc-test gramps-connect-desktop`。文件夹对话框以及对 Gramps 桌面版家谱的查找仍然使用您的主文件夹。
 
 ### 选择端口，或从另一台电脑访问 <a id="choosing-the-port-or-reaching-it-from-another-computer"></a>
 

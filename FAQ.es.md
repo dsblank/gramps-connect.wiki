@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 81f9ebc35755 -->
+<!-- translated-from-sha: 3e62b2d5e314 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Français](FAQ.fr) · [Nederlands](FAQ.nl) · [简体中文](FAQ.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -11,7 +11,9 @@ gramps-connect-desktop es la versión independiente (véase
 [Instalación](Installing.es)). Un solo archivo empaqueta el frontend de
 [`app/`](Architecture.es) y el backend de `gramps-web-api` junto con SQLite,
 se ejecuta por completo en su propio equipo y solo escucha en
-`127.0.0.1`: no es accesible en absoluto a través de una red, y siempre
+`127.0.0.1` de forma predeterminada: no es accesible a través de una red
+salvo que lo inicie con `--host` (consulte
+[Instalación](Installing.es#choosing-the-port-or-reaching-it-from-another-computer)), y siempre
 tiene exactamente un usuario fijo (`admin`/`admin`). Sirve para probar
 Gramps Connect en su propio equipo, no para compartir un árbol con nadie
 más.
@@ -37,7 +39,7 @@ Desktop en el uso diario.
 
 ## ¿Se enviarán a algún sitio mis datos o lo que haga en gramps-connect-desktop? <a id="will-my-data-or-anything-i-do-in-gramps-connect-desktop-get-sent-anywhere"></a>
 
-No. Solo escucha en `127.0.0.1`, la telemetría está desactivada y todo lo
+No. De forma predeterminada solo escucha en `127.0.0.1`, la telemetría está desactivada y todo lo
 que guarda está en `~/.gramps-connect-desktop` en su propio equipo. La
 única excepción opcional es el correo electrónico saliente
 (restablecimiento de contraseña, etc.), véase
@@ -46,7 +48,12 @@ a menos que lo configure deliberadamente.
 
 ## ¿Puedo importar mi árbol genealógico real en gramps-connect-desktop? <a id="can-i-import-my-real-family-tree-into-gramps-connect-desktop"></a>
 
-Sí: Árboles genealógicos → Importar... acepta un archivo Gramps XML
+Si está en Gramps 6.0, no hace falta importarlo: Gramps Connect Desktop
+puede usar los propios archivos del árbol tal cual, de modo que Gramps y
+Gramps Connect lo comparten. Consulte
+[Usar un árbol genealógico de Gramps de escritorio](Installing.es#using-a-family-tree-from-desktop-gramps).
+
+Si no, Árboles genealógicos → Importar... acepta un archivo Gramps XML
 (`.gramps`) o GEDCOM (`.ged`), igual que el despliegue real. Su paso de
 vista previa enumera lo que contiene el archivo y, si el importador tuvo
 problemas con algo (lo más habitual, líneas GEDCOM que no entiende),
@@ -72,6 +79,29 @@ herramienta que siga en desarrollo activo.
 No: `~/.gramps-connect-desktop` está separado del ejecutable de la
 aplicación, así que instalar una versión más nueva reutiliza lo que ya
 haya allí. Borre usted mismo esa carpeta si quiere empezar de cero.
+
+## ¿Qué debo copiar como respaldo con gramps-connect-desktop? <a id="what-should-i-back-up-with-gramps-connect-desktop"></a>
+
+Dos cosas, igual que los usuarios de Gramps de escritorio respaldan su
+base de datos más `custom_filters.xml` y los archivos `.ini`:
+
+1. **La carpeta `~/.gramps-connect-desktop`**, copiada con la aplicación
+   cerrada. Contiene sus árboles, medios, cuentas de usuario y las
+   preferencias propias de cada árbol (formatos de fecha y de lugar,
+   plantillas de citas). Sus filtros guardados y reglas personalizadas se
+   guardan con los medios, así que también están en ella.
+2. **Sus preferencias**, desde Preferencias → General → **Descargar
+   preferencias**. El esquema de colores, el idioma, la disposición de
+   las columnas, la posición de las ventanas, los sitios de búsqueda y
+   similares los guarda su navegador, que en Linux no forma parte de esa
+   carpeta, así que la copia de la carpeta sola puede no incluirlos.
+   **Cargar preferencias…** en el mismo lugar los restaura.
+
+Aparte, **Árboles genealógicos → Crear copia de seguridad…** crea un
+archivo `.gramps` del árbol para **Restaurar desde copia de seguridad** o
+para Gramps de escritorio. Consulte
+[Copias de seguridad](Administration-and-Settings.es#backups) para saber
+qué cubre cada una.
 
 ## ¿Puede gramps-web (el otro frontend web de Gramps) usar el mismo backend? <a id="can-gramps-web-the-other-gramps-web-frontend-run-against-the-same-backend"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 81f9ebc35755 -->
+<!-- translated-from-sha: 3e62b2d5e314 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Español](FAQ.es) · [Nederlands](FAQ.nl) · [简体中文](FAQ.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -11,7 +11,9 @@ gramps-connect-desktop est la version autonome (voir
 [Installation](Installing.fr)). Un seul fichier regroupe le frontend de
 [`app/`](Architecture.fr) et le backend de `gramps-web-api` avec SQLite,
 s'exécute entièrement sur votre propre machine, et n'écoute que sur
-`127.0.0.1` — rien n'est accessible via un réseau, et il a toujours
+`127.0.0.1` par défaut — rien n'est accessible via un réseau, sauf si
+vous le lancez avec `--host` (voir
+[Installation](Installing.fr#choosing-the-port-or-reaching-it-from-another-computer)), et il a toujours
 exactement un utilisateur fixé en dur (`admin`/`admin`). C'est fait
 pour essayer Gramps Connect sur votre propre machine, pas pour partager
 un arbre avec quelqu'un d'autre.
@@ -40,7 +42,7 @@ finalement rivaliser avec Desktop pour un usage quotidien.
 
 ## Mes données ou tout ce que je fais dans gramps-connect-desktop sont-elles envoyées quelque part ? <a id="will-my-data-or-anything-i-do-in-gramps-connect-desktop-get-sent-anywhere"></a>
 
-Non. Il n'écoute que sur `127.0.0.1`, la télémétrie est désactivée, et
+Non. Par défaut, il n'écoute que sur `127.0.0.1`, la télémétrie est désactivée, et
 tout ce qu'il stocke réside dans `~/.gramps-connect-desktop` sur votre
 propre machine. La seule exception, à activation volontaire, est
 l'e-mail sortant (réinitialisation de mot de passe, etc.) — voir
@@ -49,7 +51,12 @@ désactivé sauf à le configurer délibérément.
 
 ## Puis-je importer mon véritable arbre familial dans gramps-connect-desktop ? <a id="can-i-import-my-real-family-tree-into-gramps-connect-desktop"></a>
 
-Oui — Arbres généalogiques → Importer… accepte un fichier Gramps XML
+S'il est dans Gramps 6.0, vous n'avez pas besoin de l'importer : Gramps
+Connect Desktop peut utiliser les propres fichiers de l'arbre tels quels,
+si bien que Gramps et Gramps Connect le partagent. Voir
+[Utiliser un arbre familial de Gramps bureau](Installing.fr#using-a-family-tree-from-desktop-gramps).
+
+Sinon, Arbres généalogiques → Importer… accepte un fichier Gramps XML
 (`.gramps`) ou GEDCOM (`.ged`), comme le vrai déploiement. Son étape
 d'aperçu liste ce que contient le fichier et, si l'importateur a eu du
 mal avec une partie (le plus souvent des lignes GEDCOM qu'il ne comprend
@@ -77,6 +84,30 @@ actif.
 Non — `~/.gramps-connect-desktop` est séparé du binaire de
 l'application, installer une version plus récente réutilise donc ce
 qui est déjà là. Supprimer ce dossier vous-même pour repartir de zéro.
+
+## Que dois-je sauvegarder avec gramps-connect-desktop ? <a id="what-should-i-back-up-with-gramps-connect-desktop"></a>
+
+Deux choses, un peu comme les utilisateurs de Gramps bureau sauvegardent
+leur base de données plus `custom_filters.xml` et les fichiers `.ini` :
+
+1. **Le dossier `~/.gramps-connect-desktop`**, copié pendant que
+   l'application est fermée. Il contient vos arbres, médias, comptes
+   utilisateurs et les préférences propres à chaque arbre (formats de date
+   et de lieu, modèles de citation). Vos filtres enregistrés et règles
+   personnalisées sont stockés avec les médias, ils s'y trouvent donc
+   aussi.
+2. **Vos préférences**, depuis Préférences → Général → **Télécharger les
+   préférences**. Le jeu de couleurs, la langue, la disposition des
+   colonnes, la position des fenêtres, les sites de recherche et
+   d'autres réglages sont gardés par votre navigateur, qui sous Linux ne
+   fait pas partie de ce dossier ; la copie du dossier seule peut donc
+   les manquer. **Charger les préférences…**, au même endroit, les
+   remet en place.
+
+Par ailleurs, **Arbres familiaux → Faire une sauvegarde…** crée un
+fichier `.gramps` de l'arbre pour **Restaurer depuis une sauvegarde** ou
+pour Gramps bureau. Voir [Sauvegardes](Administration-and-Settings.fr#backups)
+pour ce que couvre chacune.
 
 ## gramps-web (l'autre frontend web de Gramps) peut-il tourner contre le même backend ? <a id="can-gramps-web-the-other-gramps-web-frontend-run-against-the-same-backend"></a>
 

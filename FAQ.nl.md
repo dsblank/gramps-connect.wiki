@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 81f9ebc35755 -->
+<!-- translated-from-sha: 3e62b2d5e314 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Español](FAQ.es) · [Français](FAQ.fr) · [简体中文](FAQ.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -10,8 +10,9 @@
 gramps-connect-desktop is de zelfstandige versie (zie [Installeren](Installing.nl)).
 Eén bestand bundelt de frontend van [`app/`](Architecture.nl) en de backend
 van `gramps-web-api` samen met SQLite, draait volledig op uw eigen
-computer en luistert alleen op `127.0.0.1` — niets ervan is via een
-netwerk bereikbaar, en er is altijd precies één hardgecodeerde gebruiker
+computer en luistert standaard alleen op `127.0.0.1` — niets ervan is
+via een netwerk bereikbaar, tenzij u het start met `--host` (zie
+[Installeren](Installing.nl#choosing-the-port-or-reaching-it-from-another-computer)), en er is altijd precies één hardgecodeerde gebruiker
 (`admin`/`admin`). Het is bedoeld om Gramps Connect op uw eigen computer
 uit te proberen, niet om een stamboom met iemand anders te delen.
 
@@ -37,7 +38,7 @@ evenaren voor dagelijks gebruik.
 
 ## Worden mijn gegevens of iets wat ik in gramps-connect-desktop doe ergens naartoe gestuurd? <a id="will-my-data-or-anything-i-do-in-gramps-connect-desktop-get-sent-anywhere"></a>
 
-Nee. Het luistert alleen op `127.0.0.1`, telemetrie is uitgeschakeld en
+Nee. Standaard luistert het alleen op `127.0.0.1`, telemetrie is uitgeschakeld en
 alles wat het opslaat staat in `~/.gramps-connect-desktop` op uw eigen
 computer. De enige uitzondering waarvoor u zelf moet kiezen is uitgaande
 e-mail (wachtwoord opnieuw instellen enz.) — zie
@@ -46,7 +47,12 @@ tenzij u die bewust instelt.
 
 ## Kan ik mijn echte stamboom in gramps-connect-desktop importeren? <a id="can-i-import-my-real-family-tree-into-gramps-connect-desktop"></a>
 
-Ja — Stambomen → Importeren... accepteert een Gramps XML-bestand
+Als hij in Gramps 6.0 staat, hoeft u hem niet te importeren: Gramps
+Connect Desktop kan de eigen bestanden van de stamboom rechtstreeks
+gebruiken, zodat Gramps en Gramps Connect hem delen. Zie
+[Een stamboom uit Gramps desktop gebruiken](Installing.nl#using-a-family-tree-from-desktop-gramps).
+
+Anders accepteert Stambomen → Importeren... een Gramps XML-bestand
 (`.gramps`) of een GEDCOM-bestand (`.ged`), net als de echte installatie.
 De voorbeeldstap toont wat het bestand bevat en, als de importeur ergens
 moeite mee had (meestal GEDCOM-regels die hij niet begrijpt), dat
@@ -71,6 +77,27 @@ zou moeten doen.
 Nee — `~/.gramps-connect-desktop` staat los van het programmabestand van
 de app, dus een nieuwere versie installeren hergebruikt wat er al staat.
 Verwijder die map zelf als u met een schone lei wilt beginnen.
+
+## Wat moet ik back-uppen bij gramps-connect-desktop? <a id="what-should-i-back-up-with-gramps-connect-desktop"></a>
+
+Twee dingen, ongeveer zoals gebruikers van Gramps desktop hun database
+plus `custom_filters.xml` en `.ini`-bestanden back-uppen:
+
+1. **De map `~/.gramps-connect-desktop`**, gekopieerd terwijl de app
+   gesloten is. Daarin staan uw stambomen, media, gebruikersaccounts en
+   de eigen voorkeuren van elke stamboom (datum- en plaatsnotatie,
+   bronvermeldingssjablonen). Uw opgeslagen filters en eigen regels
+   worden bij de media bewaard, dus die zitten er ook in.
+2. **Uw voorkeuren**, via Voorkeuren → Algemeen → **Instellingen
+   downloaden**. Kleurenschema, taal, kolomindeling, vensterposities,
+   zoeksites en dergelijke bewaart uw browser, en die hoort onder Linux
+   niet bij die map, dus alleen een kopie van de map kan ze missen.
+   **Instellingen laden…** op dezelfde plek zet ze terug.
+
+Daarnaast maakt **Stambomen → Back-up maken…** een `.gramps`-bestand van
+de stamboom voor **Terugzetten uit back-up** of voor Gramps desktop. Zie
+[Back-ups](Administration-and-Settings.nl#backups) voor wat elk ervan
+omvat.
 
 ## Kan gramps-web (de andere webfrontend voor Gramps) op dezelfde backend draaien? <a id="can-gramps-web-the-other-gramps-web-frontend-run-against-the-same-backend"></a>
 

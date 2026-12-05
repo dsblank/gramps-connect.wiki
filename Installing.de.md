@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 16514efac7f7 -->
+<!-- translated-from-sha: 3a0e7ec83033 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Installing) · [Español](Installing.es) · [Français](Installing.fr) · [Nederlands](Installing.nl) · [简体中文](Installing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -131,6 +131,85 @@ Stammbaums verschoben. Das Terminal gibt eine Zeile aus, die sagt, was
 umgestellt wurde. Das geschieht nur einmal. Wird es unterbrochen, wird es
 beim nächsten Start der App abgeschlossen.
 
+### Einen Stammbaum aus Gramps Desktop verwenden <a id="using-a-family-tree-from-desktop-gramps"></a>
+
+Wenn Sie Ihren Stammbaum bereits in Gramps 6.0 führen, kann Gramps
+Connect Desktop ihn so verwenden, wie er ist: dieselbe Datenbank und
+derselbe Medienordner, ohne Export, Import oder Kopie. Was Sie in einem
+der beiden Programme ändern, steht auch im anderen.
+
+Melden Sie sich als `admin` an, öffnen Sie **Stammbäume → Stammbäume
+verwalten…** und klicken Sie auf **Aus Gramps…**. Die Liste zeigt die
+Stammbäume, die Gramps an seinem üblichen Ort aufbewahrt. Für einen
+Stammbaum, der woanders liegt, klicken Sie neben **Stammbaumordner** auf
+**Auswählen…** und wählen den Ordner, in dem Gramps ihn aufbewahrt (den
+Ordner mit `sqlite.db`), oder tippen seinen Pfad ein. Als Medienordner
+wird zunächst der eigene „Basispfad für relative Medienpfade“ des
+Stammbaums aus Gramps eingetragen; die eigene **Auswählen…**-Schaltfläche
+ändert ihn. **Auswählen…** öffnet den Ordnerdialog Ihres Rechners und
+erscheint deshalb nur auf dem Rechner, auf dem Gramps Connect Desktop
+läuft. Unter Linux braucht es dafür `zenity` oder `kdialog`, die die
+meisten Desktops schon mitbringen; ohne sie tippen Sie den Pfad ein.
+Bevor irgendetwas geschieht, sagt der Dialog, wie viele Mediendateien des
+Stammbaums angezeigt werden können. Ist der Medienordner nicht zu finden
+oder hat der Stammbaum keinen, können Sie den Stammbaum trotzdem
+verwenden; seine Fotos und Dokumente erscheinen dann nur als fehlend.
+Klicken Sie auf **Diesen Stammbaum verwenden** und wählen Sie ihn dann wie
+jeden anderen Stammbaum aus. In der Liste kennzeichnet ein Etikett
+**Gramps** die so verwendeten Stammbäume.
+
+Nur ein Programm kann den Stammbaum gleichzeitig ändern. Solange Gramps
+den Stammbaum geöffnet hat, sperrt es ihn, und Gramps Connect zeigt oben
+**Nur lesen: von Gramps gesperrt**; dort lässt sich dann nichts ändern.
+Schließen Sie den Stammbaum in Gramps (oder beenden Sie Gramps), um in
+Gramps Connect wieder Änderungen vorzunehmen.
+
+Manchmal bleibt eine Sperre zurück: wenn Gramps oder ein Skript beendet
+wurde, ohne den Stammbaum zu schließen. Gramps Connect kann das nicht davon
+unterscheiden, dass Gramps ihn wirklich geöffnet hat; ein solcher
+Stammbaum bleibt daher in der Liste **Aus Gramps…** **Gesperrt** und im
+Gebrauch schreibgeschützt. Den Stammbaum in Gramps einmal zu öffnen und
+wieder zu schließen hebt die Sperre auf. Der Site-Administrator kann auch
+auf **Entsperren…** klicken (in der Liste oder auf dem Nur-lesen-Etikett
+oben); das sagt, wer den Stammbaum wann gesperrt hat, und fragt vorher
+nach, wie das eigene „Sperre aufheben“ von Gramps. Entsperren Sie nur einen
+Stammbaum, den Gramps nicht benutzt: sonst könnten beide Programme ihn
+gleichzeitig ändern.
+
+Wenn Sie den Stammbaum in Gramps ändern, bemerkt Gramps Connect das,
+sobald Gramps ihn schließt, bringt seine Suche auf den neuesten Stand und
+bietet an, neu zu laden, damit Sie die Änderungen sehen. In Gramps
+vorgenommene Änderungen erscheinen nicht im **Verlauf** von Gramps
+Connect und lassen sich dort nicht rückgängig machen; dafür gibt es das
+eigene Rückgängig von Gramps.
+
+Der Stammbaum muss in SQLite gespeichert sein, dem Standard von Gramps 6,
+und von derselben Gramps-Version angelegt worden sein, die Gramps Connect
+verwendet (6.0). Gramps Connect aktualisiert Ihren Stammbaum nie. Wenn
+Gramps ihn später aktualisiert, zum Beispiel nachdem Sie ein neueres
+Gramps installiert haben, zeigt Gramps Connect **Dieser Stammbaum kann
+nicht geöffnet werden** und sagt warum, und in Gramps können Sie ihn
+weiter verwenden.
+
+Fotos und andere Dateien erscheinen, wenn ihr Pfad in Gramps relativ zum
+Medienordner ist, etwa `photos\grandma.jpg`. Dateien, die mit einem
+vollständigen Pfad gespeichert sind (`D:\media\grandma.jpg`), und Dateien
+außerhalb des Medienordners erscheinen als fehlend. Gramps Connect ändert
+Ihre Pfade nicht. Wenn diese Dateien erscheinen sollen, schreibt
+**Werkzeuge → Dienstprogramme → Medienverwaltung → Pfade von absolut in
+relativ umwandeln** in Gramps vollständige Pfade innerhalb des
+Medienordners um; es ändert nur die im Stammbaum gespeicherten Pfade und
+verschiebt keine Dateien.
+
+Gramps Connect legt ein paar eigene Dateien an: `undo.db` im Ordner des
+Stammbaums (sein Verlauf) und alle Fotos, die Sie in Gramps Connect
+hinzufügen, im Medienordner. Gramps ignoriert beides. **Nicht mehr
+verwenden…** im selben Dialog entfernt den Stammbaum aus Gramps Connect
+und lässt jede Datei genau so, wie sie ist. Liegt der Ordner des
+Stammbaums auf einem Laufwerk, das nicht angeschlossen ist, startet die
+App trotzdem, und der Stammbaum wird als nicht verfügbar angezeigt, bis
+das Laufwerk wieder da ist.
+
 ### Die Medien eines Stammbaums woanders aufbewahren <a id="keeping-a-trees-media-somewhere-else"></a>
 
 Wie beim „Basispfad für relative Medienpfade“ von Gramps Desktop kann
@@ -218,6 +297,17 @@ ausschließen möchte, wenn etwas seltsam aussieht:
 ```bash
 ./gramps-connect-desktop --browser
 ```
+
+### Die Daten der App woanders aufbewahren <a id="keeping-the-apps-data-somewhere-else"></a>
+
+Alles, was gramps-connect-desktop speichert, liegt in
+`.gramps-connect-desktop` in Ihrem persönlichen Ordner. Um es woanders
+aufzubewahren, zum Beispiel um eine neue Version auszuprobieren, ohne Ihre
+eigenen Daten anzurühren, setzen Sie vor dem Start der App
+`GRAMPS_CONNECT_DESKTOP_DIR` auf einen anderen Ordner:
+`GRAMPS_CONNECT_DESKTOP_DIR=~/gc-test gramps-connect-desktop`.
+Ordnerdialoge und die Suche nach den Stammbäumen von Gramps Desktop
+verwenden weiterhin Ihren persönlichen Ordner.
 
 ### Den Port wählen oder von einem anderen Rechner zugreifen <a id="choosing-the-port-or-reaching-it-from-another-computer"></a>
 

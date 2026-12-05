@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 16514efac7f7 -->
+<!-- translated-from-sha: 3a0e7ec83033 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Installing) · [Deutsch](Installing.de) · [Español](Installing.es) · [Français](Installing.fr) · [简体中文](Installing.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -125,6 +125,82 @@ verplaatst. De terminal toont één regel met wat er is omgezet. Dit
 gebeurt maar één keer. Wordt het onderbroken, dan wordt het afgemaakt
 wanneer u de app de volgende keer start.
 
+### Een stamboom uit Gramps desktop gebruiken <a id="using-a-family-tree-from-desktop-gramps"></a>
+
+Als u uw stamboom al in Gramps 6.0 bijhoudt, kan Gramps Connect Desktop
+hem gebruiken zoals hij is: dezelfde database en dezelfde mediamap,
+zonder iets te exporteren, importeren of kopiëren. Wat u in het ene
+programma verandert, staat ook in het andere.
+
+Meld u aan als `admin`, open **Stambomen → Stambomen beheren…** en klik
+op **Uit Gramps…**. De lijst toont de stambomen die Gramps op zijn
+gebruikelijke plek bewaart. Voor een stamboom die ergens anders staat,
+klikt u op **Kiezen…** naast **Map van de stamboom** en kiest u de map
+waarin Gramps hem bewaart (de map met `sqlite.db`), of typt u het pad.
+De mediamap is eerst het eigen "Basispad voor relatieve mediapaden" van
+de stamboom in Gramps, en de eigen knop **Kiezen…** ernaast verandert
+hem. **Kiezen…** opent het mapvenster van uw computer en verschijnt
+daarom alleen op de computer waarop Gramps Connect Desktop draait. Onder
+Linux is daarvoor `zenity` of `kdialog` nodig, die de meeste desktops al
+hebben; zonder die programma's typt u het pad. Voordat er iets gebeurt,
+vertelt het venster hoeveel mediabestanden van de stamboom getoond
+kunnen worden. Is de mediamap niet te vinden, of heeft de stamboom er
+geen, dan kunt u de stamboom toch gebruiken; de foto's en documenten
+worden dan gewoon als ontbrekend getoond. Klik op **Deze stamboom
+gebruiken** en selecteer hem daarna zoals elke andere stamboom. In de
+lijst markeert een label **Gramps** de stambomen die zo worden gebruikt.
+
+Maar één programma tegelijk kan de stamboom wijzigen. Zolang Gramps de
+stamboom open heeft, vergrendelt het hem, en toont Gramps Connect
+bovenaan **Alleen-lezen: vergrendeld door Gramps**; daar kan dan niets
+worden gewijzigd. Sluit de stamboom in Gramps (of sluit Gramps af) om in
+Gramps Connect weer wijzigingen te kunnen maken.
+
+Soms blijft een vergrendeling achter: wanneer Gramps, of een script,
+stopte zonder de stamboom te sluiten. Gramps Connect kan dat niet
+onderscheiden van een stamboom die Gramps echt open heeft, dus zo'n
+stamboom blijft **Vergrendeld** in de lijst **Uit Gramps…** en
+alleen-lezen bij gebruik. De stamboom in Gramps openen en weer sluiten
+heft de vergrendeling op. De sitebeheerder kan ook op **Ontgrendelen…**
+klikken (in de lijst, of op het alleen-lezen-label bovenaan); dat zegt
+wie de stamboom wanneer heeft vergrendeld en vraagt eerst om
+bevestiging, net als "Vergrendeling opheffen" in Gramps zelf. Ontgrendel
+alleen een stamboom die Gramps niet gebruikt: anders zouden beide
+programma's hem tegelijk kunnen wijzigen.
+
+Wanneer u de stamboom in Gramps wijzigt, merkt Gramps Connect dat zodra
+Gramps hem sluit, werkt het zijn zoekfunctie bij en biedt het aan om
+opnieuw te laden zodat u de wijzigingen ziet. Wijzigingen die in Gramps
+zijn gemaakt verschijnen niet in de **Geschiedenis** van Gramps Connect
+en kunnen daar niet ongedaan worden gemaakt; gebruik daarvoor Ongedaan
+maken in Gramps zelf.
+
+De stamboom moet in SQLite zijn opgeslagen, de standaard van Gramps 6,
+en gemaakt zijn door dezelfde versie van Gramps die Gramps Connect
+gebruikt (6.0). Gramps Connect werkt uw stamboom nooit bij naar een
+nieuwere versie. Als Gramps hem later bijwerkt, bijvoorbeeld nadat u een
+nieuwere Gramps hebt geïnstalleerd, toont Gramps Connect **Deze stamboom
+kan niet worden geopend** en zegt het waarom, en in Gramps kunt u hem
+gewoon blijven gebruiken.
+
+Foto's en andere bestanden verschijnen wanneer hun pad in Gramps relatief
+is ten opzichte van de mediamap, zoals `photos\grandma.jpg`. Bestanden die
+met een volledig pad zijn opgeslagen (`D:\media\grandma.jpg`), en
+bestanden buiten de mediamap, worden als ontbrekend getoond. Gramps
+Connect verandert uw paden niet. Wilt u dat die bestanden verschijnen,
+dan herschrijft **Hulpmiddelen → Gereedschap → Mediabeheer → Paden van
+absoluut naar relatief omzetten** in Gramps de volledige paden binnen de
+mediamap; het verandert alleen de paden die in de stamboom zijn
+opgeslagen en verplaatst geen bestanden.
+
+Gramps Connect voegt een paar eigen bestanden toe: `undo.db` in de map
+van de stamboom (zijn Geschiedenis), en de foto's die u in Gramps
+Connect toevoegt, in de mediamap. Gramps negeert beide. **Niet meer
+gebruiken…** in hetzelfde venster haalt de stamboom uit Gramps Connect
+weg en laat elk bestand precies zoals het is. Staat de map van de
+stamboom op een schijf die niet is aangesloten, dan start de app toch en
+wordt de stamboom als niet beschikbaar getoond tot de schijf er weer is.
+
 ### De media van een stamboom ergens anders bewaren <a id="keeping-a-trees-media-somewhere-else"></a>
 
 Net als het "Basispad voor relatieve mediapaden" van Gramps desktop kan
@@ -208,6 +284,17 @@ lijkt:
 ```bash
 ./gramps-connect-desktop --browser
 ```
+
+### De gegevens van de app ergens anders bewaren <a id="keeping-the-apps-data-somewhere-else"></a>
+
+Alles wat gramps-connect-desktop opslaat, staat in
+`.gramps-connect-desktop` in uw persoonlijke map. Om het ergens anders te
+bewaren, bijvoorbeeld om een nieuwe versie uit te proberen zonder uw
+eigen gegevens aan te raken, stelt u `GRAMPS_CONNECT_DESKTOP_DIR` in op
+een andere map voordat u de app start:
+`GRAMPS_CONNECT_DESKTOP_DIR=~/gc-test gramps-connect-desktop`.
+Mapvensters en het zoeken naar de stambomen van Gramps desktop gebruiken
+nog steeds uw persoonlijke map.
 
 ### De poort kiezen, of de app vanaf een andere computer bereiken <a id="choosing-the-port-or-reaching-it-from-another-computer"></a>
 
