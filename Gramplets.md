@@ -70,6 +70,11 @@ The Store is a catalog inside the app: open it from
 **Gramplets → Gramplet Store…**. It has two tabs, **Gramplets** and **View
 Gramplets**. Install, update or remove any entry with a click.
 
+The Store shows each entry's description, not its code. A Gramplet is
+downloaded only when you install or update it, and is checked against the
+Store's listing first, so what's installed is exactly what was published.
+To read a Gramplet's code, install it and open it in the Gramplet editor.
+
 ### After installing
 
 - An installed Gramplet appears straight away in the Gramplets menu,
