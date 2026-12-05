@@ -138,9 +138,20 @@ missing. Click **Use this tree**, then select it like any other tree. In
 the list, a **Gramps** label marks the trees used this way.
 
 Only one program can change the tree at a time. While Gramps has the tree
-open, Gramps Connect shows **Read-only: open in Gramps** at the top and
-nothing can be changed there. Close the tree in Gramps (or quit Gramps)
-to make changes in Gramps Connect again. When you change the tree in
+open, it locks it, and Gramps Connect shows **Read-only: locked by Gramps**
+at the top; nothing can be changed there. Close the tree in Gramps (or quit
+Gramps) to make changes in Gramps Connect again.
+
+Sometimes a lock is left behind: when Gramps, or a script, stopped without
+closing the tree. Gramps Connect can't tell that apart from Gramps really
+having it open, so such a tree stays **Locked** in the **From Gramps…** list
+and read-only in use. Opening and closing the tree in Gramps clears the
+lock. The site administrator can also click **Unlock…** (in the list, or
+on the read-only label at the top), which says who locked the tree and
+when, and asks first, like Gramps' own "break lock". Only unlock a tree
+Gramps isn't using: otherwise both programs could change it at once.
+
+When you change the tree in
 Gramps, Gramps Connect notices once Gramps closes it, brings its search
 up to date, and offers to reload so you see the changes. Changes made in
 Gramps don't appear in Gramps Connect's **History**, and can't be undone
