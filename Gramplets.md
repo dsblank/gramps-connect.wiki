@@ -394,6 +394,33 @@ Gramplet again, or closing its window, ends it.
 For how to write a Gramplet that changes data, see
 [Writing Gramplets](Writing-Gramplets#changing-data-from-code).
 
+## Gramplets with several files
+
+Most Gramplets are a single piece of code, written and changed right in
+the Gramplet editor. A larger one can come as several Python files, the
+way a desktop Gramps add-on is a folder of files. Its code can then
+import its own files by name.
+
+### Adding one
+
+Such a Gramplet is a zip file holding `gramplet.json` (its name, kind,
+views and other settings), `gramplet.py` (the code that runs), and its
+other files. The tree's Owner or a site Admin adds it with
+**Gramplets → Upload Gramplet Zip…**. It's stored in the tree like any
+other Gramplet, so everyone using the tree has it, and nothing is
+downloaded from elsewhere when it runs. Undo it from History like any
+other change.
+
+### Changing one
+
+The Gramplet editor still changes its name, description, views and
+other settings. Its code is shown but can't be changed there: a
+**File** list picks which of its files to look at. To change the code,
+change its files and upload a new zip.
+
+Two Gramplets can both have a file of the same name, such as
+`utils.py`. Each one only sees its own.
+
 ## What Gramplets can't do yet
 
 Gramplets can change and delete records, but can't create new ones yet.
