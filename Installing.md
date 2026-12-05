@@ -131,10 +131,11 @@ for relative media paths" from Gramps, and its own **Choose…** button
 changes it. **Choose…** opens your computer's folder dialog, so it only
 appears on the computer Gramps Connect Desktop runs on. On Linux it needs
 `zenity` or `kdialog`, which most desktops already have; without them, type
-the path. Before
-anything is done, the dialog says how many of the tree's media files can be
-shown. Click **Use this tree**, then select it like any other tree. In the
-list, a **Gramps** label marks the trees used this way.
+the path. Before anything is done, the dialog says how many of the tree's
+media files can be shown. If the media folder can't be found, or the tree
+has none, you can still use the tree; its photos and documents just show as
+missing. Click **Use this tree**, then select it like any other tree. In
+the list, a **Gramps** label marks the trees used this way.
 
 Only one program can change the tree at a time. While Gramps has the tree
 open, Gramps Connect shows **Read-only: open in Gramps** at the top and
