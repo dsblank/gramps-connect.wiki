@@ -487,10 +487,14 @@ the same as for a Gramplet you write in the editor.
 
 ### Changing one
 
-The Gramplet editor still changes its name, description, views and
-other settings. Its code is shown but can't be changed there: a
-**File** list picks which of its files to look at. To change the code,
-change its files and upload a new zip.
+The Gramplet editor changes its name, description, views and other
+settings, and its own code (`gramplet.py`) the same as any Gramplet's:
+edit it, try it with **Dry run**, and save. Saving writes the change
+back into the zip.
+
+A **File** list picks which of its files to look at. The other files are
+shown but can't be changed in the editor. To change one of those, change
+the files and upload a new zip.
 
 Two Gramplets can both have a file of the same name, such as
 `utils.py`. Each one only sees its own.
