@@ -251,6 +251,15 @@ them, so a Gramplet that follows the selection redraws around them.
 Double-clicking a person makes them the root straight away. A click
 anywhere else, or Escape, closes the popup.
 
+### Saving a drawing as an image
+
+A Gramplet's drawing, such as Contextual Family Trees, has an **Export
+image** button (⭳) next to its zoom buttons, the same one the tree and fan
+charts have. It saves the drawing as SVG, PNG, JPEG or PDF.
+
+Choose **Whole chart** to save the entire drawing however it is zoomed or
+panned on screen, or **Current view** to save just what you see.
+
 ### Your own popups and dialogs
 
 A Gramplet can show its own content when a person in its drawing is
