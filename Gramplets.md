@@ -146,7 +146,7 @@ These sit under a list:
 | Attributes / Backlinks / Children / Citations / Coordinates / Events / Gallery / Notes | Desktop-Gramplet-style detail panels for the selected record |
 | Bibliography | Every source behind the selected record (its own citations, its names', events' and families'), as a numbered list in the tree's citation formats, with Copy (see [Bibliographies in your own Gramplets](#bibliographies-in-your-own-gramplets)) |
 | Born In | Lookup by birthplace |
-| Contextual Family Trees | The selected person's family drawn in context, with each couple's own families around them; click a person to move to them. By José Luís Cabral de Moura Borges, whose code it carries (see [Gramplets with several files](#gramplets-with-several-files)) |
+| Contextual Family Trees | The selected person's family drawn in context, with each couple's own families around them; click a person to see their birth, marriages and death, double-click to move to them. By José Luís Cabral de Moura Borges, whose code it carries (see [Gramplets with several files](#gramplets-with-several-files)) |
 | Crossing Relationships | Queries that reach across records: people born and died in the same place, well-sourced people with no notes, families with more than 4 children |
 | GOQL Query | Type a raw GOQL where clause, and pick field expressions as columns |
 | Hello Table | The minimal starting example |
@@ -239,6 +239,40 @@ buttons. Options limit the search to blood relatives (`blood_only=True`),
 to fewer links (`depth`), or to fewer chains (`max_paths`). A path is plain
 data, so a Gramplet can change any card's label first, or build a path of
 its own. See the editor's **Writing a Gramplet** help.
+
+### Clicking a person in a drawing
+
+In a Gramplet's drawing, such as Contextual Family Trees, clicking a
+person opens a small popup beside them. It shows their recorded birth,
+marriages and death, with dates and places, and two buttons: **Edit
+person** opens their editor, and **Make this person the root** selects
+them, so a Gramplet that follows the selection redraws around them.
+
+Double-clicking a person makes them the root straight away. A click
+anywhere else, or Escape, closes the popup.
+
+### Your own popups and dialogs
+
+A Gramplet can show its own content when a person in its drawing is
+clicked. Give the drawing a key, `html(svg, key="chart")`; on the run
+the click starts, that call returns the clicked person's handle instead
+of the app showing its popup.
+
+To show something in a dialog, decorate a function with
+`@st.dialog("Title")`, as in Streamlit. Whatever the function writes
+(`print()`, `html()`, tables, buttons and other controls) appears in a
+dialog when it is called:
+
+```python
+@st.dialog("Person")
+def show(handle):
+    person = sync_db.get_person_from_handle(handle)
+    print(person.get_primary_name().get_name())
+
+clicked = html(svg, key="chart")
+if clicked:
+    show(clicked)
+```
 
 ### Bibliographies in your own Gramplets
 
