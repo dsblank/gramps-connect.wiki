@@ -66,6 +66,11 @@ above, but download `gramps-connect-desktop-macos-intel.zip` instead.
 
 ## Linux (.deb — Debian, Ubuntu, and derivatives)
 
+Needs a Linux release from about 2019 or later: Ubuntu 20.04, Debian 10,
+Linux Mint 20, or newer (more exactly, glibc 2.28 or newer, which you can
+check with `ldd --version`). Older releases such as Ubuntu 18.04 can't run
+it. apt will refuse to install it there (see Troubleshooting).
+
 1. Download the `.deb` file (`gramps-connect-desktop_*_amd64.deb`) from the
    [latest release](https://github.com/dsblank/gramps-connect/releases/latest).
 2. Install it: `sudo apt install ./gramps-connect-desktop_*_amd64.deb`
@@ -81,6 +86,9 @@ above, but download `gramps-connect-desktop-macos-intel.zip` instead.
 5. To uninstall: `sudo apt remove gramps-connect-desktop`.
 
 ## Linux (.rpm — Fedora, RHEL, AlmaLinux, and derivatives)
+
+Needs Fedora 29, RHEL/AlmaLinux/Rocky 8, or newer
+(glibc 2.28 or newer; check with `ldd --version`).
 
 1. Download the `.rpm` file (`gramps-connect-desktop-*.x86_64.rpm`) from the
    [latest release](https://github.com/dsblank/gramps-connect/releases/latest).
@@ -304,6 +312,14 @@ safe place for it. To share a tree properly, see [Deploying](Deploying).
   check** — expected. These packages are built by this repo's own CI, not
   published to a signed distro repository, so installing them from a local
   file always looks this way; it doesn't mean anything is wrong.
+- **apt/dnf says the package needs a newer `libc6` or `glibc`, or the app
+  stops at launch with ``GLIBC_2.28' not found``** — your Linux release
+  is older than the app supports (glibc 2.28, from about 2019: Ubuntu
+  20.04, Debian 10, Fedora 29, RHEL 8). The fix is to upgrade to a newer
+  release of your distribution. Until then, Gramps Connect can still run
+  on a server or in Docker (see [Deploying](Deploying)) and be used from
+  a browser on this computer. Packages from version 1.17.0 and earlier
+  install anyway and only fail when started.
 - **`dnf: command not found` / `rpm: command not found`** — your distro is
   Debian/Ubuntu-based (or otherwise doesn't ship `rpm`), so the `.rpm`
   package is the wrong download. Grab the `.deb` file instead and install
