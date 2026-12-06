@@ -78,6 +78,16 @@ To read a Gramplet's code, install it and open it in the Gramplet editor.
 A Gramplet installed from the Store keeps the name of whoever wrote it,
 shown under its name in the Gramplet editor.
 
+Each entry also shows its license and a link to its homepage, where its
+code lives and problems are reported, when it has them. An entry that
+carries code kept in someone else's repository says which repository,
+and which exact version of it (a commit), so it's clear the code is
+theirs and what was packaged. An entry that needs a newer Gramps Connect
+says so, and can't be installed or updated until you upgrade.
+
+Removing or updating a Gramplet can be undone from History, like any
+other change.
+
 ### After installing
 
 - An installed Gramplet appears straight away in the Gramplets menu,
