@@ -78,8 +78,10 @@ To read a Gramplet's code, install it and open it in the Gramplet editor.
 A Gramplet installed from the Store keeps the name of whoever wrote it,
 shown under its name in the Gramplet editor.
 
-Each entry also shows its license and a link to its homepage, where its
-code lives and problems are reported, when it has them. An entry that
+Each entry also shows its license, a Help link to a page on how to use
+it, and a link to its homepage, where its code lives and problems are
+reported, when it has them. An installed Gramplet with a help page has a
+**?** button, on its tab or in its window's title bar, that opens it. An entry that
 carries code kept in someone else's repository says which repository,
 and which exact version of it (a commit), so it's clear the code is
 theirs and what was packaged. An entry that needs a newer Gramps Connect
