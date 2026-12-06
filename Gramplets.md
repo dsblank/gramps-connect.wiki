@@ -134,6 +134,7 @@ These sit under a list:
 | Attributes / Backlinks / Children / Citations / Coordinates / Events / Gallery / Notes | Desktop-Gramplet-style detail panels for the selected record |
 | Bibliography | Every source behind the selected record (its own citations, its names', events' and families'), as a numbered list in the tree's citation formats, with Copy (see [Bibliographies in your own Gramplets](#bibliographies-in-your-own-gramplets)) |
 | Born In | Lookup by birthplace |
+| Contextual Family Trees | The selected person's family drawn in context, with each couple's own families around them; click a person to move to them. By José Luís Cabral de Moura Borges, whose code it carries (see [Gramplets with several files](#gramplets-with-several-files)) |
 | Crossing Relationships | Queries that reach across records: people born and died in the same place, well-sourced people with no notes, families with more than 4 children |
 | GOQL Query | Type a raw GOQL where clause, and pick field expressions as columns |
 | Hello Table | The minimal starting example |
