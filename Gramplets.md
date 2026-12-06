@@ -75,6 +75,9 @@ downloaded only when you install or update it, and is checked against the
 Store's listing first, so what's installed is exactly what was published.
 To read a Gramplet's code, install it and open it in the Gramplet editor.
 
+A Gramplet installed from the Store keeps the name of whoever wrote it,
+shown under its name in the Gramplet editor.
+
 ### After installing
 
 - An installed Gramplet appears straight away in the Gramplets menu,
