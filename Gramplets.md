@@ -419,6 +419,9 @@ other Gramplet, so everyone using the tree has it, and nothing is
 downloaded from elsewhere when it runs. Undo it from History like any
 other change.
 
+If its `gramplet.json` doesn't name an `author`, you become its author,
+the same as for a Gramplet you write in the editor.
+
 ### Changing one
 
 The Gramplet editor still changes its name, description, views and
