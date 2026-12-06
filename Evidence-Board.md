@@ -90,6 +90,10 @@ any other record to pin its card on the board. The same dialog can create
 a new record (**New person**, **New event**, ...), which goes on the board
 as a draft until you save.
 
+**Add…** uses the tree's search index. If the index hasn't been built yet,
+the dialog says so instead of finding nothing. Owners and administrators get a **Build
+search index** button right there; the search runs again when it's done.
+
 When a card is selected, its sidebar lists the records it leads to (a
 person's parents' family, a photo's people, an event's place). **Pin** puts
 one on the board beside it. **Unpin**, at the top of the sidebar, takes a

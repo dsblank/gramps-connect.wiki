@@ -137,6 +137,12 @@ has none, you can still use the tree; its photos and documents just show as
 missing. Click **Use this tree**, then select it like any other tree. In
 the list, a **Gramps** label marks the trees used this way.
 
+**Use this tree** also builds the tree's search index, which search and the
+Evidence Board's **Add…** need to find anything. On a large tree this takes
+a minute or two. It works even while Gramps has the tree open. A tree you
+started using in an earlier version has no index yet: search and **Add…**
+say so, with a **Build search index** button.
+
 Only one program can change the tree at a time. While Gramps has the tree
 open, it locks it, and Gramps Connect shows **Read-only: locked by Gramps**
 at the top; nothing can be changed there. Close the tree in Gramps (or quit
