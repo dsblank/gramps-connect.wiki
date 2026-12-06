@@ -343,6 +343,22 @@ costs nothing, since no Python is loaded until you open it.
 The first run in a session also loads the in-browser Python runtime, so it
 can take a few seconds. Later runs are quick.
 
+### A bigger view of a View Gramplet
+
+Hover over a View Gramplet's result and click ⤢ to open it in its own
+floating window, the same kind a Gramplet gets: drag it by its title bar,
+resize it from any edge or corner, or maximize it. Your browser remembers its size
+and position.
+
+Minimize it (▾) and it becomes a chip at the bottom of the screen, next to
+any minimized Gramplet windows. Click the chip to bring it back.
+
+The window keeps following the panel: switching tabs shows the new tab's
+result there, and it updates whenever the panel would have.
+You can collapse the panel to give the list its room back and
+keep the result up in the window. Close the window, or click **Show here**
+in the panel, to put the result back in the panel.
+
 ## Gramplets in their own window
 
 A Gramplet (as opposed to a View Gramplet) isn't tied to any list. Pick one
@@ -381,7 +397,7 @@ independently, and they stay open as you move between views.
 
 ### Moving and resizing
 
-Drag a window by its title bar, resize it from its corner, or maximize it
+Drag a window by its title bar, resize it from any edge or corner, or maximize it
 (⤢, or double-click the title). Each Gramplet remembers its window's size
 and position in your browser.
 

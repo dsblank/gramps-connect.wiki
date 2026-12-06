@@ -136,7 +136,7 @@ External Search opens in a floating window, like Conversations and
 Gramplets, rather than a dialog that blocks the page. It stays open while
 you move around the app, so you can keep the person's events and sources
 in view, or look up a different person, while working through the sites.
-Drag it by its title bar, resize it from its corner, and double-click the
+Drag it by its title bar, resize it from any edge or corner, and double-click the
 title to maximize it. Its position and size are remembered.
 
 There is one External Search window. Clicking **External Search** on
@@ -895,7 +895,7 @@ Timeline or Tree.
 The window stays on the two people it was opened for while you move around
 the app, so you can keep the connection in view while you look into the
 people on it. There is one Relationship window: opening it for another
-pair switches it to them. Drag it by its title bar, resize it from its
+pair switches it to them. Drag it by its title bar, resize it from any edge or
 corner, double-click the title to maximize it, or minimize it to a chip
 along the bottom of the screen. Its position and size are remembered.
 
