@@ -22,10 +22,10 @@ just Gramps Connect's own frontend. `SharedPostgreSQL`/PostgreSQL/
 FilterRules/JSON addons, multi-tree support, and compiled translations all
 come from that image already; the only thing `deploy/Dockerfile` adds is
 `app/`'s frontend, layered on top as static files. The trade-off: that
-upstream image is built on `gramps-web-base` (~4.3GB — torch,
-sentence-transformers, opencv, 45 tesseract language packs) with AI extras
-installed unconditionally, since there's no official slim variant to pull
-instead.
+upstream image is ~1.9GB (opencv, AI chat clients, OCR and its language
+packs, ffmpeg), with those extras installed unconditionally, since there's
+no official slim variant to pull instead. For a much smaller setup, see
+[One container for a small server](#one-container-for-a-small-server-tiny-host).
 
 Frontend and backend share one container/origin by default (`gramps_webapi`
 serves the built SPA via `STATIC_PATH` and handles `/api/*` in the same
@@ -62,6 +62,71 @@ docker compose -f deploy/docker-compose.yml --env-file deploy/.env up -d
 
 Point a domain at the host and edit `deploy/Caddyfile` (see [TLS](#tls)
 below) to get a real certificate instead of the self-signed one.
+
+## One container for a small server (tiny-host)
+
+`deploy/Dockerfile.tiny-host` packs all of Gramps Connect into a single
+container with a single volume: no Postgres, Redis or Caddy. It's meant
+for a small server, a NAS or a home-server app store, for one family's
+trees. Trees are stored as SQLite files, as in the desktop app. Imports,
+exports and reports still run in the background with a progress bar, on
+a worker inside the same container.
+
+On a 7,000-person tree it uses about 400 MB of memory, and up to about
+700 MB while a big job runs. For very large trees or many simultaneous
+users, the full five-service stack above is the better choice.
+
+### Starting it
+
+```sh
+cd deploy
+GRAMPSWEB_ADMIN_USER=admin GRAMPSWEB_ADMIN_PASSWORD='choose-one' \
+  docker compose -f docker-compose.tiny-host.yml up -d --build
+```
+
+Then open `http://<server>:5000`, sign in as that admin and create a
+tree. The container serves plain HTTP: before opening it to the internet,
+put an HTTPS proxy in front of it (app stores and NAS systems usually
+provide one). `PUBLIC_URL`, `PUID`/`PGID` and the email settings are
+listed in `deploy/docker-compose.tiny-host.yml`.
+
+### Where your data lives
+
+Everything (trees, user accounts, media files, the search index, the
+background-job queue) is in the volume mounted at `/data`. Back it up by
+stopping the container and copying the volume.
+
+Keep `/data` on a disk in the same machine. SQLite can't lock its files
+reliably on a network share (NFS or SMB), which can damage a tree.
+
+### Moving a tree out
+
+Each tree is a folder under `/data/trees`. Trees are kept in SQLite's
+WAL mode, so that pages keep loading while an import writes. While the
+container runs, recent changes can sit in a separate `sqlite.db-wal`
+file next to the tree, so stop the container before copying a tree
+folder, for example to open it in Gramps on your own computer. Gramps
+opens WAL trees normally. Don't keep such a tree in a cloud-synced
+folder; switch it back with `PRAGMA journal_mode=DELETE` first, or export
+it to a `.gramps` file instead.
+
+### Updating
+
+Rebuild or pull the new image and start the container again. Updating the
+user database happens automatically on start. Jobs that were waiting in
+the queue are kept and run once it's back.
+
+### Limits
+
+Background jobs run one at a time, so a long report makes the next import
+wait. `CELERY_CONCURRENCY=2` lets two run at once, for about 250 MB more
+memory.
+
+This image runs Gramps 6.0.8 with one small change: the SQLite settings
+proposed for Gramps 6.1 in
+[gramps-project/gramps#2613](https://github.com/gramps-project/gramps/pull/2613),
+which let it turn on WAL for every tree. Without those settings it
+behaves like stock Gramps.
 
 ## Example: hosting on a DigitalOcean droplet
 
