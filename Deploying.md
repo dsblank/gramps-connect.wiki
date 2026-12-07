@@ -72,9 +72,18 @@ trees. Trees are stored as SQLite files, as in the desktop app. Imports,
 exports and reports still run in the background with a progress bar, on
 a worker inside the same container.
 
-On a 7,000-person tree it uses about 400 MB of memory, and up to about
-700 MB while a big job runs. For very large trees or many simultaneous
-users, the full five-service stack above is the better choice.
+For very large trees or many simultaneous users, the full five-service
+stack above is the better choice.
+
+### What it needs
+
+- **Memory:** 768 MB at least, 1 GB recommended. With two 7,000-person
+  trees it uses about 400 MB idle and up to about 700 MB while an import
+  runs. With 512 MB, importing a 7,000-person GEDCOM file fails.
+- **Processor:** one core is enough. Jobs ran only 5–10% slower on one
+  core than on two.
+- **Disk:** about 650 MB for the image, plus your data. Two 7,000-person
+  trees with their search index took 320 MB, before any photos.
 
 ### Starting it
 
@@ -121,6 +130,9 @@ the queue are kept and run once it's back.
 Background jobs run one at a time, so a long report makes the next import
 wait. `CELERY_CONCURRENCY=2` lets two run at once, for about 250 MB more
 memory.
+
+If a job runs out of memory, it shows as running for about five minutes
+and then as failed. The tree is left as it was before the job started.
 
 This image runs Gramps 6.0.8 with one small change: the SQLite settings
 proposed for Gramps 6.1 in
