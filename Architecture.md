@@ -28,7 +28,7 @@ again feel instant, even on trees with tens of thousands of people, where
 this kind of searching can otherwise take well over a minute against a
 plain unindexed REST backend.
 
-This is also why the fixed `admin`/`admin` desktop build and a real
+This is also why the desktop build and a real
 server deployment can share the exact same frontend code with no special
 casing: the cache only cares that it's talking to a `gramps-web-api`-shaped
 `/api/`, not who's hosting it.

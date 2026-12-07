@@ -14,8 +14,8 @@ limited preview of anything else.
 It's single-user by design: by default it only listens on `127.0.0.1`, so
 nothing about it is reachable over a network (see
 [Configuration](#choosing-the-port-or-reaching-it-from-another-computer)
-to change that), and it always has exactly one
-hardcoded login, `admin` / `admin`. If you want a whole family logged into
+to change that). The first time it starts, it asks you to create your
+own account (see [Your account](#your-account)). If you want a whole family logged into
 one shared tree, or to see the live-collaboration features in action, see
 [Deploying](Deploying) instead — the standalone build has no one else's
 edits to watch appear.
@@ -41,8 +41,8 @@ wrong.
 3. Windows will likely show a **SmartScreen** warning ("Windows protected
    your PC") because this isn't a signed executable. Click **More info**,
    then **Run anyway**.
-4. A window opens automatically, running the app. Log in as `admin` /
-   `admin`.
+4. A window opens automatically, running the app. The first time, create
+   your account; after that, sign in with it.
 
 ## macOS (Apple Silicon)
 
@@ -56,8 +56,8 @@ For M1/M2/M3/M4 Macs.
    Developer ID and notarized by Apple, so it should open normally with no
    Gatekeeper warning at all. If you see one anyway, see Troubleshooting
    below.
-3. A window opens automatically, running the app. Log in as `admin` /
-   `admin`.
+3. A window opens automatically, running the app. The first time, create
+   your account; after that, sign in with it.
 
 ## macOS (Intel)
 
@@ -82,7 +82,7 @@ it. apt will refuse to install it there (see Troubleshooting).
    your system (common on Linux desktops — many apps depend on them
    already; neither is bundled by this package). If your system doesn't
    have them, it opens in a **browser tab** instead (see Troubleshooting).
-   Log in as `admin` / `admin`.
+   The first time, create your account; after that, sign in with it.
 5. To uninstall: `sudo apt remove gramps-connect-desktop`.
 
 ## Linux (.rpm — Fedora, RHEL, AlmaLinux, and derivatives)
@@ -100,13 +100,32 @@ Needs Fedora 29, RHEL/AlmaLinux/Rocky 8, or newer
 3. Run `gramps-connect-desktop` from a terminal, or find "Gramps Connect
    Desktop" in your applications menu.
 4. This opens in its own **native window** (or falls back to a browser tab)
-   — same as the `.deb` above. Log in as `admin` / `admin`.
+   — same as the `.deb` above. The first time, create your account.
 5. To uninstall: `sudo dnf remove gramps-connect-desktop`.
+
+## Your account
+
+There's no built-in login. The first time the app starts, it shows
+**Create the administrator account**: pick a username and password, and
+give your name and email (the email is for resetting a forgotten
+password). That account is the site administrator of the desktop's tree,
+and you're signed in straight away. After that, the app shows the normal
+sign-in form.
+
+If you started the app with `--host` so other computers can reach it,
+create your account before anyone else opens it: until an account exists,
+whoever opens the app first creates it.
+
+Versions before this one created a fixed `admin` account with the
+password `admin`. Installs that already have it keep it; while it still
+has that password, the terminal says so when the app starts. Change it
+from your user menu → **Profile**, especially if other computers can
+reach the app.
 
 ## More than one tree
 
 The desktop app can hold several family trees, not just the one it
-starts with. Signing in as `admin` makes you the site administrator, so
+starts with. Your account is the site administrator, so
 **Family Trees → Manage Family Trees…** can create more trees, rename
 them, and turn them on or off. Each tree keeps its photos and other media
 in its own folder (`media/<tree ID>/` inside `.gramps-connect-desktop`),
@@ -116,8 +135,8 @@ so trees never see each other's files.
 
 Earlier versions ran with exactly one tree, set up differently. The first
 time a newer version starts, it converts your data folder automatically,
-with nothing for you to do. The `admin` login becomes a site
-administrator of your existing tree, any other accounts you added stay on
+with nothing for you to do. The `admin` login of those versions becomes
+a site administrator of your existing tree, any other accounts you added stay on
 that tree with the same roles, and your media files move into the tree's
 own folder. The terminal prints one line saying what was converted. It
 only does this once. If it gets interrupted, it finishes the next time
@@ -130,7 +149,7 @@ can use it as it is: the same database and the same media folder, with
 nothing exported, imported or copied. Changes you make in either program
 are in the other one too.
 
-Sign in as `admin`, open **Family Trees → Manage Family Trees…** and click
+Sign in as the site administrator, open **Family Trees → Manage Family Trees…** and click
 **From Gramps…**. The list shows the trees Gramps keeps in its usual place.
 For a tree kept somewhere else, click **Choose…** beside **Family tree
 folder** and pick the folder Gramps keeps it in (the one holding

@@ -12,7 +12,7 @@ backend together with SQLite, runs entirely on your own machine, and only
 listens on `127.0.0.1` by default — nothing about it is reachable over a
 network unless you start it with `--host` (see
 [Installing](Installing#choosing-the-port-or-reaching-it-from-another-computer)), and
-it always has exactly one hardcoded user (`admin`/`admin`). It's for trying
+on first start you create its administrator account yourself. It's for trying
 Gramps Connect on your own machine, not for sharing a tree with anyone
 else.
 
