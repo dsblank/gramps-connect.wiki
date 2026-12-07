@@ -317,8 +317,10 @@ its own. If your router gives this computer another name, add it with
 `--allow-host`, for example
 `./gramps-connect-desktop --host 0.0.0.0 --allow-host genealogy.home`.
 
-Anyone who can reach that address can log in, so change the `admin`
-password first (user menu → **Profile**). Only do this on a network you
+Create your account before you do this: until an account exists, whoever
+opens the app first creates it. If you still have the `admin` account of
+earlier versions with its password `admin`, change that password first
+(user menu → **Profile**). Only do this on a network you
 trust. The connection is plain HTTP, and a laptop on public Wi-Fi isn't a
 safe place for it. To share a tree properly, see [Deploying](Deploying).
 
