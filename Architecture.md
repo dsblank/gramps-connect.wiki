@@ -101,19 +101,28 @@ see [Roadmap and Known Limitations](Roadmap).
   story (it's GPL-2.0-or-later code folded into this AGPL-3.0-or-later
   project, the same way gramps-web's own `gcalendar.js` port already
   does).
+- **`packages/story/`** — a git submodule of
+  [gramps-connect-stories](https://github.com/dsblank/gramps-connect-stories):
+  the portable `.story.zip` format for stories (spec, JSON Schema,
+  examples) and the `@gramps-connect/story` package that reads, writes
+  and validates it. Changes to it are committed in that repo, then picked
+  up here by committing the updated submodule pointer. See
+  [Stories and Photos](Stories-and-Photos).
 - **`standalone/`** — the PyInstaller-based build of
   gramps-connect-desktop: a Python launcher (`launcher.py`) that bundles
   `app/`'s built frontend with `gramps-web-api` and SQLite into a single
   native-window (or browser-fallback) app. See [Installing](Installing).
-- **`deploy/`** — the containerized multi-user deployment (`app/` +
-  `gramps-web-api` + Postgres + Caddy + Redis/Celery). See
+- **`deploy/`** — the containerized deployments: the multi-user stack
+  (`app/` + `gramps-web-api` + Postgres + Caddy + Redis/Celery) and
+  tiny-host, everything in one container with SQLite. See
   [Deploying](Deploying).
 - **`gramplet_examples/`** and **`gramplet-store/`** — example Gramplets
   and the source content for the in-app Gramplet Store catalog. See
   [Gramplets](Gramplets).
 
-A root-level npm workspace (`packages/*`, `app`) ties `app/` and
-`packages/gramps-date` together as real workspace dependencies. The fast
+A root-level npm workspace (`packages/*`, `app`) ties `app/`,
+`packages/gramps-date` and `packages/story` together as real workspace
+dependencies. The fast
 `/query/` endpoints `app/` depends on live in `gramps-web-api` itself (a
 separate repo, extended in place, backward compatible) via
 [gramps-object-query-language](https://github.com/dsblank/gramps-object-query-language),
