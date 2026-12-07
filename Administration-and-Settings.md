@@ -524,6 +524,13 @@ to a browser tab. An "Open on GitHub" link still reaches the real wiki page
 for anyone who wants to edit or comment. Help → About's "Read the overview"
 link opens this wiki directly in a new tab.
 
+### Supporting Gramps Connect
+
+**Help → About** ends with a link to the ways to support Gramps Connect's
+development. It opens [How can I support Gramps Connect?](FAQ#how-can-i-support-gramps-connect)
+in a new tab, which lists the current options, so they can change without
+a new version of the app.
+
 ### Where you are in the wiki
 
 The page you're reading is highlighted in the sidebar, however you got
