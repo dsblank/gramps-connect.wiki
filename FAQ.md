@@ -154,10 +154,15 @@ are welcome. See [Development](Development#contributing).
 ## How can I support Gramps Connect?
 
 Gramps Connect is free and open source, and stays that way. If it's
-useful to you or your family, you can help pay for its development
-through [GitHub Sponsors](https://github.com/sponsors/dsblank), with a
-monthly amount or a one-time gift. A GitHub account is needed to give
-there.
+useful to you or your family, you can help pay for its development in
+either of two ways:
+
+- **[Ko-fi](https://ko-fi.com/dsblank)**: a one-time or monthly gift by
+  card or PayPal. No account is needed, so this is the easy one for
+  family members.
+- **[GitHub Sponsors](https://github.com/sponsors/dsblank)**: a monthly
+  amount or a one-time gift, for people who already have a GitHub
+  account.
 
 Telling others about it, reporting problems, and helping translate it
 help too.
