@@ -89,7 +89,18 @@ stack above is the better choice.
 
 ```sh
 cd deploy
-docker compose -f docker-compose.tiny-host.yml up -d --build
+docker compose -f docker-compose.tiny-host.yml up -d
+```
+
+That downloads the ready-made image, `ghcr.io/dsblank/gramps-connect:tiny-host`,
+which runs on ordinary PCs and servers (x86_64) and on 64-bit ARM, such as
+a Raspberry Pi 4 or 5 running a 64-bit system. Without Compose, the same
+thing is:
+
+```sh
+docker run -d --name gramps-connect --restart unless-stopped \
+  -p 5000:5000 -v gramps-connect-data:/data \
+  ghcr.io/dsblank/gramps-connect:tiny-host
 ```
 
 Then open `http://<server>:5000` right away: the first visit asks you to
@@ -122,8 +133,16 @@ it to a `.gramps` file instead.
 
 ### Updating
 
-Rebuild or pull the new image and start the container again. Updating the
-user database happens automatically on start. Jobs that were waiting in
+Pull the new image and start the container again:
+
+```sh
+docker compose -f docker-compose.tiny-host.yml pull
+docker compose -f docker-compose.tiny-host.yml up -d
+```
+
+`tiny-host` is always the latest build. To stay on one version, use its
+own tag instead, such as `tiny-host-1.17.0`. Updating the user database
+happens automatically on start. Jobs that were waiting in
 the queue are kept and run once it's back.
 
 ### Limits
