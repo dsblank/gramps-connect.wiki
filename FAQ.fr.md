@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3e62b2d5e314 -->
+<!-- translated-from-sha: 70712d09598f -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Español](FAQ.es) · [Nederlands](FAQ.nl) · [简体中文](FAQ.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,8 +13,8 @@ gramps-connect-desktop est la version autonome (voir
 s'exécute entièrement sur votre propre machine, et n'écoute que sur
 `127.0.0.1` par défaut — rien n'est accessible via un réseau, sauf si
 vous le lancez avec `--host` (voir
-[Installation](Installing.fr#choosing-the-port-or-reaching-it-from-another-computer)), et il a toujours
-exactement un utilisateur fixé en dur (`admin`/`admin`). C'est fait
+[Installation](Installing.fr#choosing-the-port-or-reaching-it-from-another-computer)), et au premier
+démarrage vous créez vous-même son compte administrateur. C'est fait
 pour essayer Gramps Connect sur votre propre machine, pas pour partager
 un arbre avec quelqu'un d'autre.
 

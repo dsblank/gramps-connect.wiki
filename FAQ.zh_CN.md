@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3e62b2d5e314 -->
+<!-- translated-from-sha: 70712d09598f -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Español](FAQ.es) · [Français](FAQ.fr) · [Nederlands](FAQ.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -7,7 +7,7 @@
 
 ## gramps-connect-desktop 与基于服务器的部署有什么不同？ <a id="how-does-gramps-connect-desktop-differ-from-the-server-based-deployment"></a>
 
-gramps-connect-desktop 是独立版本（见[安装](Installing.zh_CN)）。一个文件把 [`app/`](Architecture.zh_CN) 的前端和 `gramps-web-api` 的后端连同 SQLite 打包在一起，完全在您自己的电脑上运行，并且默认只监听 `127.0.0.1`——除非您用 `--host` 启动它（见[安装](Installing.zh_CN#choosing-the-port-or-reaching-it-from-another-computer)），否则它的任何部分都无法通过网络访问，而且始终只有一个硬编码的用户（`admin`/`admin`）。它用于在自己的电脑上试用 Gramps Connect，而不是与他人共享家谱。
+gramps-connect-desktop 是独立版本（见[安装](Installing.zh_CN)）。一个文件把 [`app/`](Architecture.zh_CN) 的前端和 `gramps-web-api` 的后端连同 SQLite 打包在一起，完全在您自己的电脑上运行，并且默认只监听 `127.0.0.1`——除非您用 `--host` 启动它（见[安装](Installing.zh_CN#choosing-the-port-or-reaching-it-from-another-computer)），否则它的任何部分都无法通过网络访问；首次启动时，由您自己创建它的管理员账号。它用于在自己的电脑上试用 Gramps Connect，而不是与他人共享家谱。
 
 [`deploy/`](Deploying.zh_CN) 才是真正的多用户形态：容器化的 `app/` + `gramps-web-api`，以真正的 Postgres 为后端，前面由 Caddy 提供 TLS，用于真正托管在某处——真实的密钥、真实的域名/证书，以及每人各有登录账号的多个用户。它也是亲眼看到实时协作的唯一方式——独立版在设计上就是单用户的，因此看不到别人的编辑出现。
 

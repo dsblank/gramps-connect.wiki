@@ -1,4 +1,4 @@
-<!-- translated-from-sha: e404deea5e13 -->
+<!-- translated-from-sha: 3bcc63d758e6 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [Français](Deploying.fr) · [Nederlands](Deploying.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -7,7 +7,7 @@
 
 `deploy/` 是 Gramps Connect 真正的多用户形态：容器化的 [`app/`](Architecture.zh_CN) 前端 + `gramps-web-api` 后端，以真正的 Postgres 为后端存储（通过 `SharedPostgreSQL` 插件），前面由 Caddy 提供 TLS，用于真正托管在某处——真实的密钥、真实的域名/证书，以及每人各有登录账号的多个用户。它也是亲眼看到实时协作的唯一方式；[独立桌面版](Installing.zh_CN)在设计上就是单用户的，因此看不到别人的编辑出现。
 
-后端是官方的、未经修改的 `dmstraub/gramps-webapi` 镜像——也就是 `gramps-project/gramps-web-api` 自己的 CI 在每次发布时发布的镜像，`gramps-project/gramps-web` 本身也基于它构建——而不是由本仓库维护的源码构建。这让本部署保持为一个普通的标准 `gramps-web-api` 实例，任何兼容的客户端都可以与之通信，而不仅仅是 Gramps Connect 自己的前端。`SharedPostgreSQL`/PostgreSQL/FilterRules/JSON 插件、多家谱支持和已编译的翻译都已经包含在该镜像中；`deploy/Dockerfile` 唯一添加的就是 `app/` 的前端，以静态文件的形式叠加在上面。代价是：该上游镜像基于 `gramps-web-base` 构建（约 4.3GB——torch、sentence-transformers、opencv、45 个 tesseract 语言包），无条件安装了 AI 附加组件，因为没有可以改用的官方精简版本。
+后端是官方的、未经修改的 `dmstraub/gramps-webapi` 镜像——也就是 `gramps-project/gramps-web-api` 自己的 CI 在每次发布时发布的镜像，`gramps-project/gramps-web` 本身也基于它构建——而不是由本仓库维护的源码构建。这让本部署保持为一个普通的标准 `gramps-web-api` 实例，任何兼容的客户端都可以与之通信，而不仅仅是 Gramps Connect 自己的前端。`SharedPostgreSQL`/PostgreSQL/FilterRules/JSON 插件、多家谱支持和已编译的翻译都已经包含在该镜像中；`deploy/Dockerfile` 唯一添加的就是 `app/` 的前端，以静态文件的形式叠加在上面。代价是：该上游镜像约 1.9GB（opencv、AI 聊天客户端、文字识别（OCR）及其语言包、ffmpeg），这些附加组件被无条件安装，因为没有可以改用的官方精简版本。如需小得多的部署方式，请参阅[小型服务器的单容器部署](#one-container-for-a-small-server-tiny-host)。
 
 前端和后端默认共享一个容器/源（`gramps_webapi` 通过 `STATIC_PATH` 提供构建好的 SPA，并在同一进程中处理 `/api/*`），因此 Gramps Connect 本身不需要任何 CORS 配置——只有在另一个*单独*托管的前端从外部调用时才需要（这种情况下在 `deploy/.env` 中设置 `GRAMPSWEB_CORS_ORIGINS`）。
 
@@ -33,6 +33,49 @@ docker compose -f deploy/docker-compose.yml --env-file deploy/.env up -d
 ```
 
 把一个域名指向该主机，并编辑 `deploy/Caddyfile`（见下文 [TLS](#tls)），即可获得真正的证书来代替自签名证书。
+
+## 小型服务器的单容器部署（tiny-host） <a id="one-container-for-a-small-server-tiny-host"></a>
+
+`deploy/Dockerfile.tiny-host` 把整个 Gramps Connect 打包进一个容器、一个卷：不需要 Postgres、Redis 或 Caddy。它面向小型服务器、NAS 或家用服务器的应用商店，供一个家庭的家谱使用。家谱和桌面版一样以 SQLite 文件保存。导入、导出和报告仍在后台运行并显示进度条，由同一容器内的一个后台进程处理。
+
+对于非常大的家谱或很多人同时使用的情况，上文由五个服务组成的完整部署是更好的选择。
+
+### 需要什么 <a id="what-it-needs"></a>
+
+- **内存：**至少 768 MB，推荐 1 GB。装有两棵各 7,000 人的家谱时，空闲时约占 400 MB，导入期间最多约 700 MB。只有 512 MB 时，导入一个 7,000 人的 GEDCOM 文件会失败。
+- **处理器：**一个核心就够。任务在一个核心上只比两个核心慢 5–10%。
+- **磁盘：**镜像约 650 MB，另加您的数据。两棵各 7,000 人的家谱连同搜索索引共占 320 MB，尚不含任何照片。
+
+### 启动 <a id="starting-it"></a>
+
+```sh
+cd deploy
+docker compose -f docker-compose.tiny-host.yml up -d --build
+```
+
+然后立即打开 `http://<服务器>:5000`：第一次访问会请您创建管理员账号（见[第一个账号](#the-first-account)），之后主页会提示您创建第一棵家谱。该容器提供的是未加密的 HTTP：在向互联网开放之前，请在它前面放一个 HTTPS 代理（应用商店和 NAS 系统通常自带）。`PUBLIC_URL`、`PUID`/`PGID` 和电子邮件设置都列在 `deploy/docker-compose.tiny-host.yml` 中。
+
+### 数据存放在哪里 <a id="where-your-data-lives"></a>
+
+所有内容（家谱、用户账号、媒体文件、搜索索引、后台任务队列）都在挂载于 `/data` 的卷中。备份时，先停止容器，再复制该卷。
+
+请把 `/data` 放在同一台机器的磁盘上。在网络共享（NFS 或 SMB）上，SQLite 无法可靠地锁定文件，这可能损坏家谱。
+
+### 把家谱移出 <a id="moving-a-tree-out"></a>
+
+每棵家谱都是 `/data/trees` 下的一个文件夹。家谱使用 SQLite 的 WAL 模式，这样导入写入数据时页面仍能继续加载。容器运行期间，最近的更改可能保存在家谱旁边一个单独的 `sqlite.db-wal` 文件中，所以在复制家谱文件夹之前（例如要在您自己电脑上的 Gramps 中打开它），请先停止容器。Gramps 可以正常打开 WAL 模式的家谱。不要把这样的家谱放在云同步文件夹中；请先用 `PRAGMA journal_mode=DELETE` 把它改回普通模式，或者改为把它导出成 `.gramps` 文件。
+
+### 更新 <a id="updating"></a>
+
+重新构建或拉取新镜像，然后重新启动容器。用户数据库会在启动时自动更新。在队列中等待的任务会保留下来，等容器恢复运行后执行。
+
+### 限制 <a id="limits"></a>
+
+后台任务一次只运行一个，所以一个耗时很长的报告会让下一次导入等待。设置 `CELERY_CONCURRENCY=2` 可以同时运行两个，代价是多用约 250 MB 内存。
+
+如果某个任务内存不足，它会显示为运行中约五分钟，然后显示为失败。家谱保持任务开始前的样子。
+
+此镜像运行 Gramps 6.0.8，并做了一处小改动：加入了 [gramps-project/gramps#2613](https://github.com/gramps-project/gramps/pull/2613) 为 Gramps 6.1 提议的 SQLite 设置，使它能为每棵家谱启用 WAL。不使用这些设置时，它的行为与未修改的 Gramps 相同。
 
 ## 示例：在 DigitalOcean droplet 上托管 <a id="example-hosting-on-a-digitalocean-droplet"></a>
 
@@ -68,8 +111,8 @@ echo '/swapfile none swap sw 0 0' >> /etc/fstab
 git clone https://github.com/dsblank/gramps-connect /opt/gramps-connect
 cd /opt/gramps-connect/deploy
 cp .env.example .env
-# 编辑 .env：GRAMPSWEB_ADMIN_USER / GRAMPSWEB_ADMIN_PASSWORD、
-# PUBLIC_URL=https://your.domain，以及电子邮件设置（见下文）
+# 编辑 .env：PUBLIC_URL=https://your.domain，以及电子邮件设置
+# （见下文）
 docker compose pull
 docker compose up -d
 ```
@@ -80,9 +123,9 @@ docker compose up -d
 
 按照 [TLS](#tls) 中的说明编辑 `deploy/Caddyfile`：把 `:443 { tls internal ... }` 块替换为一个 `your.domain { ... }` 块，其中包含 `import ratelimit.caddy` 和 `reverse_proxy app:5000`（各占一行），并删除 `:80` 块，然后再次运行 `docker compose up -d`。Caddy 会自行申请并续期 Let's Encrypt 证书。
 
-### 6. 创建第一棵家谱 <a id="6-create-the-first-tree"></a>
+### 6. 创建您的账号和第一棵家谱 <a id="6-create-your-account-and-the-first-tree"></a>
 
-按照下文的[首次设置](#first-time-setup-the-seeded-admin)和[导入数据](#importing-data-eg-examplegramps-with-media)操作，用 `https://your.domain` 代替 `https://localhost`。
+打开 `https://your.domain` 并创建管理员账号（见[第一个账号](#the-first-account)），然后在主页上创建一棵家谱（见[首次设置](#first-time-setup)）。请立即完成：在账号创建之前，谁先打开网站，谁就能创建它。
 
 ### 电子邮件（重置密码、邀请） <a id="email-password-resets-invitations"></a>
 
@@ -195,52 +238,23 @@ docker compose -f deploy/docker-compose.yml down -v
 docker compose -f deploy/docker-compose.yml exec app sh
 ```
 
-### 登录凭据：本部署与独立版的区别 <a id="login-credentials-this-deploy-vs-the-standalone-build"></a>
+### 第一个账号 <a id="the-first-account"></a>
 
-这个 docker 部署**没有默认密码**——在首次启动前，您需要自己在 `deploy/.env` 中设置 `GRAMPSWEB_ADMIN_USER`/`GRAMPSWEB_ADMIN_PASSWORD`，入口脚本会据此创建账号。没有任何东西会为您生成或打印密码。
+没有内置的登录账号。在新服务器上，第一个打开网站的人看到的不是登录表单，而是**创建管理员账号**的提示：用户名、姓名、电子邮件和密码。该账号成为站点管理员，并立即登录。一旦存在任何账号，页面就只提供登录。
 
-这与 [gramps-connect-desktop](Installing.zh_CN)（单用户的 PyInstaller 演示版，与这个 docker 部署无关）不同：它总是创建一个固定的 `admin`/`admin` 账号，这在那里没有问题，因为它只是一个用完即弃的本地演示，而不是暴露在真实服务器上的东西。
+由于谁先打开网站谁就得到这个账号，请在首次启动后立即自己打开它，然后再把地址告诉别人。如果希望改为在启动时创建账号（用于脚本化安装），请在首次启动前于 `deploy/.env` 中同时设置 `GRAMPSWEB_ADMIN_USER` 和 `GRAMPSWEB_ADMIN_PASSWORD`。
 
-## 首次设置：预置的管理员 <a id="first-time-setup-the-seeded-admin"></a>
+## 首次设置 <a id="first-time-setup"></a>
 
 首次启动时（`app-users`/`app-db` 卷第一次为空时），入口脚本会：
 
 - 如果 `GRAMPSWEB_SECRET_KEY` 留空，则生成并持久化一个 Flask 密钥
 - 运行用户数据库迁移（每次启动都会运行，而不只是第一次：更新的迁移就是这样执行的）
-- 根据 `GRAMPSWEB_ADMIN_USER` / `GRAMPSWEB_ADMIN_PASSWORD`（两者在 `deploy/.env` 中都是必需的——没有 `admin`/`admin` 回退）创建一个**站点管理员**用户（不属于任何家谱，角色 5）
+- 仅当 `GRAMPSWEB_ADMIN_USER` 和 `GRAMPSWEB_ADMIN_PASSWORD` 都已设置时，才创建一个**站点管理员**（角色 5，不属于任何家谱）；否则由第一位访问者创建，如上所述
 
-不属于任何家谱的站点管理员可以通过 API 创建/列出/删除家谱，但是——由于 `app/` 的前端没有选择家谱的界面，并且总是期望已登录用户的 JWT 中已经带有一棵家谱——**在被分配到某棵家谱之前，无法浏览家谱数据**。多家谱模式下没有用于创建家谱的 CLI 命令，所以请通过 API 创建第一棵家谱（只需一次）：
+站点管理员一开始没有家谱。其主页会说明这一点，并有一个**创建家谱…**按钮，用来打开**家谱 → 管理家谱…**：点击**新建…**，为家谱命名，点击**创建**，然后点击**选择家谱**将其打开。之后可以用**家谱 → 导入...**载入 GEDCOM 或 Gramps 文件，并在**管理**中邀请其他人。
 
-```sh
-TOKEN=$(curl -sk -X POST https://localhost/api/token/ \
-  -H 'Content-Type: application/json' \
-  -d '{"username":"<admin>","password":"<admin password>"}' \
-  | python3 -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
-
-TREE_ID=$(curl -sk -X POST https://localhost/api/trees/ \
-  -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
-  -d '{"name":"My Family Tree"}' \
-  | python3 -c "import sys,json;print(json.load(sys.stdin)['id'])")
-
-echo "$TREE_ID"
-```
-
-然后，要么把站点管理员本身分配到这棵家谱，要么（推荐——让站点管理和家谱所有权保持分离）创建一个专门属于该家谱的用户：
-
-```sh
-# 方案 A：把现有的站点管理员分配到这棵家谱。
-curl -sk -X PUT "https://localhost/api/users/<admin>/" \
-  -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
-  -d "{\"tree\":\"$TREE_ID\"}"
-
-# 方案 B：改为创建一个与该家谱绑定的独立普通用户。
-# 即使不使用，email 和 full_name 也是模式要求的必填项。
-curl -sk -X POST "https://localhost/api/users/<username>/" \
-  -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
-  -d "{\"email\":\"<email>\",\"full_name\":\"<full name>\",\"password\":\"<password>\",\"role\":4,\"tree\":\"$TREE_ID\"}"
-```
-
-`role` 是一个整数（`gramps_webapi.auth.const`）：
+`role` 的取值，供用脚本调用 API 的人参考（`gramps_webapi.auth.const`）：
 
 | 角色        | 值    | 说明                                          |
 |-------------|-------|-----------------------------------------------|
@@ -250,8 +264,6 @@ curl -sk -X POST "https://localhost/api/users/<username>/" \
 | CONTRIBUTOR | 2     | 可以添加数据                                  |
 | MEMBER      | 1     | 读取权限                                      |
 | GUEST       | 0     | 最低限度的读取权限                            |
-
-然后以您刚刚创建的用户在 `https://localhost/` 登录——在分配家谱之前签发的令牌不会带有家谱信息，所以如果您沿用了一个已经打开的会话，请退出后重新登录。
 
 ## 导入数据（例如带媒体的 `example.gramps`） <a id="importing-data-eg-examplegramps-with-media"></a>
 

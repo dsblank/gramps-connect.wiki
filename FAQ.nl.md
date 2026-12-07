@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3e62b2d5e314 -->
+<!-- translated-from-sha: 70712d09598f -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Español](FAQ.es) · [Français](FAQ.fr) · [简体中文](FAQ.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -12,8 +12,8 @@ Eén bestand bundelt de frontend van [`app/`](Architecture.nl) en de backend
 van `gramps-web-api` samen met SQLite, draait volledig op uw eigen
 computer en luistert standaard alleen op `127.0.0.1` — niets ervan is
 via een netwerk bereikbaar, tenzij u het start met `--host` (zie
-[Installeren](Installing.nl#choosing-the-port-or-reaching-it-from-another-computer)), en er is altijd precies één hardgecodeerde gebruiker
-(`admin`/`admin`). Het is bedoeld om Gramps Connect op uw eigen computer
+[Installeren](Installing.nl#choosing-the-port-or-reaching-it-from-another-computer)), en bij de eerste start maakt u zelf het
+beheerdersaccount aan. Het is bedoeld om Gramps Connect op uw eigen computer
 uit te proberen, niet om een stamboom met iemand anders te delen.
 
 [`deploy/`](Deploying.nl) is de echte vorm voor meerdere gebruikers: een

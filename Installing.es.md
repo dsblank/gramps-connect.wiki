@@ -15,8 +15,8 @@ cosa.
 
 Es de un solo usuario por diseño: de forma predeterminada solo escucha en
 `127.0.0.1`, así que no es accesible en absoluto a través de una red
-(consulte [Configuración](#choosing-the-port-or-reaching-it-from-another-computer) para cambiarlo), y siempre tiene
-exactamente un inicio de sesión fijo, `admin` / `admin`. Si quiere que toda una
+(consulte [Configuración](#choosing-the-port-or-reaching-it-from-another-computer) para cambiarlo). La primera vez que se inicia, le pide crear su propia cuenta
+(véase [Su cuenta](#your-account)). Si quiere que toda una
 familia trabaje en un árbol compartido, o ver en acción las funciones de
 colaboración en vivo, consulte en cambio [Despliegue](Deploying.es): en la
 versión independiente no hay ediciones de nadie más que ver aparecer.
@@ -44,8 +44,8 @@ son señal de que algo vaya mal.
 3. Probablemente Windows mostrará una advertencia de **SmartScreen**
    («Windows protegió su PC») porque no es un ejecutable firmado. Haga
    clic en **Más información** y luego en **Ejecutar de todas formas**.
-4. Se abre automáticamente una ventana con la aplicación. Inicie sesión
-   como `admin` / `admin`.
+4. Se abre automáticamente una ventana con la aplicación. La primera vez,
+   cree su cuenta; después, inicie sesión con ella.
 
 ## macOS (Apple Silicon)
 
@@ -59,8 +59,8 @@ Para Mac con M1/M2/M3/M4.
    firmada con un Developer ID y notarizada por Apple, así que debería
    abrirse con normalidad sin ninguna advertencia de Gatekeeper. Si aun
    así ve una, consulte Solución de problemas más abajo.
-3. Se abre automáticamente una ventana con la aplicación. Inicie sesión
-   como `admin` / `admin`.
+3. Se abre automáticamente una ventana con la aplicación. La primera vez,
+   cree su cuenta; después, inicie sesión con ella.
 
 ## macOS (Intel)
 
@@ -82,8 +82,8 @@ Los mismos pasos que para Apple Silicon, pero descargue
    presentes en su sistema (habituales en los escritorios Linux: muchas
    aplicaciones ya dependen de ellos; este paquete no incluye ninguno de
    los dos). Si su sistema no los tiene, se abre en cambio en una
-   **pestaña del navegador** (véase Solución de problemas). Inicie sesión
-   como `admin` / `admin`.
+   **pestaña del navegador** (véase Solución de problemas). La primera vez,
+   cree su cuenta; después, inicie sesión con ella.
 5. Para desinstalar: `sudo apt remove gramps-connect-desktop`.
 
 ## Linux (.rpm: Fedora, RHEL, AlmaLinux y derivadas) <a id="linux-rpm--fedora-rhel-almalinux-and-derivatives"></a>
@@ -99,15 +99,35 @@ Los mismos pasos que para Apple Silicon, pero descargue
 3. Ejecute `gramps-connect-desktop` desde una terminal, o busque «Gramps
    Connect Desktop» en el menú de aplicaciones.
 4. Se abre en su propia **ventana nativa** (o recurre a una pestaña del
-   navegador), igual que el `.deb` anterior. Inicie sesión como
-   `admin` / `admin`.
+   navegador), igual que el `.deb` anterior. La primera vez, cree
+   su cuenta; después, inicie sesión con ella.
 5. Para desinstalar: `sudo dnf remove gramps-connect-desktop`.
+
+## Su cuenta <a id="your-account"></a>
+
+No hay ningún inicio de sesión predefinido. La primera vez que se inicia
+la aplicación, le invita a **crear la cuenta de administrador**: elija un
+nombre de usuario y una contraseña, e indique su nombre y su correo (el
+correo sirve para restablecer una contraseña olvidada). Esa cuenta es la
+de administrador del sitio para el árbol de la aplicación de escritorio,
+y queda con la sesión iniciada al momento. Después, la aplicación muestra
+el formulario normal de inicio de sesión.
+
+Si inició la aplicación con `--host` para que otros equipos puedan
+acceder, cree su cuenta antes de que nadie más la abra: mientras no
+exista ninguna cuenta, la crea quien abra primero la aplicación.
+
+Las versiones anteriores a esta creaban una cuenta fija `admin` con la
+contraseña `admin`. Las instalaciones que ya la tienen la conservan;
+mientras siga con esa contraseña, la terminal lo avisa al iniciar la
+aplicación. Cámbiela desde el menú de usuario → **Perfil**, sobre todo si
+otros equipos pueden acceder a la aplicación.
 
 ## Más de un árbol <a id="more-than-one-tree"></a>
 
 La aplicación de escritorio puede contener varios árboles genealógicos,
-no solo aquel con el que empieza. Iniciar sesión como `admin` le
-convierte en administrador del sitio, así que en **Árboles genealógicos →
+no solo aquel con el que empieza. Su cuenta es la de
+administrador del sitio, así que en **Árboles genealógicos →
 Administrar árboles genealógicos…** puede crear más árboles, cambiarles
 el nombre y activarlos o desactivarlos. Cada árbol guarda sus fotos y
 demás medios en su propia carpeta (`media/<ID del árbol>/` dentro de
@@ -119,7 +139,7 @@ de los demás.
 Las versiones anteriores funcionaban con exactamente un árbol,
 configurado de otra manera. La primera vez que se inicia una versión más
 reciente, convierte su carpeta de datos automáticamente, sin que usted
-tenga que hacer nada. El inicio de sesión `admin` pasa a ser
+tenga que hacer nada. El inicio de sesión `admin` de esas versiones pasa a ser
 administrador del sitio de su árbol existente, las demás cuentas que haya
 creado se quedan en ese árbol con los mismos roles, y sus archivos de
 medios se mueven a la carpeta propia del árbol. La terminal muestra una
@@ -133,7 +153,7 @@ puede usarlo tal cual: la misma base de datos y la misma carpeta de
 medios, sin exportar, importar ni copiar nada. Los cambios que haga en
 cualquiera de los dos programas aparecen también en el otro.
 
-Inicie sesión como `admin`, abra **Árboles genealógicos → Administrar
+Inicie sesión como administrador del sitio, abra **Árboles genealógicos → Administrar
 árboles genealógicos…** y pulse **Desde Gramps…**. La lista muestra los
 árboles que Gramps guarda en su lugar habitual. Para un árbol guardado en
 otro sitio, pulse **Elegir…** junto a **Carpeta del árbol genealógico** y
@@ -311,9 +331,10 @@ en otra habitación. La terminal muestra entonces la dirección que hay que
 abrir en el otro equipo, como `http://192.168.1.20:5050`. Puede que su
 cortafuegos tenga que permitir ese puerto.
 
-Cualquiera que pueda llegar a esa dirección puede iniciar sesión, así
-que cambie primero la contraseña de `admin` (menú de usuario →
-**Perfil**). Hágalo solo en una red de confianza. La conexión es HTTP sin
+Cree su cuenta antes de hacer esto: mientras no exista ninguna cuenta,
+la crea quien abra primero la aplicación. Si todavía tiene la cuenta
+`admin` de versiones anteriores con la contraseña `admin`, cambie primero
+esa contraseña (menú de usuario → **Perfil**). Hágalo solo en una red de confianza. La conexión es HTTP sin
 cifrar, y un portátil en una red Wi-Fi pública no es un lugar seguro para
 ello. Para compartir un árbol como es debido, consulte
 [Despliegue](Deploying.es).

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 8cfa3bc0b810 -->
+<!-- translated-from-sha: 8589d70c97b9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es) · [Français](Architecture.fr) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -32,7 +32,7 @@ dat deel daarna direct aan, zelfs bij stambomen met tienduizenden
 personen, waar dit soort zoekopdrachten tegen een gewone, niet-geïndexeerde
 REST-backend anders ruim een minuut kan duren.
 
-Daarom kunnen de desktopversie met de vaste `admin`/`admin` en een echte
+Daarom kunnen de desktopversie en een echte
 serverinstallatie ook precies dezelfde frontendcode delen zonder
 speciale gevallen: de cache wil alleen weten dat hij met een `/api/` in
 de vorm van `gramps-web-api` praat, niet wie die host.

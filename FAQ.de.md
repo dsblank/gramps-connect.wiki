@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3e62b2d5e314 -->
+<!-- translated-from-sha: 70712d09598f -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Español](FAQ.es) · [Français](FAQ.fr) · [Nederlands](FAQ.nl) · [简体中文](FAQ.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,8 +13,8 @@ gramps-connect-desktop ist die eigenständige Version (siehe
 SQLite, läuft komplett auf dem eigenen Rechner und lauscht nur auf
 `127.0.0.1`, wenn nichts anderes eingestellt ist — nichts davon ist über
 ein Netzwerk erreichbar, es sei denn, man startet es mit `--host` (siehe
-[Installation](Installing.de#choosing-the-port-or-reaching-it-from-another-computer)), und es hat
-immer genau einen fest eingebauten Benutzer (`admin`/`admin`). Es ist
+[Installation](Installing.de#choosing-the-port-or-reaching-it-from-another-computer)), und beim
+ersten Start legen Sie sein Administratorkonto selbst an. Es ist
 dafür da, Gramps Connect auf dem eigenen Rechner auszuprobieren, nicht
 um einen Stammbaum mit jemand anderem zu teilen.
 

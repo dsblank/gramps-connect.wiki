@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 8cfa3bc0b810 -->
+<!-- translated-from-sha: 8589d70c97b9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es) · [Français](Architecture.fr) · [Nederlands](Architecture.nl)*
 <!-- wiki-i18n:available-in:end -->
@@ -13,7 +13,7 @@ Gramps Connect 是一个 React 前端（`app/`），通过 REST API 与 `gramps-
 
 回报就是[概览](Overview.zh_CN#speed)中描述的效果：一旦您查看过家谱的某一部分，再次浏览、排序和搜索这部分时都是瞬间完成的，即使家谱有数万人也是如此；而在一个普通的、没有索引的 REST 后端上，这类搜索可能要花一分多钟。
 
-这也是为什么固定使用 `admin`/`admin` 的桌面版和真正的服务器部署可以共享完全相同的前端代码而无需任何特殊处理：缓存只关心它连接的是一个形如 `gramps-web-api` 的 `/api/`，而不关心由谁托管。
+这也是为什么桌面版和真正的服务器部署可以共享完全相同的前端代码而无需任何特殊处理：缓存只关心它连接的是一个形如 `gramps-web-api` 的 `/api/`，而不关心由谁托管。
 
 **缓存如何判断自己已过时**：在使用某个视图的缓存行之前，客户端会对照服务器检查它们（`cacheMeta.ts`）：构建缓存时使用的后端 URL、家谱、用户和列布局；数据库的名称和 id；行数，与 `/api/metadata/` 的计数对比；以及家谱变更历史中最新的一条，因此自写入缓存以来对该表的任何编辑都会强制重新获取。任何不一致都会丢弃缓存副本并重新获取。
 

@@ -16,8 +16,8 @@ eingeschränkte Vorschau von irgendetwas anderem.
 Es ist absichtlich für einen einzelnen Benutzer ausgelegt: standardmäßig
 lauscht es nur auf `127.0.0.1`, sodass nichts davon über ein Netzwerk
 erreichbar ist (wie man das ändert, steht unter
-[Konfiguration](#choosing-the-port-or-reaching-it-from-another-computer)), und es hat immer genau einen fest eingebauten
-Login, `admin` / `admin`.
+[Konfiguration](#choosing-the-port-or-reaching-it-from-another-computer)). Beim ersten Start fordert es Sie auf, Ihr eigenes Konto
+anzulegen (siehe [Ihr Konto](#your-account)).
 Wer eine ganze Familie in einen gemeinsamen Stammbaum einloggen oder die
 Live-Zusammenarbeits-Funktionen in Aktion sehen möchte, findet das
 stattdessen unter [Bereitstellung](Deploying.de) — die eigenständige Version
@@ -47,8 +47,8 @@ Warnungen — kein Zeichen, dass etwas nicht stimmt.
    den Computer geschützt“), weil dies keine signierte ausführbare Datei
    ist. Auf **Weitere Informationen** klicken, dann **Trotzdem
    ausführen**.
-4. Ein Fenster öffnet sich automatisch und die App läuft. Anmelden als
-   `admin` / `admin`.
+4. Ein Fenster öffnet sich automatisch und die App läuft. Beim ersten Mal legen
+   Sie Ihr Konto an, danach melden Sie sich damit an.
 
 ## macOS (Apple Silicon)
 
@@ -63,8 +63,8 @@ Für M1/M2/M3/M4-Macs.
    Developer-ID signiert und von Apple notariell beglaubigt, sollte sich
    also normal öffnen, ganz ohne Gatekeeper-Warnung. Erscheint trotzdem
    eine, siehe Fehlerbehebung unten.
-3. Ein Fenster öffnet sich automatisch und die App läuft. Anmelden als
-   `admin` / `admin`.
+3. Ein Fenster öffnet sich automatisch und die App läuft. Beim ersten Mal legen
+   Sie Ihr Konto an, danach melden Sie sich damit an.
 
 ## macOS (Intel)
 
@@ -87,8 +87,8 @@ wie oben bei Apple Silicon, aber stattdessen
    auf dem System vorhandenen GTK3 + WebKit2 (auf Linux-Desktops üblich —
    viele Apps hängen bereits davon ab; keines der beiden wird von diesem
    Paket mitgeliefert). Fehlen sie auf dem System, öffnet sich
-   stattdessen ein **Browser-Tab** (siehe Fehlerbehebung). Anmelden als
-   `admin` / `admin`.
+   stattdessen ein **Browser-Tab** (siehe Fehlerbehebung). Beim ersten Mal legen
+   Sie Ihr Konto an, danach melden Sie sich damit an.
 5. Zum Deinstallieren: `sudo apt remove gramps-connect-desktop`.
 
 ## Linux (.rpm — Fedora, RHEL, AlmaLinux und Derivate) <a id="linux-rpm--fedora-rhel-almalinux-and-derivatives"></a>
@@ -105,14 +105,34 @@ wie oben bei Apple Silicon, aber stattdessen
 3. `gramps-connect-desktop` aus einem Terminal starten, oder „Gramps
    Connect Desktop“ im Anwendungsmenü suchen.
 4. Dies öffnet sich in einem eigenen **nativen Fenster** (oder weicht auf
-   einen Browser-Tab aus) — genau wie oben beim `.deb`. Anmelden als
-   `admin` / `admin`.
+   einen Browser-Tab aus) — genau wie oben beim `.deb`. Beim ersten Mal legen
+   Sie Ihr Konto an, danach melden Sie sich damit an.
 5. Zum Deinstallieren: `sudo dnf remove gramps-connect-desktop`.
+
+## Ihr Konto <a id="your-account"></a>
+
+Es gibt keine eingebaute Anmeldung. Beim ersten Start zeigt die App die
+Aufforderung, **das Administratorkonto anzulegen**: Wählen Sie einen
+Benutzernamen und ein Passwort und geben Sie Ihren Namen und Ihre
+E-Mail-Adresse an (die E-Mail dient zum Zurücksetzen eines vergessenen
+Passworts). Dieses Konto ist der Site-Administrator des Stammbaums der
+Desktop-App, und Sie sind sofort angemeldet. Danach zeigt die App das
+normale Anmeldeformular.
+
+Wenn Sie die App mit `--host` gestartet haben, damit andere Computer sie
+erreichen, legen Sie Ihr Konto an, bevor jemand anderes sie öffnet:
+Solange kein Konto existiert, legt es an, wer die App zuerst öffnet.
+
+Versionen vor dieser legten ein festes Konto `admin` mit dem Passwort
+`admin` an. Installationen, die es schon haben, behalten es; solange es
+noch dieses Passwort hat, weist das Terminal beim Start der App darauf
+hin. Ändern Sie es im Benutzermenü → **Profil**, besonders wenn andere
+Computer die App erreichen können.
 
 ## Mehr als ein Stammbaum <a id="more-than-one-tree"></a>
 
 Die Desktop-App kann mehrere Stammbäume enthalten, nicht nur den, mit dem
-sie startet. Die Anmeldung als `admin` macht Sie zum Site-Administrator,
+sie startet. Ihr Konto ist der Site-Administrator,
 sodass Sie unter **Stammbäume → Stammbäume verwalten…** weitere
 Stammbäume anlegen, umbenennen und ein- oder ausschalten können. Jeder
 Stammbaum hat für seine Fotos und anderen Medien einen eigenen Ordner
@@ -124,7 +144,7 @@ Stammbäume nie die Dateien der anderen sehen.
 Frühere Versionen liefen mit genau einem Stammbaum und waren anders
 eingerichtet. Beim ersten Start einer neueren Version wird Ihr
 Datenordner automatisch umgestellt, ohne dass Sie etwas tun müssen. Der
-`admin`-Login wird Site-Administrator Ihres bestehenden Stammbaums, alle
+`admin`-Login dieser Versionen wird Site-Administrator Ihres bestehenden Stammbaums, alle
 anderen Konten, die Sie angelegt haben, bleiben mit denselben Rollen bei
 diesem Stammbaum, und Ihre Mediendateien werden in den eigenen Ordner des
 Stammbaums verschoben. Das Terminal gibt eine Zeile aus, die sagt, was
@@ -138,7 +158,7 @@ Connect Desktop ihn so verwenden, wie er ist: dieselbe Datenbank und
 derselbe Medienordner, ohne Export, Import oder Kopie. Was Sie in einem
 der beiden Programme ändern, steht auch im anderen.
 
-Melden Sie sich als `admin` an, öffnen Sie **Stammbäume → Stammbäume
+Melden Sie sich als Site-Administrator an, öffnen Sie **Stammbäume → Stammbäume
 verwalten…** und klicken Sie auf **Aus Gramps…**. Die Liste zeigt die
 Stammbäume, die Gramps an seinem üblichen Ort aufbewahrt. Für einen
 Stammbaum, der woanders liegt, klicken Sie neben **Stammbaumordner** auf
@@ -326,8 +346,10 @@ Terminal gibt dann die Adresse aus, die auf dem anderen Gerät zu öffnen
 ist, etwa `http://192.168.1.20:5050`. Möglicherweise muss Ihre Firewall
 diesen Port zulassen.
 
-Wer diese Adresse erreichen kann, kann sich anmelden, also ändern Sie
-zuerst das `admin`-Passwort (Benutzermenü → **Profil**). Tun Sie das nur
+Legen Sie Ihr Konto an, bevor Sie das tun: Solange kein Konto existiert,
+legt es an, wer die App zuerst öffnet. Haben Sie noch das `admin`-Konto
+früherer Versionen mit dem Passwort `admin`, ändern Sie zuerst dieses
+Passwort (Benutzermenü → **Profil**). Tun Sie das nur
 in einem Netzwerk, dem Sie vertrauen. Die Verbindung ist unverschlüsseltes
 HTTP, und ein Laptop in einem öffentlichen WLAN ist dafür kein sicherer
 Ort. Um einen Stammbaum richtig zu teilen, siehe

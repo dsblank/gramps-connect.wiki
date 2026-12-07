@@ -1,4 +1,4 @@
-<!-- translated-from-sha: e404deea5e13 -->
+<!-- translated-from-sha: 3bcc63d758e6 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [Nederlands](Deploying.nl) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -27,10 +27,12 @@ seulement le propre frontend de Gramps Connect. Les extensions
 multi-arbres, et les traductions compilées viennent tous déjà de cette
 image ; la seule chose que `deploy/Dockerfile` ajoute est le frontend
 de `app/`, superposé par-dessus comme des fichiers statiques. Le
-compromis : cette image en amont est construite sur `gramps-web-base`
-(~4,3 Go — torch, sentence-transformers, opencv, 45 paquets de langue
-tesseract) avec des extras d'IA installés sans condition, puisqu'il
-n'existe pas de variante allégée officielle à récupérer à la place.
+compromis : cette image en amont pèse environ 1,9 Go (opencv, clients de
+discussion IA, reconnaissance de texte (OCR) et ses paquets de langue,
+ffmpeg), avec ces extras installés sans condition, puisqu'il n'existe pas
+de variante allégée officielle à récupérer à la place. Pour quelque chose
+de bien plus petit, voir
+[Un seul conteneur pour un petit serveur](#one-container-for-a-small-server-tiny-host).
 
 Frontend et backend partagent un seul conteneur/origine par défaut
 (`gramps_webapi` sert la SPA construite via `STATIC_PATH` et traite
@@ -72,6 +74,95 @@ docker compose -f deploy/docker-compose.yml --env-file deploy/.env up -d
 Faire pointer un domaine vers l'hôte et modifier `deploy/Caddyfile`
 (voir [TLS](#tls) ci-dessous) pour obtenir un vrai certificat au lieu
 de l'auto-signé.
+
+## Un seul conteneur pour un petit serveur (tiny-host) <a id="one-container-for-a-small-server-tiny-host"></a>
+
+`deploy/Dockerfile.tiny-host` regroupe tout Gramps Connect dans un seul
+conteneur avec un seul volume : ni Postgres, ni Redis, ni Caddy. Il est
+fait pour un petit serveur, un NAS ou la boutique d'applications d'un
+serveur domestique, pour les arbres d'une famille. Les arbres sont
+stockés dans des fichiers SQLite, comme dans l'application pour
+ordinateur. Les imports, exports et rapports tournent toujours en
+arrière-plan avec une barre de progression, dans un processus au sein du
+même conteneur.
+
+Pour de très grands arbres ou de nombreux utilisateurs simultanés,
+l'ensemble complet à cinq services décrit plus haut reste le meilleur
+choix.
+
+### Ce qu'il lui faut <a id="what-it-needs"></a>
+
+- **Mémoire :** 768 Mo au minimum, 1 Go recommandé. Avec deux arbres de
+  7 000 personnes, il utilise environ 400 Mo au repos et jusqu'à environ
+  700 Mo pendant un import. Avec 512 Mo, l'import d'un fichier GEDCOM de
+  7 000 personnes échoue.
+- **Processeur :** un cœur suffit. Les tâches n'ont été que 5 à 10 % plus
+  lentes sur un cœur que sur deux.
+- **Disque :** environ 650 Mo pour l'image, plus vos données. Deux arbres
+  de 7 000 personnes avec leur index de recherche occupaient 320 Mo, sans
+  aucune photo.
+
+### Le démarrer <a id="starting-it"></a>
+
+```sh
+cd deploy
+docker compose -f docker-compose.tiny-host.yml up -d --build
+```
+
+Ouvrez ensuite tout de suite `http://<serveur>:5000` : la première visite
+vous demande de créer le compte administrateur (voir
+[Le premier compte](#the-first-account)), puis la page d'accueil propose
+de créer votre premier arbre. Le conteneur sert du HTTP non chiffré :
+avant de l'ouvrir à Internet, placez un proxy HTTPS devant (les
+boutiques d'applications et les NAS en fournissent généralement un).
+`PUBLIC_URL`, `PUID`/`PGID` et les réglages e-mail sont listés dans
+`deploy/docker-compose.tiny-host.yml`.
+
+### Où sont vos données <a id="where-your-data-lives"></a>
+
+Tout (arbres, comptes utilisateur, fichiers médias, index de recherche,
+file des tâches d'arrière-plan) se trouve dans le volume monté sur
+`/data`. Pour le sauvegarder, arrêtez le conteneur et copiez le volume.
+
+Gardez `/data` sur un disque de la même machine. Sur un partage réseau
+(NFS ou SMB), SQLite ne peut pas verrouiller ses fichiers de façon
+fiable, ce qui peut abîmer un arbre.
+
+### Sortir un arbre <a id="moving-a-tree-out"></a>
+
+Chaque arbre est un dossier sous `/data/trees`. Les arbres utilisent le
+mode WAL de SQLite, pour que les pages continuent de se charger pendant
+qu'un import écrit. Tant que le conteneur tourne, les modifications
+récentes peuvent se trouver dans un fichier à part, `sqlite.db-wal`, à
+côté de l'arbre ; arrêtez donc le conteneur avant de copier le dossier
+d'un arbre, par exemple pour l'ouvrir dans Gramps sur votre propre
+ordinateur. Gramps ouvre normalement les arbres en WAL. Ne gardez pas un
+tel arbre dans un dossier synchronisé avec le cloud ; repassez-le d'abord
+en mode normal avec `PRAGMA journal_mode=DELETE`, ou exportez-le plutôt
+dans un fichier `.gramps`.
+
+### Mettre à jour <a id="updating"></a>
+
+Reconstruisez ou récupérez la nouvelle image, puis redémarrez le
+conteneur. La base des utilisateurs est mise à jour automatiquement au
+démarrage. Les tâches qui attendaient dans la file sont conservées et
+s'exécutent une fois qu'il est reparti.
+
+### Limites <a id="limits"></a>
+
+Les tâches d'arrière-plan s'exécutent une par une : un long rapport fait
+donc attendre l'import suivant. `CELERY_CONCURRENCY=2` en fait tourner
+deux à la fois, pour environ 250 Mo de mémoire en plus.
+
+Si une tâche manque de mémoire, elle apparaît en cours pendant environ
+cinq minutes, puis en échec. L'arbre reste tel qu'il était avant la
+tâche.
+
+Cette image utilise Gramps 6.0.8 avec une petite modification : les
+réglages SQLite proposés pour Gramps 6.1 dans
+[gramps-project/gramps#2613](https://github.com/gramps-project/gramps/pull/2613),
+qui lui permettent d'activer WAL pour chaque arbre. Sans ces réglages, il
+se comporte comme Gramps non modifié.
 
 ## Exemple : hébergement sur un droplet DigitalOcean <a id="example-hosting-on-a-digitalocean-droplet"></a>
 
@@ -119,8 +210,8 @@ droplet.
 git clone https://github.com/dsblank/gramps-connect /opt/gramps-connect
 cd /opt/gramps-connect/deploy
 cp .env.example .env
-# modifier .env : GRAMPSWEB_ADMIN_USER / GRAMPSWEB_ADMIN_PASSWORD,
-# PUBLIC_URL=https://votre.domaine, et les réglages e-mail (voir ci-dessous)
+# modifier .env : PUBLIC_URL=https://votre.domaine et les réglages
+# e-mail (voir ci-dessous)
 docker compose pull
 docker compose up -d
 ```
@@ -137,12 +228,13 @@ contenant `import ratelimit.caddy` et `reverse_proxy app:5000` (un par
 ligne) et supprimez le bloc `:80`, puis relancez `docker compose up -d`. Caddy
 demande et renouvelle tout seul un certificat Let's Encrypt.
 
-### 6. Créer le premier arbre <a id="6-create-the-first-tree"></a>
+### 6. Créer votre compte et le premier arbre <a id="6-create-your-account-and-the-first-tree"></a>
 
-Suivez [Configuration initiale](#first-time-setup-the-seeded-admin) et
-[Importer des données](#importing-data-eg-examplegramps-with-media)
-ci-dessous, en utilisant `https://votre.domaine` à la place de
-`https://localhost`.
+Ouvrir `https://votre.domaine` et créer le compte administrateur (voir
+[Le premier compte](#the-first-account)), puis créer un arbre depuis la
+page d'accueil (voir [Configuration initiale](#first-time-setup)). À
+faire tout de suite : tant que le compte n'existe pas, la première
+personne à ouvrir le site peut le créer.
 
 ### E-mail (réinitialisation de mot de passe, invitations) <a id="email-password-resets-invitations"></a>
 
@@ -300,75 +392,46 @@ docker compose -f deploy/docker-compose.yml down -v
 docker compose -f deploy/docker-compose.yml exec app sh
 ```
 
-### Identifiants de connexion : ce déploiement vs. la version autonome <a id="login-credentials-this-deploy-vs-the-standalone-build"></a>
+### Le premier compte <a id="the-first-account"></a>
 
-Ce déploiement Docker n'a **pas de mot de passe par défaut** — vous
-définissez vous-même `GRAMPSWEB_ADMIN_USER`/`GRAMPSWEB_ADMIN_PASSWORD`
-dans `deploy/.env` avant le premier démarrage, et c'est ce que le point
-d'entrée sème. Rien ne génère ou n'affiche de mot de passe pour vous.
+Il n'y a pas d'identifiant intégré. Sur un nouveau serveur, la première
+personne qui ouvre le site voit, à la place du formulaire de connexion,
+l'invitation à **créer le compte administrateur** : nom d'utilisateur,
+nom, e-mail et mot de passe. Ce compte devient administrateur du site et
+est connecté aussitôt. Dès qu'un compte existe, la page ne propose plus
+que la connexion.
 
-C'est différent de [gramps-connect-desktop](Installing.fr) (le build de
-démonstration PyInstaller mono-utilisateur, sans rapport avec ce
-déploiement Docker) : il sème toujours un compte fixe `admin`/`admin`,
-ce qui est acceptable là puisque c'est une démo locale jetable, pas
-quelque chose exposé sur un vrai serveur.
+Comme le compte revient à la première personne qui ouvre le site,
+ouvrez-le vous-même juste après le premier démarrage, avant de donner
+l'adresse à qui que ce soit. Pour que le compte soit plutôt créé au
+démarrage (installations automatisées), définissez à la fois
+`GRAMPSWEB_ADMIN_USER` et `GRAMPSWEB_ADMIN_PASSWORD` dans `deploy/.env`
+avant le premier démarrage.
 
-## Configuration initiale : l'admin semé <a id="first-time-setup-the-seeded-admin"></a>
+## Configuration initiale <a id="first-time-setup"></a>
 
 Au premier démarrage (la première fois que les volumes
-`app-users`/`app-db` sont vides), le point d'entrée :
+`app-users`/`app-db` sont vides), l'entrypoint :
 
-- génère et conserve durablement une clé secrète Flask si
-  `GRAMPSWEB_SECRET_KEY` a été laissé vide
-- exécute les migrations de la base de données utilisateurs (à chaque
-  démarrage, pas seulement au premier : c'est ainsi que s'appliquent les
-  migrations d'une mise à jour)
-- sème un utilisateur **administrateur du site** (sans arbre, rôle 5) à
-  partir de `GRAMPSWEB_ADMIN_USER` / `GRAMPSWEB_ADMIN_PASSWORD` (les
-  deux requis dans `deploy/.env` — pas de repli `admin`/`admin`)
+- génère et conserve une clé secrète Flask si `GRAMPSWEB_SECRET_KEY` a
+  été laissée vide
+- exécute les migrations de la base des utilisateurs (à chaque
+  démarrage, pas seulement au premier : c'est ainsi que s'appliquent
+  celles d'une mise à jour)
+- crée un **administrateur du site** (rôle 5, sans arbre) seulement si
+  `GRAMPSWEB_ADMIN_USER` et `GRAMPSWEB_ADMIN_PASSWORD` sont tous deux
+  définis ; sinon, c'est le premier visiteur qui le crée, comme décrit
+  ci-dessus
 
-Un administrateur du site sans arbre peut créer/lister/supprimer des
-arbres via l'API, mais — puisque le frontend de `app/` n'a pas
-d'interface de sélection d'arbre et s'attend toujours à ce que le JWT
-de l'utilisateur connecté porte déjà un arbre — **ne peut pas parcourir
-les données d'un arbre tant qu'il n'y est pas affecté**. Il n'y a pas
-de commande CLI pour créer un arbre en mode multi-arbres, donc créer le
-premier arbre via l'API (une seule fois) :
+Un administrateur du site commence sans arbre. Sa page d'accueil le
+signale, avec un bouton **Créer un arbre généalogique…** qui ouvre
+**Arbres généalogiques → Gérer les arbres généalogiques…** : cliquez sur
+**Nouveau…**, nommez l'arbre, **Créer**, puis **Sélectionner l'arbre
+généalogique** pour l'ouvrir. De là, **Arbres généalogiques → Importer…**
+charge un fichier GEDCOM ou Gramps, et **Administration** permet
+d'inviter d'autres personnes.
 
-```sh
-TOKEN=$(curl -sk -X POST https://localhost/api/token/ \
-  -H 'Content-Type: application/json' \
-  -d '{"username":"<admin>","password":"<mot de passe admin>"}' \
-  | python3 -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
-
-TREE_ID=$(curl -sk -X POST https://localhost/api/trees/ \
-  -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
-  -d '{"name":"Mon arbre familial"}' \
-  | python3 -c "import sys,json;print(json.load(sys.stdin)['id'])")
-
-echo "$TREE_ID"
-```
-
-Ensuite, soit affecter l'administrateur du site lui-même à cet arbre,
-soit (recommandé — garde l'administration du site et la propriété de
-l'arbre séparées) créer plutôt un utilisateur dédié, rattaché à
-l'arbre :
-
-```sh
-# Option A : affecter l'administrateur du site existant à l'arbre.
-curl -sk -X PUT "https://localhost/api/users/<admin>/" \
-  -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
-  -d "{\"tree\":\"$TREE_ID\"}"
-
-# Option B : créer à la place un utilisateur ordinaire séparé, rattaché
-# à l'arbre. email et full_name sont requis par le schéma même si non
-# utilisés.
-curl -sk -X POST "https://localhost/api/users/<username>/" \
-  -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
-  -d "{\"email\":\"<email>\",\"full_name\":\"<nom complet>\",\"password\":\"<mot de passe>\",\"role\":4,\"tree\":\"$TREE_ID\"}"
-```
-
-`role` est un entier (`gramps_webapi.auth.const`) :
+Valeurs de `role`, pour qui pilote l'API par script (`gramps_webapi.auth.const`) :
 
 | Rôle        | Valeur | Remarques                                        |
 |-------------|--------|----------------------------------------------------|
@@ -378,11 +441,6 @@ curl -sk -X POST "https://localhost/api/users/<username>/" \
 | CONTRIBUTOR | 2      | Peut ajouter des données                           |
 | MEMBER      | 1      | Accès en lecture                                   |
 | GUEST       | 0      | Accès en lecture minimal                           |
-
-Ensuite, se connecter sur `https://localhost/` avec l'utilisateur qui
-vient d'être créé — les jetons existants émis avant une affectation à
-un arbre ne le porteront pas, donc se déconnecter/reconnecter si une
-session déjà ouverte a été réutilisée.
 
 ## Importer des données (par ex. `example.gramps`, avec médias) <a id="importing-data-eg-examplegramps-with-media"></a>
 

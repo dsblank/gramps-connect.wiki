@@ -1,4 +1,4 @@
-<!-- translated-from-sha: e404deea5e13 -->
+<!-- translated-from-sha: 3bcc63d758e6 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [Français](Deploying.fr) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -25,10 +25,11 @@ Gramps Connect. De add-ons `SharedPostgreSQL`/PostgreSQL/FilterRules/JSON,
 ondersteuning voor meerdere stambomen en gecompileerde vertalingen komen
 allemaal al uit dat image; het enige wat `deploy/Dockerfile` toevoegt is
 de frontend van `app/`, als statische bestanden erbovenop gelegd. De
-keerzijde: dat upstream-image is gebouwd op `gramps-web-base` (~4,3 GB —
-torch, sentence-transformers, opencv, 45 taalpakketten voor tesseract),
-met AI-extra's die onvoorwaardelijk zijn geïnstalleerd, omdat er geen
-officiële slanke variant is om in plaats daarvan op te halen.
+keerzijde: dat upstream-image is ongeveer 1,9 GB (opencv, AI-chatclients,
+tekstherkenning (OCR) met de taalpakketten daarvoor, ffmpeg), met die
+extra's onvoorwaardelijk geïnstalleerd, omdat er geen officiële slanke
+variant is om in plaats daarvan op te halen. Voor iets veel kleiners, zie
+[Eén container voor een kleine server](#one-container-for-a-small-server-tiny-host).
 
 Frontend en backend delen standaard één container/origin (`gramps_webapi`
 serveert de gebouwde SPA via `STATIC_PATH` en handelt `/api/*` in
@@ -70,6 +71,92 @@ docker compose -f deploy/docker-compose.yml --env-file deploy/.env up -d
 Laat een domein naar de host verwijzen en bewerk `deploy/Caddyfile` (zie
 [TLS](#tls) hieronder) om een echt certificaat te krijgen in plaats van
 het zelfondertekende.
+
+## Eén container voor een kleine server (tiny-host) <a id="one-container-for-a-small-server-tiny-host"></a>
+
+`deploy/Dockerfile.tiny-host` stopt heel Gramps Connect in één container
+met één volume: geen Postgres, Redis of Caddy. Hij is bedoeld voor een
+kleine server, een NAS of de appwinkel van een thuisserver, voor de
+stambomen van één familie. Stambomen worden opgeslagen als
+SQLite-bestanden, net als in de desktopapp. Importeren, exporteren en
+rapporten lopen nog steeds op de achtergrond met een voortgangsbalk, in
+een proces binnen dezelfde container.
+
+Voor zeer grote stambomen of veel gelijktijdige gebruikers is de
+volledige opzet met vijf diensten hierboven de betere keuze.
+
+### Wat hij nodig heeft <a id="what-it-needs"></a>
+
+- **Geheugen:** minstens 768 MB, 1 GB aanbevolen. Met twee stambomen van
+  7.000 personen gebruikt hij ongeveer 400 MB in rust en tot ongeveer
+  700 MB tijdens een import. Met 512 MB mislukt het importeren van een
+  GEDCOM-bestand met 7.000 personen.
+- **Processor:** één kern is genoeg. Taken waren op één kern maar 5–10%
+  trager dan op twee.
+- **Schijf:** ongeveer 650 MB voor het image, plus uw gegevens. Twee
+  stambomen van 7.000 personen met hun zoekindex namen 320 MB in, nog
+  zonder foto's.
+
+### Starten <a id="starting-it"></a>
+
+```sh
+cd deploy
+docker compose -f docker-compose.tiny-host.yml up -d --build
+```
+
+Open daarna meteen `http://<server>:5000`: bij het eerste bezoek maakt u
+het beheerdersaccount aan (zie [Het eerste account](#the-first-account)),
+en de startpagina biedt daarna aan om uw eerste stamboom aan te maken. De
+container levert gewone HTTP: zet er een HTTPS-proxy voor voordat u hem
+op internet openzet (appwinkels en NAS-systemen hebben er meestal een).
+`PUBLIC_URL`, `PUID`/`PGID` en de e-mailinstellingen staan in
+`deploy/docker-compose.tiny-host.yml`.
+
+### Waar uw gegevens staan <a id="where-your-data-lives"></a>
+
+Alles (stambomen, gebruikersaccounts, mediabestanden, de zoekindex, de
+wachtrij van achtergrondtaken) staat in het volume op `/data`. Maak een
+back-up door de container te stoppen en het volume te kopiëren.
+
+Houd `/data` op een schijf in dezelfde machine. Op een netwerkshare (NFS
+of SMB) kan SQLite zijn bestanden niet betrouwbaar vergrendelen, en dat
+kan een stamboom beschadigen.
+
+### Een stamboom eruit halen <a id="moving-a-tree-out"></a>
+
+Elke stamboom is een map onder `/data/trees`. Stambomen staan in de
+WAL-modus van SQLite, zodat pagina's blijven laden terwijl een import
+schrijft. Zolang de container draait, kunnen recente wijzigingen in een
+apart bestand `sqlite.db-wal` naast de stamboom staan. Stop dus de
+container voordat u de map van een stamboom kopieert, bijvoorbeeld om
+hem in Gramps op uw eigen computer te openen. Gramps opent
+WAL-stambomen gewoon. Bewaar zo'n stamboom niet in een map die met de
+cloud synchroniseert; zet hem eerst terug met
+`PRAGMA journal_mode=DELETE`, of exporteer hem in plaats daarvan naar
+een `.gramps`-bestand.
+
+### Bijwerken <a id="updating"></a>
+
+Bouw of haal het nieuwe image op en start de container opnieuw. De
+gebruikersdatabase wordt bij het starten automatisch bijgewerkt. Taken
+die in de wachtrij stonden, blijven bewaard en lopen zodra hij weer
+draait.
+
+### Beperkingen <a id="limits"></a>
+
+Achtergrondtaken lopen één voor één, dus een lang rapport laat de
+volgende import wachten. Met `CELERY_CONCURRENCY=2` lopen er twee
+tegelijk, voor ongeveer 250 MB extra geheugen.
+
+Als een taak te weinig geheugen heeft, staat hij ongeveer vijf minuten
+als bezig en daarna als mislukt. De stamboom blijft zoals hij vóór de
+taak was.
+
+Dit image gebruikt Gramps 6.0.8 met één kleine wijziging: de
+SQLite-instellingen die voor Gramps 6.1 zijn voorgesteld in
+[gramps-project/gramps#2613](https://github.com/gramps-project/gramps/pull/2613),
+waarmee het WAL voor elke stamboom kan inschakelen. Zonder die
+instellingen gedraagt het zich als het ongewijzigde Gramps.
 
 ## Voorbeeld: hosten op een DigitalOcean-droplet <a id="example-hosting-on-a-digitalocean-droplet"></a>
 
@@ -116,8 +203,8 @@ naar het publieke IP-adres van de droplet verwijzen.
 git clone https://github.com/dsblank/gramps-connect /opt/gramps-connect
 cd /opt/gramps-connect/deploy
 cp .env.example .env
-# bewerk .env: GRAMPSWEB_ADMIN_USER / GRAMPSWEB_ADMIN_PASSWORD,
-# PUBLIC_URL=https://uw.domein en de e-mailinstellingen (zie hieronder)
+# bewerk .env: PUBLIC_URL=https://uw.domein en de
+# e-mailinstellingen (zie hieronder)
 docker compose pull
 docker compose up -d
 ```
@@ -135,11 +222,13 @@ regel) en verwijder het blok `:80`, en
 voer daarna opnieuw `docker compose up -d` uit. Caddy vraagt zelf een
 certificaat van Let's Encrypt aan en vernieuwt het.
 
-### 6. De eerste stamboom aanmaken <a id="6-create-the-first-tree"></a>
+### 6. Uw account en de eerste stamboom aanmaken <a id="6-create-your-account-and-the-first-tree"></a>
 
-Volg [Eerste installatie](#first-time-setup-the-seeded-admin) en
-[Gegevens importeren](#importing-data-eg-examplegramps-with-media)
-hieronder, met `https://uw.domein` in plaats van `https://localhost`.
+Open `https://uw.domein` en maak het beheerdersaccount aan (zie
+[Het eerste account](#the-first-account)), en maak daarna op de
+startpagina een stamboom aan (zie [Eerste installatie](#first-time-setup)).
+Doe dit meteen: zolang het account niet bestaat, kan wie de site als
+eerste opent het aanmaken.
 
 ### E-mail (wachtwoorden opnieuw instellen, uitnodigingen) <a id="email-password-resets-invitations"></a>
 
@@ -296,73 +385,43 @@ docker compose -f deploy/docker-compose.yml down -v
 docker compose -f deploy/docker-compose.yml exec app sh
 ```
 
-### Inloggegevens: deze installatie vs. de zelfstandige versie <a id="login-credentials-this-deploy-vs-the-standalone-build"></a>
+### Het eerste account <a id="the-first-account"></a>
 
-Deze Docker-installatie heeft **geen standaardwachtwoord** — u stelt
-`GRAMPSWEB_ADMIN_USER`/`GRAMPSWEB_ADMIN_PASSWORD` zelf in `deploy/.env`
-in vóór de eerste keer opstarten, en dat is wat het entrypoint aanmaakt.
-Niets genereert of toont een wachtwoord voor u.
+Er is geen ingebouwde login. Op een nieuwe server ziet de eerste die de
+site opent, in plaats van het inlogformulier, de vraag om **het
+beheerdersaccount aan te maken**: gebruikersnaam, naam, e-mail en
+wachtwoord. Dat account wordt sitebeheerder en is meteen ingelogd. Zodra
+er een account bestaat, biedt de pagina alleen nog inloggen aan.
 
-Dat is anders dan bij [gramps-connect-desktop](Installing.nl) (de
-PyInstaller-demoversie voor één gebruiker, los van deze
-Docker-installatie): die maakt altijd een vaste account `admin`/`admin`
-aan, wat daar prima is omdat het een lokale wegwerpdemo is, niet iets
-wat op een echte server bereikbaar is.
+Omdat wie de site als eerste opent dat account krijgt, opent u hem zelf
+direct na de eerste start, voordat u iemand het adres geeft. Wilt u het
+account in plaats daarvan bij het starten laten aanmaken (voor
+geautomatiseerde installaties), stel dan vóór de eerste start zowel
+`GRAMPSWEB_ADMIN_USER` als `GRAMPSWEB_ADMIN_PASSWORD` in `deploy/.env`
+in.
 
-## Eerste installatie: de aangemaakte beheerder <a id="first-time-setup-the-seeded-admin"></a>
+## Eerste installatie <a id="first-time-setup"></a>
 
-Bij de eerste keer opstarten (de eerste keer dat de volumes
-`app-users`/`app-db` leeg zijn) doet het entrypoint het volgende:
+Bij de eerste start (de eerste keer dat de volumes `app-users`/`app-db`
+leeg zijn) doet het entrypoint het volgende:
 
-- het genereert en bewaart een geheime Flask-sleutel als
+- maakt een Flask-geheime sleutel aan en bewaart die, als
   `GRAMPSWEB_SECRET_KEY` leeg is gelaten
-- het voert de migraties van de gebruikersdatabase uit (bij elke start,
-  niet alleen de eerste: zo worden de migraties van een update uitgevoerd)
-- het maakt een **sitebeheerder** aan (zonder stamboom, rol 5) op basis
-  van `GRAMPSWEB_ADMIN_USER` / `GRAMPSWEB_ADMIN_PASSWORD` (beide verplicht
-  in `deploy/.env` — geen terugval op `admin`/`admin`)
+- voert migraties van de gebruikersdatabase uit (bij elke start, niet
+  alleen de eerste: zo lopen de migraties van een update)
+- maakt een **sitebeheerder** (rol 5, in geen enkele stamboom) alleen aan
+  als `GRAMPSWEB_ADMIN_USER` en `GRAMPSWEB_ADMIN_PASSWORD` allebei zijn
+  ingesteld; anders maakt de eerste bezoeker hem aan, zoals hierboven
+  beschreven
 
-Een sitebeheerder zonder stamboom kan via de API stambomen
-aanmaken/opsommen/verwijderen, maar — omdat de frontend van `app/` geen
-interface heeft om een stamboom te kiezen en altijd verwacht dat de JWT
-van de ingelogde gebruiker al een stamboom bevat — **kan de gegevens van
-een stamboom pas bekijken als hij eraan is toegewezen**. Er is geen
-CLI-commando om in de modus met meerdere stambomen een stamboom aan te
-maken, dus maak de eerste stamboom aan via de API (eenmalig):
+Een sitebeheerder begint zonder stamboom. Zijn startpagina zegt dat, met
+een knop **Een stamboom aanmaken…** die **Stambomen → Stambomen
+beheren…** opent: klik op **Nieuw…**, geef de stamboom een naam,
+**Aanmaken**, en dan **Stamboom selecteren** om hem te openen. Van daaruit
+laadt **Stambomen → Importeren...** een GEDCOM- of Gramps-bestand, en via
+**Administratie** nodigt u anderen uit.
 
-```sh
-TOKEN=$(curl -sk -X POST https://localhost/api/token/ \
-  -H 'Content-Type: application/json' \
-  -d '{"username":"<admin>","password":"<admin password>"}' \
-  | python3 -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
-
-TREE_ID=$(curl -sk -X POST https://localhost/api/trees/ \
-  -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
-  -d '{"name":"My Family Tree"}' \
-  | python3 -c "import sys,json;print(json.load(sys.stdin)['id'])")
-
-echo "$TREE_ID"
-```
-
-Wijs daarna ofwel de sitebeheerder zelf aan die stamboom toe, ofwel
-(aanbevolen — houdt sitebeheer en eigendom van de stamboom gescheiden)
-maak een aparte gebruiker aan die aan de stamboom is gebonden:
-
-```sh
-# Optie A: de bestaande sitebeheerder aan de stamboom toewijzen.
-curl -sk -X PUT "https://localhost/api/users/<admin>/" \
-  -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
-  -d "{\"tree\":\"$TREE_ID\"}"
-
-# Optie B: in plaats daarvan een aparte gewone gebruiker aanmaken die aan
-# de stamboom is gebonden. email en full_name zijn verplicht volgens het
-# schema, ook als ze niet worden gebruikt.
-curl -sk -X POST "https://localhost/api/users/<username>/" \
-  -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
-  -d "{\"email\":\"<email>\",\"full_name\":\"<full name>\",\"password\":\"<password>\",\"role\":4,\"tree\":\"$TREE_ID\"}"
-```
-
-`role` is een geheel getal (`gramps_webapi.auth.const`):
+Waarden van `role`, voor wie de API met scripts aanspreekt (`gramps_webapi.auth.const`):
 
 | Rol         | Waarde | Opmerkingen                                  |
 |-------------|-------|----------------------------------------------|
@@ -372,11 +431,6 @@ curl -sk -X POST "https://localhost/api/users/<username>/" \
 | CONTRIBUTOR | 2     | Kan gegevens toevoegen                        |
 | MEMBER      | 1     | Leestoegang                                   |
 | GUEST       | 0     | Minimale leestoegang                          |
-
-Log daarna in op `https://localhost/` als de gebruiker die u zojuist hebt
-aangemaakt — bestaande tokens die vóór een toewijzing aan een stamboom
-zijn uitgegeven bevatten die niet, dus log uit en opnieuw in als u een
-sessie hergebruikt die al open was.
 
 ## Gegevens importeren (bijv. `example.gramps`, met media) <a id="importing-data-eg-examplegramps-with-media"></a>
 

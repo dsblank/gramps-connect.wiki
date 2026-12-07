@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 8cfa3bc0b810 -->
+<!-- translated-from-sha: 8589d70c97b9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Español](Architecture.es) · [Français](Architecture.fr) · [Nederlands](Architecture.nl) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -33,7 +33,7 @@ Stammbäumen mit Zehntausenden von Personen, wo diese Art der Suche
 gegen ein schlichtes, unindiziertes REST-Backend sonst gut und gerne
 über eine Minute dauern kann.
 
-Das ist auch, warum die feste `admin`/`admin`-Desktop-Version und eine
+Das ist auch, warum die Desktop-Version und eine
 echte Server-Bereitstellung genau denselben Frontend-Code ohne
 Sonderbehandlung teilen können: dem Cache ist nur wichtig, dass er mit
 einem `gramps-web-api`-förmigen `/api/` spricht, nicht, wer es hostet.

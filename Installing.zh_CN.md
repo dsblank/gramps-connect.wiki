@@ -7,7 +7,7 @@
 
 **gramps-connect-desktop** 是 Gramps Connect 的独立版本：一个可下载的应用，把 [`app/`](Architecture.zh_CN) 前端和 `gramps-web-api` 后端连同 SQLite 打包在一起，完全在您自己的电脑上运行。它是如今试用 Gramps Connect 最简单的方式，也是在自己的家谱上进行日常工作时 Gramps 桌面版的真正替代品——而不是其他什么东西的受限预览版。
 
-它在设计上就是单用户的：默认情况下它只监听 `127.0.0.1`，因此它的任何部分都无法通过网络访问（如需更改，请参阅[配置](#choosing-the-port-or-reaching-it-from-another-computer)），并且始终只有一个硬编码的登录账号 `admin` / `admin`。如果您希望全家人登录同一棵共享家谱，或者想亲眼看到实时协作功能，请改看[部署](Deploying.zh_CN)——独立版看不到别人的编辑出现。
+它在设计上就是单用户的：默认情况下它只监听 `127.0.0.1`，因此它的任何部分都无法通过网络访问（如需更改，请参阅[配置](#choosing-the-port-or-reaching-it-from-another-computer)）。首次启动时，它会请您创建自己的账号（见[您的账号](#your-account)）。如果您希望全家人登录同一棵共享家谱，或者想亲眼看到实时协作功能，请改看[部署](Deploying.zh_CN)——独立版看不到别人的编辑出现。
 
 当前所有下载都在**[最新发布版](https://github.com/dsblank/gramps-connect/releases/latest)**中。它们都从一棵空家谱开始——运行后，通过应用自己的 家谱 → 导入... 界面导入您自己的 Gramps XML（`.gramps`）或 GEDCOM（`.ged`）文件。
 
@@ -18,7 +18,7 @@
 1. 从[最新发布版](https://github.com/dsblank/gramps-connect/releases/latest)下载 `gramps-connect-desktop-windows.zip` 并解压（右键 → 全部解压缩）。
 2. 打开解压后的文件夹，双击 `gramps-connect-desktop.exe`。
 3. 由于这不是已签名的可执行文件，Windows 很可能会显示 **SmartScreen** 警告（“Windows 已保护你的电脑”）。点击**更多信息**，然后点击**仍要运行**。
-4. 一个运行该应用的窗口会自动打开。以 `admin` / `admin` 登录。
+4. 一个运行该应用的窗口会自动打开。第一次请创建您的账号，之后用它登录。
 
 ## macOS（Apple 芯片） <a id="macos-apple-silicon"></a>
 
@@ -26,7 +26,7 @@
 
 1. 从[最新发布版](https://github.com/dsblank/gramps-connect/releases/latest)下载 `gramps-connect-desktop-macos-arm64.zip` 并解压（双击，或右键 → 打开，取决于您的 Mac 设置），得到 `gramps-connect-desktop.app`。
 2. 双击 `gramps-connect-desktop.app`。此构建已使用 Developer ID 签名并经过 Apple 公证，因此应当可以正常打开，完全不会出现 Gatekeeper 警告。如果仍然出现，请参阅下文的故障排除。
-3. 一个运行该应用的窗口会自动打开。以 `admin` / `admin` 登录。
+3. 一个运行该应用的窗口会自动打开。第一次请创建您的账号，之后用它登录。
 
 ## macOS（Intel） <a id="macos-intel"></a>
 
@@ -37,7 +37,7 @@
 1. 从[最新发布版](https://github.com/dsblank/gramps-connect/releases/latest)下载 `.deb` 文件（`gramps-connect-desktop_*_amd64.deb`）。
 2. 安装：`sudo apt install ./gramps-connect-desktop_*_amd64.deb`（由于是从本地文件而不是软件源安装，apt 很可能会警告该软件包未签名——这是预期的，见故障排除）。
 3. 在终端中运行 `gramps-connect-desktop`，或在应用程序菜单中找到“Gramps Connect Desktop”。
-4. 它会在自己的**原生窗口**中打开，使用系统中已有的 GTK3 + WebKit2（在 Linux 桌面上很常见——许多应用本来就依赖它们；本软件包不包含这两者）。如果您的系统没有它们，则会改为在**浏览器标签页**中打开（见故障排除）。以 `admin` / `admin` 登录。
+4. 它会在自己的**原生窗口**中打开，使用系统中已有的 GTK3 + WebKit2（在 Linux 桌面上很常见——许多应用本来就依赖它们；本软件包不包含这两者）。如果您的系统没有它们，则会改为在**浏览器标签页**中打开（见故障排除）。第一次请创建您的账号，之后用它登录。
 5. 卸载：`sudo apt remove gramps-connect-desktop`。
 
 ## Linux（.rpm——Fedora、RHEL、AlmaLinux 及其衍生版） <a id="linux-rpm--fedora-rhel-almalinux-and-derivatives"></a>
@@ -45,22 +45,30 @@
 1. 从[最新发布版](https://github.com/dsblank/gramps-connect/releases/latest)下载 `.rpm` 文件（`gramps-connect-desktop-*.x86_64.rpm`）。
 2. 安装：`sudo dnf install ./gramps-connect-desktop-*.x86_64.rpm`（在没有 `dnf` 的系统上，`sudo rpm -i gramps-connect-desktop-*.x86_64.rpm` 也可以，只是不会自动解析依赖）。与上面的 `.deb` 一样，从本地文件安装意味着 dnf/rpm 很可能会警告该软件包未签名——这是预期的。
 3. 在终端中运行 `gramps-connect-desktop`，或在应用程序菜单中找到“Gramps Connect Desktop”。
-4. 它会在自己的**原生窗口**中打开（或回退到浏览器标签页）——与上面的 `.deb` 相同。以 `admin` / `admin` 登录。
+4. 它会在自己的**原生窗口**中打开（或回退到浏览器标签页）——与上面的 `.deb` 相同。第一次请创建您的账号，之后用它登录。
 5. 卸载：`sudo dnf remove gramps-connect-desktop`。
+
+## 您的账号 <a id="your-account"></a>
+
+没有内置的登录账号。应用第一次启动时，会请您**创建管理员账号**：选择用户名和密码，并填写您的姓名和电子邮件（电子邮件用于在您忘记密码时重置密码）。该账号就是桌面版家谱的站点管理员，创建后您会立即登录。之后，应用会显示普通的登录表单。
+
+如果您用 `--host` 启动应用，让其他电脑也能访问它，请在别人打开它之前创建您的账号：在任何账号存在之前，谁先打开应用，谁就会创建它。
+
+此前的版本会创建一个固定的 `admin` 账号，密码为 `admin`。已有该账号的安装会保留它；只要它的密码仍是 `admin`，应用启动时终端就会提示这一点。请通过用户菜单 → **个人资料** 修改密码，尤其是当其他电脑可以访问该应用时。
 
 ## 多棵家谱 <a id="more-than-one-tree"></a>
 
-桌面应用可以容纳多棵家谱，而不只是启动时的那一棵。以 `admin` 登录会让您成为站点管理员，因此可以通过 **家谱 → 管理家谱…** 创建更多家谱、重命名它们，以及启用或停用它们。每棵家谱都把自己的照片和其他媒体保存在单独的文件夹中（`.gramps-connect-desktop` 里的 `media/<家谱 ID>/`），所以各家谱永远看不到彼此的文件。
+桌面应用可以容纳多棵家谱，而不只是启动时的那一棵。您的账号就是站点管理员，因此可以通过 **家谱 → 管理家谱…** 创建更多家谱、重命名它们，以及启用或停用它们。每棵家谱都把自己的照片和其他媒体保存在单独的文件夹中（`.gramps-connect-desktop` 里的 `media/<家谱 ID>/`），所以各家谱永远看不到彼此的文件。
 
 ### 从早期版本升级 <a id="upgrading-from-an-earlier-version"></a>
 
-早期版本只运行一棵家谱，设置方式也不同。较新版本首次启动时，会自动转换您的数据文件夹，您无需做任何事。`admin` 登录账号会成为您现有家谱的站点管理员，您添加的其他账号会以相同的角色留在该家谱中，您的媒体文件会移入该家谱自己的文件夹。终端会打印一行，说明转换了什么。此操作只进行一次。如果中途被打断，会在您下次启动应用时完成。
+早期版本只运行一棵家谱，设置方式也不同。较新版本首次启动时，会自动转换您的数据文件夹，您无需做任何事。这些版本的 `admin` 登录账号会成为您现有家谱的站点管理员，您添加的其他账号会以相同的角色留在该家谱中，您的媒体文件会移入该家谱自己的文件夹。终端会打印一行，说明转换了什么。此操作只进行一次。如果中途被打断，会在您下次启动应用时完成。
 
 ### 使用 Gramps 桌面版中的家谱 <a id="using-a-family-tree-from-desktop-gramps"></a>
 
 如果您已经在 Gramps 6.0 中维护家谱，Gramps Connect Desktop 可以直接按原样使用它：同一个数据库、同一个媒体文件夹，无需导出、导入或复制任何内容。您在任一程序中所做的更改，在另一个程序中也会看到。
 
-以 `admin` 登录，打开 **家谱 → 管理家谱…**，然后点击 **从 Gramps…**。列表中显示 Gramps 在其常用位置保存的家谱。对于保存在别处的家谱，点击 **家谱文件夹** 旁边的 **选择…**，选取 Gramps 保存它的文件夹（包含 `sqlite.db` 的那个），或输入它的路径。媒体文件夹一开始是该家谱在 Gramps 中自己的“相对媒体路径的基本路径”，用它旁边的 **选择…** 按钮可以更改。**选择…** 会打开您电脑自己的文件夹对话框，因此只会出现在运行 Gramps Connect Desktop 的那台电脑上。在 Linux 上它需要 `zenity` 或 `kdialog`，大多数桌面环境已经自带；没有它们时，请输入路径。在执行任何操作之前，对话框会告诉您该家谱有多少媒体文件可以显示。如果找不到媒体文件夹，或家谱没有设置媒体文件夹，您仍然可以使用这棵家谱；它的照片和文档只是显示为缺失。点击 **使用这棵家谱**，然后像选择其他家谱一样选择它。在列表中，以这种方式使用的家谱带有 **Gramps** 标签。
+以站点管理员身份登录，打开 **家谱 → 管理家谱…**，然后点击 **从 Gramps…**。列表中显示 Gramps 在其常用位置保存的家谱。对于保存在别处的家谱，点击 **家谱文件夹** 旁边的 **选择…**，选取 Gramps 保存它的文件夹（包含 `sqlite.db` 的那个），或输入它的路径。媒体文件夹一开始是该家谱在 Gramps 中自己的“相对媒体路径的基本路径”，用它旁边的 **选择…** 按钮可以更改。**选择…** 会打开您电脑自己的文件夹对话框，因此只会出现在运行 Gramps Connect Desktop 的那台电脑上。在 Linux 上它需要 `zenity` 或 `kdialog`，大多数桌面环境已经自带；没有它们时，请输入路径。在执行任何操作之前，对话框会告诉您该家谱有多少媒体文件可以显示。如果找不到媒体文件夹，或家谱没有设置媒体文件夹，您仍然可以使用这棵家谱；它的照片和文档只是显示为缺失。点击 **使用这棵家谱**，然后像选择其他家谱一样选择它。在列表中，以这种方式使用的家谱带有 **Gramps** 标签。
 
 同一时间只能有一个程序修改家谱。Gramps 打开家谱时会将其锁定，Gramps Connect 会在顶部显示 **只读：已被 Gramps 锁定**，此时在这里无法修改任何内容。在 Gramps 中关闭这棵家谱（或退出 Gramps），即可在 Gramps Connect 中重新进行修改。
 
@@ -134,7 +142,7 @@ gramps-connect-desktop 保存的所有内容都位于您主文件夹中的 `.gra
 
 `--host 0.0.0.0` 还会接受来自您网络中其他设备的连接，例如在主电脑上运行它，再从另一个房间的笔记本电脑上使用。终端随后会打印在另一台设备上要打开的地址，例如 `http://192.168.1.20:5050`。您的防火墙可能需要放行该端口。
 
-任何能访问该地址的人都可以登录，所以请先更改 `admin` 密码（用户菜单 → **个人资料**）。只在您信任的网络上这样做。连接使用的是未加密的 HTTP，而连接公共 Wi-Fi 的笔记本电脑并不是安全的使用场所。要正式共享家谱，请参阅[部署](Deploying.zh_CN)。
+这样做之前，请先创建您的账号：在任何账号存在之前，谁先打开应用，谁就会创建它。如果您还保留着早期版本的 `admin` 账号且密码仍是 `admin`，请先修改该密码（用户菜单 → **个人资料**）。只在您信任的网络上这样做。连接使用的是未加密的 HTTP，而连接公共 Wi-Fi 的笔记本电脑并不是安全的使用场所。要正式共享家谱，请参阅[部署](Deploying.zh_CN)。
 
 ## 故障排除 <a id="troubleshooting"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: e404deea5e13 -->
+<!-- translated-from-sha: 3bcc63d758e6 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Español](Deploying.es) · [Français](Deploying.fr) · [Nederlands](Deploying.nl) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -27,10 +27,11 @@ Add-ons `SharedPostgreSQL`/PostgreSQL/FilterRules/JSON,
 Mehrstammbaum-Unterstützung und kompilierte Übersetzungen stammen alle
 bereits aus diesem Image; das Einzige, was `deploy/Dockerfile`
 hinzufügt, ist das Frontend von `app/`, obenauf als statische Dateien
-geschichtet. Der Kompromiss: dieses Upstream-Image basiert auf
-`gramps-web-base` (~4,3 GB — torch, sentence-transformers, opencv, 45
-Tesseract-Sprachpakete) mit bedingungslos installierten KI-Extras, da es
-keine offizielle schlanke Variante zum Ziehen gibt.
+geschichtet. Der Kompromiss: dieses Upstream-Image ist etwa 1,9 GB groß (opencv,
+KI-Chat-Clients, Texterkennung (OCR) mit ihren Sprachpaketen, ffmpeg),
+mit bedingungslos installierten Extras, da es keine offizielle schlanke
+Variante zum Ziehen gibt. Für eine viel kleinere Einrichtung siehe
+[Ein Container für einen kleinen Server](#one-container-for-a-small-server-tiny-host).
 
 Frontend und Backend teilen sich standardmäßig einen Container/Ursprung
 (`gramps_webapi` liefert die gebaute SPA über `STATIC_PATH` aus und
@@ -72,6 +73,92 @@ docker compose -f deploy/docker-compose.yml --env-file deploy/.env up -d
 Eine Domain auf den Host zeigen lassen und `deploy/Caddyfile` bearbeiten
 (siehe [TLS](#tls) unten), um statt des selbstsignierten ein echtes
 Zertifikat zu bekommen.
+
+## Ein Container für einen kleinen Server (tiny-host) <a id="one-container-for-a-small-server-tiny-host"></a>
+
+`deploy/Dockerfile.tiny-host` packt ganz Gramps Connect in einen
+einzigen Container mit einem einzigen Volume: kein Postgres, Redis oder
+Caddy. Er ist für einen kleinen Server, ein NAS oder den App-Store eines
+Heimservers gedacht, für die Stammbäume einer Familie. Stammbäume werden
+wie in der Desktop-App als SQLite-Dateien gespeichert. Importe, Exporte
+und Berichte laufen trotzdem im Hintergrund mit Fortschrittsanzeige, in
+einem Worker im selben Container.
+
+Für sehr große Stammbäume oder viele gleichzeitige Benutzer ist der
+vollständige Aufbau mit fünf Diensten oben die bessere Wahl.
+
+### Was er braucht <a id="what-it-needs"></a>
+
+- **Arbeitsspeicher:** mindestens 768 MB, empfohlen 1 GB. Mit zwei
+  Stammbäumen zu je 7.000 Personen braucht er im Leerlauf etwa 400 MB
+  und während eines Imports bis zu etwa 700 MB. Mit 512 MB scheitert der
+  Import einer GEDCOM-Datei mit 7.000 Personen.
+- **Prozessor:** ein Kern reicht. Aufträge liefen auf einem Kern nur
+  5–10 % langsamer als auf zwei.
+- **Speicherplatz:** etwa 650 MB für das Image, plus Ihre Daten. Zwei
+  Stammbäume mit je 7.000 Personen samt Suchindex belegten 320 MB, noch
+  ohne Fotos.
+
+### Starten <a id="starting-it"></a>
+
+```sh
+cd deploy
+docker compose -f docker-compose.tiny-host.yml up -d --build
+```
+
+Öffnen Sie dann sofort `http://<server>:5000`: Beim ersten Besuch legen
+Sie das Administratorkonto an (siehe [Das erste Konto](#the-first-account)),
+und die Startseite bietet danach an, Ihren ersten Stammbaum anzulegen.
+Der Container liefert reines HTTP: Bevor Sie ihn ins Internet stellen,
+schalten Sie einen HTTPS-Proxy davor (App-Stores und NAS-Systeme bringen
+meist einen mit). `PUBLIC_URL`, `PUID`/`PGID` und die
+E-Mail-Einstellungen stehen in `deploy/docker-compose.tiny-host.yml`.
+
+### Wo Ihre Daten liegen <a id="where-your-data-lives"></a>
+
+Alles (Stammbäume, Benutzerkonten, Mediendateien, der Suchindex, die
+Warteschlange der Hintergrundaufträge) liegt im Volume unter `/data`.
+Sichern Sie es, indem Sie den Container stoppen und das Volume kopieren.
+
+Lassen Sie `/data` auf einer Festplatte im selben Rechner. Auf einer
+Netzwerkfreigabe (NFS oder SMB) kann SQLite seine Dateien nicht
+zuverlässig sperren, was einen Stammbaum beschädigen kann.
+
+### Einen Stammbaum herausnehmen <a id="moving-a-tree-out"></a>
+
+Jeder Stammbaum ist ein Ordner unter `/data/trees`. Stammbäume laufen im
+WAL-Modus von SQLite, damit Seiten weiter laden, während ein Import
+schreibt. Solange der Container läuft, können neuere Änderungen in einer
+eigenen Datei `sqlite.db-wal` neben dem Stammbaum liegen. Stoppen Sie
+also den Container, bevor Sie einen Stammbaum-Ordner kopieren, etwa um
+ihn in Gramps auf Ihrem eigenen Computer zu öffnen. Gramps öffnet
+WAL-Stammbäume ganz normal. Legen Sie einen solchen Stammbaum nicht in
+einen per Cloud synchronisierten Ordner; stellen Sie ihn vorher mit
+`PRAGMA journal_mode=DELETE` zurück, oder exportieren Sie ihn
+stattdessen in eine `.gramps`-Datei.
+
+### Aktualisieren <a id="updating"></a>
+
+Bauen oder ziehen Sie das neue Image und starten Sie den Container neu.
+Die Benutzerdatenbank wird beim Start automatisch aktualisiert.
+Aufträge, die in der Warteschlange warteten, bleiben erhalten und laufen,
+sobald er wieder läuft.
+
+### Grenzen <a id="limits"></a>
+
+Hintergrundaufträge laufen einer nach dem anderen, ein langer Bericht
+lässt also den nächsten Import warten. Mit `CELERY_CONCURRENCY=2` laufen
+zwei gleichzeitig, für etwa 250 MB mehr Arbeitsspeicher.
+
+Geht einem Auftrag der Arbeitsspeicher aus, wird er etwa fünf Minuten
+lang als laufend und dann als fehlgeschlagen angezeigt. Der Stammbaum
+bleibt so, wie er vor dem Auftrag war.
+
+Dieses Image verwendet Gramps 6.0.8 mit einer kleinen Änderung: den für
+Gramps 6.1 vorgeschlagenen SQLite-Einstellungen aus
+[gramps-project/gramps#2613](https://github.com/gramps-project/gramps/pull/2613),
+mit denen es WAL für jeden Stammbaum einschalten kann. Ohne diese
+Einstellungen verhält es sich wie das unveränderte Gramps.
 
 ## Beispiel: Hosting auf einem DigitalOcean-Droplet <a id="example-hosting-on-a-digitalocean-droplet"></a>
 
@@ -117,8 +204,8 @@ Fällen auf die öffentliche IP des Droplets zeigen lassen.
 git clone https://github.com/dsblank/gramps-connect /opt/gramps-connect
 cd /opt/gramps-connect/deploy
 cp .env.example .env
-# .env bearbeiten: GRAMPSWEB_ADMIN_USER / GRAMPSWEB_ADMIN_PASSWORD,
-# PUBLIC_URL=https://ihre.domain und die E-Mail-Einstellungen (siehe unten)
+# .env bearbeiten: PUBLIC_URL=https://ihre.domain und die
+# E-Mail-Einstellungen (siehe unten)
 docker compose pull
 docker compose up -d
 ```
@@ -135,12 +222,13 @@ mit `import ratelimit.caddy` und `reverse_proxy app:5000` (je eine Zeile)
 ersetzen und den `:80`-Block löschen, dann erneut `docker compose up -d`. Caddy beantragt und erneuert
 ein Let's-Encrypt-Zertifikat selbstständig.
 
-### 6. Den ersten Stammbaum anlegen <a id="6-create-the-first-tree"></a>
+### 6. Ihr Konto und den ersten Stammbaum anlegen <a id="6-create-your-account-and-the-first-tree"></a>
 
-Den Abschnitten [Ersteinrichtung](#first-time-setup-the-seeded-admin)
-und [Daten importieren](#importing-data-eg-examplegramps-with-media)
-unten folgen, dabei `https://ihre.domain` statt `https://localhost`
-verwenden.
+`https://ihre.domain` öffnen und das Administratorkonto anlegen (siehe
+[Das erste Konto](#the-first-account)), dann auf der Startseite einen
+Stammbaum anlegen (siehe [Ersteinrichtung](#first-time-setup)). Das
+gleich erledigen: Solange das Konto nicht existiert, kann es anlegen,
+wer die Seite zuerst öffnet.
 
 ### E-Mail (Passwort-Zurücksetzen, Einladungen) <a id="email-password-resets-invitations"></a>
 
@@ -302,20 +390,23 @@ docker compose -f deploy/docker-compose.yml down -v
 docker compose -f deploy/docker-compose.yml exec app sh
 ```
 
-### Anmeldedaten: diese Bereitstellung vs. die eigenständige Version <a id="login-credentials-this-deploy-vs-the-standalone-build"></a>
+### Das erste Konto <a id="the-first-account"></a>
 
-Diese Docker-Bereitstellung hat **kein Standardpasswort** — man setzt
-`GRAMPSWEB_ADMIN_USER`/`GRAMPSWEB_ADMIN_PASSWORD` selbst in
-`deploy/.env` vor dem ersten Start, und genau das sät der Entrypoint
-ein. Nichts erzeugt oder gibt ein Passwort für einen aus.
+Es gibt keine eingebaute Anmeldung. Auf einem neuen Server sieht die
+erste Person, die die Seite öffnet, statt des Anmeldeformulars die
+Aufforderung, **das Administratorkonto anzulegen**: Benutzername, Name,
+E-Mail und Passwort. Dieses Konto wird Site-Administrator und ist sofort
+angemeldet. Sobald irgendein Konto existiert, bietet die Seite nur noch
+die Anmeldung an.
 
-Das unterscheidet sich von [gramps-connect-desktop](Installing.de) (der
-Einzelbenutzer-PyInstaller-Demoversion, unabhängig von dieser
-Docker-Bereitstellung): dort wird immer ein festes Konto `admin`/`admin`
-eingesät, was dort in Ordnung ist, da es eine wegwerfbare lokale Demo
-ist, nichts, was auf einem echten Server exponiert wird.
+Weil das Konto bekommt, wer die Seite zuerst öffnet, öffnen Sie sie
+direkt nach dem ersten Start selbst, bevor Sie jemandem die Adresse
+nennen. Soll das Konto stattdessen beim Start angelegt werden (für
+gescriptete Installationen), setzen Sie vor dem ersten Start sowohl
+`GRAMPSWEB_ADMIN_USER` als auch `GRAMPSWEB_ADMIN_PASSWORD` in
+`deploy/.env`.
 
-## Ersteinrichtung: der eingesäte Admin <a id="first-time-setup-the-seeded-admin"></a>
+## Ersteinrichtung <a id="first-time-setup"></a>
 
 Beim ersten Start (wenn die Volumes `app-users`/`app-db` erstmals leer
 sind) macht der Entrypoint Folgendes:
@@ -324,53 +415,18 @@ sind) macht der Entrypoint Folgendes:
   `GRAMPSWEB_SECRET_KEY` leer gelassen wurde
 - führt Migrationen der Benutzerdatenbank aus (bei jedem Start, nicht
   nur beim ersten: so laufen die Migrationen eines Updates)
-- sät einen **Site-Admin**-Benutzer (stammbaumlos, Rolle 5) aus
-  `GRAMPSWEB_ADMIN_USER` / `GRAMPSWEB_ADMIN_PASSWORD` (beide in
-  `deploy/.env` erforderlich — kein `admin`/`admin`-Rückfall)
+- legt einen **Site-Admin** (Rolle 5, in keinem Stammbaum) nur an, wenn
+  `GRAMPSWEB_ADMIN_USER` und `GRAMPSWEB_ADMIN_PASSWORD` beide gesetzt
+  sind; sonst legt ihn der erste Besucher an, wie oben beschrieben
 
-Ein stammbaumloser Site-Admin kann Stammbäume über die API erstellen/
-auflisten/löschen, kann aber — da das Frontend von `app/` keine
-Stammbaum-Auswahl-Oberfläche hat und immer erwartet, dass das JWT des
-angemeldeten Benutzers bereits einen Stammbaum trägt — **die Daten
-eines Stammbaums erst durchsuchen, sobald einem zugewiesen**. Es gibt
-keinen CLI-Befehl zum Anlegen eines Stammbaums im
-Mehrstammbaum-Modus, den ersten Stammbaum also einmalig über die API
-anlegen:
+Ein Site-Admin beginnt ohne Stammbaum. Seine Startseite sagt das und hat
+eine Schaltfläche **Einen Stammbaum anlegen…**, die **Stammbäume →
+Stammbäume verwalten…** öffnet: **Neu…** klicken, den Stammbaum
+benennen, **Anlegen**, dann **Stammbaum auswählen**, um ihn zu öffnen.
+Von dort lädt **Stammbäume → Importieren…** eine GEDCOM- oder
+Gramps-Datei, und unter **Verwaltung** laden Sie weitere Personen ein.
 
-```sh
-TOKEN=$(curl -sk -X POST https://localhost/api/token/ \
-  -H 'Content-Type: application/json' \
-  -d '{"username":"<admin>","password":"<admin-Passwort>"}' \
-  | python3 -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
-
-TREE_ID=$(curl -sk -X POST https://localhost/api/trees/ \
-  -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
-  -d '{"name":"Mein Familienstammbaum"}' \
-  | python3 -c "import sys,json;print(json.load(sys.stdin)['id'])")
-
-echo "$TREE_ID"
-```
-
-Dann entweder den Site-Admin selbst diesem Stammbaum zuweisen, oder
-(empfohlen — hält Site-Verwaltung und Stammbaum-Eigentümerschaft
-getrennt) stattdessen einen eigenen, stammbaumgebundenen Benutzer
-anlegen:
-
-```sh
-# Option A: den bestehenden Site-Admin dem Stammbaum zuweisen.
-curl -sk -X PUT "https://localhost/api/users/<admin>/" \
-  -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
-  -d "{\"tree\":\"$TREE_ID\"}"
-
-# Option B: stattdessen einen separaten gewöhnlichen, an den Stammbaum
-# gebundenen Benutzer anlegen. email und full_name sind vom Schema
-# vorgeschrieben, auch wenn ungenutzt.
-curl -sk -X POST "https://localhost/api/users/<username>/" \
-  -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
-  -d "{\"email\":\"<email>\",\"full_name\":\"<vollständiger Name>\",\"password\":\"<Passwort>\",\"role\":4,\"tree\":\"$TREE_ID\"}"
-```
-
-`role` ist eine Ganzzahl (`gramps_webapi.auth.const`):
+`role`-Werte, für alle, die die API per Skript ansprechen (`gramps_webapi.auth.const`):
 
 | Rolle       | Wert | Anmerkungen                                        |
 |-------------|------|-----------------------------------------------------|
@@ -380,11 +436,6 @@ curl -sk -X POST "https://localhost/api/users/<username>/" \
 | CONTRIBUTOR | 2    | Kann Daten hinzufügen                                |
 | MEMBER      | 1    | Lesezugriff                                          |
 | GUEST       | 0    | Minimaler Lesezugriff                                |
-
-Dann unter `https://localhost/` mit dem gerade angelegten Benutzer
-anmelden — bereits vor einer Stammbaum-Zuweisung ausgestellte Tokens
-tragen sie nicht, also bei einer wiederverwendeten, bereits offenen
-Sitzung ab- und wieder anmelden.
 
 ## Daten importieren (z. B. `example.gramps`, mit Medien) <a id="importing-data-eg-examplegramps-with-media"></a>
 

@@ -15,8 +15,8 @@ arbre — pas un aperçu limité d'autre chose.
 
 Elle est conçue pour un seul utilisateur : par défaut, elle n'écoute que
 sur `127.0.0.1`, donc rien n'est accessible via un réseau (voir
-[Configuration](#choosing-the-port-or-reaching-it-from-another-computer) pour changer cela), et elle a toujours exactement
-un identifiant fixé en dur, `admin` / `admin`. Pour
+[Configuration](#choosing-the-port-or-reaching-it-from-another-computer) pour changer cela). Au premier démarrage, elle vous demande de créer votre
+propre compte (voir [Votre compte](#your-account)). Pour
 connecter toute une famille à un même arbre partagé, ou pour voir les
 fonctionnalités de collaboration en direct en action, voir plutôt
 [Déploiement](Deploying.fr) — la version autonome n'a personne d'autre
@@ -46,8 +46,8 @@ que quelque chose ne va pas.
    (« Windows a protégé votre ordinateur ») car ce n'est pas un
    exécutable signé. Cliquer sur **Informations complémentaires**, puis
    **Exécuter quand même**.
-4. Une fenêtre s'ouvre automatiquement, l'application tourne. Se
-   connecter avec `admin` / `admin`.
+4. Une fenêtre s'ouvre automatiquement, l'application tourne. La première
+   fois, créer votre compte ; ensuite, vous connecter avec.
 
 ## macOS (Apple Silicon)
 
@@ -61,8 +61,8 @@ Pour les Mac M1/M2/M3/M4.
    avec un Developer ID et notarié par Apple, il devrait donc s'ouvrir
    normalement sans aucun avertissement Gatekeeper. Si un avertissement
    apparaît quand même, voir le Dépannage ci-dessous.
-3. Une fenêtre s'ouvre automatiquement, l'application tourne. Se
-   connecter avec `admin` / `admin`.
+3. Une fenêtre s'ouvre automatiquement, l'application tourne. La première
+   fois, créer votre compte ; ensuite, vous connecter avec.
 
 ## macOS (Intel)
 
@@ -85,8 +85,8 @@ pour Apple Silicon ci-dessus, mais télécharger plutôt
    WebKit2 déjà présents sur le système (courant sur les bureaux Linux —
    beaucoup d'applications en dépendent déjà ; aucun des deux n'est
    fourni avec ce paquet). Si le système ne les a pas, cela s'ouvre
-   plutôt dans un **onglet de navigateur** (voir Dépannage). Se
-   connecter avec `admin` / `admin`.
+   plutôt dans un **onglet de navigateur** (voir Dépannage). La première
+   fois, créer votre compte ; ensuite, vous connecter avec.
 5. Pour désinstaller : `sudo apt remove gramps-connect-desktop`.
 
 ## Linux (.rpm — Fedora, RHEL, AlmaLinux et dérivés) <a id="linux-rpm--fedora-rhel-almalinux-and-derivatives"></a>
@@ -103,15 +103,36 @@ pour Apple Silicon ci-dessus, mais télécharger plutôt
 3. Lancer `gramps-connect-desktop` depuis un terminal, ou chercher
    « Gramps Connect Desktop » dans le menu des applications.
 4. Cela s'ouvre dans sa propre **fenêtre native** (ou bascule vers un
-   onglet de navigateur) — comme pour le `.deb` ci-dessus. Se connecter
-   avec `admin` / `admin`.
+   onglet de navigateur) — comme pour le `.deb` ci-dessus. La première fois,
+   créer votre compte ; ensuite, vous connecter avec.
 5. Pour désinstaller : `sudo dnf remove gramps-connect-desktop`.
+
+## Votre compte <a id="your-account"></a>
+
+Il n'y a pas d'identifiant intégré. Au premier démarrage, l'application
+vous invite à **créer le compte administrateur** : choisissez un nom
+d'utilisateur et un mot de passe, et indiquez votre nom et votre e-mail
+(l'e-mail sert à réinitialiser un mot de passe oublié). Ce compte est
+l'administrateur du site pour l'arbre de l'application, et vous êtes
+connecté aussitôt. Ensuite, l'application affiche le formulaire de
+connexion habituel.
+
+Si vous avez lancé l'application avec `--host` pour que d'autres
+ordinateurs puissent l'atteindre, créez votre compte avant que quelqu'un
+d'autre ne l'ouvre : tant qu'aucun compte n'existe, c'est la première
+personne à ouvrir l'application qui le crée.
+
+Les versions antérieures créaient un compte fixe `admin` avec le mot de
+passe `admin`. Les installations qui l'ont déjà le gardent ; tant qu'il a
+encore ce mot de passe, le terminal le signale au démarrage. Changez-le
+depuis le menu utilisateur → **Profil**, surtout si d'autres ordinateurs
+peuvent atteindre l'application.
 
 ## Plus d'un arbre <a id="more-than-one-tree"></a>
 
 L'application de bureau peut contenir plusieurs arbres généalogiques, pas
-seulement celui avec lequel elle démarre. Se connecter en tant
-qu'`admin` fait de vous l'administrateur du site, donc **Arbres
+seulement celui avec lequel elle démarre. Votre compte est
+l'administrateur du site, donc **Arbres
 généalogiques → Gérer les arbres généalogiques…** permet de créer
 d'autres arbres, de les renommer et de les activer ou les désactiver.
 Chaque arbre garde ses photos et autres médias dans son propre dossier
@@ -123,7 +144,7 @@ arbres ne voient jamais les fichiers des autres.
 Les versions antérieures fonctionnaient avec exactement un arbre,
 configuré différemment. La première fois qu'une version plus récente
 démarre, elle convertit automatiquement votre dossier de données, sans
-rien à faire de votre part. L'identifiant `admin` devient administrateur
+rien à faire de votre part. L'identifiant `admin` de ces versions devient administrateur
 du site de votre arbre existant, les autres comptes que vous avez ajoutés
 restent sur cet arbre avec les mêmes rôles, et vos fichiers médias sont
 déplacés dans le dossier propre à l'arbre. Le terminal affiche une ligne
@@ -137,7 +158,7 @@ Desktop peut l'utiliser tel quel : la même base de données et le même
 dossier de médias, sans rien exporter, importer ni copier. Ce que vous
 changez dans l'un des deux programmes se retrouve aussi dans l'autre.
 
-Connectez-vous en tant qu'`admin`, ouvrez **Arbres familiaux → Gestion des
+Connectez-vous en tant qu'administrateur du site, ouvrez **Arbres familiaux → Gestion des
 arbres familiaux…** et cliquez sur **Depuis Gramps…**. La liste montre
 les arbres que Gramps garde à son emplacement habituel. Pour un arbre
 gardé ailleurs, cliquez sur **Choisir…** à côté de **Dossier de l'arbre
@@ -321,8 +342,11 @@ alors l'adresse à ouvrir sur l'autre machine, comme
 `http://192.168.1.20:5050`. Votre pare-feu devra peut-être autoriser ce
 port.
 
-Toute personne qui peut atteindre cette adresse peut se connecter, donc
-changez d'abord le mot de passe `admin` (menu utilisateur → **Profil**).
+Créez votre compte avant de faire cela : tant qu'aucun compte n'existe,
+c'est la première personne à ouvrir l'application qui le crée. Si vous
+avez encore le compte `admin` des versions précédentes avec le mot de
+passe `admin`, changez d'abord ce mot de passe (menu utilisateur →
+**Profil**).
 Ne le faites que sur un réseau de confiance. La connexion est en HTTP
 non chiffré, et un portable sur un Wi-Fi public n'est pas un endroit sûr
 pour cela. Pour partager un arbre correctement, voir

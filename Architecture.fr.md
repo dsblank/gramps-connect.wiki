@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 8cfa3bc0b810 -->
+<!-- translated-from-sha: 8589d70c97b9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Español](Architecture.es) · [Nederlands](Architecture.nl) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -33,7 +33,7 @@ des dizaines de milliers de personnes, où ce genre de recherche peut
 sinon prendre bien plus d'une minute contre un backend REST simple et
 non indexé.
 
-C'est aussi pourquoi la version pour ordinateur à `admin`/`admin` fixe
+C'est aussi pourquoi la version pour ordinateur
 et un vrai déploiement serveur peuvent partager exactement le même code
 frontend sans traitement spécial : le cache se soucie seulement de
 parler à un `/api/` de forme `gramps-web-api`, pas de qui l'héberge.

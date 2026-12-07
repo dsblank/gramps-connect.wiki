@@ -15,8 +15,8 @@ anders.
 
 Het is bewust voor één gebruiker: standaard luistert het alleen op
 `127.0.0.1`, dus niets ervan is via een netwerk bereikbaar (zie
-[Configuratie](#choosing-the-port-or-reaching-it-from-another-computer) om dat te veranderen), en er is altijd precies één
-hardgecodeerde login, `admin` / `admin`. Als u een hele familie op
+[Configuratie](#choosing-the-port-or-reaching-it-from-another-computer) om dat te veranderen). Bij de eerste start vraagt het u om uw eigen account aan te
+maken (zie [Uw account](#your-account)). Als u een hele familie op
 één gedeelde stamboom wilt laten inloggen, of de functies voor live
 samenwerken in actie wilt zien, zie dan in plaats daarvan
 [Implementeren](Deploying.nl) — in de zelfstandige versie zijn er geen
@@ -44,8 +44,8 @@ waarschuwingen van het besturingssysteem die hieronder worden beschreven
 3. Windows toont waarschijnlijk een **SmartScreen**-waarschuwing ("Windows
    heeft uw pc beschermd") omdat dit geen ondertekend programma is. Klik
    op **Meer informatie** en daarna op **Toch uitvoeren**.
-4. Er opent automatisch een venster waarin de app draait. Log in als
-   `admin` / `admin`.
+4. Er opent automatisch een venster waarin de app draait. Maak de eerste keer
+   uw account aan; log daarna daarmee in.
 
 ## macOS (Apple Silicon)
 
@@ -59,8 +59,8 @@ Voor Macs met M1/M2/M3/M4.
    met een Developer ID en door Apple genotariseerd, dus hij zou gewoon
    moeten openen zonder enige Gatekeeper-waarschuwing. Als u er toch een
    ziet, zie dan Problemen oplossen hieronder.
-3. Er opent automatisch een venster waarin de app draait. Log in als
-   `admin` / `admin`.
+3. Er opent automatisch een venster waarin de app draait. Maak de eerste keer
+   uw account aan; log daarna daarmee in.
 
 ## macOS (Intel)
 
@@ -82,8 +82,8 @@ stappen als bij Apple Silicon hierboven, maar download in plaats daarvan
    op uw systeem staan (gebruikelijk op Linux-desktops — veel apps zijn er
    al van afhankelijk; geen van beide wordt door dit pakket meegeleverd).
    Als uw systeem ze niet heeft, opent het in plaats daarvan in een
-   **browsertabblad** (zie Problemen oplossen). Log in als `admin` /
-   `admin`.
+   **browsertabblad** (zie Problemen oplossen). Maak de eerste keer
+   uw account aan; log daarna daarmee in.
 5. Verwijderen: `sudo apt remove gramps-connect-desktop`.
 
 ## Linux (.rpm — Fedora, RHEL, AlmaLinux en afgeleiden) <a id="linux-rpm--fedora-rhel-almalinux-and-derivatives"></a>
@@ -100,14 +100,34 @@ stappen als bij Apple Silicon hierboven, maar download in plaats daarvan
 3. Start `gramps-connect-desktop` vanuit een terminal, of zoek "Gramps
    Connect Desktop" in uw toepassingenmenu.
 4. Het opent in een eigen **native venster** (of valt terug op een
-   browsertabblad) — net als bij het `.deb` hierboven. Log in als
-   `admin` / `admin`.
+   browsertabblad) — net als bij het `.deb` hierboven. Maak de eerste keer
+   uw account aan; log daarna daarmee in.
 5. Verwijderen: `sudo dnf remove gramps-connect-desktop`.
+
+## Uw account <a id="your-account"></a>
+
+Er is geen ingebouwde login. Bij de eerste start vraagt de app u om **het
+beheerdersaccount aan te maken**: kies een gebruikersnaam en wachtwoord,
+en geef uw naam en e-mailadres op (het e-mailadres is om een vergeten
+wachtwoord opnieuw in te stellen). Dat account is de sitebeheerder van
+de stamboom van de desktop-app, en u bent meteen ingelogd. Daarna toont
+de app het gewone inlogformulier.
+
+Hebt u de app met `--host` gestart zodat andere computers hem kunnen
+bereiken, maak dan uw account aan voordat iemand anders hem opent:
+zolang er geen account bestaat, maakt wie de app als eerste opent het
+aan.
+
+Versies vóór deze maakten een vast account `admin` aan met het
+wachtwoord `admin`. Installaties die het al hebben, houden het; zolang
+het nog dat wachtwoord heeft, meldt de terminal dat bij het starten van
+de app. Wijzig het via het gebruikersmenu → **Profiel**, vooral als
+andere computers de app kunnen bereiken.
 
 ## Meer dan één stamboom <a id="more-than-one-tree"></a>
 
 De desktop-app kan meerdere stambomen bevatten, niet alleen de stamboom
-waarmee hij begint. Inloggen als `admin` maakt u sitebeheerder, dus via
+waarmee hij begint. Uw account is de sitebeheerder, dus via
 **Stambomen → Stambomen beheren…** kunt u meer stambomen aanmaken, ze
 een andere naam geven en ze aan- of uitzetten. Elke stamboom bewaart zijn
 foto's en andere media in een eigen map (`media/<stamboom-ID>/` in
@@ -118,7 +138,7 @@ foto's en andere media in een eigen map (`media/<stamboom-ID>/` in
 Eerdere versies draaiden met precies één stamboom en waren anders
 ingericht. De eerste keer dat een nieuwere versie start, zet die uw
 gegevensmap automatisch om, zonder dat u iets hoeft te doen. De
-`admin`-login wordt sitebeheerder van uw bestaande stamboom, alle andere
+`admin`-login van die versies wordt sitebeheerder van uw bestaande stamboom, alle andere
 accounts die u had toegevoegd blijven met dezelfde rollen bij die
 stamboom, en uw mediabestanden worden naar de eigen map van de stamboom
 verplaatst. De terminal toont één regel met wat er is omgezet. Dit
@@ -132,7 +152,7 @@ hem gebruiken zoals hij is: dezelfde database en dezelfde mediamap,
 zonder iets te exporteren, importeren of kopiëren. Wat u in het ene
 programma verandert, staat ook in het andere.
 
-Meld u aan als `admin`, open **Stambomen → Stambomen beheren…** en klik
+Meld u aan als sitebeheerder, open **Stambomen → Stambomen beheren…** en klik
 op **Uit Gramps…**. De lijst toont de stambomen die Gramps op zijn
 gebruikelijke plek bewaart. Voor een stamboom die ergens anders staat,
 klikt u op **Kiezen…** naast **Map van de stamboom** en kiest u de map
@@ -312,8 +332,10 @@ vanaf een laptop in een andere kamer. De terminal toont dan het adres om
 op het andere apparaat te openen, zoals `http://192.168.1.20:5050`. Uw
 firewall moet die poort misschien toestaan.
 
-Iedereen die dat adres kan bereiken, kan inloggen, dus wijzig eerst het
-`admin`-wachtwoord (gebruikersmenu → **Profiel**). Doe dit alleen op een
+Maak uw account aan voordat u dit doet: zolang er geen account bestaat,
+maakt wie de app als eerste opent het aan. Hebt u nog het `admin`-account
+van eerdere versies met het wachtwoord `admin`, wijzig dan eerst dat
+wachtwoord (gebruikersmenu → **Profiel**). Doe dit alleen op een
 netwerk dat u vertrouwt. De verbinding is onversleuteld HTTP, en een
 laptop op openbare wifi is daar geen veilige plek voor. Om een stamboom
 echt te delen, zie [Implementeren](Deploying.nl).

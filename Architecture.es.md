@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 8cfa3bc0b810 -->
+<!-- translated-from-sha: 8589d70c97b9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Français](Architecture.fr) · [Nederlands](Architecture.nl) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -32,7 +32,7 @@ buscar en esa parte es instantáneo, incluso en árboles con decenas de miles
 de personas, donde este tipo de búsqueda podría tardar más de un minuto
 contra un backend REST simple sin índices.
 
-Por eso también la versión de escritorio con `admin`/`admin` fijo y un
+Por eso también la versión de escritorio y un
 despliegue real en servidor pueden compartir exactamente el mismo código de
 frontend sin casos especiales: a la caché solo le importa que está hablando
 con una `/api/` con la forma de `gramps-web-api`, no quién la aloja.
