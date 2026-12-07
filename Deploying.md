@@ -160,6 +160,35 @@ proposed for Gramps 6.1 in
 which let it turn on WAL for every tree. Without those settings it
 behaves like stock Gramps.
 
+### On Umbrel
+
+[Umbrel](https://umbrel.com) is a home-server system with an app store,
+run on a spare PC, a Raspberry Pi 4 or 5, or Umbrel's own hardware.
+Gramps Connect isn't in Umbrel's own App Store yet, but you can install
+it from its own small store, which runs the tiny-host image above:
+
+1. In umbrelOS, open the **App Store**, open its **⋯** menu and choose
+   **Community App Stores**.
+2. Paste `https://github.com/dsblank/gramps-connect-umbrel` and click
+   **Add**.
+3. Open **Gramps Connect** from the new store and click **Install**.
+
+The first time you open it, create the administrator account, then your
+first tree, as described in [The first account](#the-first-account).
+When a new version comes out, Umbrel offers an **Update** button.
+
+By default Umbrel asks for its own password before it shows any app, so
+only people who can sign in to your Umbrel can reach Gramps Connect. To
+let relatives in with just their Gramps Connect account, turn off
+**Require Umbrel login** in the app's settings in umbrelOS. They also
+need to be able to reach your Umbrel: it's on your home network unless
+you set up remote access, for example with Tailscale.
+
+Umbrel opens apps over plain `http://`, which some browser features
+normally require HTTPS for. Gramps Connect works around that, so
+everything works there, including copying text and installing Gramplets
+from the Gramplet Store.
+
 ## Example: hosting on a DigitalOcean droplet
 
 A walkthrough from an empty account to a live site on a small cloud
