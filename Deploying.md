@@ -225,14 +225,9 @@ and photos, and restoring one brings them back as they were. To update
 to a newer package, run
 `sudo yunohost app upgrade gramps_connect -u https://github.com/dsblank/gramps_connect_ynh`.
 
-Two things to know:
-
-- **Email isn't set up yet,** so password resets and invitations by
-  email don't work. The notes on the app's page in YunoHost's admin
-  explain how to add mail settings by hand.
-- **Reloading YunoHost's firewall restarts Docker,** which happens for
-  example when another app opens a port. Gramps Connect, and any other
-  Docker app on the server, is unavailable for about 20 seconds.
+Password resets and invitations by email go out through YunoHost's own
+mail server, from an address like `gramps_connect@family.example.com`,
+with nothing to set up.
 
 ## Example: hosting on a DigitalOcean droplet
 
