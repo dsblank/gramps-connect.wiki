@@ -190,11 +190,26 @@ you had before.
 Once the spouse is expanded, their children's line connects to both
 parents, rather than just the person originally shown.
 
+A spouse who already has a card on the chart, for example a first wife
+who is already shown as one of the parents above, isn't shown a second
+time. Only the spouses not yet on the chart are added.
+
 ### Children from several marriages
 
 A person with children from more than one marriage gets a separate
 children box per marriage, each with its own connector line drawn up to
 that marriage's two parents.
+
+### Children listed in more than one family
+
+Sometimes the same child is listed in two of a parent's families. A common
+case is a widower who remarries and adds his children to the new family as
+his second wife's stepchildren. Each child is still shown only once, under
+the family where they were born (both parents by birth), with their own
+children and grandchildren below them.
+
+The other family's box names them in a short note instead, for example
+"Also listed here (Stepchild): John Smith". Click the note to select them.
 
 ### Who the other parent is
 
