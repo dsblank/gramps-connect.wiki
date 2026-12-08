@@ -178,10 +178,14 @@ family record otherwise looks just like a half-sibling one.
 
 ### Spouses
 
-Select a person and choose **Expand spouses** from their detail card to
+Select a person and choose **Show spouses** from their detail card to
 show their spouse(s) beside their own card, wherever it appears in the
 graph. Each spouse is shown as their own full sibling group, with their own
 "+" to keep expanding.
+
+Once a person's spouses are shown, the same button reads **Hide spouses**.
+Choose it to take those spouse cards away again and get back to the chart
+you had before.
 
 Once the spouse is expanded, their children's line connects to both
 parents, rather than just the person originally shown.
@@ -199,7 +203,7 @@ person down to the children's box. The box then says who the other parent
 is across its top, for example "with Jane Brown \*1850 †1910", so you can
 tell several marriages apart without expanding anyone's spouses.
 
-Once you use **Expand spouses** and the other parent gets a card of their
+Once you use **Show spouses** and the other parent gets a card of their
 own, the caption goes away, since both lines now lead to the box.
 
 ### The details card
