@@ -132,6 +132,15 @@ In the panel you can:
   settings,
 - click an overlay to fly the map to fit its full extent.
 
+Turning a drawn region's opacity all the way down to 0% leaves only its
+outline, which helps when several outlines overlap (a country, its states
+and their counties) and the fills would hide the map underneath.
+
+Images are listed first, then drawn regions, then lines. Regions and lines
+follow the order they're drawn on the map: the open place first, then the
+places inside it, level by level (a country, then its states, then their
+counties).
+
 Each row shows the item's own name. Uploaded map files often have no
 names on their shapes, so an unnamed item uses its overlay's media
 description instead (say "Indiana 1817"). If one file has several unnamed
