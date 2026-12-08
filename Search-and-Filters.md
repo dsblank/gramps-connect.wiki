@@ -103,6 +103,20 @@ told to ask the tree's owner, who can also build it from **Tools > Rebuild
 Search Index**. While the server is building the index by itself, the page
 says that too and asks you to try again in a few minutes.
 
+### When the search index is missing most records
+
+An index can also be only partly filled. Every record you save in
+Gramps Connect is added to the index, even when the index was never
+built. So a tree with an unbuilt index can still hold a few records, such
+as a case you saved on the Evidence Board. Searches then find those few
+records and miss everything else.
+
+When the index holds less than half of the tree's records, the search
+page shows a notice saying so. Tree owners and admins get a
+**Rebuild search index** button right there; everyone else is told to
+ask the tree's owner. The board's **Add to the board** box and
+**View > Change Log** show the same notice.
+
 ### Recently changed records
 
 **View > Change Log** lists every record in the tree with the most recently
