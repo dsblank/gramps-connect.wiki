@@ -189,6 +189,51 @@ normally require HTTPS for. Gramps Connect works around that, so
 everything works there, including copying text and installing Gramplets
 from the Gramplet Store.
 
+### On YunoHost
+
+[YunoHost](https://yunohost.org) is a Debian-based system for running
+your own server, with a web admin page, user accounts, HTTPS
+certificates and backups built in. Gramps Connect isn't in YunoHost's
+app catalog yet, but you can install it from its package on GitHub,
+which runs the tiny-host image above in Docker:
+
+1. Give it a domain or subdomain of its own, such as
+   `family.example.com`. Gramps Connect can't be installed under a path
+   such as `example.com/gramps`. In the admin page, open **Domains** and
+   add it if it isn't there yet.
+2. Open **Applications → Install**, scroll to the bottom, paste
+   `https://github.com/dsblank/gramps_connect_ynh` into the box for
+   installing a custom app, and confirm the warning that it isn't from
+   the catalog.
+3. Choose the domain, and leave the app open to **Visitors** so that
+   relatives can reach it. They sign in with their own Gramps Connect
+   accounts, not YunoHost ones.
+
+From a terminal, the same install is
+`sudo yunohost app install https://github.com/dsblank/gramps_connect_ynh`.
+
+Open the app's address right away and create the administrator account,
+then your first tree, as described in [The first account](#the-first-account).
+Until you do, whoever opens the page first can take that role.
+
+The server needs about 1 GB of free memory. If Docker isn't installed,
+the package installs it, and removing the app removes it again; a Docker
+you already had is used and left alone.
+
+YunoHost's own backups include all of Gramps Connect's trees, accounts
+and photos, and restoring one brings them back as they were. To update
+to a newer package, run
+`sudo yunohost app upgrade gramps_connect -u https://github.com/dsblank/gramps_connect_ynh`.
+
+Two things to know:
+
+- **Email isn't set up yet,** so password resets and invitations by
+  email don't work. The notes on the app's page in YunoHost's admin
+  explain how to add mail settings by hand.
+- **Reloading YunoHost's firewall restarts Docker,** which happens for
+  example when another app opens a port. Gramps Connect, and any other
+  Docker app on the server, is unavailable for about 20 seconds.
+
 ## Example: hosting on a DigitalOcean droplet
 
 A walkthrough from an empty account to a live site on a small cloud
