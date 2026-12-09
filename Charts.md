@@ -332,7 +332,9 @@ the Places hierarchy (see
 ### Showing more or less
 
 The round **+** and **−** on a card's top and bottom edges show or hide the
-places above and below it. A place with very many places inside shows the
+places above and below it; the chart moves, zooming out a little if it
+needs to, so the places it brings in are on screen. A place with very many
+places inside shows the
 first few dozen; click the "more places" card for the rest.
 
 When a place contains many places, they're arranged in rows under it, like
