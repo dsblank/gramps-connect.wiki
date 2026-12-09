@@ -502,7 +502,8 @@ the tiles shows a pin for each (see
 Places get new names and move into other counties and countries. Turn on
 **Years** above the tiles to see the hierarchy as it was. A slider
 appears: with both ends together it shows one year ("1900"); drag them
-apart for a range of years ("1900–1950").
+apart for a range of years ("1900–1950"). The hierarchy changes when you let go
+of the slider, or as you move it with the arrow keys.
 
 Each place is then listed only inside the places it was in during those
 years, and is called by the name it had. The town of Ohlau inside Prussia
