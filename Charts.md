@@ -7,7 +7,8 @@
 Gramps Connect draws three kinds of family tree chart: ancestor and
 descendant charts, a circular fan chart, and a Generations chart that shows
 whole sibling rows. A fourth, the Relationship chart, shows how a person is
-related to your home person.
+related to your home person. For places, the Places over time chart shows
+what a place was part of, and what it contained, over the years.
 
 ![George VI in all three charts: the tree dragged along to his ancestors, the fan shaded by age at death and widened by a generation, and the Generations chart revealing his parents with its + button](images/charts.gif)
 
@@ -17,7 +18,8 @@ related to your home person.
 [The home person](Search-and-Filters#the-home-person)). If you haven't set
 one, it asks you to pick a person first. A person's or family's own Graphs
 button opens the charts on that person, or on the family's father (its
-mother if it has no father).
+mother if it has no father). A place's Graphs button opens the
+[Places over time](#places-over-time) chart on that place.
 
 ## Ancestor and descendant charts
 
@@ -302,6 +304,44 @@ When the two are connected more than one way (up to five), page buttons
 above the chart step through them, each with what it makes the chart's
 person. The search runs on gramps-web-api and follows parents, children,
 siblings and marriages up to 15 links.
+
+## Places over time
+
+Borders move, places are renamed, and a town can belong to one county for a
+century and another one after that. The Places over time chart shows all
+of that for one place. Open a place and choose **Graphs**.
+
+The place you started from sits in the middle. The places it was inside
+are above it, all the way up, and the places inside it are below. Each
+line is labeled with the dates of that link, such as "before 1945" or
+"from 1945". A card shows the place's name, its other names in brackets,
+a small map when the place has coordinates, its type and its Gramps ID.
+Turn **Show dates** off for a chart without the labels.
+
+### Seeing one year, or a few
+
+Turn on **Years** and drag the slider. The chart then shows the place as
+it was in those years: the name it had then and the places it was inside
+then. Drag the two handles apart for a range of years. The marks on the
+slider are the years something on the chart changes, and ◀ and ▶ jump to
+the previous or next one. Dates follow the same rules as the Years control
+in the Places hierarchy (see
+[Places as they were in a year](Data-Model-and-Editing#places-as-they-were-in-a-year)).
+
+### Showing more or less
+
+The round **+** and **−** on a card's top and bottom edges show or hide the
+places above and below it. A place with very many places inside shows the
+first few dozen; click the "more places" card for the rest.
+
+Click a card to see all its names and links, with their dates, in the
+panel on the right. In the panel, a link takes you to that place on the
+chart. Double-click a card, or choose **Start from this place**, to put
+that place in the middle instead. **Open place** goes to it in Places.
+
+Drag to move around, and scroll or pinch to zoom. Zoomed far out, the
+cards shrink to just their names. **Export image** saves the chart, as for
+the other charts (see [Exporting a chart](#exporting-a-chart)).
 
 ## Exporting a chart
 
