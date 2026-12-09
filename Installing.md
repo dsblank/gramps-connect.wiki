@@ -365,8 +365,10 @@ safe place for it. To share a tree properly, see [Deploying](Deploying).
   copy, or anything else using that port, and try again, or start this one
   on another port with `--port`.
 - **A browser tab opens instead of a native window** — the app always
-  tries a native window first and falls back automatically if it can't:
-  WebView2 on Windows (present by default on Windows 10/11) or WKWebView
+  tries a native window first and falls back automatically if it can't
+  (on Windows, a message box then says why; see
+  [below](#when-windows-cant-open-the-apps-own-window)): WebView2
+  on Windows (present by default on Windows 10/11) or WKWebView
   on macOS (always present) couldn't be reached, or on Linux, GTK3 +
   WebKit2 aren't installed system-wide (install `python3-gi`,
   `gir1.2-gtk-3.0`, and `gir1.2-webkit2-4.1`, or your distro's
@@ -377,6 +379,34 @@ safe place for it. To share a tree properly, see [Deploying](Deploying).
   folder in your home directory, then relaunch.
 - **Looking for a real multi-user deployment instead of this single-user
   local build?** See [Deploying](Deploying).
+
+### When Windows can't open the app's own window
+
+On Windows the app's window needs Microsoft .NET Framework 4.7.2 or newer
+and the Microsoft Edge WebView2 Runtime, which most Windows 10 and 11
+computers already have. If one is missing, the app opens in your web
+browser instead and a message box says which one, offering to open
+Microsoft's download page. Install it and start the app again to get its
+own window. The message box appears once for each problem, not on every
+start.
+
+The window also can't open when the app is run from a network drive. The
+message box then asks you to copy the `gramps-connect-desktop` folder to
+this computer, for example into Documents, and run it from there.
+
+Files unzipped with **Extract All** are marked as downloaded from the
+internet, which used to stop the window from opening. The app now clears
+that mark from its own files when it starts, so there's nothing to do.
+
+### The log file
+
+Everything the app prints while it runs is also saved in
+`gramps-connect-desktop.log`, in the `.gramps-connect-desktop` folder in
+your home folder (on Windows, `C:\Users\<your name>\.gramps-connect-desktop`).
+The log from the time before is kept beside it as
+`gramps-connect-desktop.previous.log`. If something goes wrong, including
+the app's own window not opening, attach that file when you report it: it
+has the details of what happened.
 
 See also [FAQ](FAQ) for questions about data safety and how
 gramps-connect-desktop compares to Gramps Desktop and the server
