@@ -325,8 +325,8 @@ years: the name it had then and the places it was inside then. Drag the
 two handles apart for a range of years. Turn **Select time span** off to
 see every link again, at any date. The marks on the
 slider are the years something on the chart changes, and ◀ and ▶ jump to
-the previous or next one. Dates follow the same rules as the Years control
-in the Places hierarchy (see
+the previous or next one. Dates follow the same rules as the time span in
+the Places hierarchy (see
 [Places as they were in a year](Data-Model-and-Editing#places-as-they-were-in-a-year)).
 
 ### Showing more or less

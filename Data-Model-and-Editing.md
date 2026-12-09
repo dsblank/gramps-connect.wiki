@@ -499,11 +499,13 @@ the tiles shows a pin for each (see
 
 #### Places as they were in a year
 
-Places get new names and move into other counties and countries. Turn on
-**Years** above the tiles to see the hierarchy as it was. A slider
-appears: with both ends together it shows one year ("1900"); drag them
-apart for a range of years ("1900–1950"). The hierarchy changes when you let go
-of the slider, or as you move it with the arrow keys.
+Places get new names and move into other counties and countries. The
+slider above the tiles shows the hierarchy as it was: drag it, or turn on
+**Select time span** beside it. With both ends together it shows one year
+("1900"); drag them apart for a range of years ("1900–1950"). The
+hierarchy changes when you let go of the slider, or as you move it with
+the arrow keys. Turn **Select time span** off to see every place at any
+date again.
 
 Each place is then listed only inside the places it was in during those
 years, and is called by the name it had. The town of Ohlau inside Prussia
@@ -530,7 +532,7 @@ a quick way to find a date that's missing or mistyped. A place you've
 deliberately linked to a date that never comes up (such as "1 January
 1", to keep it out of titles) shows up there too.
 
-Moving places and **New place here** are off while **Years** is on,
+Moving places and **New place here** are off while **Select time span** is on,
 since a move changes a place's enclosing places for every date, not just
 the years shown. The slider's years are remembered, like the open folder.
 
