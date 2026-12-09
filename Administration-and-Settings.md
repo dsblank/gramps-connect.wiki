@@ -140,6 +140,16 @@ Choose a date format. Dates follow it across the app: tables, details, the
 Timeline, stories, search results, and the Tree, Fan and Family charts.
 Date fields in edit dialogs show and accept the same format.
 
+#### "About" dates
+
+**"About" dates reach** is how many years either side a date written
+"about 1850" (or "estimated 1850") counts for: 50 by default, as in
+Gramps desktop's own "Date about range" preference, so 1800 to 1900. The
+Places hierarchy's **Years** control uses it to decide which place names
+and enclosing places were in effect (see
+[Places as they were in a year](Data-Model-and-Editing#places-as-they-were-in-a-year)).
+Imports from Gramps desktop bring it along.
+
 #### Dates in your own language
 
 Dates are written in your interface language, the way Gramps desktop
@@ -362,8 +372,8 @@ How templates, elements and pasting work is on the
 ### Importing settings from Gramps desktop
 
 **Import from Gramps desktop…**, under **This tree** on the General tab,
-copies the same settings, ID formats, living age limit and citation
-formatter included, from Gramps on your computer:
+copies the same settings, ID formats, living age limit, "about" date
+range and citation formatter included, from Gramps on your computer:
 
 1. Choose its `gramps.ini` (Linux and macOS: `~/.config/gramps/gramps60/`;
    Windows: `%APPDATA%\gramps\gramps60\`).
