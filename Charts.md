@@ -335,10 +335,12 @@ The round **+** and **−** on a card's top and bottom edges show or hide the
 places above and below it. A place with very many places inside shows the
 first few dozen; click the "more places" card for the rest.
 
-Click a card to see all its names and links, with their dates, in the
-panel on the right. In the panel, a link takes you to that place on the
-chart. Double-click a card, or choose **Start from this place**, to put
-that place in the middle instead. **Open place** goes to it in Places.
+Click a card for a details card, in the same corner as the other charts'.
+It lists all the place's names, the places it was inside and the places it
+contained, each with its dates; a link there takes you to that place on
+the chart. Double-click a card, or choose **Make this place the root**, to
+put that place in the middle instead. **Open in Places** goes to it in
+Places.
 
 Drag to move around, and scroll or pinch to zoom. Zoomed far out, the
 cards shrink to just their names. **Export image** saves the chart, as for
