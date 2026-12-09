@@ -316,13 +316,14 @@ are above it, all the way up, and the places inside it are below. Each
 line is labeled with the dates of that link, such as "before 1945" or
 "from 1945". A card shows the place's name, its other names in brackets,
 a small map when the place has coordinates, its type and its Gramps ID.
-Turn **Show dates** off for a chart without the labels.
 
 ### Seeing one year, or a few
 
-Turn on **Select Dates** and drag the slider. The chart then shows the place as
-it was in those years: the name it had then and the places it was inside
-then. Drag the two handles apart for a range of years. The marks on the
+The slider above the chart picks a time span. Drag it, or turn on
+**Select time span**, and the chart shows the place as it was in those
+years: the name it had then and the places it was inside then. Drag the
+two handles apart for a range of years. Turn **Select time span** off to
+see every link again, at any date. The marks on the
 slider are the years something on the chart changes, and ◀ and ▶ jump to
 the previous or next one. Dates follow the same rules as the Years control
 in the Places hierarchy (see
