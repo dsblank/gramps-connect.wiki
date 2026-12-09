@@ -7,7 +7,7 @@
 Gramps Connect draws three kinds of family tree chart: ancestor and
 descendant charts, a circular fan chart, and a Generations chart that shows
 whole sibling rows. A fourth, the Relationship chart, shows how a person is
-related to your home person. For places, the Places over time chart shows
+related to your home person. For places, the Places in time chart shows
 what a place was part of, and what it contained, over the years.
 
 ![George VI in all three charts: the tree dragged along to his ancestors, the fan shaded by age at death and widened by a generation, and the Generations chart revealing his parents with its + button](images/charts.gif)
@@ -19,7 +19,7 @@ what a place was part of, and what it contained, over the years.
 one, it asks you to pick a person first. A person's or family's own Graphs
 button opens the charts on that person, or on the family's father (its
 mother if it has no father). A place's Graphs button opens the
-[Places over time](#places-over-time) chart on that place.
+[Places in time](#places-in-time) chart on that place.
 
 ## Ancestor and descendant charts
 
@@ -305,10 +305,10 @@ above the chart step through them, each with what it makes the chart's
 person. The search runs on gramps-web-api and follows parents, children,
 siblings and marriages up to 15 links.
 
-## Places over time
+## Places in time
 
 Borders move, places are renamed, and a town can belong to one county for a
-century and another one after that. The Places over time chart shows all
+century and another one after that. The Places in time chart shows all
 of that for one place. Open a place and choose **Graphs**.
 
 The place you started from sits in the middle. The places it was inside
