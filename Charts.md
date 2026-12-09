@@ -335,6 +335,12 @@ The round **+** and **−** on a card's top and bottom edges show or hide the
 places above and below it. A place with very many places inside shows the
 first few dozen; click the "more places" card for the rest.
 
+When a place contains many places, they're arranged in rows under it, like
+the shelves of a bookcase, all hanging from one line, so the chart doesn't
+stretch far off the sides of the screen. A place in those rows that you open
+further, or that's also inside another place on the chart, moves out of the
+rows to sit beside them.
+
 Click a card for a details card, in the same corner as the other charts'.
 It lists all the place's names, the places it was inside and the places it
 contained, each with its dates; a link there takes you to that place on
