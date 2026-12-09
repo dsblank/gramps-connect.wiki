@@ -497,6 +497,42 @@ When the open place has places inside it with coordinates, a map above
 the tiles shows a pin for each (see
 [Maps](Maps#a-map-of-the-places-inside-a-place)).
 
+#### Places as they were in a year
+
+Places get new names and move into other counties and countries. Turn on
+**Years** above the tiles to see the hierarchy as it was. A slider
+appears: with both ends together it shows one year ("1900"); drag them
+apart for a range of years ("1900–1950").
+
+Each place is then listed only inside the places it was in during those
+years, and is called by the name it had. The town of Ohlau inside Prussia
+until 1945 and Oława inside Poland from 1945 is listed under Prussia in
+1900, under Poland in 1960, and under both for 1900–1950. Over a range, a
+place shows the name it had at the end of it, with its other names from
+those years after it in grey: "Oława (Ohlau)". Where a place had names in
+several languages, it uses the language of the place format chosen in
+Settings, as place titles do. Set each name's language in the place
+editor for this to work.
+
+Names and enclosing places without a date always count. "Before 1945" and
+"from 1945" reach back or forward with no limit; a year on its own
+("1945") covers that whole year. A name dated "about 1850" (or estimated)
+counts for the years either side set under **"About" dates reach** in
+Settings: 50 by default, as in Gramps, so 1800 to 1900. Make it smaller
+there if your "about" dates are closer than that.
+
+Places with a hole in those years are also gathered into one folder at
+the top, **Missing a name or enclosing place in 1900**: a place with no
+name for those years (Gramps would write "?" in its title), or one that's
+inside other places but in none of them then. Each tile says which. It's
+a quick way to find a date that's missing or mistyped. A place you've
+deliberately linked to a date that never comes up (such as "1 January
+1", to keep it out of titles) shows up there too.
+
+Moving places and **New place here** are off while **Years** is on,
+since a move changes a place's enclosing places for every date, not just
+the years shown. The slider's years are remembered, like the open folder.
+
 #### Moving places in the hierarchy
 
 Drag places to move them: select one or more tiles (Ctrl/Cmd-click),
