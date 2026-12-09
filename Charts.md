@@ -320,7 +320,7 @@ Turn **Show dates** off for a chart without the labels.
 
 ### Seeing one year, or a few
 
-Turn on **Years** and drag the slider. The chart then shows the place as
+Turn on **Select Dates** and drag the slider. The chart then shows the place as
 it was in those years: the name it had then and the places it was inside
 then. Drag the two handles apart for a range of years. The marks on the
 slider are the years something on the chart changes, and ◀ and ▶ jump to
