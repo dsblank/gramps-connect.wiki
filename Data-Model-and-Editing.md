@@ -571,9 +571,16 @@ Places with a hole in those years are also gathered into one folder at
 the top, **Missing a name or enclosing place in 1900**: a place with no
 name for those years (Gramps would write "?" in its title), or one that's
 inside other places but in none of them then. Each tile says which. It's
-a quick way to find a date that's missing or mistyped. A place you've
-deliberately linked to a date that never comes up (such as "1 January
-1", to keep it out of titles) shows up there too.
+a quick way to find a date that's missing or mistyped.
+
+Some people date an enclosing place "1 January 1" on purpose, so it never
+fits a real date and stays out of the place's title, as in Gramps:
+Harvard kept under Cambridge but titled just "Harvard", or the oceans
+gathered under an "Oceans" place. Any such date in year 1 or earlier
+counts as always in effect here: the place stays inside that place for
+every year, isn't counted as a hole, and doesn't stretch the slider back
+to year 1. Its title still leaves that place out.
+
 Moving places and **New place here** are off while **Select time span** is on,
 since a move changes a place's enclosing places for every date, not just
 the years shown. The slider's years are remembered, like the open folder.
