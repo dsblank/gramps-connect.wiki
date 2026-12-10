@@ -1164,14 +1164,15 @@ stories, Evidence Board case files and write-ups, blog posts, and the
 app's own media: Gramplets, saved filters, custom rules, list columns, map
 overlays and generated reports and exports.
 
-Two things to check before deleting what they find:
+A photo or event used in a story, and a record pinned on an Evidence
+Board, counts as used (see
+[Stories and case files in Referenced by](Data-Model-and-Editing#stories-and-case-files-in-referenced-by)).
+A story or case file saved before that was added counts only once it's
+edited and saved again. Until then, what it shows can be listed as unused.
 
-- A photo used only in a story, or a record pinned only on an Evidence
-  Board, counts as unused. Stories and boards keep their own lists of what
-  they show, which the tree doesn't see as a use.
-- Deleting unused records can make others unused. Once you've deleted
-  unused citations, their sources may have none left, so run **Unused
-  sources** again afterwards. The desktop tool works the same way.
+Deleting unused records can make others unused. Once you've deleted
+unused citations, their sources may have none left, so run **Unused
+sources** again afterwards. The desktop tool works the same way.
 
 To delete what a rule finds, see
 [Acting on everything a filter finds](#acting-on-everything-a-filter-finds).
