@@ -78,10 +78,9 @@ it. apt will refuse to install it there (see Troubleshooting).
    warn that the package isn't signed — expected, see Troubleshooting).
 3. Run `gramps-connect-desktop` from a terminal, or find "Gramps Connect
    Desktop" in your applications menu.
-4. This opens in its own **native window**, using GTK3 + WebKit2 already on
-   your system (common on Linux desktops — many apps depend on them
-   already; neither is bundled by this package). If your system doesn't
-   have them, it opens in a **browser tab** instead (see Troubleshooting).
+4. It opens in a tab of your **default web browser**. On Linux it always
+   does: there's no separate app window, because the window Linux could
+   offer has fallen behind current browsers and broke parts of the app.
    The first time, create your account; after that, sign in with it.
 5. To uninstall: `sudo apt remove gramps-connect-desktop`.
 
@@ -99,8 +98,8 @@ Needs Fedora 29, RHEL/AlmaLinux/Rocky 8, or newer
    warn that the package isn't signed — expected.
 3. Run `gramps-connect-desktop` from a terminal, or find "Gramps Connect
    Desktop" in your applications menu.
-4. This opens in its own **native window** (or falls back to a browser tab)
-   — same as the `.deb` above. The first time, create your account.
+4. It opens in a tab of your **default web browser**, the same as the
+   `.deb` above. The first time, create your account.
 5. To uninstall: `sudo dnf remove gramps-connect-desktop`.
 
 ## Your account
@@ -274,9 +273,8 @@ GRAMPSWEB_DEFAULT_FROM_EMAIL=you@gmail.com \
 ```
 
 Run from a terminal, `--browser` skips the native window on macOS/Windows
-and always opens in your default browser instead — the same fallback
-Linux always uses (see [Architecture](Architecture#repo-layout)), just
-opted into rather than automatic. Handy if you'd rather use your own
+and always opens in your default browser instead — the way Linux always
+opens it, just chosen rather than automatic. Handy if you'd rather use your own
 browser's devtools/extensions, or want to rule out the native webview when
 something looks wrong:
 
@@ -364,17 +362,14 @@ safe place for it. To share a tree properly, see [Deploying](Deploying).
   per port (`5050` unless you passed `--port`). Close any other running
   copy, or anything else using that port, and try again, or start this one
   on another port with `--port`.
-- **A browser tab opens instead of a native window** — the app always
-  tries a native window first and falls back automatically if it can't
-  (on Windows, a message box then says why; see
-  [below](#when-windows-cant-open-the-apps-own-window)): WebView2
-  on Windows (present by default on Windows 10/11) or WKWebView
-  on macOS (always present) couldn't be reached, or on Linux, GTK3 +
-  WebKit2 aren't installed system-wide (install `python3-gi`,
-  `gir1.2-gtk-3.0`, and `gir1.2-webkit2-4.1`, or your distro's
-  equivalents, and relaunch to get a native window instead). The app
-  still works fully in the browser tab either way — this only affects how
-  it's presented, not what it can do.
+- **A browser tab opens instead of a native window** — on Linux that's
+  how the app always opens. On Windows and macOS it tries its own window
+  first and falls back to the browser if it can't open one: WebView2 on
+  Windows (present by default on Windows 10/11) or WKWebView on macOS
+  (always present) couldn't be reached. On Windows a message box then says
+  why (see [below](#when-windows-cant-open-the-apps-own-window)). The app
+  works fully in the browser tab either way; this only affects how it's
+  presented, not what it can do.
 - **Start over from a blank tree** — delete the `.gramps-connect-desktop`
   folder in your home directory, then relaunch.
 - **Looking for a real multi-user deployment instead of this single-user
