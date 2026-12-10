@@ -579,7 +579,9 @@ Harvard kept under Cambridge but titled just "Harvard", or the oceans
 gathered under an "Oceans" place. Any such date in year 1 or earlier
 counts as always in effect here: the place stays inside that place for
 every year, isn't counted as a hole, and doesn't stretch the slider back
-to year 1. Its title still leaves that place out.
+to year 1. Its title still leaves that place out. For grouping places
+(rather than hiding a place from a title), a [tag folder](#tag-folders)
+does the same job without a made-up place or date.
 
 Moving places and **New place here** are off while **Select time span** is on,
 since a move changes a place's enclosing places for every date, not just
@@ -619,6 +621,29 @@ the name is left alone there. The notice says how many titles below were
 updated, and Undo puts them back too.
 Moving needs Editor rights or above. You can also change where a place
 belongs in its side panel's **Enclosing places** list.
+
+#### Tag folders
+
+Some groups of places aren't geography: the oceans, places that no
+longer exist, the places of a one-name study, places still to check. To
+keep them together without a made-up "Oceans" place to put them in, use
+a tag whose name starts with **Places:** ("Places: Oceans"). Each such
+tag is a folder at the top of the hierarchy, named after the rest of the
+tag ("Oceans"), holding every place with that tag. Make the tag in a
+place's side panel (**Tags**, then **+**) or in the Tags list.
+
+Drag places onto a tag folder to give them its tag. That doesn't take
+them out of the places they're in: a place inside a county, and in the
+"To check" folder, is listed in both. Drag a place out of a tag folder
+(onto a place, or onto **Places**) to take the tag off, and **New place
+here** inside a tag folder makes a place with that tag. Each is one
+change with an **Undo**.
+
+A tag folder holds at every date, so it stays when **Select time span**
+is on, but being in one doesn't count as being inside a place: a place
+in a tag folder that's in no place during those years is still listed as
+missing one. Tags never change a place's title. In Gramps on the
+desktop, the same tags are there to filter the Places view by.
 
 #### Place types
 
