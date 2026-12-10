@@ -407,14 +407,15 @@ was before the run's changes.
 
 ### When changes are saved
 
-In a real run, **Run** saves each group as the code closes it, at
+In a real run, started with **Save these changes**, each group is saved as the code closes it, at
 `end_changes()` or when the run ends. See
 [Changing data](Gramplets#changing-data) for what the user sees, including
 Undo.
 
-Widgets in the output (`st.button("Apply")` and so on) rerun the code in
-whichever mode the current result came from. So a Gramplet can show what
-it would change in a dry run, and apply it after Run.
+Widgets in the output (`st.button("Apply")` and so on) always rerun the
+code as a dry run. **Save these changes** repeats the run on screen,
+including the widget click that produced it, so work done behind an
+`st.button` is saved too.
 
 ## Publishing to the Store
 
