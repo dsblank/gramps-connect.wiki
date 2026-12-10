@@ -583,9 +583,10 @@ to year 1. Its title still leaves that place out. For grouping places
 (rather than hiding a place from a title), a [tag folder](#tag-folders)
 does the same job without a made-up place or date.
 
-Moving places and **New place here** are off while **Select time span** is on,
-since a move changes a place's enclosing places for every date, not just
-the years shown. The slider's years are remembered, like the open folder.
+While **Select time span** is on, moving a place records a boundary
+change from a date (see [Recording a boundary change](#recording-a-boundary-change)).
+**New place here** is off then. The slider's years are remembered, like
+the open folder.
 
 #### Moving places in the hierarchy
 
@@ -644,6 +645,49 @@ is on, but being in one doesn't count as being inside a place: a place
 in a tag folder that's in no place during those years is still listed as
 missing one. Tags never change a place's title. In Gramps on the
 desktop, the same tags are there to filter the Places view by.
+
+#### Recording a boundary change
+
+Borders move: Holland split into North and South Holland in 1840, a
+county breaks up into several, Greater London took in parts of
+Middlesex, Kent, Surrey and Essex in 1965. Each town's enclosing place
+changes on a date, and before, editing every town one at a time was
+the only way to record that.
+
+A move with a date does it for many places at once. Turn on **Select
+time span**, open the old place, select the towns that moved (Ctrl/Cmd-
+click, or Ctrl/Cmd+A for all of them), and drag them onto their new
+place. **Starting when?** asks for the date, starting from the slider's
+first year; type a month or a day if you know it ("1 April 1840").
+From that date the towns are inside the new place, and their link to
+the old one ends the day before. **Move to place…** has the same
+**Starting** field, and with the time span off it's optional.
+
+How the old link ends depends on its date. An undated link becomes "to
+31 March 1840", and "from 1600" becomes "from 1600 to 31 March 1840". A
+link that has an "about", "before", single or range date can't be cut
+cleanly, so that place isn't changed at all: the notice says how many
+were left like this, and they stay selected so you can open each one.
+A link dated "1 January 1" is never ended.
+
+When the places come from a [tag folder](#tag-folders) or the
+**Missing** folder rather than from their old place, the link that ends
+is the one to a place of the same type as the new one: county for
+county, province for province. Church, court and other hierarchies of
+another type aren't touched. A town that wasn't in a place of that type
+then is just added, and the notice counts those too.
+
+That makes tag folders the way to gather the places of a change that
+crosses borders. Tag the towns "Places: To Greater London" as you find
+them; when you're ready, open that folder, select them all, and drag
+them onto Greater London with the date. They leave the folder, since
+moving out of a tag folder takes its tag off.
+
+Holding Ctrl (Cmd on a Mac) while dropping adds the new place from that
+date and ends nothing. Dropping on **Places** ends the link to the old
+place without adding one. Each boundary change is one change, with an
+**Undo**, and titles that follow the hierarchy are updated as for any
+move.
 
 #### Place types
 
