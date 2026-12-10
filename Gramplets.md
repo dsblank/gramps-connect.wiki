@@ -107,16 +107,22 @@ new Gramplets can appear without anyone upgrading Gramps Connect.
 
 ### Hearing about new Gramplets
 
-Once a day, Gramps Connect checks the Store in the background. It looks
-for Gramplets added since you last opened it, and for newer versions of
+Gramps Connect checks the Store in the background shortly after it starts,
+then once a day while it stays open. It looks for Gramplets added since
+you last opened the Store, and for newer versions of
 the ones installed in this tree. Only people who can install Gramplets
 (Owners and Admins) are told.
 
 When there's something new, a small notice says so, with an **Open**
 button that goes straight to the Store. A dot also appears on the
 **Gramplets** menu, with a count next to **Gramplet Store…**. Opening the
-Store clears them. The very first check only notes what's already there,
-so you aren't told about every Gramplet at once.
+Store clears them.
+
+What you've already seen is remembered by each computer (and by each
+browser on it). So the first check on a computer can't tell what you've
+seen elsewhere. It counts the Gramplets added to the Store in the last 30
+days as new, and treats everything older as already known, so you aren't
+told about every Gramplet at once.
 
 To turn the check off, switch off **Check for Gramps Connect news** in
 **Preferences → General**. It also turns off the blog check on the Help
