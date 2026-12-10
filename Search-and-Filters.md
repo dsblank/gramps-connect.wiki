@@ -918,6 +918,8 @@ built-in rules. Each list gets the ones that make sense for that type:
 - **with sources**, on Families, Events, Places and Media
 - **with attributes**, on People, Families, Events, Sources, Citations
   and Media
+- **Unused people**, **Unused families**, **Unused events** and so on, one
+  on each list (see [Finding unused records](#finding-unused-records))
 
 #### Rules for each type
 
@@ -1138,6 +1140,44 @@ Whenever a filter is active, the list header shows a plain-language summary
 next to the Filters button and its clear (×) button, e.g.
 "Females AND NOT (Widowed OR Divorced)", so you can tell what's applied
 without opening the dialog.
+
+### Finding unused records
+
+Every list has a built-in rule that finds the records nothing else in the
+tree uses: **Unused people**, **Unused families**, **Unused events**,
+**Unused places**, **Unused repositories**, **Unused sources**, **Unused
+citations**, **Unused media** and **Unused notes**. They're under
+**Associations** in **+ Add rule**. Together they do the job of the
+desktop app's Remove Unused Objects tool, which shows them all in one
+window.
+
+A record counts as unused when nothing points to it. An event belongs to
+no one, a note is attached to nothing, a source has no citations, a place
+has no events and no places inside it. An unused family has no one in it.
+An unused person belongs to no family and has no associations, to or from
+anyone. A note that links to a record, like an image placed in a note's
+text, counts as using it.
+
+Some records are meant to stand alone, so these rules leave them out:
+To Do and Link notes (as the desktop tool does), discussions, messages,
+stories, Evidence Board case files and write-ups, blog posts, and the
+app's own media: Gramplets, saved filters, custom rules, list columns, map
+overlays and generated reports and exports.
+
+A photo or event used in a story, and a record pinned on an Evidence
+Board, counts as used (see
+[Stories and case files in Referenced by](Data-Model-and-Editing#stories-and-case-files-in-referenced-by)).
+A story or case file saved before that was added counts only once it's
+edited and saved again. Until then, what it shows can be listed as unused.
+
+Deleting unused records can make others unused. Once you've deleted
+unused citations, their sources may have none left, so run **Unused
+sources** again afterwards. The desktop tool works the same way.
+
+To delete what a rule finds, see
+[Acting on everything a filter finds](#acting-on-everything-a-filter-finds).
+A delete can be undone: see
+[Undoing a delete](Data-Model-and-Editing#undoing-a-delete).
 
 ### Acting on everything a filter finds
 

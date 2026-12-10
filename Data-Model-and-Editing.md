@@ -98,6 +98,22 @@ appear under **Referenced by** with what the association is in
 parentheses, for example "Doe, Jane (Godmother)". An association with no
 description shows just the name.
 
+### Stories and case files in Referenced by
+
+A [story](Stories-and-Photos#life-stories) counts as using the events and
+photos on its slides, and an [Evidence Board](Evidence-Board) case file
+as using every record pinned on it. Those records list the story or case
+file under **Referenced by**, by its title. Click it to open the story,
+or the case file.
+
+This also keeps them from being treated as
+[unused](Search-and-Filters#finding-unused-records), and it survives a
+merge. If a record on a board or in a story is merged into another, the
+board or story shows the record that was kept.
+
+A story or case file made before this was added starts counting the next
+time it's edited and saved.
+
 ### Searching other genealogy websites
 
 A person's page has an **External Search** button next to Map, Timeline
