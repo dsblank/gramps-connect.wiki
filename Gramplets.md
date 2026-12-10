@@ -107,8 +107,9 @@ new Gramplets can appear without anyone upgrading Gramps Connect.
 
 ### Hearing about new Gramplets
 
-Once a day, Gramps Connect checks the Store in the background. It looks
-for Gramplets added since you last opened it, and for newer versions of
+Gramps Connect checks the Store in the background shortly after it starts,
+then once a day while it stays open. It looks for Gramplets added since
+you last opened the Store, and for newer versions of
 the ones installed in this tree. Only people who can install Gramplets
 (Owners and Admins) are told.
 
