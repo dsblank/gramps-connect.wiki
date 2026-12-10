@@ -130,10 +130,34 @@ These run from the Gramplets menu:
 |---|---|
 | Age at Death by Decade | Chart of the median age at death for each decade of birth or death |
 | Attribute Usage | Lists the attribute types in use in the tree, with how many records have each. Click one to see, beside the list, every person, family, event, media, source and citation that has it, with its value and a link to the record. Click a column title to sort by record or by value |
+| Islands | The groups of people in the tree that aren't connected to each other, largest first; open one to see who's in it or tag them all (see [Finding islands](#finding-islands)) |
 | Mark Unsourced People Private | Marks everyone with no source at all as private — changes data, so opening it is a dry run that lists who would change, and **Run** saves it (see [Changing data](#changing-data)) |
 | People Without Sources | Everyone with no citation on themselves or any of their events (a whole-tree scan with a progress bar) |
 | Possible Duplicate People | Same-named people born within a few years of each other, to check and merge |
 | Tag People | Adds a tag you pick from a list to everyone in the current People filter — changes data, so it's a dry run until you click **Run** |
+
+### Finding islands
+
+The Islands Gramplet finds the parts of a tree that aren't connected to
+each other. An island is a group of people linked through families, and
+through associations unless you untick **Count associations as
+connections**, with no link to anyone outside the group. Most trees are
+one large island plus a few strays: a branch that was imported but never
+attached, or a couple entered on their own.
+
+Click **Find islands** to scan the tree. A bar shows how far it has got;
+on a tree of 100,000 people it takes about 20 seconds. The islands are
+listed largest first. Each is named after its most common surnames and,
+for islands of up to 1,000 people, its earliest-born person. The island
+with your [home person](Search-and-Filters#the-home-person) says so. People
+with no family and no associations are listed together as **On their
+own**, and families with no one in them as **Empty families**.
+
+Pick an island under **Open an island** to list its people and families.
+Click any of them to open it. To work with everyone in a small island,
+choose a tag under **Tag everyone in this island**: the window shows who
+would get it, and **Run** saves it (see [Changing data](#changing-data)).
+Then filter the People list by that tag. The tag has to exist already.
 
 ### View Gramplets in the Store
 
