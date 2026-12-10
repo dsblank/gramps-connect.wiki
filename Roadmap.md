@@ -45,8 +45,6 @@ merges client-side instead) — see
 
 ## Feature ideas and backlog
 
-- Letting Gramplets create objects. Changing and deleting records already
-  works (see [Gramplets](Gramplets#changing-data)).
 - Supporting more Gramps add-on types beyond Gramplets — tools, reports.
 - Generating PDF forms (would need a PDF importer).
 - Moving the project under the `gramps-project` GitHub organization —

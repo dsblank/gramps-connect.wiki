@@ -136,7 +136,7 @@ These run from the Gramplets menu:
 |---|---|
 | Age at Death by Decade | Chart of the median age at death for each decade of birth or death |
 | Attribute Usage | Lists the attribute types in use in the tree, with how many records have each. Click one to see, beside the list, every person, family, event, media, source and citation that has it, with its value and a link to the record. Click a column title to sort by record or by value |
-| Islands | The groups of people in the tree that aren't connected to each other, largest first; open one to see who's in it or tag them all (see [Finding islands](#finding-islands)) |
+| Islands | The groups of people in the tree that aren't connected to each other, largest first; open one to see who's in it and when each was last changed, or tag them all (see [Finding islands](#finding-islands)) |
 | Mark Unsourced People Private | Marks everyone with no source at all as private — changes data, so opening it is a dry run that lists who would change, and **Run** saves it (see [Changing data](#changing-data)) |
 | People Without Sources | Everyone with no citation on themselves or any of their events (a whole-tree scan with a progress bar) |
 | Possible Duplicate People | Same-named people born within a few years of each other, to check and merge |
@@ -160,10 +160,26 @@ with no family and no associations are listed together as **On their
 own**, and families with no one in them as **Empty families**.
 
 Pick an island under **Open an island** to list its people and families.
-Click any of them to open it. To work with everyone in a small island,
-choose a tag under **Tag everyone in this island**: the window shows who
-would get it, and **Run** saves it (see [Changing data](#changing-data)).
-Then filter the People list by that tag. The tag has to exist already.
+Click any of them to open it.
+
+### When an island's people were entered
+
+Next to each person and family in an opened island, **Last changed** shows
+when that record was last changed: the latest entry for it in History.
+Click the column title to sort by it. People entered in one sitting sort
+together, and the date can point you to your notes from that day, which
+helps to work out where a stray group belongs.
+
+### Tagging an island
+
+To work with everyone in a small island, choose a tag under **Tag everyone
+in this island**: the window shows who would get it, and **Run** saves it
+(see [Changing data](#changing-data)). Then filter the People list by that
+tag.
+
+To use a tag that doesn't exist yet, choose **New tag...** and type its
+name. **Run** then makes the tag and tags everyone in one change, so
+**Undo** takes back both. A name that's already a tag just uses that tag.
 
 ### View Gramplets in the Store
 
@@ -540,7 +556,6 @@ Two Gramplets can both have a file of the same name, such as
 
 ## What Gramplets can't do yet
 
-Gramplets can change and delete records, but can't create new ones yet.
-There's also no equivalent yet for other Gramps add-on types (tools,
+There's no equivalent yet for other Gramps add-on types (tools,
 reports). See [Roadmap and Known Limitations](Roadmap) for the current
 state of these.
