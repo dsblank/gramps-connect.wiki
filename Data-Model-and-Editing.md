@@ -412,7 +412,50 @@ smaller one that opens from an event's Place field.
 A place's enclosing (parent) hierarchy can be filled in with a Wikidata
 lookup: search by name, confirm a match, and it creates or links the
 city/county/state/country chain, each level with its own coordinates.
-You can also edit the hierarchy by hand; see the next section.
+For dated history (a place that moved from one district to another),
+see the next section. You can also edit the hierarchy by hand.
+
+#### Dated history from GOV
+
+For places in Central Europe, **Look up in GOV…** (next to **Look up on
+Wikidata…** in a saved place's editor) brings in the place's history
+from GOV, the Geschichtliches Orts-Verzeichnis of the Verein für
+Computergenealogie: what it was called when, and which districts,
+provinces and countries it was in, with the dates. Ohlau, for example,
+was in Kreis Ohlau until 30 September 1932, in Kreis Brieg for a year,
+then in Kreis Ohlau again.
+
+Search by name, or paste a GOV link or id. If the place already links to
+GOV or Wikidata, its GOV record is listed first. Towns and districts are
+listed before church and court records, and places near the one you're
+editing come first, with how far away each is. Picking one reads its
+history from GOV (a few seconds for a typical place).
+
+Then you see every place GOV has above this one, highest first, with
+each one's other names and the years it was part of each of the others.
+Places already in your tree are marked; a place matched only by its name
+is a **Possible match**, which you can turn down. **Leave out** drops a
+place you don't keep, and links the places around it directly for the
+years both links held. Towns, villages, and the districts, provinces and
+countries they were in are always included; church places, court
+districts and civil registry offices can be added with the checkboxes.
+Translations of big places' names (Germany in Danish or Russian) are left
+out, but names in your place formats' languages, in the area's own
+languages, and any name with dates are kept.
+
+**Add to tree** adds the new places, with their dated links, other names,
+coordinates and a link to their GOV page, as one change. Places already
+in your tree only gain what they're missing: nothing they have is changed
+or removed, and an undated link to the same place gets GOV's dates. The
+place you're editing gets its additions in the editor, to save or cancel
+as usual. A notice with **Undo** takes the whole change back, and so does
+its entry in **History**.
+
+GOV shares its data under the [CC BY-SA 4.0
+licence](https://creativecommons.org/licenses/by-sa/4.0/). Every place
+it adds to gets a citation of a "GOV – Geschichtliches Orts-Verzeichnis"
+source, whose note gives the licence. If you pass this data on, credit
+GOV and keep that licence on it.
 
 #### Editing enclosing places by hand
 
@@ -531,7 +574,6 @@ inside other places but in none of them then. Each tile says which. It's
 a quick way to find a date that's missing or mistyped. A place you've
 deliberately linked to a date that never comes up (such as "1 January
 1", to keep it out of titles) shows up there too.
-
 Moving places and **New place here** are off while **Select time span** is on,
 since a move changes a place's enclosing places for every date, not just
 the years shown. The slider's years are remembered, like the open folder.
