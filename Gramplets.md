@@ -59,10 +59,11 @@ usual privacy rules apply: if it's marked private, Guests won't see it.
 ### Gramplets that change data
 
 Only an Owner or Admin can turn on **Allow data changes** for a Gramplet
-(see [Changing data](#changing-data)). Anyone can do a **dry run** of such
-a Gramplet, which saves nothing. **Saving** its changes takes **Editor**
-rights or above (the server's own add, edit and delete permissions), so
-for Guests, Members and Contributors the **Run** button is disabled.
+(see [Changing data](#changing-data)). Anyone can open such a Gramplet
+and see a **preview** of what it would change, which saves nothing.
+**Saving** its changes takes **Editor** rights or above (the server's own
+add, edit and delete permissions), so for Guests, Members and Contributors
+the **Save these changes** button is disabled.
 
 ## The Gramplet Store
 
@@ -137,10 +138,10 @@ These run from the Gramplets menu:
 | Age at Death by Decade | Chart of the median age at death for each decade of birth or death |
 | Attribute Usage | Lists the attribute types in use in the tree, with how many records have each. Click one to see, beside the list, every person, family, event, media, source and citation that has it, with its value and a link to the record. Click a column title to sort by record or by value |
 | Islands | The groups of people in the tree that aren't connected to each other, largest first; open one to see who's in it and when each was last changed, or tag them all (see [Finding islands](#finding-islands)) |
-| Mark Unsourced People Private | Marks everyone with no source at all as private — changes data, so opening it is a dry run that lists who would change, and **Run** saves it (see [Changing data](#changing-data)) |
+| Mark Unsourced People Private | Marks everyone with no source at all as private — changes data, so opening it previews who would change, and **Save these changes** saves it (see [Changing data](#changing-data)) |
 | People Without Sources | Everyone with no citation on themselves or any of their events (a whole-tree scan with a progress bar) |
 | Possible Duplicate People | Same-named people born within a few years of each other, to check and merge |
-| Tag People | Adds a tag you pick from a list to everyone in the current People filter — changes data, so it's a dry run until you click **Run** |
+| Tag People | Adds a tag you pick from a list to everyone in the current People filter — changes data, so nothing is saved until you click **Save these changes** |
 
 ### Finding islands
 
@@ -173,12 +174,12 @@ helps to work out where a stray group belongs.
 ### Tagging an island
 
 To work with everyone in a small island, choose a tag under **Tag everyone
-in this island**: the window shows who would get it, and **Run** saves it
+in this island**: the window shows who would get it, and **Save these changes** saves it
 (see [Changing data](#changing-data)). Then filter the People list by that
 tag.
 
 To use a tag that doesn't exist yet, choose **New tag...** and type its
-name. **Run** then makes the tag and tags everyone in one change, so
+name. **Save these changes** then makes the tag and tags everyone in one change, so
 **Undo** takes back both. A name that's already a tag just uses that tag.
 
 ### View Gramplets in the Store
@@ -426,9 +427,9 @@ A Gramplet runs as soon as its window opens. One that needs input first,
 such as a surname or a number of generations, draws its own fields and a
 **Run** button, the same widgets View Gramplets use.
 
-Gramplets that change data (marked ✎ in the menu) do a dry run when they
-open, and have **Dry run** / **Run** buttons and **Undo**. See
-[Changing data](#changing-data).
+Gramplets that change data (marked ✎ in the menu) only show a preview
+until you click **Save these changes** below it. See [Changing
+data](#changing-data).
 
 ### The list behind it
 
@@ -491,18 +492,27 @@ A Gramplet (never a View Gramplet) can change and delete records once
 **Allow data changes** is turned on for it. These Gramplets are marked ✎
 in the menu, and nothing they do is saved until you ask.
 
-### Dry run first
+### Preview first
 
-Opening the window does a dry run. Nothing is saved; below the output, a
-yellow **Dry run** box lists each record that would change, with every
-changed field's old and new value, and each record that would be deleted,
-with how many other records still refer to it.
+Opening the window shows a preview. Nothing is saved; below the output, a
+yellow **Preview** box lists each record that would be added or changed,
+with every changed field's old and new value, and each record that would
+be deleted, with how many other records still refer to it.
 
-### Then Run
+Changing one of the Gramplet's own fields or buttons (a tag to use, a
+name to look for) updates the preview. That never saves anything, even
+right after a save.
 
-**Run** saves the changes, each group as one transaction, so it shows up
-as one entry in the tree's history. While a real run's result is shown,
-the title bar says **Saving changes**, and the box below the output turns
+### Save these changes
+
+Once you've read the preview, **Save these changes**, below it, saves
+exactly that: the Gramplet runs again with the same choices and the same
+list behind it, this time for real. If the preview wouldn't change
+anything, there's no button.
+
+Each group of changes is saved as one transaction, so it shows up as one
+entry in the tree's history. While a saving run's result is shown, the
+title bar says **Saving changes**, and the box below the output turns
 green and marks each group *saved*.
 
 If the server refuses a group, most likely because someone else changed
@@ -511,11 +521,11 @@ saved, the run stops with an error, and groups saved before it stay saved.
 
 ### Undo
 
-After a real run, the window shows how many groups it saved and an
-**Undo** button, which takes them back, last first. Undo refuses a group
+After a save, the window shows how many groups it saved and an **Undo**
+button below the output, which takes them back, last first. Undo refuses a group
 whose records someone has changed since, rather than overwriting those
-edits. It's only offered for the window's current result: running the
-Gramplet again, or closing its window, ends it.
+edits. It's only offered for the window's current result: changing one of the
+Gramplet's fields, or closing its window, ends it.
 
 For how to write a Gramplet that changes data, see
 [Writing Gramplets](Writing-Gramplets#changing-data-from-code).
