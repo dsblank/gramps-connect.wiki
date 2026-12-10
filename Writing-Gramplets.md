@@ -113,6 +113,14 @@ use a list comprehension instead.
 - `row()`, `html()` and `print()` can each be called as many times as you
   like, in any order. Everything shows up in the order you added it.
 
+### Sorting a table
+
+People can sort a `row()` table by clicking a column title. Numbers sort
+as numbers. Dates sort by date, whether a Gramps date (`person.birth.date`)
+or a Python `datetime`, such as a record's last-changed time:
+`row(person, datetime.fromtimestamp(person.change))`, after
+`from datetime import datetime`.
+
 ### Working with records
 
 Every record returned by `people()`, `families()` and the rest is a Gramps
@@ -336,6 +344,8 @@ for person in people("len(citation_list) == 0", limit=None):
 - **Tag People** adds to a list (`person.tag_list.append(tag.handle)`;
   records store tags as handles, not names) and uses an `st.selectbox()`
   you must choose from before anything changes.
+- **Islands** can make a new tag with `new("Tag", ...)` and tag people
+  with it in the same group.
 
 ### Changing, deleting and grouping
 
@@ -345,9 +355,36 @@ for person in people("len(citation_list) == 0", limit=None):
   `person.set_privacy(True)`.
 - `delete(record)` deletes a record. It doesn't remove references to it
   from other records.
+- `new("Tag", name="Strays")` makes a new record (see below).
 - `begin_changes("message")` / `end_changes()` group the changes in
   between under that message. They're optional: without them the whole run
   is one group, named after the Gramplet.
+
+### Making new records
+
+`new(type, field=value, ...)` makes a new record of any type: `"Person"`,
+`"Family"`, `"Event"`, `"Place"`, `"Source"`, `"Citation"`,
+`"Repository"`, `"Media"`, `"Note"` or `"Tag"`. It starts out empty
+except for the fields you give, and you change it like any other record:
+
+```python
+tag = new("Tag", name="Strays")
+for person in people("len(family_list) == 0", limit=None):
+    person.tag_list.append(tag.handle)
+```
+
+It's saved with the group it was made in, before that group's other
+changes, so they can refer to it. It gets its Gramps ID when it's saved,
+from the tree's own ID formats, so a dry run shows it without one. Undo
+takes it back like any other change.
+
+Until it's saved, searches (`filter()`, `count()`, `where=`) don't find it
+and `get_object()` can't read it; use the record `new()` returned. Making
+one and then deleting it before it's saved just never saves it.
+
+A record is checked against its Gramps schema like any change, so one that
+needs another record says so: a new `"Citation"` needs its
+`source_handle`.
 
 ### Which records can be changed
 
