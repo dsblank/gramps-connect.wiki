@@ -20,6 +20,11 @@ one shared tree, or to see the live-collaboration features in action, see
 [Deploying](Deploying) instead — the standalone build has no one else's
 edits to watch appear.
 
+If someone else hosts your family's tree, you don't need to install
+anything; you can still
+[install the site as an app](#installing-a-family-tree-site-as-an-app)
+from your browser.
+
 Every current download lives on the
 **[latest release](https://github.com/dsblank/gramps-connect/releases/latest)**.
 All of them start with an empty tree — import your own Gramps XML
@@ -101,6 +106,37 @@ Needs Fedora 29, RHEL/AlmaLinux/Rocky 8, or newer
 4. It opens in a tab of your **default web browser**, the same as the
    `.deb` above. The first time, create your account.
 5. To uninstall: `sudo dnf remove gramps-connect-desktop`.
+
+## Installing a family tree site as an app
+
+You don't need any download to use a tree someone else hosts: it's a web
+site. But in Chrome or Edge you can install it as an app on your computer
+or phone, with its own icon and its own window, so it feels like a
+program instead of one more browser tab.
+
+### In Chrome or Edge
+
+Open the site and look at the right-hand end of the address bar for the
+install icon (a small screen with a down arrow). Click it, check the
+name and address in the box that appears, and choose **Install**. If
+the icon isn't there yet, click around the site for half a minute
+first, or use the browser's menu: **Cast, save, and share → Install
+page as app** in Chrome, **Apps → Install this site as an app** in Edge.
+
+The app opens on the site's front page, signed in as you were in the
+browser. To remove it, open its window's menu and choose **Uninstall**.
+
+### On iPhone, iPad, and Mac Safari
+
+Use the Share button and choose **Add to Home Screen** (iPhone and
+iPad) or **Add to Dock** (Mac).
+
+### When there's no install option
+
+The site has to be reached over `https://` (or be on your own computer
+at `localhost`). A tree served over plain `http://` on a home network
+can still be used in a tab, but browsers won't offer to install it.
+Firefox on a computer doesn't install sites as apps.
 
 ## Your account
 
