@@ -69,7 +69,9 @@ should for any tool still under active development.
 
 No — `~/.gramps-connect-desktop` is separate from the app binary, so
 installing a newer version reuses whatever's already there. Delete that
-folder yourself if you want a clean slate.
+folder yourself if you want a clean slate. Going back to an *older*
+version afterwards can need one extra step; see
+[Going back to an older version](Installing#going-back-to-an-older-version).
 
 ## What should I back up with gramps-connect-desktop?
 

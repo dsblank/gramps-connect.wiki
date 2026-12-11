@@ -358,7 +358,8 @@ safe place for it. To share a tree properly, see [Deploying](Deploying).
   terminal output (Windows: run `gramps-connect-desktop.exe` from a `cmd`/
   PowerShell window instead of double-clicking, so you can see it) for an
   error, and consider opening an issue with that output.
-- **The app won't start / port already in use** — only one instance can run
+- **The app won't start / port already in use** — the app says so and
+  stops (a message box on Windows and macOS). Only one instance can run
   per port (`5050` unless you passed `--port`). Close any other running
   copy, or anything else using that port, and try again, or start this one
   on another port with `--port`.
@@ -374,6 +375,21 @@ safe place for it. To share a tree properly, see [Deploying](Deploying).
   folder in your home directory, then relaunch.
 - **Looking for a real multi-user deployment instead of this single-user
   local build?** See [Deploying](Deploying).
+
+### Going back to an older version
+
+A newer version sometimes updates `users.sqlite`, the file in the
+`.gramps-connect-desktop` folder that holds your account and password.
+It copies the file to `users.sqlite.bak-<date and time>` first. Your
+family trees aren't changed by this.
+
+An older version can't read the updated file. If you go back to one, it
+stops at start-up with a message saying so (a message box on Windows and
+macOS) instead of opening. It changes nothing. To fix it, either install
+the newer version again, or, to keep the older one, replace `users.sqlite`
+with the newest `users.sqlite.bak-…` copy and start again. The message
+names that copy and the folder it's in. Account or password changes made
+since the copy was taken are lost.
 
 ### When Windows can't open the app's own window
 
