@@ -298,6 +298,16 @@ them, so a Gramplet that follows the selection redraws around them.
 Double-clicking a person makes them the root straight away. A click
 anywhere else, or Escape, closes the popup.
 
+### Drawings fill their window
+
+In a Gramplet's window, a drawing such as Contextual Family Trees fills the
+window and stays centered. Make the window bigger, or maximize it, and the
+drawing grows with it; make it smaller and the drawing shrinks, always
+keeping its shape so all of it stays in view. Anything below the drawing,
+such as its settings, is reached by scrolling down.
+
+In the panel below a list, a drawing keeps its usual size.
+
 ### Saving a drawing as an image
 
 A Gramplet's drawing, such as Contextual Family Trees, has an **Export
