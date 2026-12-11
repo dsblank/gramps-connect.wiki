@@ -443,6 +443,28 @@ out) and `blood_only=` (follow only birth links, not adoptions, step- or foster 
 A link like `father` or `birth` can also be used on its own, as that
 record's handle, so `father` + Tab lists both `father` and `father.`.
 
+### Completing enclosed_by() and encloses()
+
+`enclosed_by(...)` and `encloses(...)` do the same for places.
+`enclosed_by(gramps_id='P0042')` is every place inside P0042, however
+deep (a county's towns, and the villages in those towns), and
+`encloses(...)` is every place around one (its county, state and
+country). In the Events list, `place in enclosed_by(gramps_id='P0042')`
+finds every event that happened anywhere in that county, and in the
+People list `birth.place in enclosed_by(gramps_id='P0042')` finds
+everyone born there.
+
+After `in`, Tab offers them next to `[` wherever the word before `in`
+stands for a place: `handle` in the Places list, `place` in the Events
+list, or `birth.place` in the People list. Inside the parentheses, Tab
+offers `gramps_id=` and `handle=`; there are no other settings.
+
+A place also has an `enclosed_by` field: the one place directly above it,
+as in `enclosed_by.title == 'Cook County'`. Typed on its own, Tab still
+completes that field. With the parentheses it's the search for every
+place inside. If you leave the parentheses off after `in`
+(`handle in enclosed_by`), the search says to add them.
+
 ### Completion for loops inside loops
 
 After `for x in`, Tab also follows a path down to a list, not just the
