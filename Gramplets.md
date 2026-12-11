@@ -403,17 +403,25 @@ can take a few seconds. Later runs are quick.
 
 Hover over a View Gramplet's result and click ⤢ to open it in its own
 floating window, the same kind a Gramplet gets: drag it by its title bar,
-resize it from any edge or corner, or maximize it. Your browser remembers its size
-and position.
+resize it from any edge or corner, or maximize it. Your browser remembers
+each View Gramplet's window size and position separately.
 
 Minimize it (▾) and it becomes a chip at the bottom of the screen, next to
 any minimized Gramplet windows. Click the chip to bring it back.
 
-The window keeps following the panel: switching tabs shows the new tab's
-result there, and it updates whenever the panel would have.
-You can collapse the panel to give the list its room back and
-keep the result up in the window. Close the window, or click **Show here**
-in the panel, to put the result back in the panel.
+### Several View Gramplets open at once
+
+Each View Gramplet gets its own window, so you can have several up side by
+side. The window stays on its View Gramplet: switching to another tab
+leaves it open and shows the new tab in the panel, where you can open that
+one in a window of its own too. Each window updates whenever its View
+Gramplet would in the panel, for example when you pick another row in the
+list.
+
+You can collapse the panel to give the list its room back and keep the
+windows up. Close a window, or click **Show here** on its tab, to put its
+result back in the panel. A window also closes when you go to a list that
+View Gramplet isn't added to, or remove it from the list.
 
 ## Gramplets in their own window
 
