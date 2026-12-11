@@ -21,6 +21,24 @@ configured people and media quotas.
 
 The **Users** tab manages the accounts on that tree.
 
+### Linking a user to a person
+
+**Edit** on a user in the **Users** tab has **Person in the tree**: choose
+the person that user is in the tree. That person becomes their
+[home person](Search-and-Filters#the-person-linked-to-your-account) on
+every computer and browser they sign in from, so a relative who is new to
+the tree starts from themselves without having to find their own entry.
+They can still choose a different home person in their own browser.
+
+**Remove** takes the link away. Only owners can set or change it; users
+can't link themselves. If the linked person is merged with someone in
+Gramps Connect, the link moves to the person who remains; if they're
+deleted (or merged in Gramps desktop), the link is dropped.
+
+Site administrators can link the users of the tree they're signed in to.
+Linking needs Gramps Web API server 3.27 or later; with an older server the
+field isn't shown.
+
 ### Server-wide settings
 
 Server-wide settings (e-mail/SMTP, `BASE_URL`, `FRONTEND_URL`) aren't

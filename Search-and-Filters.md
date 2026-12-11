@@ -1221,6 +1221,25 @@ else. The same dialog has **No home person**, which clears it, leaving the
 Home page, the charts and the People list as they are for someone who
 never set one.
 
+Your choice is kept in this browser, so another computer or browser starts
+without it, unless the tree's owner has linked your account to a person
+(see below).
+
+### The person linked to your account
+
+The tree's owner can link your account to the person who is you in the
+tree (see [Linking a user to a person](Administration-and-Settings#linking-a-user-to-a-person)).
+That person is then your home person on every computer and browser you
+sign in from, without your setting anything.
+
+You can still pick someone else, or choose **No home person**; that choice
+applies in that browser only. When it differs from the person linked to
+your account, the same dialog has **Back to me**, which goes back to that
+person.
+
+Only the owner can set or change the link, so if it's wrong, ask them. It
+needs Gramps Web API server 3.27 or later.
+
 ### Going to the home person
 
 The house button at the far right of the People list's header, across from
