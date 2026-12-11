@@ -423,6 +423,26 @@ the box, even when there's nothing to complete; use Shift+Tab to move
 out of it. Plain-text search doesn't use completion, so Tab works
 normally there.
 
+### Completing ancestors() and descendants()
+
+`ancestors(...)` and `descendants(...)` find a person's whole line in a
+search: `handle in ancestors(gramps_id='I0001')` in the People list
+shows everyone above that person, and in the Families list
+`father in descendants(gramps_id='I0001')` shows the families a
+descendant fathered. Tab completion knows them. After `in`, Tab offers
+them next to `[` wherever the word before `in` stands for a person:
+`handle` in the People list, or `father`, `mother` or
+`parent_families[0].father`.
+
+Inside the parentheses, Tab first offers the two ways to name the
+starting person, `gramps_id=` and `handle=`, then the settings you
+haven't given yet: `generations=` (how far to go, 1 to 50, all 50 if left
+out) and `blood_only=` (follow only birth links, not adoptions, step- or foster links). After
+`blood_only=`, Tab offers `True` and `False`.
+
+A link like `father` or `birth` can also be used on its own, as that
+record's handle, so `father` + Tab lists both `father` and `father.`.
+
 ### Completion for loops inside loops
 
 After `for x in`, Tab also follows a path down to a list, not just the
