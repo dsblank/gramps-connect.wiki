@@ -243,6 +243,19 @@ each appears separately in History and can be undone separately. If the
 link fails, the new record is still saved and a message says so; find it
 in its list and add it with "+".
 
+### Recent records in pickers
+
+When you choose an existing record (from "+", or a field like an event's
+place or a citation's source), the list starts with a **Recent** group
+before you type anything. It holds the last few records of that kind you
+picked, followed by the ones you recently opened. Adding the same source
+to several citations, or adding the person you were just looking at as a
+child, then takes one click instead of a search.
+
+Once you start typing, the list shows only what matches. Recent records
+are remembered in your browser, separately for each tree and each person
+who signs in, the same way View > Visited is.
+
 ### Web link types
 
 A web link's Type box suggests Gramps' built-in link types: E-mail, Web
