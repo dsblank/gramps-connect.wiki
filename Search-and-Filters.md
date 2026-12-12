@@ -436,8 +436,8 @@ them next to `[` wherever the word before `in` stands for a person:
 
 Inside the parentheses, Tab first offers the two ways to name the
 starting person, `gramps_id=` and `handle=`, then the settings you
-haven't given yet: `generations=` (how far to go, 1 to 50, all 50 if left
-out) and `blood_only=` (follow only birth links, not adoptions, step- or foster links). After
+haven't given yet: `generations=` (how far to go; every generation if
+left out) and `blood_only=` (follow only birth links, not adoptions, step- or foster links). After
 `blood_only=`, Tab offers `True` and `False`.
 
 A link like `father` or `birth` can also be used on its own, as that
