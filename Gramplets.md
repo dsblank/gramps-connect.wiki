@@ -548,7 +548,9 @@ in the menu, and nothing they do is saved until you ask.
 Opening the window shows a preview. Nothing is saved; below the output, a
 yellow **Preview** box lists each record that would be added or changed,
 with every changed field's old and new value, and each record that would
-be deleted, with how many other records still refer to it.
+be deleted, with how many other records still refer to it. A field that
+points to another record, such as a tag or a place, shows that record's
+name, even when it's a record the same run is making (a new tag, say).
 
 Changing one of the Gramplet's own fields or buttons (a tag to use, a
 name to look for) updates the preview. That never saves anything, even
