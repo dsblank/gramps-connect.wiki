@@ -367,6 +367,39 @@ letter are links: click one for the same menu a record in a Gramplet's
 table offers, e.g. **Open in Sources** or **Open in Citations**. The **Bibliography** View Gramplet in
 the Store is a complete example.
 
+### Charts in your own Gramplets
+
+A Gramplet can show charts, and the app draws them for you. For an
+interactive chart, build a [Plotly](https://plotly.com/python/) figure and
+`print()` it:
+
+```python
+import plotly.graph_objects as go
+fig = go.Figure(go.Bar(x=["Births", "Marriages", "Deaths"], y=[42, 18, 37]))
+fig.update_layout(title="Events by type")
+print(fig)
+```
+
+The chart appears with Plotly's usual zoom, pan and hover, and it resizes to
+fit its window. For a still image, `print()` a
+[Matplotlib](https://matplotlib.org/) figure the same way, or pass a
+[pygal](https://www.pygal.org/) chart's own SVG to `html()`:
+
+```python
+import pygal
+chart = pygal.Bar()
+chart.title = "Events by type"
+chart.add("count", [42, 18, 37])
+html(chart.render(is_unicode=True))
+```
+
+Alongside charts, `html(markup)` shows your own formatted HTML or SVG, and
+images (including ones you build in the Gramplet and pass as a data URL).
+Links in that markup work too: a link to a record (`#/person/…`) opens it in
+the app, and a link to an outside page (a source's web address or DOI, say)
+opens in a new tab. The **Pygal Charts** Gramplet in the Store is a complete
+example.
+
 ## Result tables
 
 Many Gramplets show their result as a table. These work the same in a
