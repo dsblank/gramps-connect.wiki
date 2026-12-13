@@ -360,6 +360,25 @@ the association's description, and its own citations and notes.
 **Change** edits the description. Changes are saved to the person who
 holds the association, and can be undone from their History.
 
+### A person's part in an event
+
+Each person or family in an event has a role, such as **Witness** or
+**Godparent**, and can have notes and attributes of its own. A common
+attribute is the person's **Age** at the event, which GEDCOM imports
+often bring in. These belong to that person's part in the event, not to
+the person or the event.
+
+Click an event under **Events** on a person's or family's page, or a
+person or family under **Participants** on an event's page. The lower
+pane starts with "**Mary Smith**'s part in **Baptism: 1890**", then
+**Notes on this relationship** and **Attributes for this relationship**.
+Use **+** or **✎** next to the attributes to add or change them, and
+**Save** keeps them all at once. **Change** sets the role, as the 🔗
+button on the row does; the 🔗 button is now on the **Events** rows too.
+
+Changes are saved to the person or family, and can be undone from its
+History.
+
 ### Putting children in order
 
 A family's children are kept in the order they're listed, usually
