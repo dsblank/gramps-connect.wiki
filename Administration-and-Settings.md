@@ -50,10 +50,10 @@ still there, Help → System Information lists them with a warning.
 
 ## Preferences
 
-**Preferences** is the first item in the user menu, for everyone. Its
-**General** tab holds your own choices; the other tabs (**Dates**,
-**Names**, **Places**, **Citations**, **Living people** and **New
-records**) hold the tree's shared settings.
+**Preferences** is the first item in the user menu, for everyone. It has
+two tabs. **General** holds your own choices, just for you in this
+browser. The second tab is named after the tree you have open and holds
+that tree's shared settings (see [Tree preferences](#tree-preferences)).
 
 ### Light/dark mode and language
 
@@ -148,7 +148,7 @@ page so every setting takes effect; you stay signed in.
 
 ## Tree preferences
 
-Preferences' tree tabs set how this tree's dates, names, places and
+Preferences' tab named after your tree sets how this tree's dates, names, places and
 citations are written, for everyone using it in Gramps Connect, and the
 IDs new records get. Everyone can see these settings, but only the tree's
 owner (or a site admin) can change them; for anyone else they're
@@ -156,16 +156,23 @@ read-only, and each tab says so.
 
 ### One tab per part
 
-There's a tab for each part: **Dates**, **Names**, **Places**,
-**Citations**, **Living people** and **New records**. What they are, and
-**Import from Gramps desktop…**, is said once, under **This tree** at the
-end of the **General** tab, rather than on every tab.
+Down the left side of the tree's tab is a tab for each part: **Dates**,
+**Names**, **Places**, **Citations**, **Living people** and **New
+records**, then **Import** for those who can change the settings. Naming
+the tab after the tree makes it clear which tree you're changing, and
+keeps these settings apart from your own on **General**, which has no
+Save button because its choices apply right away.
 
-Edits stay when you switch tabs. A tab with unsaved changes shows a dot
-("Citations •"), the Save bar lists them ("Unsaved changes: Dates,
-Citations"), and one **Save** keeps them all together. These tabs used to
-be one **Family tree** tab, and before that **Administration →
-Preferences**.
+Edits stay when you switch tabs, even to **General** and back. A tab with
+unsaved changes shows a dot ("Citations •"), and so does the tree's tab.
+The Save bar at the bottom of each tab lists them ("Unsaved changes:
+Dates, Citations"), and one **Save** keeps them all together. The window
+stays the same size whichever tab you're on: a long tab scrolls, and the
+Save bar stays in view below it.
+
+Closing Preferences with unsaved changes asks first, naming the tabs
+they're on, so you can go back and save them. These tabs used to sit in
+one row beside **General**, with Save showing on **General** too.
 
 ### Dates
 
@@ -404,8 +411,8 @@ How templates, elements and pasting work is on the
 
 ### Importing settings from Gramps desktop
 
-**Import from Gramps desktop…**, under **This tree** on the General tab,
-copies the same settings, ID formats, living age limit, "about" date
+The **Import** tab of the tree's settings, through **Import from Gramps
+desktop…**, copies the same settings, ID formats, living age limit, "about" date
 range and citation formatter included, from Gramps on your computer:
 
 1. Choose its `gramps.ini` (Linux and macOS: `~/.config/gramps/gramps60/`;
@@ -417,7 +424,9 @@ range and citation formatter included, from Gramps on your computer:
 
 A preview lists each setting found, what it would become and what it is
 now. Settings you never changed on desktop are marked "Gramps default" and
-left unticked. Nothing is saved until you press Save.
+left unticked. Nothing is saved until you press Save: after the import,
+the tabs it changed are marked with a dot and the first of them opens, so
+you can check them before saving.
 
 ## Your profile
 
