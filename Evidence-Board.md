@@ -30,6 +30,15 @@ Select a case in the Case Files list and click **Open Evidence Board** in
 its details. The list shows each case's name, question, status, number of
 cards, who started it, and when it last changed.
 
+### Cards sway when a case opens
+
+When the board opens, every card and sticky note is knocked a little
+crooked, each its own way, and swings on its pin for a moment before
+settling. It's only for fun and doesn't move anything: each card always
+comes to rest hanging the same way it did before.
+
+If your computer is set to reduce motion, the cards stay still.
+
 ### Where a case stands
 
 Each case has a status: **Open** while you're working on it, **Cold
