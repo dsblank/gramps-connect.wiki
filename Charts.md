@@ -43,6 +43,21 @@ Collapsing only folds the box you clicked. If the same person shows up
 twice in the tree (for example through a cousin marriage), the other copy
 stays as it is.
 
+### Adopted, step and foster children
+
+Children who are adopted, stepchildren, or foster children are shown in
+the tree like any other child. The line joining them to that parent is
+dashed instead of solid, so you can tell them apart from birth children
+at a glance. The same goes for an ancestor: if your link to a parent
+isn't by birth, the line up to them is dashed.
+
+Sometimes the same child is listed in two of a parent's families. For
+example, a mother's son may be listed with his birth father and again
+with the man she later married, who adopted him. He is still shown only
+once under her, in the family where both parents are his birth parents,
+with his own children and grandchildren below him. Starting from the
+adoptive father instead shows the same son under him, on a dashed line.
+
 ### Coloring the boxes
 
 The colored bar on the left edge of each box shows gender by default. The
