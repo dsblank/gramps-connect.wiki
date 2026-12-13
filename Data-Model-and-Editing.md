@@ -75,9 +75,11 @@ The section starts closed, showing only how many citations there are.
 Opening it loads them. It stays open or closed for every record you view
 afterwards, in this browser, until you change it.
 
-Each event under **Events** shows a count such as "2 citations, 1 note".
-The count includes what's on the event itself, as well as anything on the
-person's or family's link to it.
+Each event under **Events** shows a count such as "2 citations, 1 note"
+for what's on the event itself. Citations and notes on the person's or
+family's link to it are counted separately, after a 🔗: "🔗 1 citation ·
+2 citations, 1 note". Other rows, such as children and associations,
+show 🔗 counts for their links the same way.
 
 ### Who an event is about, in Referenced by
 
