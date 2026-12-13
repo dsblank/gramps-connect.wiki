@@ -139,7 +139,7 @@ These run from the Gramplets menu:
 | Attribute Usage | Lists the attribute types in use in the tree, with how many records have each. Click one to see, beside the list, every person, family, event, media, source and citation that has it, with its value and a link to the record. Attributes on links count too, such as a person's age at an event or on a photo; those rows also link to the event or photo. Click a column title to sort |
 | Islands | The groups of people in the tree that aren't connected to each other, largest first; open one to see who's in it and when each was last changed, or tag them all (see [Finding islands](#finding-islands)) |
 | Mark Unsourced People Private | Marks everyone with no source at all as private — changes data, so opening it previews who would change, and **Save these changes** saves it (see [Changing data](#changing-data)) |
-| People Without Sources | Everyone with no citation on themselves or any of their events (a whole-tree scan with a progress bar) |
+| People Without Sources | Everyone with no citation anywhere: not on themselves, their names, attributes, addresses, associations or photos, their events or their part in them, or their link to their parents' family (a whole-tree scan with a progress bar) |
 | Possible Duplicate People | Same-named people born within a few years of each other, to check and merge |
 | Tag People | Adds a tag you pick from a list to everyone in the current People filter — changes data, so nothing is saved until you click **Save these changes** |
 
