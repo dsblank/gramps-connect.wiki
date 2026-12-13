@@ -250,6 +250,25 @@ each appears separately in History and can be undone separately. If the
 link fails, the new record is still saved and a message says so; find it
 in its list and add it with "+".
 
+### Duplicating a source or citation
+
+When several sources differ only in a detail or two, such as register
+books from the same archive that cover different years, open one and
+click **Duplicate** next to **Edit**. A New Source form opens with
+everything already filled in: the title, author, repositories with their
+call numbers, notes, media and tags. Change what's different (say, the
+dates in the title and the call number) and save. You then go straight to
+the new source.
+
+Citations work the same way: a duplicated citation keeps its source,
+page, date and confidence.
+
+The copy gets its own Gramps ID when you save it. Notes and media are
+linked to the copy, not copied themselves, so both records share the same
+note. Nothing is saved until you click **Save**, and the new record can be
+undone from History like any other change. Duplicating needs permission
+to add records.
+
 ### Recent records in pickers
 
 When you choose an existing record (from "+", or a field like an event's
