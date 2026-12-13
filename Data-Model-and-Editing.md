@@ -363,7 +363,9 @@ holds the association, and can be undone from their History.
 ### A person's part in an event
 
 Each person or family in an event has a role, such as **Witness** or
-**Godparent**, and can have notes and attributes of its own. A common
+**Godparent**, and can have citations, notes and attributes of its own.
+For example, a baptism record can be cited as evidence that someone was a
+godparent there. A common
 attribute is the person's **Age** at the event, which GEDCOM imports
 often bring in. These belong to that person's part in the event, not to
 the person or the event.
@@ -371,7 +373,8 @@ the person or the event.
 Click an event under **Events** on a person's or family's page, or a
 person or family under **Participants** on an event's page. The lower
 pane starts with "**Mary Smith**'s part in **Baptism: 1890**", then
-**Notes on this relationship** and **Attributes for this relationship**.
+**Citations for this relationship**, **Notes on this relationship** and
+**Attributes for this relationship**.
 Use **+** or **✎** next to the attributes to add or change them, and
 **Save** keeps them all at once. **Change** sets the role, as the 🔗
 button on the row does; the 🔗 button is now on the **Events** rows too.
