@@ -65,7 +65,12 @@ ordinances and photos. For a family it means its events and its children.
 This is the same set Gramps desktop's Citations gramplet shows.
 
 Citations are grouped under their source, so you can see which records
-back up what you know. Each one shows its page, its date, and its
+back up what you know. Sources are sorted by their repository, then by
+title, with sources that have no repository after the rest. Under each
+source, citations are sorted by date, then by page, with undated ones
+last. A Gramplet's bibliography uses the same order.
+
+Each citation shows its page, its date, and its
 confidence unless that's Normal. A citation that isn't on the record
 itself says where it is, for example "on Birth: 1850", and that link
 opens the event. The **−** that removes a citation is only on the

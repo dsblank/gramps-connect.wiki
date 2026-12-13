@@ -360,7 +360,14 @@ lettered below it:
 Every citation is written exactly as its own Formatted citation shows it:
 its manual text, or the format chosen for it, for its source, or for the
 tree (see [Citations](Citations)). A citation with manual text is an entry
-of its own, since its text already names the source. Repeats are listed
+of its own, since its text already names the source.
+
+The list is sorted the same way as **Citations** beside a record: sources
+by their repository, then by title, and each source's citations by date,
+then by page. A source with no repository comes after those that have
+one, and an undated citation after the dated ones. A call number can
+appear in the written-out citation, but it doesn't change the order, and
+neither does the order the Gramplet passes the citations in. Repeats are listed
 once, a citation the viewer can't see is left out, and **Copy** copies
 the whole list, italics included. A source's number and a citation's
 letter are links: click one for the same menu a record in a Gramplet's
@@ -444,8 +451,8 @@ can take a few seconds. Later runs are quick.
 
 ### A bigger view of a View Gramplet
 
-Hover over a View Gramplet's result and click ⤢ to open it in its own
-floating window, the same kind a Gramplet gets: drag it by its title bar,
+Click ⤢, at the right end of the row of View Gramplet tabs, to open the
+selected one in its own floating window, the same kind a Gramplet gets: drag it by its title bar,
 resize it from any edge or corner, or maximize it. Your browser remembers
 each View Gramplet's window size and position separately.
 
