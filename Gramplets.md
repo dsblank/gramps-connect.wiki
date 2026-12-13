@@ -139,7 +139,7 @@ These run from the Gramplets menu:
 | Attribute Usage | Lists the attribute types in use in the tree, with how many records have each. Click one to see, beside the list, every person, family, event, media, source and citation that has it, with its value and a link to the record. Attributes on links count too, such as a person's age at an event or on a photo; those rows also link to the event or photo. Click a column title to sort |
 | Islands | The groups of people in the tree that aren't connected to each other, largest first; open one to see who's in it and when each was last changed, or tag them all (see [Finding islands](#finding-islands)) |
 | Mark Unsourced People Private | Marks everyone with no source at all as private — changes data, so opening it previews who would change, and **Save these changes** saves it (see [Changing data](#changing-data)) |
-| People Without Sources | Everyone with no citation on themselves or any of their events (a whole-tree scan with a progress bar) |
+| People Without Sources | Everyone with no citation anywhere: not on themselves, their names, attributes, addresses, associations or photos, their events or their part in them, or their link to their parents' family (a whole-tree scan with a progress bar) |
 | Possible Duplicate People | Same-named people born within a few years of each other, to check and merge |
 | Tag People | Adds a tag you pick from a list to everyone in the current People filter — changes data, so nothing is saved until you click **Save these changes** |
 
@@ -191,7 +191,7 @@ These sit under a list:
 | Age-at-Death Histogram | Interactive plotly histogram of age at death across the tree (or the current filtered list) |
 | All Relationships to Home Person | Every way the selected person is related to your Home person, with the common ancestors each one goes through |
 | Attributes / Backlinks / Children / Citations / Coordinates / Events / Gallery / Notes | Desktop-Gramplet-style detail panels for the selected record |
-| Bibliography | Every source behind the selected record (its own citations, its names', events' and families'), as a numbered list in the tree's citation formats, with Copy (see [Bibliographies in your own Gramplets](#bibliographies-in-your-own-gramplets)) |
+| Bibliography | Every source behind the selected record (its own citations, its names', events' and families', and a person's link to their parents), as a numbered list in the tree's citation formats, with Copy (see [Bibliographies in your own Gramplets](#bibliographies-in-your-own-gramplets)) |
 | Born In | Lookup by birthplace |
 | Contextual Family Trees | The selected person's family drawn in context, with each couple's own families around them; click a person to see their birth, marriages and death, double-click to move to them. By José Luís Cabral de Moura Borges, whose code it carries (see [Gramplets with several files](#gramplets-with-several-files)) |
 | Crossing Relationships | Queries that reach across records: people born and died in the same place, well-sourced people with no notes, families with more than 4 children |
