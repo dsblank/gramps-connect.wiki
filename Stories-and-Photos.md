@@ -394,6 +394,25 @@ the new order is kept when you **Save**. Moving a photo keeps its
 selected region (the crop used for a face), and each move can be undone
 from the record's History like any other change.
 
+### Citations and notes on a photo's link
+
+The link between a record and a photo or document can carry its own
+citations, notes and attributes. For example, a note can say who
+identified the person in a group photo, or a citation can give where a
+copy of a certificate came from. In Gramps these belong to the link,
+not to the record or the photo.
+
+Click a photo under **Media** on a record's page, or a record under
+**Referenced by** on a photo's page. The lower pane starts with
+"**Mary Smith** in **Wedding photo 1920**" and a small picture of the
+selected region. **Change region** picks a different part of the image,
+as the ✂ button on the row does. Below that are **Citations for this
+relationship**, **Notes on this relationship** and **Attributes for this
+relationship**, each with **+** to add.
+
+Changes are saved to the record that holds the photo, and can be undone
+from its History.
+
 ### Photos on the Home page
 
 The Home page shows each record's first photo beside it: your home
