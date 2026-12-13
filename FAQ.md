@@ -81,11 +81,11 @@ Two things, much as desktop Gramps users back up their database plus
    preferences (date and place formats, citation templates). Your Saved
    Filters and Custom Rules are stored with the media, so they're in it
    too.
-2. **Your preference settings**, from Preferences → General →
-   **Download settings**. Colour scheme, language, column layouts, window
+2. **Your preference settings**, from Preferences → General → Import &
+   export → **Export settings**. Colour scheme, language, column layouts, window
    positions, search sites and the like are kept by your browser, which
    on Linux isn't part of that folder, so the folder copy alone can miss
-   them. **Load settings…**
+   them. **Import settings…**
    in the same place puts them back.
 
 Separately, **Family Trees → Make Backup…** makes a `.gramps` file of the

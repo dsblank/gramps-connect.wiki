@@ -55,10 +55,19 @@ two tabs. **General** holds your own choices, just for you in this
 browser. The second tab is named after the tree you have open and holds
 that tree's shared settings (see [Tree preferences](#tree-preferences)).
 
+Both tabs look and work the same way. Their parts are listed down the
+left, and you see one part at a time. On **General** these are
+**Appearance**, **Language**, **Notifications** and **Sidebar**. Last on
+each tab, below a line, is the part for bringing settings in or out all at
+once: **Import & export** on General, **Import** on the tree's tab. The
+window stays the same size whichever tab you're
+on, and a long part scrolls.
+
 ### Light/dark mode and language
 
-The **General** tab chooses **Light**, **Dark** or **Auto** mode and picks
-the language Gramps Connect is shown in. **Auto**, the starting choice,
+On the **General** tab, **Appearance** chooses **Light**, **Dark** or
+**Auto** mode, and **Language** picks the language Gramps Connect is shown
+in. **Auto**, the starting choice,
 follows your computer's own light or dark setting. Both take effect right
 away, with no Save.
 
@@ -83,7 +92,7 @@ in both Light and Dark mode.
 
 ### Desktop notifications
 
-Also on the **General** tab, **Desktop notifications** shows alerts as
+On the **General** tab's **Notifications** part, **Desktop notifications** shows alerts as
 notifications from your computer as well as inside the page. These alerts
 include a new message, an invitation to a discussion, or a finished report,
 export or download.
@@ -98,7 +107,7 @@ connection, where browsers don't offer them at all.
 
 ### Gramps Connect news
 
-**Check for Gramps Connect news** on the **General** tab is on by
+**Check for Gramps Connect news**, under **General → Notifications**, is on by
 default. Once a day, Gramps Connect looks at the project's own sites and
 lets you know what's new:
 
@@ -114,7 +123,7 @@ switch starts off too.
 
 ### Arranging the sidebar
 
-The **Sidebar** list on the **General** tab sets the order of the icons
+The list under **General → Sidebar** sets the order of the icons
 down the left side of the window. Drag an icon by its handle to move it,
 for example to put Stories, Blog and Case Files near the top if those are
 what you open most.
@@ -127,12 +136,12 @@ The choice is yours, in this browser, and it's the same for every tree you
 open. Home always stays at the top of the sidebar, and it no longer scrolls
 away when the window is too short for all the icons.
 
-### Saving, loading and resetting your settings
+### Exporting, importing and resetting your settings
 
-At the bottom of the **General** tab, **Settings in this browser** has
-three buttons. **Download settings** saves your settings in this browser
-to a `.json` file. **Load settings…** reads such a file back, for example
-to set up a second computer the same way. **Reset settings…** puts
+**General → Import & export** has three buttons. **Export settings**
+saves your settings in this browser to a `.json` file. **Import
+settings…** reads such a file back, for example to set up a second
+computer the same way. **Reset settings…** puts
 everything back to how it was when you first opened Gramps Connect.
 
 The file covers light/dark mode, language, notifications, column widths
@@ -142,8 +151,8 @@ home person and any unsent blog post draft. It doesn't include your
 sign-in, your Visited history, or the family tree's own preferences on the
 other tabs, which are kept on the server.
 
-Loading adds to what you have: a setting that isn't in the file stays as
-it is. Both Load and Reset ask before changing anything, then reload the
+Importing adds to what you have: a setting that isn't in the file stays
+as it is. Both Import and Reset ask before changing anything, then reload the
 page so every setting takes effect; you stay signed in.
 
 ## Tree preferences
@@ -484,9 +493,9 @@ each part that can be downloaded:
   Filters, Custom Rules, Gramplets and map overlays, which are kept as
   media files. **Download media** saves them all as one `.zip`.
 - **Settings in this browser**: layout, column widths, window positions,
-  search sites and drafts. **Download settings** saves the same file as
-  Preferences → General (see
-  [Saving, loading and resetting your settings](#saving-loading-and-resetting-your-settings)).
+  search sites and drafts. **Export settings** saves the same file as
+  Preferences → General → Import & export (see
+  [Exporting, importing and resetting your settings](#exporting-importing-and-resetting-your-settings)).
 - **The tree's Preferences** (date and place formats, citation templates)
   and **user accounts** are kept on the server and aren't in any download.
 
@@ -508,7 +517,7 @@ is the most complete backup, and copying it back restores all of it.
 
 The settings in your browser may not be in that folder (on Linux the app
 opens in your normal browser, which keeps them in its own profile), so
-also use **Download settings**. Together, the folder and the settings
+also use **Export settings**. Together, the folder and the settings
 file cover what desktop Gramps users back up as their database,
 `custom_filters.xml` and `.ini` files.
 
@@ -566,7 +575,7 @@ time it looks, it only notes the posts already there, so you aren't told
 about old ones. What you've seen is remembered in this browser.
 
 To stop it, switch off **Check for Gramps Connect news** in
-**Preferences → General** (see [Gramps Connect news](#gramps-connect-news)).
+**Preferences → General → Notifications** (see [Gramps Connect news](#gramps-connect-news)).
 
 ### This wiki, inside the app
 
