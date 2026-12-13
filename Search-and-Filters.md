@@ -25,6 +25,13 @@ the lower pane.
 Each list remembers its own split in this browser, the same way it
 remembers how wide the detail side is.
 
+### What the lower pane offers
+
+The lower pane shows a record you reached by following a link, so it
+has no **Add** button. To add a new person, family, event or other
+record, use the **Add a …** button in the upper pane or the **Add** menu. **Edit**,
+**Delete** and the record's other buttons are still there.
+
 ### Back and Forward
 
 The two arrows next to the Gramps Connect name at the top of every page
