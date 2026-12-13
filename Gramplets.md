@@ -191,7 +191,7 @@ These sit under a list:
 | Age-at-Death Histogram | Interactive plotly histogram of age at death across the tree (or the current filtered list) |
 | All Relationships to Home Person | Every way the selected person is related to your Home person, with the common ancestors each one goes through |
 | Attributes / Backlinks / Children / Citations / Coordinates / Events / Gallery / Notes | Desktop-Gramplet-style detail panels for the selected record |
-| Bibliography | Every source behind the selected record (its own citations, its names', events' and families'), as a numbered list in the tree's citation formats, with Copy (see [Bibliographies in your own Gramplets](#bibliographies-in-your-own-gramplets)) |
+| Bibliography | Every source behind the selected record (its own citations, its names', events' and families', and a person's link to their parents), as a numbered list in the tree's citation formats, with Copy (see [Bibliographies in your own Gramplets](#bibliographies-in-your-own-gramplets)) |
 | Born In | Lookup by birthplace |
 | Contextual Family Trees | The selected person's family drawn in context, with each couple's own families around them; click a person to see their birth, marriages and death, double-click to move to them. By José Luís Cabral de Moura Borges, whose code it carries (see [Gramplets with several files](#gramplets-with-several-files)) |
 | Crossing Relationships | Queries that reach across records: people born and died in the same place, well-sourced people with no notes, families with more than 4 children |
