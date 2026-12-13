@@ -333,6 +333,21 @@ child's name are **Father** and **Mother** dropdowns. Change either one
 for an adopted, step, foster or sponsored child, for example **Birth**
 to the mother and **Stepchild** to the father.
 
+### Citing a parent and child relationship
+
+A citation can say how you know a person is a child of a family, and
+whether by birth, adoption or something else. In Gramps this evidence
+belongs to the relationship, not to the child or the family.
+
+Click a child under **Children** on a family's page, or a family under
+**Parents** on a person's page. The lower pane then shows **Citations
+for this relationship** and **Notes on this relationship** above the
+record. Use **+** to add an existing citation or note, create a new one,
+or paste a citation, and **−** to take one off.
+
+Each change is saved right away as a change to the family, so it can be
+undone from the family's History.
+
 ### Putting children in order
 
 A family's children are kept in the order they're listed, usually
