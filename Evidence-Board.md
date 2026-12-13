@@ -198,6 +198,13 @@ count too: a family whose marriage is cited is supported, even if nothing
 is cited on the family itself. The count says how many of them are on its
 events.
 
+Citations on a record's relationships count as well: on a child's link to
+their parents' family, an association, a person's part in an event, or a
+photo's link (see [Citing a parent and child relationship](Data-Model-and-Editing#citing-a-parent-and-child-relationship)).
+These are shown as "on its relationships". A person's link to their
+parents is counted only when the board has that family's details, for
+example when the family is pinned.
+
 When nothing about the record is cited, the section says **Unproven**. If
 some of its events are ones you can't see, it just says nothing you can
 see is cited, since there may be evidence on the rest.
