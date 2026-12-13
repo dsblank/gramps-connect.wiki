@@ -128,8 +128,11 @@ how much of the text that template's own words match. Nothing is marked
 until you click **Split into elements**, which marks the text the way that
 template reads it. Clicking it again after editing marks it afresh.
 
-The list has two groups:
+The list has up to three groups:
 
+- **From your earlier citations**: **Like** an earlier citation of yours,
+  when there is one that fits (see below). It's chosen first, before any
+  template.
 - **Recognised**: the template it was recognised as (at most one), and
   **Plain text**. Plain text is chosen when no template is recognised: you
   mark the pieces by hand. Choosing it and clicking Split into elements
@@ -141,6 +144,23 @@ The list has two groups:
 
 When the text has a line break, as text copied from a report often does,
 it's taken as where the source ends and the citation begins.
+
+### Marked like an earlier citation
+
+Text copied from one archive's website is laid out the same way every
+time, but its pieces often have commas of their own ("Drents Archief,
+Assen, access number 1100.18, inventory number 1862, ..."), so no
+template can tell where one ends and the next begins. Once you've marked
+one such citation by hand and saved it, the next one doesn't need it.
+
+When the pasted text starts the same way as an earlier pasted citation
+(up to its first comma), and both split into the same number of pieces
+at their commas and semicolons, **Looks like** offers **Like Drents
+Archief, Assen** (named after the earlier citation's archive, or its
+source). **Split into elements** then marks each element over as many
+pieces as it covered last time. The newest such citation is used; if its
+marks started or ended part-way into a piece, it can't be followed and
+the usual templates are offered instead.
 
 ### How a template is recognised
 
@@ -166,6 +186,11 @@ Below the text, two boxes show where things go: the **Source** and the
 new citation is added to it; nothing on that source changes. **Make a new
 source instead** keeps them apart. Paste ten Find a Grave citations and
 you get one "Find a Grave" source with ten citations.
+
+The same goes for the marked **Website or archive**: when the tree has a
+repository of that name, the source box says **already in your tree**
+with its ID, and a new source is linked to it rather than to a second
+repository of the same name.
 
 **Continue** fills in the citation editor: the source (an existing one,
 or a new one shown as its new source), the page, date and attributes.
