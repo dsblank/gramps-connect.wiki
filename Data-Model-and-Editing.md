@@ -340,13 +340,25 @@ whether by birth, adoption or something else. In Gramps this evidence
 belongs to the relationship, not to the child or the family.
 
 Click a child under **Children** on a family's page, or a family under
-**Parents** on a person's page. The lower pane then shows **Citations
-for this relationship** and **Notes on this relationship** above the
-record. Use **+** to add an existing citation or note, create a new one,
-or paste a citation, and **−** to take one off.
+**Parents** on a person's page. The lower pane then starts with the
+relationship itself, for example "**Mary Smith** as a child of **John
+Smith & Anne Jones**", and below it **Citations for this relationship**
+and **Notes on this relationship**. Use **+** to add an existing
+citation or note, create a new one, or paste a citation, and **−** to
+take one off. **Change**, next to the relationship's type, sets it to
+Birth, Adopted and so on, as the 🔗 button on the row does.
 
 Each change is saved right away as a change to the family, so it can be
 undone from the family's History.
+
+### Citing an association
+
+Associations work the same way. Click a person under **Associations**,
+or, on the other person's page, the person under **Referenced by**. The
+lower pane starts with "**Jane Doe**'s association with **John Doe**",
+the association's description, and its own citations and notes.
+**Change** edits the description. Changes are saved to the person who
+holds the association, and can be undone from their History.
 
 ### Putting children in order
 
