@@ -112,6 +112,21 @@ Switching it off stops both checks and hides their dots and counts. If
 you had switched off the older **Check the Gramplet Store for news**, this
 switch starts off too.
 
+### Arranging the sidebar
+
+The **Sidebar** list on the **General** tab sets the order of the icons
+down the left side of the window. Drag an icon by its handle to move it,
+for example to put Stories, Blog and Case Files near the top if those are
+what you open most.
+
+Untick an icon you don't use to hide it from the sidebar. A hidden part of
+the app still works: links, menus and the Home page still take you there.
+**Reset sidebar** puts every icon back, in the usual order.
+
+The choice is yours, in this browser, and it's the same for every tree you
+open. Home always stays at the top of the sidebar, and it no longer scrolls
+away when the window is too short for all the icons.
+
 ### Saving, loading and resetting your settings
 
 At the bottom of the **General** tab, **Settings in this browser** has
@@ -122,7 +137,7 @@ everything back to how it was when you first opened Gramps Connect.
 
 The file covers light/dark mode, language, notifications, column widths
 and pane sizes, where the map and floating windows were, your External
-Search sites, chart export choices, which views show each Gramplet, your
+Search sites, chart export choices, the sidebar's order, which views show each Gramplet, your
 home person and any unsent blog post draft. It doesn't include your
 sign-in, your Visited history, or the family tree's own preferences on the
 other tabs, which are kept on the server.
