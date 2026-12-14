@@ -261,11 +261,15 @@ dates in the title and the call number) and save. You then go straight to
 the new source.
 
 Citations work the same way: a duplicated citation keeps its source,
-page, date and confidence.
+page, date, confidence, attributes and tags. Its notes and media start
+empty, because a citation's note is usually the transcription of that
+page and its media the image of it, which won't fit the new page. Add the
+new page's transcription and image, or pick an existing note from
+**Recent** if you do want to share one.
 
-The copy gets its own Gramps ID when you save it. Notes and media are
-linked to the copy, not copied themselves, so both records share the same
-note. Nothing is saved until you click **Save**, and the new record can be
+The copy gets its own Gramps ID when you save it. A source's notes and
+media are linked to the copy, not copied themselves, so both records
+share the same note. Nothing is saved until you click **Save**, and the new record can be
 undone from History like any other change. Duplicating needs permission
 to add records.
 
