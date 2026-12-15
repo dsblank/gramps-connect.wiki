@@ -447,6 +447,13 @@ haven't given yet: `generations=` (how far to go; every generation if
 left out) and `blood_only=` (follow only birth links, not adoptions, step- or foster links). After
 `blood_only=`, Tab offers `True` and `False`.
 
+Both can start from several people at once. Put their IDs in square
+brackets: `handle in descendants(gramps_id=['I0001', 'I0002'])` shows
+everyone descended from either of them. After `gramps_id=`, Tab offers
+`[` as well as `'`. One search can start from up to 1,000 people. This
+is quicker than joining one search per person with `or`, because the
+family they share is looked up only once.
+
 A link like `father` or `birth` can also be used on its own, as that
 record's handle, so `father` + Tab lists both `father` and `father.`.
 
