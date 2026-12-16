@@ -584,9 +584,10 @@ use the first one whose date fits, and an undated one always fits.
 
 A place can't be put inside itself or inside a place that's already
 within it. If a place's title was still following its name and hierarchy,
-it's rebuilt for the new hierarchy. A title you typed yourself is kept,
-and places further down keep their stored titles until you pick the built
-title in their own editor (see below).
+it's rebuilt for the new hierarchy. A title you typed yourself is kept.
+Places further down whose titles were built from the hierarchy are
+updated too (see [Titles inside a renamed
+place](#titles-inside-a-renamed-place)).
 
 #### Place hierarchy
 
@@ -840,6 +841,22 @@ own name, so automatic titles elsewhere don't repeat the enclosing places.
 To give many places their built titles at once, select them in the Places
 list and use **Titles** (see [Rebuilding many place
 titles](#rebuilding-many-place-titles)).
+
+#### Titles inside a renamed place
+
+Renaming a place changes the titles of the places inside it: rename
+"Illinois Territory" to "Illinois", and "Springfield, Sangamon County,
+Illinois Territory" is out of date. When you save the rename, places inside
+it whose stored title was built from the name and hierarchy get the new
+built title. Changing a place's type, its alternate names or its enclosing
+places does the same.
+
+Titles you typed yourself, blank titles and titles that are just the
+place's name are left alone. A notice says how many titles were updated,
+with an **Undo** that puts just those titles back; the rename itself
+stays, and can be undone from the place's **History**. This needs Editor
+rights or above. If places are still loading when you save, the titles
+inside are left as they were.
 
 #### Alternate names
 
