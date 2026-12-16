@@ -444,10 +444,21 @@ them next to `[` wherever the word before `in` stands for a person:
 Inside the parentheses, Tab first offers the two ways to name the
 starting person, `gramps_id=` and `handle=`, then the settings you
 haven't given yet: `generations=` (how far to go; every generation if
-left out) and `blood_only=` (follow only birth links, not adoptions, step- or foster links). After
-`blood_only=`, Tab offers `True` and `False`.
+left out), `min_generations=` (the nearest generation to keep, so
+`min_generations=2` starts at the grandparents) and `blood_only=` (follow
+only birth links, not adoptions, step- or foster links).
+`descendants(...)` also takes `with_spouses=`, which adds the spouses and
+partners of everyone found. After `blood_only=` or `with_spouses=`, Tab
+offers `True` and `False`.
 
-Both can start from several people at once. Put their IDs in square
+Two more functions go one step: `spouses_of(...)`, everyone in a family
+with the person, and `siblings_of(...)`, the other children of the
+person's families. `siblings_of(..., half=True)` adds the children who
+share only one parent. Their names end in `_of` because `siblings` on its
+own is already each person's list of brothers and sisters, as in
+`len(siblings) > 3`.
+
+All four can start from several people at once. Put their IDs in square
 brackets: `handle in descendants(gramps_id=['I0001', 'I0002'])` shows
 everyone descended from either of them. After `gramps_id=`, Tab offers
 `[` as well as `'`. One search can start from up to 1,000 people. This
@@ -891,8 +902,8 @@ apply to the list you're on:
 - **Saved filters**: the combinations saved on this tree
 - **Built-in filters**: ready-made combinations that come with Gramps
   Connect
-- every **rule** for this list, grouped by category (Dates, Properties,
-  Associations, Tags, Privacy)
+- every **rule** for this list, grouped by category (Relationships on
+  People, then Dates, Properties, Associations, Tags, Privacy)
 - **Custom Rules**: rules written for this tree
 
 Type a few letters in the box to find one, pick it, and press Apply. Nothing
@@ -906,6 +917,30 @@ in, then press Apply.
 The rest of the dialog stays tucked behind a collapsed **▸ Edit options**
 toggle, so picking something and pressing Apply is all most people need.
 The full editor for combining rules is one click away.
+
+### Filtering by relatives
+
+To see someone's family in the People list, select them and use
+**Filter by relatives ▾** in the lower pane. It's there for one person and
+for a selection of several, up to 1,000 people. The menu offers
+**Ancestors**, **Descendants**, **Parents**, **Children**, **Spouses and
+partners** and **Brothers and sisters**.
+
+Picking one opens the Filters dialog with that rule filled in for the
+people you selected, highlighted for a moment so you can see what was
+added. Press Apply to see them. Nothing changes in the list until you do.
+
+The new rule is added to the filter you already have, joined with AND. If
+the list shows only women and you pick Descendants, you get the women
+among those descendants. To get everyone the two rules find between them
+instead, switch the group to OR in the Filter Builder. To start over from
+just the relatives, remove the other rules.
+
+The rule names the people you selected, not the relatives found, so the
+filter stays up to date: apply it again after adding a child to the tree
+and the child is included. It can be saved like any other filter. The
+rules and their options are described under
+[Relationship rules](#relationship-rules).
 
 ### Built-in filters
 
@@ -961,6 +996,42 @@ Filter rules. Examples for People:
 - tagged with a name you type in (any tag on the tree)
 - born or died between two dates you type in (any date Gramps understands,
   not just a bare year)
+
+#### Relationship rules
+
+On the People list, the **Relationships** rules find people by how they're
+related to people you choose: **Ancestors of**, **Descendants of**,
+**Parents of**, **Children of**, **Spouses and partners of** and **Brothers
+and sisters of**. **Add a person…** searches for someone to add. Each
+person shows as a name chip with their Gramps ID, and one rule can start
+from up to 1,000 people. A person who has since been deleted shows as "Not
+found".
+
+Each rule has a few options:
+
+- **Generations** (Ancestors and Descendants): how far to go. Left at
+  "All", every generation.
+- **From generation** (Ancestors and Descendants): the nearest generation
+  to keep. 1, the parents or children, unless you change it; 2 starts at
+  the grandparents or grandchildren. Someone related in two ways counts by
+  the nearer one.
+- **Birth parents only** (Ancestors and Parents): leaves out adoptive,
+  step and foster parents.
+- **With their spouses** (Descendants and Children): adds the spouses and
+  partners of everyone found.
+- **Include half-brothers and sisters** (Brothers and sisters): off, it
+  finds children of the same parents, as in Gramps; on, it adds children
+  who share only one parent.
+- **Include these people**: adds the people you chose to the result.
+  Without it they're left out, unless one of them is related to another
+  in the same rule, such as two siblings chosen together in Brothers and
+  sisters.
+
+A filter can find at most 10,000 people through these rules. Past that, the
+dialog says so and suggests fewer generations or fewer people.
+
+A guest sees only people who aren't private, so for a guest these rules stop
+at a private person: no ancestors are found through a private parent.
 
 #### Built-in rules on every list
 
@@ -1044,6 +1115,14 @@ A few desktop rules work differently here:
   parts, like "Main St, Springfield", won't match.
 - **Source's Gramps ID is** for Citations finds what it says. The same
   rule in the desktop app (Gramps 6.0) never matches anything.
+- The **Relationships** rules can start from many people at once. The
+  desktop's rules start from one. **Brothers and sisters of** can include
+  half-brothers and sisters; the desktop rule can't.
+- **From generation** counts each person by their nearest relationship.
+  The desktop's "at least <N> generations away" rules count every way
+  someone is related, so with cousins who married, someone who is both a
+  grandparent and a great-grandparent matches "from generation 3" there
+  but not here.
 
 People have their own rules, described above. Their remaining desktop
 rules aren't here yet; until they are, you can write your own as Custom
