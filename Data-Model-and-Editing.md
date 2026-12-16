@@ -295,6 +295,16 @@ the empty box to see them all, or start typing to narrow them down.
 You can still type your own label instead, which is saved as a custom
 type. Leaving the box empty saves the link as Unknown, Gramps' own default.
 
+### Dates on addresses
+
+Each address on a person or repository has a **Date** box, like the one
+in Gramps' own address editor. Use it for when someone lived at that
+address, such as "from 1870 to 1885" or "about 1900". It takes the same
+kinds of dates as an event, and leaving it empty is fine.
+
+The date shows under the address in the record's details. A date entered
+in Gramps itself shows up and can be changed here too.
+
 ### Choosing a type
 
 The **Type** field of a place, event, note, repository or attribute is a
