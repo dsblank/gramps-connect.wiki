@@ -837,6 +837,10 @@ still following the name: blank, the bare name, or a rebuilt title. A title
 you've typed yourself is left alone. The name itself stays just the place's
 own name, so automatic titles elsewhere don't repeat the enclosing places.
 
+To give many places their built titles at once, select them in the Places
+list and use **Titles** (see [Rebuilding many place
+titles](#rebuilding-many-place-titles)).
+
 #### Alternate names
 
 A place's **Details** list its **Alternate names**, which you can add,
@@ -1238,6 +1242,28 @@ details inside it, the same as the Private switch in a record's editor.
 
 Tag and Privacy need Gramps Web API 3.26 or later, and aren't offered on the
 Tags list, since a tag can't be tagged or private.
+
+### Rebuilding many place titles
+
+**Titles**, beside Privacy in the Places list, gives every selected place
+the title built from its name and the places it's inside, in the place
+format chosen in **Preferences**. It's the editor's **From the name and
+enclosing places** choice, for hundreds of places at once: useful when
+titles were typed by hand over the years, imported in mixed styles, or
+written before the places had a hierarchy.
+
+To fix a group, filter the Places list (for example to one country, or a
+search), press Ctrl/Cmd+A to select them all, then **Titles**. A list
+shows each place's title now and its new title before anything is
+saved. Places that already have the built title, and places with no name,
+are left out. Titles you typed yourself are replaced too, so look over the
+list first.
+
+All the titles are saved as one change, with an **Undo** right after it,
+and Undo from the **History** of any of those places puts them all back.
+If someone else changes one of the places while you're looking at the
+list, nothing is saved and you can try again. Titles needs Editor rights
+or above.
 
 ## Merging duplicate records
 
