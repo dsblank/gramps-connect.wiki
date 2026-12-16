@@ -204,6 +204,16 @@ These sit under a list:
 | To-Do / Todo Tracker | Tracks research to-do items across the tree |
 | Tree Statistics | A dashboard of record counts and derived percentages |
 
+### Which lists a View Gramplet is for
+
+Each View Gramplet says which lists it can be added under: one (most are
+for People), a few, or all of them. The Store shows this beside its name,
+for example **Person** or **Person, Family**, or **All**.
+
+When you write your own, choose them under **Views** in the Gramplet
+editor. Pick as many as it makes sense for, or leave it empty for every
+list.
+
 ### The relationship chart
 
 **Relationship to Home Person** says how the selected person is related to
