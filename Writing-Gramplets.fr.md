@@ -30,7 +30,7 @@ matches = people(
     limit=25,
 )
 
-columns("Person")
+set_column_titles("Person")
 for person in matches:
     row(person)
 ```

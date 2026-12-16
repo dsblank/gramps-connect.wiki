@@ -27,7 +27,7 @@ matches = people(
     limit=25,
 )
 
-columns("Person")
+set_column_titles("Person")
 for person in matches:
     row(person)
 ```
@@ -106,6 +106,11 @@ use a list comprehension instead.
   as a clickable link showing its full name or title and Gramps ID.
   Clicking it opens a popup to view that record in List, Map, Graph or
   Timeline.
+- **`set_column_titles(*names)`** names the table's columns, for example
+  `set_column_titles("Person", "Born")`. Without it, a column holding
+  records of one kind is titled by that kind ("Person", "Family"), a
+  column of dates "Date", and any other column "Column 1", "Column 2" and
+  so on.
 - **`name_of(person)`** is a person's name as text, given name then
   surnames ("Root Ancestor"), the way `row()` labels them, for a heading or
   a sentence. It also takes one of their names, e.g.
