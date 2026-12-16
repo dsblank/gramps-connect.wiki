@@ -407,6 +407,29 @@ the app, and a link to an outside page (a source's web address or DOI, say)
 opens in a new tab. The **Pygal Charts** Gramplet in the Store is a complete
 example.
 
+### Your Preferences in your own Gramplets
+
+A Gramplet that uses Gramps' own code shows names and places, and
+decides who may still be living, the way the rest of the app does. Before
+every run, the tree's Preferences are handed to Gramps as its own settings:
+
+- **Living people**: the living age limit, which Gramps code reads as
+  `config.get("behavior.max-age-prob-alive")`.
+- **Names**: the name format, so Gramps' name displayer
+  (`gramps.gen.display.name.displayer`) writes names the same way. The
+  tree's own name formats come too, so a name set to display a particular
+  way still does.
+- **Places**: whether places are written from their hierarchy, and which
+  place format, so Gramps' place displayer
+  (`gramps.gen.display.place.displayer`) matches the app's place titles.
+- **Dates**: how far an "about" date reaches
+  (`config.get("behavior.date-about-range")`). The chosen date format can
+  be read as `config.get("preferences.date-format")`, but Gramps' own
+  date display isn't available in Gramplets yet.
+
+Desktop Gramps reads the same settings from its own Preferences, so
+Gramplet code written this way behaves the same in both.
+
 ## Result tables
 
 Many Gramplets show their result as a table. These work the same in a
