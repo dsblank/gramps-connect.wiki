@@ -195,6 +195,7 @@ These sit under a list:
 | Born In | Lookup by birthplace |
 | Contextual Family Trees | The selected person's family drawn in context, with each couple's own families around them; click a person to see their birth, marriages and death, double-click to move to them. By José Luís Cabral de Moura Borges, whose code it carries (see [Gramplets with several files](#gramplets-with-several-files)) |
 | Crossing Relationships | Queries that reach across records: people born and died in the same place, well-sourced people with no notes, families with more than 4 children |
+| Family Timeline | A family's lives as bars on one time line: the parents' homes and marriage, everyone's age at each family event, and each child's own partners and children (see [The family timeline](#the-family-timeline)) |
 | GOQL Query | Type a raw GOQL where clause, and pick field expressions as columns |
 | Hello Table | The minimal starting example |
 | People Search | A live, as-you-type search of People by name, gender and death date |
@@ -203,6 +204,39 @@ These sit under a list:
 | Selected Record | Reacts to whichever record is currently open |
 | To-Do / Todo Tracker | Tracks research to-do items across the tree |
 | Tree Statistics | A dashboard of record counts and derived percentages |
+
+### The family timeline
+
+**Family Timeline** draws a family's lives as bars on one time line, from
+birth to death. The parents are at the top, with the homes they lived in
+before they married inside their bars. The marriage is a blue line with
+its date and place, and the homes the family moved to are labelled along
+the top. Under every bar is that person's age at each family event: a
+child's birth, a move, a death. Inside each child's bar are the people
+they married and the children they had. Click anyone to open them.
+
+Select a family to draw it. Select a person to draw one of their families:
+their own first, then the one they were born into, with a **Family** menu
+under the chart to switch. With nothing selected it draws your Home
+person's.
+
+Select several families (Ctrl+click or Shift+click) to draw them one under
+another, oldest first. They share one time line, so the same year is in
+the same place in each, and you can see, for example, which of a couple's
+children were raising families at the same time. Up to 10 are drawn.
+
+Select several people to compare their lives: a bar each, oldest first,
+with everyone's age at the others' births and deaths. It works for people
+who aren't related too. Up to 30 are drawn.
+
+Someone with no death recorded is drawn up to today if they were born
+less than the **Living age limit** ago (under **Living people** in
+[Preferences](Administration-and-Settings)). Otherwise their bar ends at
+the last thing known about them and trails off with a dashed outline.
+People with no dates at all are named under the title instead.
+
+The design follows José Luís Borges'
+[nuclear family timeline](https://revealinginformation.blogspot.com/p/nuclear-familys-timeline.html).
 
 ### The relationship chart
 
