@@ -1171,9 +1171,14 @@ A few desktop rules work differently here:
   parts, like "Main St, Springfield", won't match.
 - **Source's Gramps ID is** for Citations finds what it says. The same
   rule in the desktop app (Gramps 6.0) never matches anything.
-- The **Relationships** rules can start from many people at once. The
-  desktop's rules start from one. **Brothers and sisters of** can include
-  half-brothers and sisters; the desktop rule can't.
+- The **Relationships** rules start from people you choose, up to 1,000
+  in one rule. The desktop's ancestor and descendant rules start from one
+  person. Its parents, children, spouses and siblings rules start only from
+  the people another filter matches, so finding one person's brothers and
+  sisters there means making a filter for that person first.
+- **Brothers and sisters of** looks at every family a person is a child
+  in, and can include half-brothers and sisters. The desktop's siblings
+  rule looks only at a person's first parent family.
 - **From generation** counts each person by their nearest relationship.
   The desktop's "at least <N> generations away" rules count every way
   someone is related, so with cousins who married, someone who is both a
