@@ -454,7 +454,7 @@ offers `True` and `False`.
 Two more functions go one step: `spouses_of(...)`, everyone in a family
 with the person, and `siblings_of(...)`, the other children of the
 person's families. `siblings_of(..., half=True)` adds the children who
-share only one parent. Their names end in `_of` because `siblings` on its
+share only one parent; after `half=`, Tab offers `True` and `False` too. Their names end in `_of` because `siblings` on its
 own is already each person's list of brothers and sisters, as in
 `len(siblings) > 3`.
 
