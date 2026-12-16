@@ -350,6 +350,26 @@ A name that matches no column stops the search and says which one. Tab
 completion offers the list's column names wherever a field could go, and
 after a backtick it offers only column names.
 
+### The home person and bookmarks in GOQL
+
+A search can name the home person and your bookmarks instead of listing
+handles: `handle == Env.HOME_PERSON` finds the home person, and
+`handle in Env.BOOKMARKED_PEOPLE` finds the people you've bookmarked.
+There's one name for each kind of bookmark: `Env.BOOKMARKED_FAMILIES`,
+`Env.BOOKMARKED_EVENTS`, `Env.BOOKMARKED_PLACES`, `Env.BOOKMARKED_SOURCES`,
+`Env.BOOKMARKED_CITATIONS`, `Env.BOOKMARKED_REPOSITORIES`,
+`Env.BOOKMARKED_MEDIA` and `Env.BOOKMARKED_NOTES`.
+
+They're filled in each time the search runs, so a saved filter or a list
+column that uses them follows your bookmarks as they change. They work
+inside the family functions too: `handle in
+ancestors(handle=Env.BOOKMARKED_PEOPLE)` finds the ancestors of everyone
+you've bookmarked. With no home person set, a search using
+`Env.HOME_PERSON` stops and says so.
+
+Tab completion offers these names after `Env.`, and offers `Env` after
+`handle in` and wherever a value should be a record.
+
 ### Tab completion in GOQL search
 
 In GOQL mode, the empty box's hint ends with "<Tab> completes" as a
@@ -942,6 +962,37 @@ and the child is included. It can be saved like any other filter. The
 rules and their options are described under
 [Relationship rules](#relationship-rules).
 
+The menu's heading names the people it starts from: "Relatives of Thomas
+Hale:", or "Relatives of Thomas Hale and 2 others:" for a selection. A long
+name is cut short; hold the pointer over it to read it all.
+
+### Relatives of the people a list shows
+
+When the People list is filtered by a single rule that says who it shows,
+**Filter by relatives ▾** has a second section that starts from those
+people instead of the ones selected. That rule can be **Bookmarked**,
+**Home person** or one of the relationship rules. With the list filtered
+by Bookmarked, the section is "Relatives of bookmarked people:"; with it
+filtered by Ancestors of the home person, "Relatives of ancestors of the
+home person:".
+
+Picking from this section replaces the list's rule instead of adding to
+it, and the new rule keeps the old one inside it. Its chip reads
+"Bookmarked people", or "Ancestors of the home person", and it's worked
+out again each time the filter runs: bookmark someone else and their
+relatives are found next time.
+
+Step by step, this walks the tree as far as you like. Filter by your
+bookmarks, pick Ancestors with From generation 2 to get the grandparents,
+then Children from the second section to get their children: the aunts
+and uncles, and your parents. A chain can be up to four rules deep.
+
+A rule kept inside another can't have **Include these people** ticked,
+and it has to start from one thing: people chosen one by one, a group, or
+another rule. When the list's rule doesn't fit, or the filter has more
+than one rule, the second section doesn't appear. To change the options
+of the rule inside, remove its chip and build the chain again.
+
 ### Built-in filters
 
 Every tree starts with a few ready-made filters, under "Built-in filters"
@@ -1006,6 +1057,11 @@ and sisters of**. **Add a person…** searches for someone to add. Each
 person shows as a name chip with their Gramps ID, and one rule can start
 from up to 1,000 people. A person who has since been deleted shows as "Not
 found".
+
+Above the search, **The home person** and **Bookmarked people** add a
+group instead of one person. A group is worked out each time the filter
+runs, so the rule follows a change of home person or bookmarks. Groups
+don't count toward the 1,000.
 
 Each rule has a few options:
 

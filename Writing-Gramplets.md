@@ -202,6 +202,32 @@ call in a run, then remembers the result for the rest of it.
 `isinstance(record, Person)` (etc.) tells you what kind of record you got,
 which matters for a Gramplet attached to "All" views.
 
+### The selection, the home person and bookmarks in a query
+
+A query can name the selected record, the ticked records, the home person
+and your bookmarks with `Env`:
+
+```python
+people("handle in Env.BOOKMARKED_PEOPLE")
+people("handle in ancestors(handle=Env.HOME_PERSON)")
+people("handle in descendants(handle=Env.SELECTED, generations=1)")
+```
+
+- `Env.SELECTED`: the record open in the detail pane, the same one
+  `get_selected()` returns. A query using it stops with an error when
+  nothing is selected.
+- `Env.SELECTION`: the records ticked in the list, as a list of handles.
+- `Env.HOME_PERSON`: the home person. A query using it stops with an
+  error when none is set.
+- `Env.BOOKMARKED_PEOPLE`, `Env.BOOKMARKED_FAMILIES` and so on, one per
+  kind of bookmark: lists of handles.
+
+Each is filled in when the query runs. `Env.SELECTED` and
+`Env.SELECTION` are for Gramplets only; list searches and filters don't
+have them, since a filter that changed with every click in its own list
+would keep re-filtering it. The code editor's Tab completion offers all of
+them after `Env.`.
+
 ### Updating as the selection changes
 
 For the Gramplet to update live as you click through the list, turn on
