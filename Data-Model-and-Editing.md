@@ -80,6 +80,19 @@ The section starts closed, showing only how many citations there are.
 Opening it loads them. It stays open or closed for every record you view
 afterwards, in this browser, until you change it.
 
+### Citations grouped by repository
+
+When any of a record's sources has a repository, **Citations** shows each
+repository as a heading, with its sources and their citations below it.
+This makes it easier to see where each piece of evidence is kept, and why
+the sources come in the order they do. Click a repository's name to open
+it.
+
+A source is listed under its first repository only, the one the order
+goes by. Sources with no repository come last, under **(no repository)**.
+If none of the record's sources has a repository, the list shows just
+sources and citations, with no repository headings.
+
 Each event under **Events** shows a count such as "2 citations, 1 note"
 for what's on the event itself. Citations and notes on the person's or
 family's link to it are counted separately, after a 🔗: "🔗 1 citation ·
