@@ -202,6 +202,25 @@ call in a run, then remembers the result for the rest of it.
 `isinstance(record, Person)` (etc.) tells you what kind of record you got,
 which matters for a Gramplet attached to "All" views.
 
+### Several selected records
+
+`get_selection()` returns every record selected in the list (with
+Ctrl+click, Shift+click or Ctrl+A), in the order they were selected:
+
+```python
+for person in get_selection(limit=30):
+    row(person)
+```
+
+It always includes the record `get_selected()` returns, so with one row
+selected you get a list of just that record. It's an empty list when
+nothing is selected, or in the editor preview.
+
+A selection can be thousands of records, and `get_selection()` fetches
+every one. Give `limit` to fetch only the first that many. To find out how
+many are selected without fetching them, count them with a query:
+`count("person", where="handle in Env.SELECTION")`.
+
 ### The selection, the home person and bookmarks in a query
 
 A query can name the selected record, the ticked records, the home person
@@ -232,8 +251,10 @@ them after `Env.`.
 
 For the Gramplet to update live as you click through the list, turn on
 "Re-run automatically when the selected record changes" in its editor.
-With that off (the default), `get_selected()` still works, but only
-reflects whatever was selected the last time the Gramplet ran.
+It then also re-runs when you add rows to the selection or take them out,
+so `get_selection()` stays current too. With that off (the default),
+`get_selected()` and `get_selection()` still work, but only reflect
+whatever was selected the last time the Gramplet ran.
 
 ## Reacting to the active filter
 
