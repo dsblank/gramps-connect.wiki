@@ -332,7 +332,8 @@ can't close the post by accident.
 
 Select a post in the Blog view and click **Download**, next to **View**, to
 save it as a PDF you can keep, print, or send to relatives who don't use
-Gramps Connect. The PDF has the title, author and date, the lead photo,
+Gramps Connect. While reading a post full screen, the download arrow at
+the top right, beside the close button, does the same. The PDF has the title, author and date, the lead photo,
 the text with its formatting and pictures, and the other photos two to a
 row with their descriptions.
 
