@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 20edccd52343 -->
+<!-- translated-from-sha: 0b7ce278d44b -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Writing-Gramplets) · [Español](Writing-Gramplets.es) · [Français](Writing-Gramplets.fr) · [Nederlands](Writing-Gramplets.nl) · [简体中文](Writing-Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -553,6 +553,7 @@ also auch `version`.
 | `id` | ja | Muss zum Ordnernamen passen. |
 | `name` | ja | Erscheint im Store als Titel des Eintrags. |
 | `description` | ja | Erscheint im Store unter dem Namen. |
+| `translations` | nein | Name und Beschreibung in anderen Sprachen, nach Sprachcode: `{"de": {"name": "Inseln", "description": "..."}}`. Erscheinen im Store, in den Menüs und auf Reiter, Titelleiste und Hilfe des Gramplets, in der Sprache der App. Eine Kopie, die nach dem Installieren umbenannt wurde, behält ihren Namen. |
 | `version` | ja | Einfaches Semver, z. B. `"1.0.0"`. Erhöhe es, wann immer sich `gramplet.py`, eine README oder das Manifest ändert, damit installierte Kopien merken, dass ein Update bereitsteht. |
 | `author` | ja | Erscheint im Store. |
 | `category` | ja | Ein kurzes Kennwort (`"example"`, `"detail"`, `"utility"`, `"chart"`, …), nach dem Einträge gruppiert und gefiltert werden. |

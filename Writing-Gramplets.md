@@ -519,6 +519,7 @@ one changes what's downloaded, so bump `version` too.
 | `id` | yes | Must match the folder name. |
 | `name` | yes | Shown as the entry's title in the Store. |
 | `description` | yes | Shown under the name in the Store. |
+| `translations` | no | The name and description in other languages, by language code: `{"de": {"name": "Inseln", "description": "..."}}`. Shown in the Store, the menus and the Gramplet's tab, title bar and help, in the app's language. A copy someone renamed after installing keeps their name. |
 | `version` | yes | Plain semver, e.g. `"1.0.0"` — bump it whenever `gramplet.py`, a README or the manifest changes, so installed copies can detect an update is available. |
 | `author` | yes | Shown in the Store. |
 | `category` | yes | A short tag (`"example"`, `"detail"`, `"utility"`, `"chart"`, ...) used to group/filter entries. |
