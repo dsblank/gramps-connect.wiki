@@ -212,34 +212,6 @@ that record's own details (a name, a date, a description) or its
 connections to other records: exactly how a child relates to their
 parents, for instance.
 
-### Closing a form without losing your work
-
-Clicking outside a window never closes it. A stray click beside an
-editing form, the paste box or any other window does nothing, so what
-you've typed stays put. To close a window, use its **×**, **Cancel** or
-**Close**, or press **Escape**.
-
-If a form has anything you haven't saved, closing it first asks
-**Discard your changes?** (or **Discard this new record?** for a new
-one). **Keep editing** takes you back to the form as it was; **Discard**
-closes it. Forms opened from inside it count too: a new source you
-started from a citation's Source field is part of that citation's work.
-A form you opened and didn't change closes straight away, and so does a
-change you typed and then took back.
-
-**Paste a citation** asks the same way once it has text in it, so the
-text and the marks you've made aren't lost to one key press.
-
-### Gramps ID at the end of Details
-
-In every new-record and edit form, the **Gramps ID** box is the last one
-under **Details**, not the first field. Gramps Connect fills it in for you
-when you save, so most people never need it, and it shouldn't be the first
-thing someone new to Gramps has to figure out.
-
-Leave it empty to get the next ID automatically, or open **Details** and
-type one if you want a specific ID.
-
 ### Quick links with "+" and "−"
 
 For smaller, everyday changes, the "+" and "−" buttons are a shortcut:
@@ -296,38 +268,6 @@ media are linked to the copy, not copied themselves, so both records
 share the same note. Nothing is saved until you click **Save**, and the new record can be
 undone from History like any other change. Duplicating needs permission
 to add records.
-
-### Recent records in pickers
-
-When you choose an existing record (from "+", or a field like an event's
-place or a citation's source), the list starts with a **Recent** group
-before you type anything. It holds the last few records of that kind you
-picked, followed by the ones you recently opened. Adding the same source
-to several citations, or adding the person you were just looking at as a
-child, then takes one click instead of a search.
-
-Once you start typing, the list shows only what matches. Recent records
-are remembered in your browser, separately for each tree and each person
-who signs in, the same way View > Visited is.
-
-### Web link types
-
-A web link's Type box suggests Gramps' built-in link types: E-mail, Web
-Home, Web Search and FTP. Its up-and-down arrow shows it has choices. Click
-the empty box to see them all, or start typing to narrow them down.
-
-You can still type your own label instead, which is saved as a custom
-type. Leaving the box empty saves the link as Unknown, Gramps' own default.
-
-### Dates on addresses
-
-Each address on a person or repository has a **Date** box, like the one
-in Gramps' own address editor. Use it for when someone lived at that
-address, such as "from 1870 to 1885" or "about 1900". It takes the same
-kinds of dates as an event, and leaving it empty is fine.
-
-The date shows under the address in the record's details. A date entered
-in Gramps itself shows up and can be changed here too.
 
 ### Choosing a type
 
@@ -517,26 +457,6 @@ else changed one of those tags in the meantime, nothing is saved and
 you're asked to try again. Only editing a tag's name or color, without
 moving it, leaves the other tags alone. A new tag goes at the bottom of
 the list unless you move it. Only editors can change the order.
-
-### A record's tags, in tag order
-
-A record's tags are listed in that same tag order, both in the pane
-beside the record and in its edit dialog's **Tags** field. The first tag
-shown is the one that wins, for example for the record's color in
-charts. A tag you've just created in the dialog shows last until it's
-saved.
-
-There's no way to reorder the tags on one record. Their order on a
-record means nothing, in Gramps or here. To change which tag comes
-first, move it in the tag list (see above).
-
-### Tag labels stay readable
-
-Each tag beside a record is shown as a small label in the tag's own
-color. The text on it is black on a light color (yellow, pale blue) and
-white on a dark one, so a tag stays readable whatever color it was given.
-Charts colored by tag do the same for the names and dates in each wedge
-(see [Charts](Charts#coloring-by-tag-or-attribute)).
 
 ## What's fully editable today
 
@@ -961,21 +881,6 @@ A place's own (primary) name can carry a date and a language, using the
 same date editor as events and citations. This is what the map overlays'
 date-based visibility reads (see [Maps](Maps#when-an-overlay-appears)).
 
-#### Checking coordinates as you type
-
-The Latitude and Longitude boxes are checked as you type, the same way
-the map reads them (see
-[Maps](Maps#coordinates-in-any-gramps-format)). Under a value it can read,
-a small line shows it as a decimal, such as `= 42.698611° N`. The letter
-there is always the English one, so a direction letter typed in the wrong
-language shows up straight away, e.g. a German `O` (east) previews as `E`.
-
-A value it can't read is marked in red with a few example formats, and
-filling in just one of the two boxes notes that the place needs both to
-appear on the map. As in Gramps desktop, a red value can still be saved,
-so fixing some other field on a place with broken imported coordinates
-isn't blocked.
-
 #### Pasting coordinates from a map site
 
 Pasting a "latitude, longitude" pair, as Google Maps or OpenStreetMap
@@ -1248,13 +1153,6 @@ in the meantime, the undo doesn't go through and the notice says so.
 Discussions and Outputs don't offer Undo: their messages and report notes
 are deleted separately. Their delete dialog says so.
 
-### When the record you're looking at is deleted
-
-If the record shown in the side panel is deleted, whether by you or by
-someone else working on the same tree, the panel says "This item has been
-deleted." instead of showing an error. The list then reloads without it and
-the panel moves on.
-
 ### Deleting many records
 
 The dialog says how many records it will delete. For more than 500, it
@@ -1463,7 +1361,7 @@ change, deletes included, in the tree's history. See
 
 Place, event, note, repository and attribute types suggest built-in and
 in-use types and take your own (see [Choosing a type](#choosing-a-type)),
-and so does a web link's type (see [Web link types](#web-link-types)).
+and so does a web link's type.
 A family's relationship type, a name's type and origin, a child's
 relationship to each parent, an event reference's role and a repository
 reference's media type are dropdowns of Gramps' built-in values only, so a

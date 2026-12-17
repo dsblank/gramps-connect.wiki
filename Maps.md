@@ -39,10 +39,6 @@ and so on. Because the same letter can mean different things in different
 languages, these are read in the language Gramps Connect is currently set
 to. The English N, S, E and W always work, in every language.
 
-The place editor previews each value as a decimal while you type, so you
-can check it before saving (see
-[Data Model and Editing](Data-Model-and-Editing#checking-coordinates-as-you-type)).
-
 ## Historical maps
 
 Switch the map's appearance to look the way the area did during a
@@ -171,18 +167,6 @@ When several places share one overlay, each is spread out slightly around
 that center, so they still show as separate markers. Existing coordinates
 are never overwritten.
 
-## Markers on the same spot
-
-If markers do end up stacked on the same spot (nothing stops two places
-sharing coordinates by hand), clicking their combined number lists the
-places underneath so you can pick one.
-
-## Where the map opens
-
-The map opens where you last left it, in this browser. Each family tree
-remembers its own spot, so switching to a tree whose family lived on
-another continent doesn't open its map over the first tree's places.
-
 ## A map picture in a place's side panel
 
 A place with coordinates shows a small map picture under its name in the
@@ -216,14 +200,6 @@ A line under the map tells you what's missing or odd:
   with the wrong sign (a town in Indiana that lands in China);
 - with more than 300 places, the pins are left out and the map just
   shows the area they cover.
-
-## Arriving from a place
-
-Arriving on the map from a specific place (its own "Map" link, or a
-Wikidata-imported overlay) opens its detail card with its overlay showing,
-named on a chip in the header. Clicking empty map to look around closes the
-card; clicking the chip's label brings it back without finding the marker
-again.
 
 ## Looking up a place on Wikidata
 

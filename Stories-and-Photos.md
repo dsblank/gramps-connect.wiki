@@ -104,20 +104,6 @@ right after it, and **Delete** removes it.
 **Add slide**, under the list, puts a new, empty slide right after the
 one you're editing.
 
-### The story editor in your language
-
-The story editor, Present's controls and the map overlay editor's
-drawing tools and help are in Gramps Connect's own language when it's
-German, Spanish, French or Dutch, the languages the story viewer has.
-The map overlay editor's other buttons follow the rest of the app. In
-any other language, all of these use the translations the rest of the
-app has, which for now are few.
-
-This is the language of the buttons and labels only. A story's own text
-stays as it was written, and its **Language** setting (below) is
-separate: it's what the story is written in, not the language you edit
-it in.
-
 ### Story settings
 
 **Story**, at the top of the slide list, has the story's title and two
@@ -151,24 +137,6 @@ are checked photo by photo. Only images appear on a slide: a PDF or
 other file can be added but isn't shown. A slide with no photos of its
 own shows the opening slide's first photo, as before.
 
-### Seeing a story as you edit it
-
-The right side of the editor plays the story at the slide you're
-editing, and catches up a moment after each change: new text, a
-different event or photos, or slides added and moved. Its arrows move
-through the slides, and the editor follows along. **Present**, at the
-top, plays the story full screen from the slide you're editing.
-
-### Undo and redo while editing a story
-
-**Undo** (↶) and **Redo** (↷), at the top of the editor, step back and
-forward through the changes made since you opened the story for
-editing, including added, removed and moved slides. Ctrl+Z and
-Ctrl+Shift+Z (or Ctrl+Y) do the same, except while you're typing in a
-field, where they undo your typing as usual. Typing in one field counts
-as a single step. **Cancel** still throws away everything you've
-changed.
-
 ### Presenting a story
 
 **Present**, under the story's title, plays it full screen, one slide at a time. Use the
@@ -185,14 +153,6 @@ The opening slide shows where the whole story happens: the map takes in
 all of its places at once, with a dot on each. From the first moment on,
 a pin marks the current slide's place, and a slide without a place
 leaves the map where it was, with the pin dimmed.
-
-### The map switch on a small screen
-
-While a story plays, the **Auto**, **Standard** and **Historical** map
-switch sits in the middle of the bar along the top. When the window is
-too narrow for it to fit between the story's title and the buttons on
-the right, as on a phone, it moves to a row of its own just under the
-bar, and the slide moves down to make room, so nothing overlaps.
 
 ### Formatting a slide's text
 
@@ -344,12 +304,6 @@ The first photo under **Media** is shown large at the top of the post and
 the others as a row of thumbnails under the text; drag a photo by the
 grip (⋮⋮) at its left to change the order. For a picture in the middle of the story, use
 the editor's image button instead.
-
-### Previewing a post
-
-**Write** and **Preview** at the top switch between the editor and the
-post exactly as readers will see it: the title, byline, lead photo,
-text and thumbnails, in the same layout as **View**.
 
 ### Editing a post
 

@@ -15,16 +15,6 @@ and sources. Click into any of those and its own details open below, while
 the list and your original selection stay exactly where they were, however
 deep you go.
 
-### Sizing the two detail panes
-
-While the lower pane is open, drag the top edge of the bar between the two
-panes up or down to give either one more room. Double-click that edge to
-split them evenly again. Clicking the bar itself still opens and closes
-the lower pane.
-
-Each list remembers its own split in this browser, the same way it
-remembers how wide the detail side is.
-
 ### What the lower pane offers
 
 The lower pane shows a record you reached by following a link, so it
@@ -81,12 +71,6 @@ someone if you haven't set one.
 A last group, after another divider, opens the app's own lists: **Output**,
 **Discussions**, **Stories** and **Blog**, the same lists as in the side
 rail.
-
-### Best matches first
-
-The closest match is always at the top. Gramps Web API 3.25.0 changed how
-it scores search results, and the app reads either kind of score, so the
-order is the same whichever version your server runs.
 
 ### Searching in your language
 
@@ -249,14 +233,6 @@ the dates it covers ("Nov 4 – 10") in the card's corner. Each row shows the ev
 and who it belongs to, the original date, how many years it marks, and how
 soon: "today", "tomorrow", "in 5 days". Click a row to open that person,
 or the couple for a marriage.
-
-### Recent events win a busy week
-
-The card shows eight. When the week holds more, the most recent events
-get the places, so a sister's 14th wedding anniversary beats a
-great-great-grandfather's death in 1890, and a date with no year comes
-last. Those eight are still listed soonest first (on the same day, the
-most recent first), and a line underneath says how many more the week has.
 
 ### Earlier and later anniversaries
 
@@ -558,60 +534,6 @@ in the brackets. After `for p in backlinks['Person']`, `p.` offers a
 person's fields, and so does `backlinks['Person'].`, which reads one of
 them.
 
-### Your selection stays put
-
-Typing a new search, clearing it, applying a filter, or clicking a column
-header to sort all keep the record you had selected, as long as it's still
-in the results. If it isn't, the selection moves to the first row of what's
-now showing.
-
-### How many records you're seeing
-
-The bar along the bottom of the window counts the current list. While
-rows are still arriving it reads "loaded 2,000 / 9,500". Once the whole
-list is in, it changes to "showing 9,500 / 9,500": the records in the
-list out of all of that type in the tree.
-
-After a search or filter, the first number drops to just the matches, so
-"showing 42 / 9,500" tells you how much the search narrowed things down.
-
-### Picking a record: names that start with your words first
-
-The search boxes for choosing an existing record (an enclosing place, an
-event's place, a source, a person to add to a family, a tag, and so on)
-show at most 20 matches. Records whose name starts with what you typed come
-first, then everything else that merely contains it.
-
-So typing "USA" puts the place called USA at the top, instead of behind
-"Albany, NY, USA" and every other place that ends in USA. The count under
-the list still includes all matches.
-
-### Pickers search the way their list does
-
-Every box for choosing an existing record finds the same records as the
-plain-text search on that record's list. A media picker matches the Gramps
-ID, description or path; a place picker matches the place's title or
-name; a person picker matches names the way the People list does,
-surname groups included.
-
-Part of a word is enough. Typing "229" finds a photo whose description is
-"229749789_1756fe7d.jpg", and "Smi" finds Smith. This includes the quick
-pickers on the Evidence Board and the "Who is this?" box for a face on a
-photo.
-
-### Years beside people's names in pickers
-
-A person picker shows each person's birth and death years after the name,
-for example "Brady, Peter (? – 1870)", so two people with the same name
-can be told apart without knowing their Gramps IDs. A "?" stands for a year
-that isn't recorded. Signs show uncertain dates: "~1820" for about (or
-estimated or calculated), "<1820" for before, ">1820" for after, and
-"1870/1871" for between two years. A date range within one year shows just
-that year.
-
-A place's picker likewise shows the place's name when its stored title is
-empty, as it is for places with automatic titles.
-
 ## A list's columns
 
 The gear at the far right of a list's title row opens its Columns dialog.
@@ -812,17 +734,6 @@ the Media list's Type column and the titles of discussions and stories.
 In the Columns dialog, a column of your own that shows a type says it
 can't be sorted.
 
-### Records with the same value
-
-When several records share the value you sorted by, they keep the list's
-usual order among themselves. On the People list, people born on the
-same date are listed by name; on the Events list, events at the same
-place are listed by Gramps ID. A few columns sort by a second value
-first: the Events list's Date column puts events on the same date in
-order of description, and the Citations list's Source column puts
-citations of the same source in order of page. Reversing the order
-reverses the second value's order too.
-
 ### Sorting by two things at once
 
 Your own columns have a "Then sort by" box in the Columns dialog. Put a
@@ -885,20 +796,6 @@ reads the fathers' own records, which aren't. The dialog marks these. After thos
 edited, the column can stay out of date, even after reloading the page,
 until the list is next fetched from the server: when you search, sort or
 save the Columns dialog, or when that row's own record changes.
-
-### When a column stops working
-
-An expression that worked on one tree can fail on another, or on a
-different server. The list then loads without that column and says which
-one it left out; the Columns dialog shows the error under it so you can
-fix or remove it.
-
-### Back to the defaults
-
-"Reset to defaults" in the dialog puts back the list's built-in columns
-in their original order, all visible, and takes your own columns off the
-list. Shared columns stay in the tree, under "Add column". Like any other
-change there, it takes effect when you save.
 
 ## Filters
 
@@ -1271,12 +1168,6 @@ Rules can't be deleted from here. For a built-in filter the button is
 **Hide** instead, or **Restore original** if it has been edited (see
 [Built-in filters](#built-in-filters)).
 
-### Closing without saving
-
-There's no Cancel button. The dialog writes nothing until you click Apply,
-Save or Copy, so closing it any other way (the × or clicking outside)
-already cancels.
-
 ### Custom rules
 
 Need a rule that's not in the built-in list? **Custom Rules**, inside Edit
@@ -1329,13 +1220,6 @@ easy to tell apart from real documents.
 Change them in Filters, as described above, not from the Media list.
 Deleting one in the Media list removes it for everyone, and like any other
 change it can be undone from History.
-
-### Seeing the active filter
-
-Whenever a filter is active, the list header shows a plain-language summary
-next to the Filters button and its clear (×) button, e.g.
-"Females AND NOT (Widowed OR Divorced)", so you can tell what's applied
-without opening the dialog.
 
 ### Finding unused records
 

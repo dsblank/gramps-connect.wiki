@@ -162,16 +162,6 @@ them, so a Gramplet that follows the selection redraws around them.
 Double-clicking a person makes them the root straight away. A click
 anywhere else, or Escape, closes the popup.
 
-### Drawings fill their window
-
-In a Gramplet's window, a drawing fills the window and stays centered.
-Make the window bigger, or maximize it, and the
-drawing grows with it; make it smaller and the drawing shrinks, always
-keeping its shape so all of it stays in view. Anything below the drawing,
-such as its settings, is reached by scrolling down.
-
-In the panel below a list, a drawing keeps its usual size.
-
 ### Saving a drawing as an image
 
 A Gramplet's drawing has an **Export image** button (⭳) next to its zoom
@@ -357,16 +347,6 @@ long run's partial results may show just "Family" until then.
 Click the link for a menu that opens the record in its list, or shows it on
 the Map, Timeline or Tree.
 
-### Sorting
-
-Click a column title to sort the table by that column. Click it again to
-reverse the order, and a third time to go back to the order the Gramplet
-gave. A ▲ or ▼ marks the column the table is sorted by.
-
-Rows that match in that column are put in order by the other columns, left
-to right. Numbers sort as numbers (9 before 10), records sort by name rather
-than by Gramps ID, and empty cells go last.
-
 ## The View Gramplets panel
 
 On each list (People, Families, Events, …), the View Gramplets you've added
@@ -438,12 +418,6 @@ Gramplet finishes you get a notification with a **Show** button.
 
 Several Gramplets can run at the same time (up to five windows), each
 independently, and they stay open as you move between views.
-
-### Moving and resizing
-
-Drag a window by its title bar, resize it from any edge or corner, or maximize it
-(⤢, or double-click the title). Each Gramplet remembers its window's size
-and position in your browser.
 
 ### Editing its code
 

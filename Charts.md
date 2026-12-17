@@ -402,11 +402,6 @@ the colors mean.
 - PDF lets you pick the paper size (A0–A5, B3–B5, Letter, Legal, Tabloid,
   ANSI C/D), orientation and margin.
 
-### Rotated fans
-
-A rotated fan can be exported as shown or upright. An upright export flips
-its labels to read the right way up in the upright view.
-
 ### Names in other scripts
 
 Names in Latin, Greek or Cyrillic script stay real, selectable text in the

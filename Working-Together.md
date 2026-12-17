@@ -108,12 +108,6 @@ downloads (see above), the notice lists what was left out instead.
 
 ## Knowing where you are
 
-### Which tree you're in
-
-The header names the active tree next to the Gramps Connect logo. If you're
-signed into more than one tree, or share a hosted instance with other
-family trees, it's always clear which one you're looking at.
-
 ### Links made for Gramps Web
 
 Links written for Gramps Web, such as `https://your-site/media/O0123` or
@@ -125,10 +119,3 @@ Bifrost puts on Paperless documents.
 People, families, events, places, sources, citations, repositories, notes
 and media all work this way. If the tree has no record with that ID, a
 short notice says so and you stay on Home.
-
-### When the app has been updated
-
-On a hosted instance, a tab you've had open for a while can end up running
-an older build than the server now serves. Gramps Connect notices and shows
-a dismissible "Update available" notification with a Reload button. It
-never reloads the page for you, since you might have unsaved edits open.

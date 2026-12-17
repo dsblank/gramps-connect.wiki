@@ -72,7 +72,7 @@ follows your computer's own light or dark setting. Both take effect right
 away, with no Save.
 
 These are just for you, in this browser: someone else using the same tree
-keeps their own. They used to sit directly in the user menu.
+keeps their own.
 
 ### Colors and text
 
@@ -592,15 +592,6 @@ development. It opens [How can I support Gramps Connect?](FAQ#how-can-i-support-
 in a new tab, which lists the current options, so they can change without
 a new version of the app.
 
-### Where you are in the wiki
-
-The page you're reading is highlighted in the sidebar, however you got
-there: from a search result, a link inside another page, or the Back
-button. After jumping to a section from search, you can see at a glance
-which page it belongs to.
-
-A page the sidebar doesn't list leaves nothing highlighted.
-
 ### Searching the wiki
 
 The search box at the top of Documentation's sidebar searches every page
@@ -610,18 +601,6 @@ straight to that section, where the
 matches stay highlighted until you follow a link or go back. Search ignores case and accents, so "eintrage"
 finds "Einträge", and Chinese, Japanese and Korean phrases are matched as
 written. Press Esc to clear it.
-
-### Help before signing in
-
-The sign-in page has one link under the form, **About Gramps Connect**.
-It opens the [project's home page](https://dsblank.github.io/gramps-connect/)
-in a new tab, which leads on to the documentation, the forum, the blog
-and the downloads. Someone who hasn't signed in yet, or can't, can still
-find out what Gramps Connect is and where to ask for help.
-
-It shows on every server, self-hosted ones included, and is kept
-deliberately small: the sign-in page is your server's front door, not a
-homepage for the project.
 
 ### Translated pages
 

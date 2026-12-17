@@ -30,15 +30,6 @@ Select a case in the Case Files list and click **Open Evidence Board** in
 its details. The list shows each case's name, question, status, number of
 cards, who started it, and when it last changed.
 
-### Cards sway when a case opens
-
-When the board opens, every card and sticky note is knocked a little
-crooked, each its own way, and swings on its pin for a moment before
-settling. It's only for fun and doesn't move anything: each card always
-comes to rest hanging the same way it did before.
-
-If your computer is set to reduce motion, the cards stay still.
-
 ### Where a case stands
 
 Each case has a status: **Open** while you're working on it, **Cold
@@ -156,20 +147,6 @@ next size. The Dossier size shows more details, and a place's Dossier has
 a small map when the place has coordinates. A family's Dossier is a family
 group sheet: it lists the father, the mother and every child, whether or
 not they're pinned up on the board.
-
-### Place maps fit the place
-
-A place's map, on its Dossier card and in the sidebar, is zoomed to suit
-the place's type. A country shows the whole country, a county the county,
-and a town, farm or building its streets.
-
-A place with no type, or a custom type, is shown at about a town's scale.
-To get a better view, set the place's type in its editor.
-
-A family is named after both partners, each with their own surname, such
-as "John Miller & Ruth Carter". Only when both have the same surname
-recorded is it written once, as in "John & Ruth Miller". The board never
-gives one partner the other's surname.
 
 A card's sidebar shows the record's main facts. A photo, or a person with
 a photo, also shows the picture. For a person, it's just the part of the
