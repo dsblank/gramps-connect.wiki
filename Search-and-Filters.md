@@ -544,13 +544,35 @@ lists stay as they were. The columns you add are shared with the tree
 
 ### Reordering and hiding columns
 
-Drag a column's grip to move it, and untick it to hide it. Each built-in
-column shows the GOQL it reads, dimmed, next to its name. At least one
+The dialog lists every column of the list, built-in and your own, in the
+order the list shows them. Each row shows the column's name and how
+clicking its header sorts the list ("Sorts by Birth, then Name").
+
+Drag a column's grip to move it, and untick it to hide it. At least one
 column has to stay visible. Hiding the column the list is sorted by keeps
 that order; you just can't click its header until you show it again.
 
 Reordering and hiding take effect as soon as you save, with nothing
 reloaded.
+
+### A column's details
+
+Click a column's row to open its details under it; click again to close
+them. Several can be open at once.
+
+The details show the column's **Title**, its **Value** (the
+[GOQL](GOQL) it reads) and its **Then sort by** (see
+[Sorting by two things at once](#sorting-by-two-things-at-once)). Below
+them are **Duplicate as a new column** and, for your own columns, a
+button to take the column off the list.
+
+A built-in column's title and value can't be changed. To get one that
+reads a little differently, use **Duplicate as a new column**: the copy
+appears just below it with the same value, ready to edit, and the
+original is hidden. Its "Then sort by" can be changed directly.
+
+If saving finds a problem with a column, such as a typo in its value,
+its row says "Needs fixing" and its details open on the error.
 
 ### Columns that start hidden
 
@@ -567,13 +589,14 @@ changed**.
 
 ### Adding a column of your own
 
-"Add column" adds a row with three boxes: a [GOQL](GOQL) expression, an
-optional title, and an optional "Then sort by" (see
-[Sorting by two things at once](#sorting-by-two-things-at-once)). The expression can be anything this list can show for a
-record, such as `birth.place.title`, `primary_name.nick` or
+**Add column** adds a row at the end with its details open: a
+**Title**, a **Value** (a [GOQL](GOQL) expression) and a **Then sort by**
+(see [Sorting by two things at once](#sorting-by-two-things-at-once)). The
+value can be anything this list can show for a record, such as `birth.place.title`, `primary_name.nick` or
 `len(citations)` (how many citations are on the person themself). Tab
 completes field names, as in the search box. With no title, the column's
-header is the expression itself.
+header is the expression itself. A row left without a value is dropped
+when you save.
 
 Because a column's name can be used in GOQL (see
 [Using a column's name in GOQL](#using-a-columns-name-in-goql)), two
@@ -581,7 +604,8 @@ columns of a list can't have the same name, and a title or expression
 can't contain a backtick (`` ` ``). Saving says which name is taken.
 
 Saving checks each new or changed expression against the server first,
-so a typo shows its error under that row instead of breaking the list.
+so a typo shows its error in that column's details instead of breaking
+the list.
 Then the list reloads from the server to fetch the new column; on a large
 tree that takes as long as the list's first load did.
 
@@ -605,18 +629,20 @@ appears under "Add column" in their Columns dialog, below "New column…",
 and they pick it if they want it. Your own list keeps exactly the columns
 you chose.
 
-Changing a shared column's expression, title or "Then sort by" changes it
-for everyone who shows it; the dialog says so before you save. Their lists
-pick up the change on their own, a few seconds later. Removing a shared
-column from your list (the ✕) only takes it off your list; it stays in the
-tree for others.
+Changing a shared column's value, title or "Then sort by" changes it for
+everyone who shows it; its details say so as soon as you change it. Their
+lists pick up the change on their own, a few seconds later. To change it
+only for yourself, duplicate it instead and change the copy. **Remove
+from this list (it stays in the tree)** only takes it off your list; it
+stays in the tree for others.
 
 Each shared column is a Media object tagged "List Column", so it appears in
 the Media list, with "List Column" as its Type. Deleting it there removes it from the tree and from
 everyone's lists, and like any other change it can be undone from History.
 
-If you can't edit the tree, columns you add are kept in this browser only
-and marked "Only in this browser". Columns made in a browser before columns
+If you can't edit the tree, columns you add are kept in this browser only,
+as the top of the dialog says, and the tree's columns are shown but can't
+be changed (duplicate one to make a copy of your own). Columns made in a browser before columns
 were shared are added to the tree the next time someone who can edit it
 saves that list's Columns dialog in that browser.
 
@@ -731,25 +757,36 @@ Types, such as an event's type, are among them. Gramps stores a type as a
 number, and those numbers aren't in alphabetical order (Marriage comes
 before Birth), so sorting by them would look wrong. The same goes for
 the Media list's Type column and the titles of discussions and stories.
-In the Columns dialog, a column of your own that shows a type says it
-can't be sorted.
+In the Columns dialog, a column that shows a type says "Can't be sorted".
 
 ### Sorting by two things at once
 
-Your own columns have a "Then sort by" box in the Columns dialog. Put a
-GOQL expression there, and clicking the column's header sorts by the
-column first and then by that expression. That's how you group records
-by one thing and order each group by another. On the People list, a
-`birth.place.title` column with `birth.date` as its "then sort by" lists
-everyone born in each place together, oldest first. A
-`len(citations)` column with `surname` lists people by how many
-citations they have, alphabetically within each count. Records that
-match on both keep the list's usual order.
+Every column that can be sorted has a **Then sort by** in its details in
+the Columns dialog. Clicking the column's header sorts by the column
+first, and rows with the same value by what you pick there. That's how
+you group records by one thing and order each group by another. On the
+People list, a `birth.place.title` column with **Birth** as its "Then
+sort by" lists everyone born in each place together, oldest first. An
+"Age at death" column with **Name** lists people by age, alphabetically
+within each age.
+
+Pick another of the list's columns, or **Custom expression…** to type a
+GOQL expression of your own, such as `len(citations)`; Tab completes field
+names, as in the value box. **Nothing more** leaves only the list's usual
+order. Under it, **Full order** spells out the whole sort, ending with the
+list's usual order ("Birth place, then Birth, then Name"), which settles
+whatever is still tied.
 
 Dates sort by date and names follow the tree's name format, as they do in
-a column. Tab completes field names, as in the expression box. The
-second sort runs the same way as the column: reversing the column
-reverses it too.
+a column. The second sort runs the same way as the column: reversing the
+column reverses it too.
+
+For your own columns, "Then sort by" is part of the column, so a shared
+column's is shared too. For a built-in column it's kept in this browser,
+like the list's order, and **Reset to defaults** puts it back. Some
+built-in columns come with one: the Events list's Date column sorts
+events on the same date by their description, and the Citations list's
+Source column by page.
 
 Types can't be used, for the same reason they can't be sorted, and
 neither can a whole record or a list; the box says why when you save. If
