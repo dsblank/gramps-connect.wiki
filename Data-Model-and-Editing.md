@@ -93,6 +93,17 @@ goes by. Sources with no repository come last, under **(no repository)**.
 If none of the record's sources has a repository, the list shows just
 sources and citations, with no repository headings.
 
+### Other repositories for a source
+
+When a source is kept in more than one repository, a short **Also at:**
+line under its name lists the others. For example, a book you once read at
+a library and now own a copy of can be listed under your own repository,
+with **Also at:** naming the library. Click a name to open that
+repository.
+
+To choose which repository a source is listed under, put that one first in
+the source's list of repositories.
+
 Each event under **Events** shows a count such as "2 citations, 1 note"
 for what's on the event itself. Citations and notes on the person's or
 family's link to it are counted separately, after a 🔗: "🔗 1 citation ·
