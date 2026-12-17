@@ -474,17 +474,39 @@ including the widget click that produced it, so work done behind an
 ### Folder layout
 
 One folder per Gramplet in
-[`gramplet-store/`](https://github.com/dsblank/gramps-connect/tree/main/gramplet-store),
+[`gramplet-store/source/`](https://github.com/dsblank/gramps-connect/tree/main/gramplet-store/source),
 named by its `id`. The folder name and the manifest's own `id` field must
 match.
 
 ```
-gramplet-store/
+gramplet-store/source/
   <slug>/
     manifest.json   # required
-    code.py         # required -- the Gramplet's Python source
+    gramplet.py     # required -- the Gramplet's Python source
     icon.png        # optional (png/jpg/jpeg/svg/webp)
+    README.md       # optional -- its help, shown by its ? button
+    README.de.md    # optional -- the same in another language
 ```
+
+### README.md
+
+`README.md` is the Gramplet's help, in Markdown: how to use it and how to
+read what it shows. Every installed Gramplet's **?** button shows it under
+the description (see
+[Help for a Gramplet](Gramplets#help-for-a-gramplet)). Write it for
+someone who has never seen the Gramplet: what the colours and marks
+mean, and what to do when it shows nothing. Web links open in a new tab;
+relative links and pictures don't work, because the help isn't shown
+next to the folder's other files.
+
+For other languages, add `README.<lang>.md` beside it, named like the
+wiki's translated pages: `README.de.md`, `README.fr.md`,
+`README.zh_CN.md`. Gramps Connect shows the one in its own language,
+falling back to `README.md`.
+
+The README files become part of the Gramplet's settings, not files of
+their own, so a Gramplet that is only code stays a single file. Changing
+one changes what's downloaded, so bump `version` too.
 
 ### manifest.json
 

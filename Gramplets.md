@@ -81,8 +81,7 @@ shown under its name in the Gramplet editor.
 
 Each entry also shows its license, a Help link to a page on how to use
 it, and a link to its homepage, where its code lives and problems are
-reported, when it has them. An installed Gramplet with a help page has a
-**?** button, on its tab or in its window's title bar, that opens it. An entry that
+reported, when it has them. An entry that
 carries code kept in someone else's repository says which repository,
 and which exact version of it (a commit), so it's clear the code is
 theirs and what was packaged. An entry that needs a newer Gramps Connect
@@ -97,6 +96,23 @@ other change.
   grouped by its category.
 - An installed View Gramplet is added to a list with the **+** in that
   list's View Gramplets panel.
+
+### Help for a Gramplet
+
+Every Gramplet has a **?** button, on its tab below a list and in its
+window's title bar. It opens a short help page about that Gramplet:
+what it does, how to use it, and how to read what it shows, such as what
+the colours and marks in a chart mean. Under that are who wrote it, its
+version, and a **More help** link when it has a page of its own
+elsewhere.
+
+The help is in your language when the Gramplet's author has translated
+it, and in English otherwise. It's part of the installed Gramplet, so it
+works without a connection to the Store.
+
+When you write your own Gramplet, type its help in the **Help** box on
+the editor's Settings tab (see below). A Gramplet with no help written
+still shows its description.
 
 ### New Gramplets without upgrading
 
@@ -293,8 +309,9 @@ Gramplet editor.
 ### Settings and Code
 
 The editor has two tabs. **Settings** holds the name, the kind (a
-Gramplet in its own window, or a View Gramplet under a list) and the
-description. A Gramplet also has its category and **Allow data
+Gramplet in its own window, or a View Gramplet under a list), the
+description, and its **Help**: how to use it, shown by its **?** button,
+written in Markdown (`**bold**`, lists, `[links](https://…)`). A Gramplet also has its category and **Allow data
 changes** there. A View Gramplet has its **Views** and whether it
 re-runs when the selection or filter changes.
 
