@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 421cf13e8bd9 -->
+<!-- translated-from-sha: f489e7da8980 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Development) · [Español](Development.es) · [Français](Development.fr) · [Nederlands](Development.nl) · [简体中文](Development.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -252,7 +252,8 @@ Vorschläge aus dem Bereich **Beim Übersetzen helfen** der App (siehe „Bei
 einer Übersetzung helfen“ in Verwaltung und Einstellungen) kommen als Datei
 mit englischem Text und besserer Formulierung. `node scripts/i18n-extract.mjs
 --merge DATEI de` zeigt jede Änderung neben der Formulierung, die sie
-ersetzt, und überspringt, was nicht übernommen werden kann: Text, den die
+ersetzt (und dem Bildschirm, auf dem sie entstand, wenn die Datei ihn
+nennt), und überspringt, was nicht übernommen werden kann: Text, den die
 App nicht mehr hat, Gramps' eigene Wörter, Formulierungen mit abweichenden
 `{Platzhaltern}` und was schon aktuell ist. Geschrieben wird erst mit
 `--write`.
