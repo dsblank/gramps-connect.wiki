@@ -50,7 +50,7 @@ Personen und Datensätze an, verbinde sie mit Fäden, mache aus einem Foto
 oder Dokument Datensätze, die es als Beleg anführen, und speichere, wenn
 der Fall hält. Bis dahin kommt nichts in den Stammbaum.
 
-Siehe [Beweistafel](Evidence-Board).
+Siehe [Beweistafel](Evidence-Board.de).
 
 ## Den Stammbaum erkunden <a id="exploring-your-tree"></a>
 

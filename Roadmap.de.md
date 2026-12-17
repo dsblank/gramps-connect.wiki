@@ -85,7 +85,7 @@ Doppelte Datensätze zusammenführen geht für jeden Typ außer Etiketten
   verschiedenen Zeiträumen an derselben Stelle je einen eigenen Ort, weil
   das Datum eines Ortes an seinem (Haupt-)Namen hängt.
 
-- Auf der [Beweistafel](Evidence-Board): ein Hinweisblatt, das ein Foto
+- Auf der [Beweistafel](Evidence-Board.de): ein Hinweisblatt, das ein Foto
   nach seinem Inhalt datiert (Art des Fotos, Kleidung, Autos); eine
   heruntergeladene Fallakte importieren; eine einzelne Karte besprechen;
   einen Scan direkt auf die Tafel ziehen; „Woher weißt du das?“ von einer

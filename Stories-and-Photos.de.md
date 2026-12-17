@@ -513,7 +513,7 @@ schaltet sie dann aus und schließt dann das Foto.
 
 Jede Person wird gespeichert, sobald du sie benennst, mit einer Meldung
 mit **Rückgängig machen**. Auf der
-[Beweistafel](Evidence-Board#photos-and-the-people-in-them) wartet sie
+[Beweistafel](Evidence-Board.de#photos-and-the-people-in-them) wartet sie
 stattdessen als offenes Ende, bis die Tafel gespeichert wird.
 
 ## Ordner für Fotos und Dokumente <a id="folders-for-photos-and-documents"></a>

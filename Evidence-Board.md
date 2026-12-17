@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](Evidence-Board.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # Evidence Board
 
 The Evidence Board is a detective's corkboard for working on one research
@@ -520,7 +524,7 @@ archive record. Fill in what you know and leave the rest empty.
 
 Below the fields, the guide shows the citation as it will be written,
 updating as you type. For a new source, when the tree has its own
-templates, **Citation format** shows the citation written in each of them
+templates, **Citation template** shows the citation written in each of them
 side by side, so you can pick by how it looks. Picking one asks for what
 that format writes out. Picking one other than the tree's own records it
 on the source, so all its citations use it. For a page of a source that's
