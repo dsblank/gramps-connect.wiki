@@ -300,6 +300,28 @@ titles empty, so the name is what finds them, the same way the Places
 list's search does. Only the place's own name is matched: searching for a
 state doesn't find events in that state's towns.
 
+### Searching by type
+
+On lists whose records have a type, the box also matches the type by
+name: Events (Census, Birth), Places (City, County), Families (Married,
+Civil Union), Repositories (Library, Archive), Notes (Research,
+Transcript) and Media (Image, Document, Gramplet, Map file). Typing
+"census" on the Events list finds every census event, along with any
+event whose description or place mentions it.
+
+The type has to be named in whole words, in English or in the language
+the app shows: "marriage" finds Marriage, Marriage Banns and the other
+marriage types, and "service" finds Military Service, but "mar" matches
+no type. That keeps a search for a name, such as Margaret, from also
+bringing every Married family.
+
+A type of your own (one you typed in Gramps instead of choosing from its
+list, such as "Tax list") is found when you type its whole name, in any
+mix of capitals.
+
+On the Media list, the types are the ones its Type column shows, so
+"image" finds pictures and "gramplet" finds Gramplets.
+
 ### GOQL search
 
 A checkbox next to the box switches it into [GOQL](GOQL), a small query
