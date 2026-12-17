@@ -130,9 +130,9 @@ adoptiertes Kind. Fahre mit der Maus darüber, um zu sehen, welcher
 Elternteil welcher ist. Diese stammen aus der Beziehung des Kindes zu
 jedem Elternteil im Datensatz der Familie.
 
-### Die Beziehungen einer Person <a id="a-persons-associations"></a>
+### Die Verbindungen einer Person <a id="a-persons-associations"></a>
 
-Die Seitenleiste einer Person listet außerdem ihre **Beziehungen**:
+Die Seitenleiste einer Person listet außerdem ihre **Verbindungen**:
 Personen, die im Stammbaum durch eine andere Beziehung als die Familie
 mit ihr verbunden sind, etwa ein Pate, ein Zeuge, ein Nachbar oder ein
 Geschäftspartner, mit dieser Beziehung neben jedem Namen. Sie sind oft die
@@ -143,9 +143,9 @@ findet eine, die schon dort ist. Sind mehrere noch nicht auf der Tafel,
 heftet **Alle anheften** jede davon an. Anheften ändert nie den
 Stammbaum.
 
-### Beziehungen als Faden <a id="associations-as-yarn"></a>
+### Verbindungen als Faden <a id="associations-as-yarn"></a>
 
-Sind beide Personen auf der Tafel, ist ihre Beziehung ein violetter
+Sind beide Personen auf der Tafel, ist ihre Verbindung ein violetter
 Faden, beschriftet mit dem, was sie ist („Pate“, „DNA-Treffer“), oder
 „verbunden“, wenn das nicht verzeichnet ist. Das ist nützlich für
 Verbindungen, bei denen du noch nicht sicher bist, wo sie hingehören,
@@ -154,7 +154,7 @@ etwa in einem Nachruf genannte Enkel, deren Eltern noch unbekannt sind.
 Um eine hinzuzufügen, zieh vom Pin der einen Person zu dem der anderen
 und wähle **… sind verbunden**. Klicke auf den Faden, um im Feld **Was …
 für … ist** zu sagen, was die zweite Person für die erste ist.
-**Verbindung entfernen** nimmt die Beziehung beim Speichern weg, wie jeden
+**Verbindung entfernen** nimmt die Verbindung beim Speichern weg, wie jeden
 anderen Faden.
 
 ### Karten und ihre Größen <a id="cards-and-their-sizes"></a>
@@ -214,7 +214,7 @@ nichts belegt ist. Die Zahl sagt, wie viele davon an ihren Ereignissen
 hängen.
 
 Fundstellen an den Beziehungen eines Datensatzes zählen ebenfalls: an der
-Verknüpfung eines Kindes mit der Familie seiner Eltern, einer Beziehung,
+Verknüpfung eines Kindes mit der Familie seiner Eltern, einer Verbindung,
 der Rolle einer Person bei einem Ereignis oder der Verknüpfung eines Fotos
 (siehe [Eine Eltern-Kind-Beziehung belegen](Data-Model-and-Editing.de#citing-a-parent-and-child-relationship)).
 Diese erscheinen als „an ihren Beziehungen“. Die Verknüpfung einer Person
@@ -291,7 +291,7 @@ sagt, wie:
   eines Ereignisses).
 - **Grün**: Belege. Nur Fundstellen, Quellen und Aufbewahrungsorte sind
   grün.
-- **Violett**: eine Beziehung (ein Pate, ein DNA-Treffer, …).
+- **Violett**: eine Verbindung (ein Pate, ein DNA-Treffer, …).
 - **Grau**: ein Foto oder eine Notiz.
 
 Um zwei Datensätze zu verbinden, zieh vom Pin einer Karte zu einer
