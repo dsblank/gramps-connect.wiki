@@ -84,8 +84,11 @@ window, on every screen.
 
 While **Translate** is on, clicking any text opens a panel instead of
 doing what the text normally does; the pointer turns into a crosshair as a
-reminder, and **Esc** turns it off. Turn it off to use the app as usual,
-and on again for the next text. The panel shows the English original,
+reminder. Turn it off to use the app as usual, and on again for the next
+text. Clicking a button that opens a menu or a list could mean "translate
+this button" or "open it", so its panel has an **Open its menu** button:
+press it and the menu opens as usual, and then you can click the texts
+inside it. The panel shows the English original,
 where the current translation comes from (the app's own, Gramps', Gramps
 Web's, or none yet) and a box for your wording. **Save** uses it right
 away, so you can see it in place; **Reset** goes back to the earlier

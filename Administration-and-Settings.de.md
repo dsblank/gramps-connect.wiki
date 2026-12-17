@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 40929f448a29 -->
+<!-- translated-from-sha: 08620ed879bc -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -96,9 +96,12 @@ jeder Seite in der Statusleiste unten im Fenster ein Schalter
 
 Solange **Übersetzen** eingeschaltet ist, öffnet ein Klick auf einen
 beliebigen Text ein Fenster, statt das zu tun, was der Text sonst tut; der
-Zeiger wird zur Erinnerung ein Fadenkreuz, und **Esc** schaltet es aus.
-Schalte es aus, um die App wie gewohnt zu benutzen, und für den nächsten
-Text wieder ein. Das Fenster zeigt das englische Original, woher die
+Zeiger wird zur Erinnerung ein Fadenkreuz. Schalte es aus, um die App wie
+gewohnt zu benutzen, und für den nächsten Text wieder ein. Ein Klick auf
+eine Schaltfläche, die ein Menü oder eine Liste öffnet, könnte „diese
+Schaltfläche übersetzen“ oder „öffnen“ bedeuten; deshalb hat ihr Fenster
+eine Schaltfläche **Menü öffnen**: Drückst du sie, öffnet sich das Menü wie
+gewohnt, und du kannst die Texte darin anklicken. Das Fenster zeigt das englische Original, woher die
 aktuelle Übersetzung stammt (aus der App, aus Gramps, aus Gramps Web oder
 noch keine) und ein Feld für deine Formulierung. **Speichern** verwendet
 sie sofort, sodass du sie an Ort und Stelle siehst; **Zurücksetzen**
