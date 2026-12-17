@@ -254,7 +254,7 @@ nummeriert, mit ihren Fundstellen darunter mit Buchstaben:
 
 Jede Fundstelle wird genau so geschrieben, wie ihre eigene **Formatierte
 Fundstelle** sie zeigt: ihr Text von Hand oder das für sie, ihre Quelle
-oder den Stammbaum gewählte Format (siehe [Fundstellen](Citations)). Eine
+oder den Stammbaum gewählte Format (siehe [Fundstellen](Citations.de)). Eine
 Fundstelle mit Text von Hand ist ein eigener Eintrag, da ihr Text die
 Quelle schon nennt.
 

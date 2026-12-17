@@ -1,3 +1,7 @@
+<!-- wiki-i18n:available-in:start -->
+🌐 *Also available in: [Deutsch](Citations.de)*
+<!-- wiki-i18n:available-in:end -->
+
 # Citations
 
 How Gramps Connect writes a citation out as text, how a citation copied

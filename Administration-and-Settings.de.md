@@ -473,7 +473,7 @@ Der Reiter **Fundstellen** enthält der Reihe nach:
   wird.
 
 Wie Vorlagen, Elemente und das Einfügen funktionieren, steht auf der
-Seite [Fundstellen](Citations).
+Seite [Fundstellen](Citations.de).
 
 ### Einstellungen aus Gramps Desktop importieren <a id="importing-settings-from-gramps-desktop"></a>
 
