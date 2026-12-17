@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2d86c42d0624 -->
+<!-- translated-from-sha: 3247e0e152f9 -->
 **[Startseite](Home)**
 
 **Erste Schritte**
@@ -16,6 +16,8 @@
 - [Karten](Maps)
 - [Geschichten & Fotos](Stories-and-Photos)
 - [Datenmodell & Bearbeitung](Data-Model-and-Editing)
+- [Fundstellen](Citations)
+- [Beweistafel](Evidence-Board)
 - [Gramplets & Add-on-Store](Gramplets)
 - [Verwaltung & Einstellungen](Administration-and-Settings)
 

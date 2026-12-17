@@ -85,7 +85,7 @@ that same discussion afterward.
 The sidebar's **Discussions** view is a tree-wide list of every
 discussion, whether or not it's linked to anything — selecting one opens
 its own management page (not the floating window) with its title,
-description, and an **Open discussion** button. The list is sorted newest
+description, and a **View** button that opens the discussion itself. The list is sorted newest
 first by its **Last changed** column, and posting a new message bumps its
 own discussion back to the top of that list too, not just an actual
 rename or description edit — so the list doubles as an at-a-glance view

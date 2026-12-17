@@ -1,11 +1,11 @@
-<!-- translated-from-sha: cfc4aa624cab -->
+<!-- translated-from-sha: 055453a8ef87 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Español](Working-Together.es) · [Français](Working-Together.fr) · [Nederlands](Working-Together.nl) · [简体中文](Working-Together.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Gemeinsam arbeiten
 
-Gramps Connect ist darauf ausgelegt, dass mehrere Personen gleichzeitig am
+Gramps Connect ist dafür gebaut, dass mehrere Personen gleichzeitig am
 selben Stammbaum arbeiten. Das meiste auf dieser Seite betrifft eine
 geteilte, gehostete Instanz (siehe [Bereitstellung](Deploying.de)), bei der
 sich eine ganze Familie in einen Stammbaum einloggt. Bearbeitungsverlauf
@@ -16,113 +16,119 @@ und geteilte Ergebnisse sind auch in der eigenständigen Version nützlich.
 ### Änderungen erscheinen, während sie passieren <a id="changes-appear-as-they-happen"></a>
 
 Wenn jemand anderes ein Datum korrigiert oder eine Person hinzufügt,
-aktualisiert sich der eigene Bildschirm von selbst. Kein Neuladen nötig,
-und keine Gefahr, mit einer bereits veralteten Kopie des Stammbaums zu
-arbeiten. Siehe [Architektur](Architecture.de#live-sync) dafür, wie das
-technisch funktioniert.
+aktualisiert sich dein Bildschirm von selbst. Du musst nichts neu laden und
+arbeitest nie mit einer Kopie des Stammbaums, die längst veraltet ist. Wie
+das technisch funktioniert, steht unter [Architektur](Architecture.de#live-sync).
 
 ### Wer gerade arbeitet <a id="whos-working-right-now"></a>
 
 Wer in den letzten Minuten etwas geändert hat, erscheint als Avatar neben
-dem Benutzermenü, sodass Sie sehen, wer sonst noch gerade aktiv am
-Stammbaum arbeitet.
+dem Benutzermenü. So siehst du, wer sonst gerade mit dir am Stammbaum
+arbeitet.
 
-![Jemand anderes versieht George VI mit einem Etikett, während Sie ihn ansehen: das Etikett erscheint ohne Neuladen auf Ihrem Bildschirm, und der Avatar dieser Person erscheint neben dem Benutzermenü](images/working-together.gif)
+![Jemand anderes versieht Georg VI. mit einem Etikett, während du ihn ansiehst: Das Etikett erscheint ohne Neuladen auf deinem Bildschirm, und der Avatar der Person taucht neben dem Benutzermenü auf](images/working-together.gif)
 
 ## Der Blick zurück: Bearbeitungsverlauf <a id="looking-back-edit-history"></a>
 
-Jeder Datensatz hat eine Verlauf-Schaltfläche. Sie öffnet ein Protokoll der
-eigenen Änderungen dieses Datensatzes (wer, wann,
-hinzugefügt/geändert/gelöscht), neueste zuerst. Ein Klick auf einen Eintrag
-zeigt einen feldweisen Vorher/Nachher-Vergleich.
+Jeder Datensatz hat eine Schaltfläche **Verlauf**. Sie öffnet ein Protokoll
+der Änderungen an genau diesem Datensatz (wer, wann, hinzugefügt,
+geändert oder gelöscht), die neuesten zuerst. Ein Klick auf einen Eintrag
+zeigt Feld für Feld den Zustand vorher und nachher.
 
-Live-Änderungen zeigen Bearbeitungen, während sie passieren; der Verlauf
-erlaubt den Blick zurück. Siehe
-[Datenmodell und Bearbeitung](Data-Model-and-Editing.de#viewing-edit-history)
-für mehr.
+Live-Änderungen zeigen dir Bearbeitungen, während sie passieren; der
+Verlauf lässt dich später zurückblicken. Mehr dazu unter
+[Datenmodell und Bearbeitung](Data-Model-and-Editing.de#viewing-edit-history).
 
 ## Diskussionen und Nachrichten <a id="discussions-and-messages"></a>
 
-Einen bestimmten Datensatz mit einem Klick diskutieren und beim
-Durchstöbern in einem schwebenden Fenster weiterchatten. Es übernimmt nie
-die gerade angezeigte Seite.
+Besprich einen bestimmten Datensatz mit einem Klick und chatte in einem
+schwebenden Fenster weiter, während du dich umsiehst. Es verdrängt nie die
+Seite, auf der du gerade warst.
 
-Sie können auch die Diskussionen-Ansicht öffnen und von Grund auf eine neue
-Diskussion beginnen, verknüpft mit allen Personen, Quellen, Fundstellen und
-Aufbewahrungsorten, die eine Forschungsfrage betrifft. So kann eine
-Diskussion zu einem echten Sammelpunkt für eine Forschungslinie werden,
-nicht nur zu einem Kommentarthread.
+Du kannst auch die Ansicht **Diskussionen** öffnen und eine Diskussion von
+Grund auf beginnen, verknüpft mit allen Personen, Quellen, Fundstellen und
+Aufbewahrungsorten, um die sich eine Forschungsfrage dreht. Eine Diskussion
+kann so zu einem echten Sammelpunkt für einen Forschungsstrang werden und
+ist mehr als nur ein Kommentarfaden.
 
-Direktnachrichten funktionieren genauso, nur ohne Verknüpfung zu etwas.
-Siehe [Nachrichten](Messaging.de) für Details.
+Nachrichten unter vier Augen funktionieren genauso, nur ohne Verknüpfung.
+Einzelheiten unter [Nachrichten](Messaging.de).
 
 ## Geteilte Berichte und Exporte <a id="shared-reports-and-exports"></a>
 
 Wenn jemand einen Bericht erstellt oder den Stammbaum exportiert, erscheint
-die fertige Datei dort, wo alle sie finden und herunterladen können, nicht
-nur im eigenen Ordner.
+die fertige Datei dort, wo alle sie finden und herunterladen können, und
+nicht nur im eigenen Ordner dieser Person.
 
 ### Eine Datei herunterladen <a id="downloading-a-file"></a>
 
-Ein Klick auf Herunterladen bestätigt per In-App-Hinweis, sobald das
-Speichern an Browser bzw. Betriebssystem übergeben wurde. Das hilft am
-Desktop, wo der dadurch geöffnete native Speichern-Dialog leicht übersehen
-wird.
+Nach einem Klick auf **Herunterladen** bestätigt eine kurze Meldung in der
+App, dass das Speichern an den Browser oder das Betriebssystem übergeben
+wurde. Das hilft vor allem in der Desktop-Version, wo man den
+Speichern-Dialog des Systems leicht übersieht.
 
 ### Die Datei im Stammbaum behalten <a id="keeping-the-file-in-the-tree"></a>
 
 Nach dem Herunterladen fragt Gramps Connect, ob die erzeugte Datei als
-Medienobjekt im Stammbaum behalten werden soll (grünes **Speichern**) oder
-nicht (schlichtes **Nicht speichern**). Speichern, oder den Dialog einfach
-zu schließen, ist die sichere Standardwahl. So oder so ist die Datei nur
-eine schnelle Neuerzeugung entfernt, die Entscheidung ist also nicht
-wichtig.
+Medienobjekt im Stammbaum bleiben soll (grünes **Speichern**) oder nicht
+(einfaches **Nicht speichern**). Speichern, oder den Dialog einfach zu
+schließen, ist die sichere Voreinstellung. So oder so ist die Datei schnell
+neu erzeugt, die Entscheidung ist also keine große Sache.
+
+### Ein Ausgabe-Element später löschen <a id="deleting-an-output-item-later"></a>
+
+Jedes Element der **Ausgabe** lässt sich jederzeit mit der Schaltfläche
+**Löschen** oben in seinem Bereich löschen, derselben wie in jeder anderen
+Ansicht. Vorher wird nachgefragt, und die Notiz eines Exports darüber, was
+weggelassen wurde (siehe unten), wird mit gelöscht. Wie „Nicht speichern“
+lässt sich das nicht rückgängig machen, aber die Datei kann jederzeit
+erneut aus dem Stammbaum erzeugt werden.
 
 ### Ansehen statt herunterladen <a id="viewing-instead-of-downloading"></a>
 
-Die meisten erzeugten Dateien lassen sich, wie jedes andere Medienobjekt,
-per Ansehen-Schaltfläche im Browser ansehen. Siehe
-[Datenmodell und Bearbeitung](Data-Model-and-Editing.de#whats-partially-editable-by-type)
-für die unterstützten Formate.
+Die meisten erzeugten Dateien lassen sich, wie jedes andere Medium, mit der
+Schaltfläche **Anzeigen** im Browser ansehen. Welche Formate das sind, steht
+unter
+[Datenmodell und Bearbeitung](Data-Model-and-Editing.de#whats-partially-editable-by-type).
 
 ### Gäste und Mitglieder bekommen die Datei direkt <a id="guests-and-members-get-the-file-directly"></a>
 
 Eine fertige Datei im Stammbaum zu speichern heißt, einen Datensatz
-hinzuzufügen, was Gäste und Mitglieder nicht dürfen. Wenn einer von ihnen
-einen Bericht oder Export ausführt, landet die Datei stattdessen direkt in
-seinen Downloads, und der Dialog sagt das vor dem Start. Der Bericht eines
-Gastes lässt private Datensätze weg, wie es der Server für jeden tut, der
-sie nicht sehen darf.
+hinzuzufügen, und das dürfen Gäste und Mitglieder nicht. Wenn jemand von
+ihnen einen Bericht oder Export erstellt, landet die Datei stattdessen
+direkt bei den eigenen Downloads, und der Dialog sagt das schon vor dem
+Start. Der Bericht eines Gastes lässt vertrauliche Datensätze weg, so wie
+der Server es für alle tut, die sie nicht sehen dürfen.
 
-Wie eine gespeicherte Datei übersteht der Download den Wechsel auf eine
-andere Seite oder das Schließen des Tabs. Schließt sich der Tab, bevor die
-Datei fertig ist, wird sie heruntergeladen, wenn diese Person Gramps
+Wie eine gespeicherte Datei übersteht auch der Download den Wechsel auf
+eine andere Seite oder das Schließen des Tabs. Schließt sich der Tab, bevor
+die Datei fertig ist, wird sie heruntergeladen, wenn diese Person Gramps
 Connect das nächste Mal öffnet, innerhalb eines Tages.
 
 ### Exporte, die etwas weglassen mussten <a id="exports-that-had-to-leave-something-out"></a>
 
-Manche Exporte können nicht alles aus dem Stammbaum aufnehmen. Der
-GEDCOM-7-Export meldet zum Beispiel Daten, für die GEDCOM 7 keinen Platz
-hat. Dann sagt das ein gelber Hinweis „Export bereit“, und die vollständige
-Liste wird der exportierten Datei als Notiz angehängt, sodass jeder, der
-sie in der Ausgabe-Ansicht öffnet, sieht, was fehlt. Nicht speichern
-entfernt diese Notiz zusammen mit der Datei. Das braucht gramps-web-api ab
-v3.23.0. Bei einer Datei, die direkt in den Downloads landet (siehe
-oben), listet stattdessen der Hinweis auf, was weggelassen wurde.
+Manche Exporte können nicht alles aus dem Stammbaum aufnehmen. Der Export
+nach GEDCOM 7 zum Beispiel meldet Daten, für die GEDCOM 7 keinen Platz hat.
+In diesem Fall sagt eine gelbe Meldung „Export bereit“ das, und die
+vollständige Liste hängt als Notiz an der exportierten Datei, sodass alle,
+die sie in der Ansicht **Ausgabe** öffnen, sehen, was fehlt. Wer „Nicht
+speichern“ wählt oder das Element später löscht, entfernt die Notiz
+zusammen mit der Datei. Das braucht gramps-web-api v3.23.0 oder neuer. Bei
+einer Datei, die direkt in den Downloads landet (siehe oben), führt
+stattdessen die Meldung auf, was weggelassen wurde.
 
-## Wissen, wo man ist <a id="knowing-where-you-are"></a>
+## Wissen, wo du bist <a id="knowing-where-you-are"></a>
 
-### In welchem Stammbaum Sie sind <a id="which-tree-youre-in"></a>
+### Links aus Gramps Web <a id="links-made-for-gramps-web"></a>
 
-Die Kopfzeile nennt den aktiven Stammbaum neben dem Gramps-Connect-Logo.
-Wenn Sie bei mehr als einem Stammbaum angemeldet sind oder eine gehostete
-Instanz mit anderen Familienstammbäumen teilen, ist immer klar, welcher
-gerade angezeigt wird.
+Links, die für Gramps Web geschrieben wurden, etwa
+`https://deine-seite/media/O0123` oder `/person/I0044`, funktionieren auch
+hier. Gramps Connect öffnet den Datensatz mit dieser Gramps-ID, wenn nötig
+nach der Anmeldung. Das gilt für Links, die du aus Gramps Web gespeichert
+hast, und für Links, die andere Werkzeuge schreiben, etwa die „Gramps URL“,
+die Bifrost an Paperless-Dokumente hängt.
 
-### Wenn die App aktualisiert wurde <a id="when-the-app-has-been-updated"></a>
-
-Bei einer gehosteten Instanz kann ein länger geöffneter Tab einen älteren
-Stand ausführen als den, den der Server inzwischen ausliefert. Gramps
-Connect bemerkt das und zeigt eine schließbare Benachrichtigung „Update
-verfügbar“ mit einer Neu-laden-Schaltfläche. Die Seite wird nie von selbst
-neu geladen, da eventuell ungespeicherte Bearbeitungen offen sind.
+Personen, Familien, Ereignisse, Orte, Quellen, Fundstellen,
+Aufbewahrungsorte, Notizen und Medien funktionieren alle so. Hat der
+Stammbaum keinen Datensatz mit dieser ID, sagt eine kurze Meldung das, und
+du bleibst auf der Startseite.

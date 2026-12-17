@@ -167,18 +167,9 @@ happens automatically.
 `app/`'s UI strings go through `t()` (`app/src/i18n/i18n.ts`), which
 mirrors [gramps-web](https://github.com/gramps-project/gramps-web)'s own
 approach — a plain `{english: translated}` lookup, no i18n library —
-merged from two sources per language, chosen at `setLanguage()` time and
-cached in-memory until the next language switch:
+merged from three sources per language, chosen at `setLanguage()` time and
+cached in-memory until the next language switch. Later sources win:
 
-- **The Gramps desktop vocabulary** — translated *live*, per request, by
-  POSTing the strings actually in use to `gramps-web-api`'s existing
-  `GET/POST /api/translations/<lang>` endpoint, which runs them through
-  the installed `gramps` package's own gettext catalog. No static copy to
-  keep in sync; always as fresh as whatever `gramps` version the server
-  has installed. The fixed list of which desktop-vocabulary strings to
-  request lives in `i18n.ts`'s `desktopStrings` array — grown by hand, one
-  entry per string, whenever a newly-wrapped `t()` call turns out to be
-  real Gramps vocabulary rather than something gramps-connect-specific.
 - **gramps-web's own UI strings, and Gramps addons' strings** — bootstrapped
   as static `app/public/lang/{locale}.json` files (tracked in git, so the
   app works without anyone needing a Weblate connection) by
@@ -189,17 +180,49 @@ cached in-memory until the next language switch:
   and you want the static corpus refreshed; it's not wired into any build
   step, so nothing runs it automatically. Safe to re-run: without `--force`
   it skips any locale `.json` that already exists, and even with `--force`
-  it only ever overwrites files under `app/public/lang/` — no network
-  calls, no git operations, and any bad result is a `git checkout` away
-  from undone.
+  it only ever overwrites those top-level files — no network calls, no git
+  operations, and any bad result is a `git checkout` away from undone.
+- **Gramps Connect's own strings** — `app/public/lang/app/{locale}.json`,
+  written for this app: everything it says that isn't Gramps vocabulary
+  (sentences, buttons, help text, Evidence Board words). Only German
+  (`de.json`) is complete so far.
+- **The Gramps desktop vocabulary** — translated *live*, per request, by
+  POSTing the strings actually in use to `gramps-web-api`'s existing
+  `GET/POST /api/translations/<lang>` endpoint, which runs them through
+  the installed `gramps` package's own gettext catalog. No static copy to
+  keep in sync; always as fresh as whatever `gramps` version the server
+  has installed. Which strings to request is `i18n.ts`'s `desktopStrings`:
+  a hand-kept list plus every Gramps type name (event types, roles, ...).
+  Add a string there when it's real Gramps vocabulary rather than
+  something gramps-connect-specific.
 
-Wrapping more of the app's own strings in `t()` is ongoing, incremental
-work — `app/scripts/wrap-translations.mjs` is a one-time codemod (kept
-around as a reusable tool) that mechanically wraps plain JSX text and a
-safe attribute allowlist (`label`/`title`/`placeholder`); anything sourced
-from a variable or object-literal property (view/column configs in
-`app/src/store/views.ts`, dynamic API data, `notifications.show()` calls)
-needs a manual `t(...)` at whatever component renders it instead.
+### Writing translatable text
+
+Write whole sentences, with `{name}` placeholders for the parts that
+change: `t("Delete {count} objects?").replace("{count}", ...)`, never
+`"Delete " + count + " " + t("objects")`. Word order differs between
+languages, so a sentence built from pieces can't be translated. For a
+sentence with a link or bold text inside it, use `tNodes()`
+(`app/src/i18n/tNodes.tsx`), which fills `{name}` with React elements.
+For "this person" / "this family" and similar per-type phrases, use the
+whole-phrase tables in `app/src/i18n/typePhrases.ts`.
+
+Text kept in a list or setting and translated later by `t(variable)` is
+marked where it's written with `N_("...")`, which returns its argument
+unchanged, as gettext's `N_()` does. Descriptions stored in the tree's
+change history stay English, since everyone who reads the history sees
+the same text.
+
+### Checking a language is complete
+
+`node scripts/i18n-extract.mjs` lists every string the app shows, found
+by parsing `app/src` (`t("...")`, `N_("...")`, `tNodes("...")`);
+`--missing de` lists those with no German, and `--calls` lists the
+`t(variable)` calls whose text must be marked with `N_()`. For each
+language in `COMPLETE_LANGUAGES`, `app/src/i18n/__tests__/appCatalogs.test.ts`
+fails when a string has no translation, when the catalog holds one the
+app no longer uses, or when a translation's `{placeholders}` don't match
+the English, so a new string needs its German before it can be merged.
 
 ## Contributing
 

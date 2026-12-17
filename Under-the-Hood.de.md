@@ -1,104 +1,123 @@
-<!-- translated-from-sha: 3da8f907082a -->
+<!-- translated-from-sha: 6861c1849d85 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Under-the-Hood) · [Español](Under-the-Hood.es) · [Français](Under-the-Hood.fr) · [Nederlands](Under-the-Hood.nl) · [简体中文](Under-the-Hood.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
 
 # Unter der Haube
 
-Implementierungsnotizen, die nicht in den erzählerischen Bogen von
-[Architektur](Architecture.de) passen — Details, die man kennen sollte,
-wenn etwas zu debuggen ist, geprüft wird, was die App wo speichert, oder
-man sich fragt, warum sie sich auf eine bestimmte Weise verhält.
+Notizen zur Umsetzung, die nicht in den Erzählbogen der
+[Architektur](Architecture.de) passen: Einzelheiten, die nützlich sind, wenn
+du einen Fehler suchst, prüfst, was die App wo speichert, oder dich
+fragst, warum sie sich auf eine bestimmte Weise verhält.
 
-## Browser-Speicher: `sessionStorage` vs. `localStorage` <a id="browser-storage-sessionstorage-vs-localstorage"></a>
+## Browser-Speicher: `sessionStorage` und `localStorage` <a id="browser-storage-sessionstorage-vs-localstorage"></a>
 
-Beide sind auf **Browser-Profil + Ursprung** eingegrenzt, nicht darauf,
-wer angemeldet ist. Meldet sich Benutzer A ab und Benutzer B im selben
-Browser an (derselbe Rechner, dasselbe Browser-Profil), startet der Tab
-von Benutzer B mit dem, was dieser Ursprung an Speicher bereits enthielt
-— sofern die App es nicht ausdrücklich leert oder mit einem Namensraum
-versieht. Gramps Connect teilt seinen clientseitigen Speicher genau
-entlang dieser Linie auf die beiden APIs auf:
+Beide gelten für das **Browserprofil und die Herkunft (Origin)**, nicht für
+die gerade angemeldete Person. Meldet sich Benutzer A ab und Benutzer B im
+selben Browser an (gleicher Rechner, gleiches Browserprofil), beginnt der
+Tab von B mit allem, was dieser Speicher bereits enthielt, es sei denn,
+die App leert ihn ausdrücklich oder trennt ihn nach Namensräumen. Gramps
+Connect teilt seinen Speicher im Browser genau entlang dieser Linie auf die
+beiden Schnittstellen auf:
 
-**`sessionStorage`** (`app/src/auth/auth.ts`) hält Zugriffstoken,
-Refresh-Token, Benutzername und die Abweichung der Server-Uhr von der Uhr
-des Browsers. `logout()` leert ausdrücklich alle vier, und
-`sessionStorage` selbst übersteht einen geschlossenen Tab ohnehin nicht —
-eine frische Anmeldung startet also immer sauber, und hier läuft nichts
-zwischen Benutzern durch.
+**`sessionStorage`** (`app/src/auth/auth.ts`) enthält das Zugriffstoken,
+das Aktualisierungstoken, den Benutzernamen und die Abweichung der
+Serveruhr von der Browseruhr. `logout()` löscht alle vier ausdrücklich, und
+`sessionStorage` selbst überlebt das Schließen eines Tabs nicht. Eine neue
+Anmeldung beginnt also immer sauber, und hier gelangt nichts von einer
+Person zur nächsten.
 
-Zugriffstoken gelten 15 Minuten. Die App erneuert eines kurz vor dem
-Ablauf und beurteilt den Ablauf nach der Uhr des Servers (gemessen an
-jedem neuen Token), damit ein Browser mit falsch gehender Uhr keine
-abgelaufenen Token sendet. Eine Anfrage, die trotzdem mit einem
-abgelaufenen Token rausgeht — typischerweise eine, die kurz vor dem
-Ruhezustand des Rechners gestartet wurde —, wird einmal mit einem
-erneuerten Token erneut gesendet (`apiFetch()`), und ein Bild, das nicht
-lädt, versucht es mit dem aktuellen Token noch einmal, sodass nach dem
-Aufwachen des Rechners keine Teile der Seite fehlgeschlagen bleiben.
+Zugriffstoken gelten 15 Minuten. Die App erneuert eines kurz bevor es
+abläuft und beurteilt den Ablauf nach der Serveruhr (gemessen an jedem
+neuen Token), damit ein Browser mit falsch gehender Uhr keine abgelaufenen
+Token schickt. Eine Anfrage, die trotzdem mit einem abgelaufenen Token
+hinausgeht (typischerweise eine, die kurz vor dem Ruhezustand des Rechners
+gestartet wurde), wird einmal mit einem erneuerten Token wiederholt
+(`apiFetch()`), und ein Bild, das nicht lädt, versucht es mit dem aktuellen
+Token erneut. So bleiben nach dem Aufwecken des Rechners keine Teile der
+Seite fehlerhaft.
 
-**`localStorage`** hält Oberflächen-Einstellungen, und — anders als die
-Auth-Token — **nichts davon wird bei der Abmeldung gelöscht**:
+**`localStorage`** enthält Einstellungen der Oberfläche, und anders als die
+Anmeldetoken wird **davon beim Abmelden nichts gelöscht**.
 
-| Schlüssel | Geltungsbereich | Datei |
+Jeder Schlüssel in beiden Speichern ist in einer einzigen Datei definiert,
+`app/src/store/storageKeys.ts`, und folgt einem Muster:
+`gramps-connect:<camelCaseName>`, mit durch `:` getrennten Teilen für
+Schlüssel, die zur Laufzeit gebildet werden
+(`gramps-connect:blogDraft:<treeId>:<username>`). Ein Test schlägt fehl,
+wenn eine andere Datei einen Schlüssel ausschreibt. Ein neuer Schlüssel
+muss also dort eingetragen und entweder als Einstellung markiert werden
+(dann gilt für ihn **Einstellungen exportieren**, **Einstellungen
+importieren** und **Einstellungen zurücksetzen** in den Einstellungen) oder
+als ausgenommen (Anmeldung, Zustand pro Tab, Verlauf von **Besucht** und
+**Aktivität**).
+Auch Mantines Wahl zwischen hell und dunkel liegt dort, als
+`gramps-connect:colorScheme`.
+
+Einige Beispiele:
+
+| Schlüssel | Geltung | Datei |
 |---|---|---|
-| `gramps-connect:homePerson` | pro Stammbaum (geschlüsselt nach `getTreeId()`) | `app/src/store/homePersonPreference.ts` |
+| `gramps-connect:homePerson` | pro Stammbaum (nach `getTreeId()`) | `app/src/store/homePersonPreference.ts` |
 | `gramps-connect:columnWidths` | global | `app/src/store/columnWidths.ts` |
 | `gramps-connect:treeManualExpand` | global | `app/src/store/treeExpandPreference.ts` |
 | `gramps-connect:asideWidths` | global | `app/src/App.tsx` |
 | `gramps-connect:mapViewport` | global | `app/src/components/visuals/MapCanvas.tsx` |
 | `gramps-connect:browserNotifications` | global | `app/src/store/browserNotifications.ts` |
 
-Keiner davon ist nach Benutzer mit einem Namensraum versehen, und nur
-`homePerson` nach Stammbaum. Praktischer Effekt: auf einem geteilten
-Rechner erbt die nächste Person, die sich anmeldet (selbst in einem
-anderen Stammbaum, bei den globalen Schlüsseln), die Spaltenbreiten,
-Bereichsgrößen, den Kartenausschnitt und die Benachrichtigungs-
-Einstellung der vorherigen Person — und, falls es derselbe Stammbaum
-ist, auch deren Ausgangsperson. Nichts Sensibles wird dabei offengelegt
-(hier liegen keine Stammbaumdaten oder Zugangsdaten, nur
-Anzeigeeinstellungen), aber es ist ein echtes Verhalten, das jemandem
-auffallen und wonach gefragt werden könnte.
+Ältere Versionen verwendeten gemischte Namen
+(`gramps-connect_column_widths`, `gramps-connect.lang`,
+`mantine-color-scheme-value`, …). `app/src/store/storageMigration.ts`
+benennt sie einmalig beim Start um, bevor irgendetwas sie liest, auch die
+Anmeldeschlüssel, damit niemand durch das Update abgemeldet wird.
 
-Wird jemals eine Trennung pro Benutzer gewünscht, ist die Lösung
-dasselbe Muster, das `homePersonPreference.ts` bereits für die
-Abgrenzung pro Stammbaum verwendet — das gespeicherte Objekt nach
-Benutzer-ID (oder Benutzername) schlüsseln, statt nach oder zusätzlich
-zu Stammbaum-ID.
+Keiner dieser Schlüssel ist nach Benutzer getrennt, und nur `homePerson`
+nach Stammbaum. Praktische Folge: Auf einem gemeinsam genutzten Rechner
+übernimmt die nächste angemeldete Person (bei den globalen Schlüsseln
+sogar in einem anderen Stammbaum) die Spaltenbreiten, Bereichsgrößen, den
+Kartenausschnitt und die Benachrichtigungseinstellung der vorherigen, und
+im selben Stammbaum auch deren Wahl der Hauptperson. Dabei wird nichts
+Vertrauliches preisgegeben (hier liegen keine Stammbaumdaten oder
+Zugangsdaten, nur Anzeigeeinstellungen), aber es ist ein echtes Verhalten,
+das jemandem auffallen und zu Fragen führen kann.
 
-## Verwandtes/Detail-Bereich: sofortiges Neuzeichnen beim erneuten Besuch <a id="relateddetail-pane-instant-repaint-on-revisit"></a>
+Falls je eine Trennung pro Benutzer gewünscht ist, folgt die Lösung dem
+Muster, das `homePersonPreference.ts` schon für die Trennung pro Stammbaum
+verwendet: das gespeicherte Objekt nach Benutzer-ID (oder Benutzername)
+schlüsseln, statt oder zusätzlich zur Stammbaum-ID.
 
-Der Abruf pro Datensatz (`fetchObjectExtended`,
-`app/src/store/objectDetail.ts`) des oberen rechten (und unteren
-„Referenz-Detail“-)Bereichs wird von einem kleinen, speicherinternen
-Stale-while-revalidate-Cache unterstützt, geschlüsselt nach Ansicht +
-Handle und auf 50 Einträge begrenzt (LRU-verdrängt). Von einem
-Datensatz wegzunavigieren und zu ihm zurückzukehren, zeichnet den
-zuletzt bekannten Detailstand sofort neu, statt einen Ladekreisel zu
-zeigen — die zugrunde liegenden Listenansichten (`DataTable`) haben das
-bereits über ihren dauerhaften `ViewStore`/SQLite-Cache getan (siehe
-[Architektur](Architecture.de)); das schließt dieselbe Lücke für den
-Detailbereich, der vorher bei jedem einzelnen Mount von Grund auf neu
-abgerufen hat.
+## Detailbereich: sofort wieder da beim erneuten Besuch <a id="relateddetail-pane-instant-repaint-on-revisit"></a>
 
-Es ist kein echter Cache im Sinne von „den Abruf überspringen“: jeder
-Mount ruft weiterhin `fetchObjectExtended` genau wie vorher auf und
-überschreibt den Cache-Eintrag mit dem frischen Ergebnis. Wie die
-`localStorage`-Schlüssel oben ist es ein modulweiter Cache — nicht bei
-Abmeldung oder Stammbaum-Wechsel geleert.
+Das Laden pro Datensatz für den Bereich oben rechts (und den unteren
+Bereich **Details zum Verweis**) (`fetchObjectExtended`,
+`app/src/store/objectDetail.ts`) wird von einem kleinen
+Zwischenspeicher im Arbeitsspeicher gestützt, der veraltete Daten zeigt,
+während er neu lädt. Er ist nach Ansicht und Handle geschlüsselt und auf
+50 Einträge begrenzt (der am längsten unbenutzte fliegt zuerst). Wer einen
+Datensatz verlässt und zu ihm zurückkehrt, sieht sofort die zuletzt
+bekannten Details statt eines Ladekreisels. Die Listenansichten darunter
+(`DataTable`) taten das schon über ihren dauerhaften
+`ViewStore`/SQLite-Zwischenspeicher (siehe [Architektur](Architecture.de));
+dies schließt dieselbe Lücke für den Detailbereich, der vorher bei jedem
+Einblenden alles neu geladen hat.
 
-Der Bereich ruft außerdem erneut ab, wann immer
-[Live-Synchronisierung](Architecture.de#live-sync) *irgendeine*
-Stammbaum-Änderung meldet, nicht nur eine Änderung an der eigenen
-(Ansicht, Handle). Der normale Weg der Live-Synchronisierung erhöht nur
-die Revision eines `ViewStore` für eine Änderung, die zu dessen eigener
-Tabelle/Handle passt, was für Listenansichten präzise, hier aber nicht
-ausreichend ist: eine Bearbeitung an einem anderen, in die aufgelösten
-Referenzen dieses Datensatzes eingebetteten Datensatz (der Text einer
-Notiz, das über `extend=all`/Backlinks hereingezogene Datum eines
-Ereignisses) würde sonst keinen erneuten Abruf auslösen und bliebe
-veraltet, bis der Bereich neu gemountet wird. Bei jeder
-Stammbaum-Änderung erneut abzurufen, tauscht etwas zusätzlichen
-Abfrageverkehr gegen Korrektheit, statt neu herzuleiten, welche Handles
-eingebettet sind — diese Form variiert je nach Objekttyp (siehe
+Es ist kein echter Zwischenspeicher im Sinne von „das Laden auslassen“:
+Jedes Einblenden ruft `fetchObjectExtended` genau wie vorher auf und
+überschreibt den Eintrag mit dem frischen Ergebnis. Wie die
+`localStorage`-Schlüssel oben ist er auf Modulebene angelegt und wird beim
+Abmelden oder beim Wechsel des Stammbaums nicht geleert.
+
+Der Bereich lädt außerdem neu, sobald der
+[Live-Abgleich](Architecture.de#live-sync) *irgendeine* Änderung im
+Stammbaum meldet, nicht nur eine an seiner eigenen Ansicht und seinem
+Handle. Der normale Weg des Live-Abgleichs erhöht die Revision eines
+`ViewStore` nur bei einer Änderung, die zu dessen eigener Tabelle bzw.
+Handle passt. Für Listenansichten ist das genau, hier aber nicht genug:
+Eine Änderung an einem *anderen* Datensatz, der in die aufgelösten
+Verweise dieses Datensatzes eingebettet ist (der Text einer Notiz, das
+Datum eines Ereignisses, das über `extend=all`/Rückverweise hereinkommt),
+würde sonst kein Neuladen auslösen und bliebe veraltet, bis der Bereich
+neu eingeblendet wird. Das Neuladen bei jeder Änderung tauscht etwas mehr
+Abfrageverkehr gegen Korrektheit, statt herzuleiten, welche Handles
+eingebettet sind; diese Form ist je nach Objekttyp verschieden (siehe
 [Datenmodell und Bearbeitung](Data-Model-and-Editing.de)).
