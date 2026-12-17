@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3bcc63d758e6 -->
+<!-- translated-from-sha: 4484f6c4de7c -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Español](Deploying.es) · [Français](Deploying.fr) · [Nederlands](Deploying.nl) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -95,7 +95,7 @@ vollständige Aufbau mit fünf Diensten oben die bessere Wahl.
   Import einer GEDCOM-Datei mit 7.000 Personen.
 - **Prozessor:** ein Kern reicht. Aufträge liefen auf einem Kern nur
   5–10 % langsamer als auf zwei.
-- **Speicherplatz:** etwa 650 MB für das Image, plus Ihre Daten. Zwei
+- **Speicherplatz:** etwa 650 MB für das Image, plus deine Daten. Zwei
   Stammbäume mit je 7.000 Personen samt Suchindex belegten 320 MB, noch
   ohne Fotos.
 
@@ -103,24 +103,35 @@ vollständige Aufbau mit fünf Diensten oben die bessere Wahl.
 
 ```sh
 cd deploy
-docker compose -f docker-compose.tiny-host.yml up -d --build
+docker compose -f docker-compose.tiny-host.yml up -d
 ```
 
-Öffnen Sie dann sofort `http://<server>:5000`: Beim ersten Besuch legen
-Sie das Administratorkonto an (siehe [Das erste Konto](#the-first-account)),
-und die Startseite bietet danach an, Ihren ersten Stammbaum anzulegen.
-Der Container liefert reines HTTP: Bevor Sie ihn ins Internet stellen,
-schalten Sie einen HTTPS-Proxy davor (App-Stores und NAS-Systeme bringen
+Das lädt das fertige Image `ghcr.io/dsblank/gramps-connect:tiny-host`
+herunter, das auf gewöhnlichen PCs und Servern (x86_64) und auf 64-Bit-ARM
+läuft, etwa einem Raspberry Pi 4 oder 5 mit einem 64-Bit-System. Ohne
+Compose geht dasselbe so:
+
+```sh
+docker run -d --name gramps-connect --restart unless-stopped \
+  -p 5000:5000 -v gramps-connect-data:/data \
+  ghcr.io/dsblank/gramps-connect:tiny-host
+```
+
+Öffne dann sofort `http://<server>:5000`: Beim ersten Besuch legst du das
+Administratorkonto an (siehe [Das erste Konto](#the-first-account)), und
+die Startseite bietet danach an, deinen ersten Stammbaum anzulegen.
+Der Container liefert reines HTTP: Bevor du ihn ins Internet stellst,
+schalte einen HTTPS-Proxy davor (App-Stores und NAS-Systeme bringen
 meist einen mit). `PUBLIC_URL`, `PUID`/`PGID` und die
 E-Mail-Einstellungen stehen in `deploy/docker-compose.tiny-host.yml`.
 
-### Wo Ihre Daten liegen <a id="where-your-data-lives"></a>
+### Wo deine Daten liegen <a id="where-your-data-lives"></a>
 
 Alles (Stammbäume, Benutzerkonten, Mediendateien, der Suchindex, die
 Warteschlange der Hintergrundaufträge) liegt im Volume unter `/data`.
-Sichern Sie es, indem Sie den Container stoppen und das Volume kopieren.
+Sichere es, indem du den Container stoppst und das Volume kopierst.
 
-Lassen Sie `/data` auf einer Festplatte im selben Rechner. Auf einer
+Lass `/data` auf einer Festplatte im selben Rechner. Auf einer
 Netzwerkfreigabe (NFS oder SMB) kann SQLite seine Dateien nicht
 zuverlässig sperren, was einen Stammbaum beschädigen kann.
 
@@ -129,18 +140,26 @@ zuverlässig sperren, was einen Stammbaum beschädigen kann.
 Jeder Stammbaum ist ein Ordner unter `/data/trees`. Stammbäume laufen im
 WAL-Modus von SQLite, damit Seiten weiter laden, während ein Import
 schreibt. Solange der Container läuft, können neuere Änderungen in einer
-eigenen Datei `sqlite.db-wal` neben dem Stammbaum liegen. Stoppen Sie
-also den Container, bevor Sie einen Stammbaum-Ordner kopieren, etwa um
-ihn in Gramps auf Ihrem eigenen Computer zu öffnen. Gramps öffnet
-WAL-Stammbäume ganz normal. Legen Sie einen solchen Stammbaum nicht in
-einen per Cloud synchronisierten Ordner; stellen Sie ihn vorher mit
-`PRAGMA journal_mode=DELETE` zurück, oder exportieren Sie ihn
+eigenen Datei `sqlite.db-wal` neben dem Stammbaum liegen. Stoppe
+also den Container, bevor du einen Stammbaum-Ordner kopierst, etwa um
+ihn in Gramps auf deinem eigenen Computer zu öffnen. Gramps öffnet
+WAL-Stammbäume ganz normal. Leg einen solchen Stammbaum nicht in
+einen per Cloud synchronisierten Ordner; stell ihn vorher mit
+`PRAGMA journal_mode=DELETE` zurück, oder exportiere ihn
 stattdessen in eine `.gramps`-Datei.
 
 ### Aktualisieren <a id="updating"></a>
 
-Bauen oder ziehen Sie das neue Image und starten Sie den Container neu.
-Die Benutzerdatenbank wird beim Start automatisch aktualisiert.
+Lade das neue Image herunter und starte den Container neu:
+
+```sh
+docker compose -f docker-compose.tiny-host.yml pull
+docker compose -f docker-compose.tiny-host.yml up -d
+```
+
+`tiny-host` ist immer der neueste Build. Um bei einer Version zu bleiben,
+verwende stattdessen ihr eigenes Tag, etwa `tiny-host-1.17.0`. Die
+Benutzerdatenbank wird beim Start automatisch aktualisiert.
 Aufträge, die in der Warteschlange warteten, bleiben erhalten und laufen,
 sobald er wieder läuft.
 
@@ -160,6 +179,84 @@ Gramps 6.1 vorgeschlagenen SQLite-Einstellungen aus
 mit denen es WAL für jeden Stammbaum einschalten kann. Ohne diese
 Einstellungen verhält es sich wie das unveränderte Gramps.
 
+### Auf Umbrel <a id="on-umbrel"></a>
+
+[Umbrel](https://umbrel.com) ist ein Heimserver-System mit App-Store, das
+auf einem ausgedienten PC, einem Raspberry Pi 4 oder 5 oder Umbrels
+eigener Hardware läuft. Gramps Connect ist noch nicht in Umbrels eigenem
+App Store, aber du kannst es aus seinem eigenen kleinen Store
+installieren, der das tiny-host-Image von oben ausführt (die Namen der
+Menüs sind die der englischen Oberfläche von umbrelOS):
+
+1. Öffne in umbrelOS den **App Store**, öffne sein Menü **⋯** und wähle
+   **Community App Stores**.
+2. Füge `https://github.com/dsblank/gramps-connect-umbrel` ein und klicke
+   auf **Add**.
+3. Öffne **Gramps Connect** aus dem neuen Store und klicke auf
+   **Install**.
+
+Beim ersten Öffnen legst du das Administratorkonto an, dann deinen
+ersten Stammbaum, wie unter [Das erste Konto](#the-first-account)
+beschrieben. Erscheint eine neue Version, bietet Umbrel eine Schaltfläche
+**Update** an.
+
+Standardmäßig fragt Umbrel nach seinem eigenen Passwort, bevor es
+irgendeine App zeigt, also erreichen Gramps Connect nur Personen, die
+sich bei deinem Umbrel anmelden können. Damit Verwandte nur mit ihrem
+Konto bei Gramps Connect hineinkommen, schalte in den Einstellungen der
+App in umbrelOS **Require Umbrel login** aus. Sie müssen dein Umbrel
+außerdem erreichen können: Es ist nur in deinem Heimnetz, außer du
+richtest Fernzugriff ein, zum Beispiel mit Tailscale.
+
+Umbrel öffnet Apps über einfaches `http://`, während manche
+Browserfunktionen normalerweise HTTPS verlangen. Gramps Connect umgeht
+das, sodass dort alles funktioniert, auch das Kopieren von Text und das
+Installieren von Gramplets aus dem Gramplet-Store.
+
+### Auf YunoHost <a id="on-yunohost"></a>
+
+[YunoHost](https://yunohost.org) ist ein Debian-basiertes System für den
+eigenen Server, mit einer Verwaltungsseite im Browser, Benutzerkonten,
+HTTPS-Zertifikaten und Sicherungen. Gramps Connect ist noch nicht im
+App-Katalog von YunoHost, aber du kannst es aus seinem Paket auf GitHub
+installieren, das das tiny-host-Image von oben in Docker ausführt (die
+Namen der Menüs sind die der englischen Oberfläche):
+
+1. Gib ihm eine eigene Domain oder Subdomain, etwa `familie.example.com`.
+   Gramps Connect lässt sich nicht unter einem Pfad wie
+   `example.com/gramps` installieren. Öffne auf der Verwaltungsseite
+   **Domains** und füge sie hinzu, falls sie noch fehlt.
+2. Öffne **Applications → Install**, scrolle nach ganz unten, füge
+   `https://github.com/dsblank/gramps_connect_ynh` in das Feld zum
+   Installieren einer eigenen App ein und bestätige die Warnung, dass sie
+   nicht aus dem Katalog stammt.
+3. Wähle die Domain und lass die App für **Visitors** (Besucher) offen,
+   damit Verwandte sie erreichen. Sie melden sich mit ihren eigenen
+   Konten bei Gramps Connect an, nicht mit Konten von YunoHost.
+
+Im Terminal geht dieselbe Installation mit
+`sudo yunohost app install https://github.com/dsblank/gramps_connect_ynh`.
+
+Öffne sofort die Adresse der App und lege das Administratorkonto an, dann
+deinen ersten Stammbaum, wie unter [Das erste Konto](#the-first-account)
+beschrieben. Bis dahin kann sich diese Rolle nehmen, wer die Seite zuerst
+öffnet.
+
+Der Server braucht etwa 1 GB freien Arbeitsspeicher. Ist Docker nicht
+installiert, installiert das Paket es, und das Entfernen der App entfernt
+es wieder; ein schon vorhandenes Docker wird verwendet und nicht
+angetastet.
+
+Die eigenen Sicherungen von YunoHost umfassen alle Stammbäume, Konten und
+Fotos von Gramps Connect, und eine Wiederherstellung bringt sie so zurück,
+wie sie waren. Um auf ein neueres Paket zu aktualisieren, führe
+`sudo yunohost app upgrade gramps_connect -u https://github.com/dsblank/gramps_connect_ynh`
+aus.
+
+Passwort-Zurücksetzungen und Einladungen per E-Mail gehen über den
+eigenen Mailserver von YunoHost hinaus, von einer Adresse wie
+`gramps_connect@familie.example.com`, ohne dass etwas einzurichten ist.
+
 ## Beispiel: Hosting auf einem DigitalOcean-Droplet <a id="example-hosting-on-a-digitalocean-droplet"></a>
 
 Eine Schritt-für-Schritt-Anleitung von einem leeren Konto bis zu einer
@@ -175,7 +272,7 @@ In der DigitalOcean-Konsole **Create → Droplets**:
 - **Größe**: Basic, **1 vCPU / 2 GB RAM** (`s-1vcpu-2gb`) ist die
   kleinste Größe, die gut funktioniert. Das Backend-Image ist groß
   (~4 GB, siehe oben), also nicht kleiner wählen.
-- **Region**: die, die Ihren Benutzern am nächsten liegt.
+- **Region**: die, die deinen Benutzern am nächsten liegt.
 - **Authentifizierung**: ein SSH-Schlüssel (sicherer als ein Passwort).
 
 Dann **Networking → Firewalls → Create Firewall**: eingehend nur **22,
@@ -222,7 +319,7 @@ mit `import ratelimit.caddy` und `reverse_proxy app:5000` (je eine Zeile)
 ersetzen und den `:80`-Block löschen, dann erneut `docker compose up -d`. Caddy beantragt und erneuert
 ein Let's-Encrypt-Zertifikat selbstständig.
 
-### 6. Ihr Konto und den ersten Stammbaum anlegen <a id="6-create-your-account-and-the-first-tree"></a>
+### 6. Dein Konto und den ersten Stammbaum anlegen <a id="6-create-your-account-and-the-first-tree"></a>
 
 `https://ihre.domain` öffnen und das Administratorkonto anlegen (siehe
 [Das erste Konto](#the-first-account)), dann auf der Startseite einen
@@ -399,10 +496,10 @@ E-Mail und Passwort. Dieses Konto wird Site-Administrator und ist sofort
 angemeldet. Sobald irgendein Konto existiert, bietet die Seite nur noch
 die Anmeldung an.
 
-Weil das Konto bekommt, wer die Seite zuerst öffnet, öffnen Sie sie
-direkt nach dem ersten Start selbst, bevor Sie jemandem die Adresse
-nennen. Soll das Konto stattdessen beim Start angelegt werden (für
-gescriptete Installationen), setzen Sie vor dem ersten Start sowohl
+Weil das Konto bekommt, wer die Seite zuerst öffnet, öffne sie
+direkt nach dem ersten Start selbst, bevor du jemandem die Adresse
+nennst. Soll das Konto stattdessen beim Start angelegt werden (für
+gescriptete Installationen), setze vor dem ersten Start sowohl
 `GRAMPSWEB_ADMIN_USER` als auch `GRAMPSWEB_ADMIN_PASSWORD` in
 `deploy/.env`.
 
@@ -424,7 +521,7 @@ eine Schaltfläche **Einen Stammbaum anlegen…**, die **Stammbäume →
 Stammbäume verwalten…** öffnet: **Neu…** klicken, den Stammbaum
 benennen, **Anlegen**, dann **Stammbaum auswählen**, um ihn zu öffnen.
 Von dort lädt **Stammbäume → Importieren…** eine GEDCOM- oder
-Gramps-Datei, und unter **Verwaltung** laden Sie weitere Personen ein.
+Gramps-Datei, und unter **Verwaltung** lädst du weitere Personen ein.
 
 `role`-Werte, für alle, die die API per Skript ansprechen (`gramps_webapi.auth.const`):
 
@@ -540,20 +637,20 @@ Normale Nutzung bleibt deutlich darunter. Zum Ändern
 **Hinter einem anderen Proxy oder CDN** (Cloudflare, ein Cloud-Load-
 Balancer, Traefik vor Caddy, ...) erreicht jede Anfrage Caddy von den
 eigenen Adressen des Proxys, sodass sich alle Benutzer ein Limit teilen
-würden und die Seite fast sofort drosseln würde. Sagen Sie Caddy, dass es
-diesem Proxy vertrauen soll, indem Sie
+würden und die Seite fast sofort drosseln würde. Sag Caddy, dass es
+diesem Proxy vertrauen soll, indem du
 `servers { trusted_proxies static <seine Adressbereiche> }` zum globalen
-Optionsblock oben in `deploy/Caddyfile` hinzufügen (dort steht ein
+Optionsblock oben in `deploy/Caddyfile` hinzufügst (dort steht ein
 auskommentiertes Beispiel); die Limits gelten dann pro echtem Client,
-gelesen aus `X-Forwarded-For`. Setzen Sie es nicht, wenn Caddy direkt zum
+gelesen aus `X-Forwarded-For`. Setz es nicht, wenn Caddy direkt zum
 Internet zeigt: Clients könnten diesen Header sonst fälschen, um die
 Limits zu umgehen.
 
 Das Standard-Caddy-Image enthält keine Ratenbegrenzung, daher läuft
 `caddy` als `ghcr.io/<owner>/gramps-connect-caddy`, gebaut aus
 `deploy/Dockerfile.caddy` vom selben Workflow `build-docker.yml` wie das
-App-Image. Wenn Sie `deploy/Caddyfile` durch eine eigene ersetzen (eine
-echte Domain, siehe [TLS](#tls)), behalten Sie die Zeile
+App-Image. Wenn du `deploy/Caddyfile` durch eine eigene ersetzt (eine
+echte Domain, siehe [TLS](#tls)), behalte die Zeile
 `import ratelimit.caddy` in jedem Site-Block, sonst gelten die Limits
 stillschweigend nicht mehr.
 
