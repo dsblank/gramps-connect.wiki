@@ -130,7 +130,7 @@ you last opened the Store, and for newer versions of
 the ones installed in this tree. Only people who can install Gramplets
 (Owners and Admins) are told.
 
-When there's something new, a small notice says so, with an **Open**
+When there's something new, a small notice says so, with an **Open the Store**
 button that goes straight to the Store. A dot also appears on the
 **Gramplets** menu, with a count next to **Gramplet Store…**. Opening the
 Store clears them.
@@ -535,7 +535,7 @@ the same as for a Gramplet you write in the editor.
 
 The Gramplet editor changes its name, description, views and other
 settings, and its own code (`gramplet.py`) the same as any Gramplet's:
-edit it, try it with **Dry run**, and save. Saving writes the change
+edit it, try it with **Execute**, and save. Saving writes the change
 back into the zip.
 
 A **File** list picks which of its files to look at. The other files are
