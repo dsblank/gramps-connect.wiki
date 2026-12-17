@@ -270,7 +270,7 @@ gezeigten ein.
 
 Manche Treffer in Wikidata sind Begriffsklärungsseiten statt Orte, etwa
 „Richland Township, Indiana“, die nur sagt, dass dreizehn Gemeinden in
-Indiana diesen Namen tragen. Sie werden immer mit dem Abzeichen
+Indiana diesen Namen tragen. Solche Seiten stehen immer mit dem Abzeichen
 **Begriffsklärung** aufgeführt, auch wenn Nicht-Orte ausgeblendet sind.
 
 Eine davon zu wählen baut daraus keinen Ort. Stattdessen wechselt die

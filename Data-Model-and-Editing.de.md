@@ -127,9 +127,9 @@ John“. Ein Familienereignis nennt das Paar, jeden mit seinem eigenen
 Namen. Zeugen und andere mit einer Nebenrolle werden nicht aufgeführt;
 öffne das Ereignis, um alle darin zu sehen.
 
-Die Namen erscheinen nach einem Moment: Sie werden für alle Ereignisse
-der Liste auf einmal nachgeschlagen, nachdem der Rest des Bereichs
-geladen ist.
+Die Namen erscheinen nach einem Moment: Gramps Connect schlägt sie für alle
+Ereignisse
+der Liste auf einmal nach, sobald der Rest des Bereichs geladen ist.
 
 ### Verbindungen unter Verwiesen von <a id="associations-in-referenced-by"></a>
 
@@ -234,7 +234,7 @@ genau, wie ein Kind zu seinen Eltern steht.
 Für kleinere, alltägliche Änderungen sind die Schaltflächen „+“ und „−“
 eine Abkürzung: eine Fundstelle, ein Foto oder eine Person anhängen, ohne
 ein vollständiges Formular zu öffnen, oder eine schon verknüpfte
-entfernen. Sie ändern nur, womit ein Datensatz verknüpft ist, nicht seine
+entfernen. Diese Schaltflächen ändern nur, womit ein Datensatz verknüpft ist, nicht seine
 eigenen Angaben.
 
 Das „+“ jedes Abschnitts sitzt direkt neben seiner Überschrift (fahr mit
@@ -347,7 +347,7 @@ zeigt, ändert sich nicht.
 
 **Verbindungen** verknüpfen eine Person mit jemandem, der nicht zur
 Familie gehört, ihr aber wichtig war, etwa einem Paten, einem Lehrer oder
-einem Geschäftspartner. Sie stehen im selben Abschnitt **Angaben** des
+einem Geschäftspartner. Verbindungen stehen im selben Abschnitt **Angaben** des
 Dialogs **Bearbeiten** einer Person, unter den Weblinks. Suche die andere
 Person oder klicke auf **+ Neue Person**, wenn sie noch nicht im
 Stammbaum ist.
@@ -486,8 +486,8 @@ Etikett hervorgehoben. Zieh es an seinem Griff (⋮⋮) nach oben oder unten
 an seinen Platz und dann **Speichern**.
 
 Jede Zeile zeigt die Nummer des Etiketts (die „Priorität“ von Gramps; 0
-ist oben). Mehrere Etiketten können dieselbe Nummer haben. Sie werden dann
-nach Name aufgeführt. Sobald du ein Etikett verschiebst, wird jedes
+ist oben). Mehrere Etiketten können dieselbe Nummer haben; dann stehen sie
+nach Name geordnet. Sobald du ein Etikett verschiebst, wird jedes
 Etikett in der neuen Reihenfolge mit 0, 1, 2, … neu nummeriert, und eine
 Zeile, deren Nummer sich ändert, zeigt alte und neue Nummer, etwa
 „5 → 1“. So nummeriert auch der Dialog Etiketten organisieren von Gramps
@@ -812,7 +812,7 @@ einfach hinzugefügt, und die Meldung zählt auch diese.
 So werden Etikett-Ordner zum Weg, die Orte einer grenzüberschreitenden
 Änderung zu sammeln. Gib den Städten das Etikett „Places: Nach Greater
 London“, wenn du sie findest; bist du bereit, öffne diesen Ordner, wähle
-alle und zieh sie mit dem Datum auf Greater London. Sie verlassen den
+alle und zieh sie mit dem Datum auf Greater London. Die Städte verlassen den
 Ordner, da das Herausziehen aus einem Etikett-Ordner sein Etikett
 abnimmt.
 

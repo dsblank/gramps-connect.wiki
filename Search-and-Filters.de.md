@@ -32,10 +32,10 @@ Schaltflächen des Datensatzes sind weiterhin da.
 Die beiden Pfeile neben dem Namen Gramps Connect oben auf jeder Seite
 gehen zurück und vorwärts durch die Stellen, an denen du warst: jeden
 gewählten Datensatz, jede Liste, zu der du gewechselt bist, und jede
-geöffnete Karte, Zeitleiste, jedes Diagramm und jede Suchseite. Sie sind
+geöffnete Karte, Zeitleiste, jedes Diagramm und jede Suchseite. Die Pfeile sind
 ausgegraut, wenn es nirgendwohin geht.
 
-Sie folgen demselben Verlauf wie die Schaltflächen Zurück und Vorwärts
+Die Pfeile folgen demselben Verlauf wie die Schaltflächen Zurück und Vorwärts
 des Browsers, sodass beides funktioniert. Der Unterschied: Der Pfeil
 Zurück der App hält bei der ersten Seite an, die du in Gramps Connect
 geöffnet hast, statt dich von der Seite wegzuführen. In der Desktop-App,
@@ -47,7 +47,7 @@ Die Adresse jeder Seite enthält den Stammbaum, zu dem sie gehört, als
 `#/t/<Stammbaum-ID>/` vor dem Rest der Adresse. Ein Link, den du kopierst
 und jemandem schickst, zeigt auf diesen Stammbaum, nicht auf den, bei dem
 die lesende Person gerade angemeldet ist. Ältere Links ohne Stammbaum
-funktionieren weiterhin: Sie öffnen sich in deinem aktuellen Stammbaum,
+funktionieren weiterhin: Solche Links öffnen sich in deinem aktuellen Stammbaum,
 und die Adresse bekommt den Stammbaum hinzugefügt.
 
 Öffnest du einen Link aus einem anderen Stammbaum, folgt Gramps Connect
@@ -400,9 +400,9 @@ Lesezeichen. Es gibt einen Namen für jede Art von Lesezeichen:
 `Env.BOOKMARKED_CITATIONS`, `Env.BOOKMARKED_REPOSITORIES`,
 `Env.BOOKMARKED_MEDIA` und `Env.BOOKMARKED_NOTES`.
 
-Sie werden bei jedem Lauf der Suche ausgefüllt, sodass ein gespeicherter
+Diese Namen werden bei jedem Lauf der Suche ausgefüllt, sodass ein gespeicherter
 Filter oder eine Listenspalte, die sie verwendet, deinen Lesezeichen
-folgt, wenn sie sich ändern. Sie funktionieren auch in den
+folgt, wenn sie sich ändern. Die Namen funktionieren auch in den
 Familienfunktionen: `handle in ancestors(handle=Env.BOOKMARKED_PEOPLE)`
 findet die Vorfahren aller mit Lesezeichen. Ist keine Hauptperson
 festgelegt, stoppt eine Suche mit `Env.HOME_PERSON` und sagt das.
@@ -1057,7 +1057,7 @@ Jeder Stammbaum beginnt mit ein paar fertigen Filtern, unter
 - **Familien ohne Quellen** und **Ereignisse ohne Quellen**, in diesen
   Listen
 
-Sie kommen mit der App, statt in deinem Stammbaum gespeichert zu sein,
+Diese Filter kommen mit der App, statt in deinem Stammbaum gespeichert zu sein,
 sodass alle sie sehen, auch Gäste, und sie können in späteren Versionen
 besser werden.
 

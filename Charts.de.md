@@ -123,7 +123,7 @@ bleiben.
 ### Nach einem Filter einfärben <a id="coloring-by-a-filter"></a>
 
 **Filter** im Menü **Farbe** hebt die Personen hervor, auf die ein Filter
-passt: Sie werden blau und alle anderen grau, mit einer Legende, die
+passt: Diese werden blau und alle anderen grau, mit einer Legende, die
 „Treffer“ und „Andere“ zählt. Ein zweites Menü listet die gespeicherten
 Personenfilter des Stammbaums und die eingebauten, etwa
 „Forschungslücken“ (siehe [Suche und Filter](Search-and-Filters.de)). Jeder

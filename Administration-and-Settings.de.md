@@ -286,7 +286,7 @@ Suffix“, wie in Gramps Desktop.
 Namen folgen dem Format überall, wo sie aufgelistet werden: in der Spalte
 Name der Personenliste, bei Vater und Mutter einer Familie, in Details,
 Auswahllisten, auf der Startseite, in Suchergebnissen und beim Thema von
-Karte und Zeitleiste. Sie folgen genau den Regeln von Gramps Desktop,
+Karte und Zeitleiste. Die Namen folgen genau den Regeln von Gramps Desktop,
 einschließlich des Weglassens eines Kommas oder von Klammern neben einem
 fehlenden Teil.
 

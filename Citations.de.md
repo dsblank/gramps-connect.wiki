@@ -306,7 +306,7 @@ Anführungszeichen).
 ### Vorlagen, die mit Gramps Connect kommen <a id="templates-that-come-with-gramps-connect"></a>
 
 Neben Alt und Erweitert kommt Gramps Connect mit Vorlagen für Websites
-und für häufige Arten von Datensätzen. Sie stehen immer zur Verfügung, in
+und für häufige Arten von Datensätzen. Diese stehen immer zur Verfügung, in
 der Standard-Anzeigevorlage, im Dialog **Vorlage** und beim Lesen
 eingefügter Fundstellen, ohne dass dem Stammbaum vorher etwas hinzugefügt
 werden muss:
@@ -318,8 +318,8 @@ werden muss:
   die online, in einem Archiv, in einem Buch, in einer Zeitung oder auf
   einem Grabstein gesehen wurden.
 
-Sie können mit neuen Versionen von Gramps Connect besser werden, und
-Fundstellen, die sie verwenden, ändern sich mit. Um eine für diesen
+Diese Vorlagen können mit neuen Versionen von Gramps Connect besser
+werden, und Fundstellen, die sie verwenden, ändern sich mit. Um eine für diesen
 Stammbaum zu ändern, leg eine **Neue Vorlage** an, die von ihr ausgeht,
 mit demselben Namen: Die eigene Vorlage des Stammbaums tritt an ihre
 Stelle, und wird sie gelöscht, kommt die eingebaute zurück.
@@ -340,7 +340,7 @@ Fundstelle, die eine eigene braucht; **Wie ihre Quelle** nimmt das
 zurück. **Wie eingefügt** wird nur für eine einzelne Fundstelle
 angeboten, da der Text zu ihr gehört.
 
-Neue Vorlagen werden hier nicht angelegt: Sie gehören dem Stammbaum,
+Neue Vorlagen werden hier nicht angelegt: Vorlagen gehören dem Stammbaum,
 werden also in den Einstellungen von einem Eigentümer oder Administrator
 des Stammbaums angelegt (siehe [Eine Vorlage anlegen](#making-a-template)).
 Für diese hat das Ende der Liste **In den Einstellungen eine anlegen**,
@@ -373,7 +373,7 @@ Eine Fundstelle einzufügen, ihren eingefügten Text zu bearbeiten und eine
 Vorlage zu wählen ändert Datensätze jeweils in einem einzigen Schritt,
 sodass jeder im **Verlauf** erscheint und sich dort wie jede andere
 Änderung rückgängig machen lässt. Vorlagen, Fundstellen-Elemente und die
-Standard-Anzeigevorlage sind Einstellungen: Sie ändern sich, wenn du
+Standard-Anzeigevorlage sind Einstellungen: Diese ändern sich, wenn du
 **Speichern** drückst, und **Zurücksetzen** verwirft davor deine
 Änderungen, aber gespeicherte Einstellungen haben keinen eigenen
 Verlauf.

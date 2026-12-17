@@ -135,7 +135,7 @@ jedem Elternteil im Datensatz der Familie.
 Die Seitenleiste einer Person listet außerdem ihre **Verbindungen**:
 Personen, die im Stammbaum durch eine andere Beziehung als die Familie
 mit ihr verbunden sind, etwa ein Pate, ein Zeuge, ein Nachbar oder ein
-Geschäftspartner, mit dieser Beziehung neben jedem Namen. Sie sind oft die
+Geschäftspartner, mit dieser Beziehung neben jedem Namen. Solche Personen sind oft die
 besten Spuren, wenn die Familie selbst nichts mehr hergibt.
 
 **Anheften** heftet diese Person daneben an die Tafel, und **Zeigen**
@@ -385,7 +385,7 @@ in der Seitenleiste. Zieh Notizen herum wie Karten. **Wegwerfen** entfernt
 eine.
 
 Haftnotizen werden mit der Fallakte gespeichert, sodass alle, die den Fall
-öffnen, sie sehen. Sie kommen nie in den Stammbaum, und Fäden lassen sich
+öffnen, sie sehen. Haftnotizen kommen nie in den Stammbaum, und Fäden lassen sich
 nicht mit ihnen verbinden.
 
 ### Worum es in einer Haftnotiz geht <a id="what-a-sticky-note-is-about"></a>

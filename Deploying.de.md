@@ -204,8 +204,8 @@ Standardmäßig fragt Umbrel nach seinem eigenen Passwort, bevor es
 irgendeine App zeigt, also erreichen Gramps Connect nur Personen, die
 sich bei deinem Umbrel anmelden können. Damit Verwandte nur mit ihrem
 Konto bei Gramps Connect hineinkommen, schalte in den Einstellungen der
-App in umbrelOS **Require Umbrel login** aus. Sie müssen dein Umbrel
-außerdem erreichen können: Es ist nur in deinem Heimnetz, außer du
+App in umbrelOS **Require Umbrel login** aus. Deine Verwandten müssen dein
+Umbrel außerdem erreichen können: Es ist nur in deinem Heimnetz, außer du
 richtest Fernzugriff ein, zum Beispiel mit Tailscale.
 
 Umbrel öffnet Apps über einfaches `http://`, während manche
@@ -231,7 +231,7 @@ Namen der Menüs sind die der englischen Oberfläche):
    Installieren einer eigenen App ein und bestätige die Warnung, dass sie
    nicht aus dem Katalog stammt.
 3. Wähle die Domain und lass die App für **Visitors** (Besucher) offen,
-   damit Verwandte sie erreichen. Sie melden sich mit ihren eigenen
+   damit Verwandte sie erreichen. Verwandte melden sich mit ihren eigenen
    Konten bei Gramps Connect an, nicht mit Konten von YunoHost.
 
 Im Terminal geht dieselbe Installation mit

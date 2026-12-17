@@ -57,7 +57,7 @@ Release, ein Fork oder ein Branch antwortet auf jeden davon mit 404), der
 ## Entwicklungs-Fixtures <a id="dev-fixtures"></a>
 
 `dev-fixtures/` enthält echte `gramps-web-api`-Backends, gegen die `app/`
-lokal läuft. Sie sind nicht Teil des ausgelieferten Produkts, sondern das,
+lokal läuft. Diese sind nicht Teil des ausgelieferten Produkts, sondern das,
 was lokale Entwicklung ohne einen selbst eingerichteten Server möglich
 macht. **Lies ein Skript, bevor du es ausführst**: Keines verträgt es, auf
 einen schon gefüllten Stammbaum erneut angewandt zu werden. Jedes Fixture
@@ -83,7 +83,7 @@ meldet sich als `gramps`/`gramps` an.
 ### Geheimnisse der Fixtures <a id="fixture-secrets"></a>
 
 Der `SECRET_KEY` jedes Fixtures (und bei denen mit Postgres das
-Datenbankpasswort) steht nicht in seiner `config.cfg`. Sie kommen aus den
+Datenbankpasswort) steht nicht in seiner `config.cfg`. Beide kommen aus den
 Umgebungsvariablen `GRAMPSWEB_SECRET_KEY` und
 `GRAMPSWEB_POSTGRES_PASSWORD`, die `config.cfg` aus einer nicht
 versionierten `.env` daneben füllt. Kopiere vor dem ersten Start die

@@ -347,7 +347,7 @@ Anstelle der Einstellungen eines Ansichts-Gramplets gibt es ein Feld
 
 Der Code läuft, sobald sich das Fenster öffnet. Um zuerst nach Eingaben zu
 fragen, zeichne sie mit den `st.*`-Elementen und erledige die eigentliche
-Arbeit hinter einem `st.button`. Sie folgen den Namen und Argumenten von
+Arbeit hinter einem `st.button`. Die Elemente folgen den Namen und Argumenten von
 [Streamlit](https://docs.streamlit.io/develop/api-reference) und
 funktionieren in Ansichts-Gramplets genauso:
 
@@ -439,7 +439,7 @@ for person in people("len(citation_list) == 0", limit=None):
   darauf entfernt es nicht.
 - `new("Tag", name="Strays")` legt einen neuen Datensatz an (siehe unten).
 - `begin_changes("message")` / `end_changes()` gruppieren die Änderungen
-  dazwischen unter dieser Beschreibung. Sie sind optional: Ohne sie ist der
+  dazwischen unter dieser Beschreibung. Beide sind optional: Ohne sie ist der
   ganze Lauf eine Gruppe, benannt nach dem Gramplet.
 
 ### Neue Datensätze anlegen <a id="making-new-records"></a>

@@ -76,7 +76,7 @@ solange man nicht gezielt danach sucht.
 
 Eingeladene Teilnehmende werden an der Diskussion angezeigt (in ihrem
 schwebenden Fenster und auf ihrer Verwaltungsseite), damit alle sehen, an
-wen sie sich richtet. Sie sind aber eine Beschriftung, kein Schloss: Wer
+wen sie sich richtet. Die Teilnehmenden sind aber eine Beschriftung, kein Schloss: Wer
 den Stammbaum ohnehin sehen kann, kann mitreden, auch ohne auf der
 ursprünglichen Liste zu stehen. Eingeladene lassen sich später auf der
 Verwaltungsseite der Diskussion hinzufügen oder entfernen.

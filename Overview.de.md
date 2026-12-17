@@ -105,8 +105,8 @@ hinzufügen** in der Medienliste, oder **Hinzufügen → Medien hinzufügen …*
 von überall, öffnet die Dateiauswahl deines Rechners, und jede gewählte
 Datei (du kannst mehrere wählen) wird zu einem eigenen Medium.
 
-Du kannst Dateien auch an beliebiger Stelle auf die App ziehen. Sie werden
-an den geöffneten oder ausgewählten Datensatz gehängt oder landen in der
+Du kannst Dateien auch an beliebiger Stelle auf die App ziehen. Die Dateien
+werden an den geöffneten oder ausgewählten Datensatz gehängt oder landen in der
 Medienliste, wenn keiner da ist.
 
 ### Schnelle Verknüpfungen mit „+“ und „−“ <a id="quick-links-with--and-"></a>
