@@ -230,10 +230,11 @@ the English, so a new string needs its German before it can be merged.
 
 Suggestions from the app's **Help translate** panel (see "Helping with a
 translation" in Administration and Settings) arrive as a file of English
-text and better wording. `node scripts/i18n-extract.mjs --merge FILE de`
-shows each change next to the wording it replaces (and the screen it was
+text and better wording. `node scripts/i18n-extract.mjs --merge FILE... de`
+(one or several files) shows each change next to the wording it replaces (and the screen it was
 made on, when the file says) and skips what can't go
-in: text the app no longer has, Gramps' own words, wording whose
+in. Where two files word the same text differently, neither is taken: it
+is listed as a conflict for you to settle. Also skipped: text the app no longer has, Gramps' own words, wording whose
 `{placeholders}` differ, and what is already current. Nothing is written
 until `--write` is added.
 
