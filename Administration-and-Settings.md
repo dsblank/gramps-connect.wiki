@@ -79,9 +79,10 @@ keeps their own.
 If a word in your language reads wrong, or is still in English, you can
 fix it from inside the app. On the **General** tab, under **Language**,
 turn on **Help translate** (it needs a language other than English). A
-small bar appears at the bottom left of the window, and from then on
-clicking any text opens a panel instead of doing what the text normally
-does.
+small bar appears at the bottom left of the window. Everything else keeps
+working as usual. To change a text, hold **Alt** (**Option** on a Mac) and
+click it, or press **Pick text** in the bar and then click it once (the
+way on a touch screen). A panel opens for that text.
 
 The panel shows the English original, where the current translation comes
 from (the app's own, Gramps', Gramps Web's, or none yet) and a box for
@@ -95,7 +96,7 @@ Your suggestions stay in this browser, and nothing is added to your tree.
 **Download my suggestions** in the bar saves them as a small file to
 attach to an issue on GitHub or a post on the Gramps forum, where each one
 is checked before it goes in. **Turn off** in the bar, or the switch,
-puts clicking back to normal.
+hides the bar.
 
 ### Colors and text
 

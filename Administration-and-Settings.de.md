@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 840a8603996e -->
+<!-- translated-from-sha: 8d2f89466590 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -91,8 +91,11 @@ Wenn ein Wort in deiner Sprache falsch klingt oder noch auf Englisch
 dasteht, kannst du es direkt in der App verbessern. Schalte auf dem Tab
 **Allgemein** unter **Sprache** die Option **Beim Übersetzen helfen** ein
 (dafür ist eine andere Sprache als Englisch nötig). Unten links im Fenster
-erscheint eine kleine Leiste, und ab dann öffnet ein Klick auf einen
-beliebigen Text ein Fenster, statt das zu tun, was der Text sonst tut.
+erscheint eine kleine Leiste. Alles andere funktioniert wie gewohnt. Um
+einen Text zu ändern, halte die **Alt**-Taste (auf dem Mac die
+**Wahltaste**) gedrückt und klicke darauf, oder drücke in der Leiste auf
+**Text auswählen** und klicke dann einmal darauf (so geht es auf einem
+Touchscreen). Für diesen Text öffnet sich ein Fenster.
 
 Das Fenster zeigt das englische Original, woher die aktuelle Übersetzung
 stammt (aus der App, aus Gramps, aus Gramps Web oder noch keine) und ein
@@ -107,8 +110,8 @@ Deine Vorschläge bleiben in diesem Browser, und in deinem Stammbaum wird
 nichts geändert. **Meine Vorschläge herunterladen** in der Leiste speichert
 sie als kleine Datei, die du an ein GitHub-Issue oder einen Beitrag im
 Gramps-Forum anhängst; dort wird jeder Vorschlag geprüft, bevor er
-übernommen wird. **Ausschalten** in der Leiste oder der Schalter stellt das
-Klicken wieder auf normal.
+übernommen wird. **Ausschalten** in der Leiste oder der Schalter blendet die Leiste
+aus.
 
 ### Farben und Text <a id="colors-and-text"></a>
 
