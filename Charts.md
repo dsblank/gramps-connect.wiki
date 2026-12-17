@@ -280,9 +280,7 @@ controls. Hovering a card says why it has its color. Set it back to
 **Relationship**, the fourth choice beside Tree, Fan and Generations, shows
 how two people are related: a sentence such as "Mary Flora is Douglas
 Blank's first cousin-in-law five times removed", and below it the people in
-between, drawn as a family tree. It's the same chart the
-[Relationship to Home Person](Gramplets#the-relationship-chart) Gramplet
-shows.
+between, drawn as a family tree.
 
 ### Picking the two people
 

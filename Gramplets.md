@@ -129,82 +129,6 @@ To turn the check off, switch off **Check for Gramps Connect news** in
 **Preferences → General**. It also turns off the blog check on the Help
 menu, and is a setting for this browser only.
 
-### Gramplets in the Store
-
-These run from the Gramplets menu:
-
-| Gramplet | What it does |
-|---|---|
-| Age at Death by Decade | Chart of the median age at death for each decade of birth or death |
-| Attribute Usage | A table of the attribute types in use in the tree: one row per type, with how many people, families, events, media, sources and citations have it, and how many links to events (a person's part in an event, such as their age at it) and to media. Click a count to list those records below the table, with their values and links to them (and, for links, to the event or photo); click a Total to list them all. Click a column title in that list to sort |
-| Islands | The groups of people in the tree that aren't connected to each other, largest first; open one to see who's in it and when each was last changed, or tag them all (see [Finding islands](#finding-islands)) |
-| Mark Unsourced People Private | Marks everyone with no source at all as private — changes data, so opening it previews who would change, and **Save these changes** saves it (see [Changing data](#changing-data)) |
-| People Without Sources | Everyone with no citation anywhere: not on themselves, their names, attributes, addresses, associations or photos, their events or their part in them, or their link to their parents' family (a whole-tree scan with a progress bar) |
-| Possible Duplicate People | Same-named people born within a few years of each other, to check and merge |
-| Tag People | Adds a tag you pick from a list to everyone in the current People filter — changes data, so nothing is saved until you click **Save these changes** |
-
-### Finding islands
-
-The Islands Gramplet finds the parts of a tree that aren't connected to
-each other. An island is a group of people linked through families, and
-through associations unless you untick **Count associations as
-connections**, with no link to anyone outside the group. Most trees are
-one large island plus a few strays: a branch that was imported but never
-attached, or a couple entered on their own.
-
-Click **Find islands** to scan the tree. A bar shows how far it has got;
-on a tree of 100,000 people it takes about 20 seconds. The islands are
-listed largest first. Each is named after its most common surnames and,
-for islands of up to 1,000 people, its earliest-born person. The island
-with your [home person](Search-and-Filters#the-home-person) says so. People
-with no family and no associations are listed together as **On their
-own**, and families with no one in them as **Empty families**.
-
-Pick an island under **Open an island** to list its people and families.
-Click any of them to open it.
-
-### When an island's people were entered
-
-Next to each person and family in an opened island, **Last changed** shows
-when that record was last changed: the latest entry for it in History.
-Click the column title to sort by it. People entered in one sitting sort
-together, and the date can point you to your notes from that day, which
-helps to work out where a stray group belongs.
-
-### Tagging an island
-
-To work with everyone in a small island, choose a tag under **Tag everyone
-in this island**: the window shows who would get it, and **Save these changes** saves it
-(see [Changing data](#changing-data)). Then filter the People list by that
-tag.
-
-To use a tag that doesn't exist yet, choose **New tag...** and type its
-name. **Save these changes** then makes the tag and tags everyone in one change, so
-**Undo** takes back both. A name that's already a tag just uses that tag.
-
-### View Gramplets in the Store
-
-These sit under a list:
-
-| View Gramplet | What it does |
-|---|---|
-| Age-at-Death Histogram | Interactive plotly histogram of age at death across the tree (or the current filtered list) |
-| All Relationships to Home Person | Every way the selected person is related to your Home person, with the common ancestors each one goes through |
-| Attributes / Backlinks / Children / Citations / Coordinates / Events / Gallery / Notes | Desktop-Gramplet-style detail panels for the selected record |
-| Bibliography | Every source behind the selected record (its own citations, its names', events' and families', and a person's link to their parents), as a numbered list in the tree's citation formats, with Copy (see [Bibliographies in your own Gramplets](#bibliographies-in-your-own-gramplets)) |
-| Born In | Lookup by birthplace |
-| Contextual Family Trees | The selected person's family drawn in context, with each couple's own families around them; click a person to see their birth, marriages and death, double-click to move to them. By José Luís Cabral de Moura Borges, whose code it carries (see [Gramplets with several files](#gramplets-with-several-files)) |
-| Crossing Relationships | Queries that reach across records: people born and died in the same place, well-sourced people with no notes, families with more than 4 children |
-| Family Timeline | A family's lives as bars on one time line: the parents' homes and marriage, everyone's age at each family event, and each child's own partners and children (see [The family timeline](#the-family-timeline)) |
-| GOQL Query | Type a raw GOQL where clause, and pick field expressions as columns |
-| Hello Table | The minimal starting example |
-| People Search | A live, as-you-type search of People by name, gender and death date |
-| Phonebook Surname Sort | Accent-folding surname sort (e.g. "Müller" sorts next to "Muller") |
-| Relationship to Home Person | How the selected person is related to your Home person, with a chart of the people in between (see below) |
-| Selected Record | Reacts to whichever record is currently open |
-| To-Do / Todo Tracker | Tracks research to-do items across the tree |
-| Tree Statistics | A dashboard of record counts and derived percentages |
-
 ### Which lists a View Gramplet is for
 
 Each View Gramplet says which lists it can be added under: one (most are
@@ -215,114 +139,10 @@ When you write your own, choose them under **Views** in the Gramplet
 editor. Pick as many as it makes sense for, or leave it empty for every
 list.
 
-### The family timeline
-
-**Family Timeline** draws a family's lives as bars on one time line, from
-birth to death. The parents are at the top, with the homes they lived in
-before they married inside their bars. The marriage is a blue line with
-its date and place, and the homes the family moved to are labelled along
-the top. Under every bar is that person's age at each family event: a
-child's birth, a move, a death. Inside each child's bar are the people
-they married and the children they had. Click anyone to open them.
-
-Select a family to draw it. Select a person to draw one of their families:
-their own first, then the one they were born into, with a **Family** menu
-under the chart to switch. With nothing selected it draws your Home
-person's.
-
-Select several families (Ctrl+click or Shift+click) to draw them one under
-another, oldest first. They share one time line, so the same year is in
-the same place in each, and you can see, for example, which of a couple's
-children were raising families at the same time. Up to 10 are drawn.
-
-Select several people to compare their lives: a bar each, oldest first,
-with everyone's age at the others' births and deaths. It works for people
-who aren't related too. Up to 30 are drawn.
-
-Someone with no death recorded is drawn up to today if they were born
-less than the **Living age limit** ago (under **Living people** in
-[Preferences](Administration-and-Settings)). Otherwise their bar ends at
-the last thing known about them and trails off with a dashed outline.
-People with no dates at all are named under the title instead.
-
-The design follows José Luís Borges'
-[nuclear family timeline](https://revealinginformation.blogspot.com/p/nuclear-familys-timeline.html).
-
-### The relationship chart
-
-**Relationship to Home Person** says how the selected person is related to
-your Home person, in the same words Gramps Desktop uses ("second cousin
-once removed", "father-in-law"). Below that it draws the people the
-relationship goes through.
-
-The chart is drawn the way a family tree would show it. For an ordinary
-relationship that's the genealogist's "inverted V": the common ancestor is
-at the top, or the ancestor couple side by side. Your Home person's line
-runs down the left and the selected person's down the right, one row per
-generation. In a "removed" relationship one side is simply a row longer.
-Each card shows the person's name (in your tree's name format), their years
-and how they're related to your Home person; hover over a card for their
-full dates. Click a card for the same choices as a person in a Gramplet
-table: open them in People, or show them on the Map, Timeline or Tree.
-
-A spouse shows as two cards joined by rings, and a direct ancestor or
-descendant is a single column.
-
-### Finding the connection
-
-gramps-web-api (3.26 or later) searches for the shortest chain of parents,
-children, siblings and marriages between the two people. It only looks at
-the people near them, so the answer comes in about a second even on a tree
-of 100,000 people. A chain can be up to 15 links long, which reaches about
-seventh cousins; past that, the Gramplet says no relationship was found.
-
-The same connection taken the long way round, such as "my father's son"
-for "my brother", isn't counted as another one.
-
-### More than one connection
-
-Two people can be connected several ways: cousins who married, or descent
-from one ancestor down two lines. The sentence and the chart start with the
-shortest, and when there are others (up to five), page buttons above the
-chart step through them. Next to the buttons is what each one makes the
-selected person, so you can see at a glance whether it's the same
-relationship by another route or a different one.
-
-### In-laws
-
-The search goes through marriages as well as blood lines, so it finds your
-spouse's relatives ("father-in-law"), your relatives' spouses
-("sister-in-law") and their relatives. Each person who married in sits
-beside their spouse, joined by rings.
-
-Gramps has no word for some of these, such as your brother-in-law's wife.
-Those cards build the name from the last person Gramps did name, in your
-language: "brother-in-law's wife".
-
-Past that person, blood relatives are named the way Gramps would name
-them from there, so a long line reads "granduncle-in-law's third cousin
-twice removed" rather than "granduncle-in-law's father's mother's ...
-son's son". Each further marriage adds one more step to the name:
-"daughter-in-law's brother's partner's grandfather".
-
-### Connections through several marriages
-
-Some people are connected through a marriage in the middle of the chain,
-such as your sister-in-law's cousin. The chart draws each family on either
-side of the marriage the usual way and puts them side by side, joined by
-the rings: your family on the left, down to your brother; his wife beside
-him; her family on the right, up to the grandparents she shares with her
-cousin and down to the cousin.
-
-Where two people are siblings, their parents are drawn above them, as in
-any family tree. In the rare chain that would draw two cards on top of each
-other, the chart gives everyone a column of their own instead, as a
-staircase.
-
 ### Relationship charts in your own Gramplets
 
-The chart is part of the app, not drawn by the Gramplet, so any Gramplet can
-show one. `db.get_relationship_paths()` finds the chains between two
+The [relationship chart](Charts#relationship-chart) is part of the app, so
+any Gramplet can show one. `db.get_relationship_paths()` finds the chains between two
 people. Each chain lists every person on it, how they're linked to the
 person before them, and a label saying how they're related to the first
 person. `relationship_chart(paths)` draws a chain, or several with page
@@ -333,7 +153,7 @@ its own. See the editor's **Writing a Gramplet** help.
 
 ### Clicking a person in a drawing
 
-In a Gramplet's drawing, such as Contextual Family Trees, clicking a
+In a Gramplet's drawing of people, such as a family tree, clicking a
 person opens a small popup beside them. It shows their recorded birth,
 marriages and death, with dates and places, and two buttons: **Edit
 person** opens their editor, and **Make this person the root** selects
@@ -344,8 +164,8 @@ anywhere else, or Escape, closes the popup.
 
 ### Drawings fill their window
 
-In a Gramplet's window, a drawing such as Contextual Family Trees fills the
-window and stays centered. Make the window bigger, or maximize it, and the
+In a Gramplet's window, a drawing fills the window and stays centered.
+Make the window bigger, or maximize it, and the
 drawing grows with it; make it smaller and the drawing shrinks, always
 keeping its shape so all of it stays in view. Anything below the drawing,
 such as its settings, is reached by scrolling down.
@@ -354,8 +174,8 @@ In the panel below a list, a drawing keeps its usual size.
 
 ### Saving a drawing as an image
 
-A Gramplet's drawing, such as Contextual Family Trees, has an **Export
-image** button (⭳) next to its zoom buttons, the same one the tree and fan
+A Gramplet's drawing has an **Export image** button (⭳) next to its zoom
+buttons, the same one the tree and fan
 charts have. It saves the drawing as SVG, PNG, JPEG or PDF.
 
 Choose **Whole chart** to save the entire drawing however it is zoomed or

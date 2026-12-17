@@ -1196,8 +1196,8 @@ related.
 
 The chart of how two people are related opens in a floating window, like
 External Search: the sentence, and below it the people in between, the
-same chart the [Relationship to Home Person](Gramplets#the-relationship-chart)
-Gramplet shows, with page buttons when they're connected more than one way.
+same chart as the [Relationship chart](Charts#relationship-chart), with page
+buttons when they're connected more than one way.
 Click anyone on the chart to open them, or to see them on the Map,
 Timeline or Tree.
 
