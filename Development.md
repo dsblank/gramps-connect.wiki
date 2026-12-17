@@ -217,12 +217,39 @@ the same text.
 
 `node scripts/i18n-extract.mjs` lists every string the app shows, found
 by parsing `app/src` (`t("...")`, `N_("...")`, `tNodes("...")`);
-`--missing de` lists those with no German, and `--calls` lists the
-`t(variable)` calls whose text must be marked with `N_()`. For each
+`--missing de` lists those with no German (Gramps' own words are left
+out, since the server translates them), and `--calls` lists the
+`t(variable)` calls whose text must be marked with `N_()`.
+`--where de "Clear" "Code"` says which source each word's German comes
+from and what it says, the thing to check before quoting a label in a
+translated wiki page. For each
 language in `COMPLETE_LANGUAGES`, `app/src/i18n/__tests__/appCatalogs.test.ts`
 fails when a string has no translation, when the catalog holds one the
 app no longer uses, or when a translation's `{placeholders}` don't match
 the English, so a new string needs its German before it can be merged.
+
+Translated text mustn't be lowercased for display (`t(label).toLowerCase()`
+inside a sentence): German capitalises nouns. Use `lowerFirst()` from
+`i18n.ts`, which leaves German alone. `--lowercased` lists the places
+that do it, and `app/src/i18n/__tests__/lowercased.test.ts` fails on any;
+lowercasing only to compare text, or as a Map or Set key, is fine.
+
+### German style and glossary
+
+[`docs/Translating-German.md`](https://github.com/dsblank/gramps-connect/blob/main/docs/Translating-German.md)
+holds the rules the German follows (it says "du", and uses Gramps' own
+terms where Gramps has them) and a glossary of terms. Read it before
+writing or reviewing German, and add to it when a review settles a new
+term.
+
+### Translated wiki pages
+
+`python3 scripts/sync-wiki-translations.py report` lists every
+translated wiki page that's stale against its English page, never
+stamped, or has a different heading outline from it, and exits 1 if
+any is. After updating a translation, `stamp PAGE LANG` records it.
+`--wiki DIR` points either command at a wiki checkout other than
+`../gramps-connect.wiki`, such as a worktree on a feature branch.
 
 ## Contributing
 

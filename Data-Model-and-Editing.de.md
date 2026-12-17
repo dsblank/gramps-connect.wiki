@@ -970,11 +970,11 @@ beide aus. Alles, was kein Paar ist, wird normal eingefügt. Ein einzelner
 Wert mit Dezimalkomma wie `42,5` bleibt, wie er ist, statt in Breite 42
 und Länge 5 aufgeteilt zu werden.
 
-#### Ortskennung <a id="place-code"></a>
+#### Ortscode <a id="place-code"></a>
 
-Das Feld Kennung enthält einen kurzen Code für den Ort, etwa einen
-Ländercode (`GB`) oder eine Postleitzahl, dasselbe Feld wie Kennung im
-Orts-Editor von Gramps Desktop.
+Das Feld Code enthält einen kurzen Code für den Ort, etwa einen
+Ländercode (`GB`) oder eine Postleitzahl, dasselbe Feld, das im
+Orts-Editor von Gramps Desktop Kennung heißt.
 
 #### Alternative Standorte <a id="alternate-locations"></a>
 

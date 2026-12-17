@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 96068b2fb7a6 -->
+<!-- translated-from-sha: 06942773d9ec -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Development) · [Español](Development.es) · [Français](Development.fr) · [Nederlands](Development.nl) · [简体中文](Development.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -235,14 +235,44 @@ sehen.
 
 `node scripts/i18n-extract.mjs` listet jeden Text, den die App zeigt,
 gefunden durch Parsen von `app/src` (`t("...")`, `N_("...")`,
-`tNodes("...")`). `--missing de` listet die ohne Deutsch, und `--calls`
-die Aufrufe `t(variable)`, deren Text mit `N_()` markiert sein muss. Für
+`tNodes("...")`). `--missing de` listet die ohne Deutsch (die eigenen
+Wörter von Gramps fehlen dort, da der Server sie übersetzt), und
+`--calls` die Aufrufe `t(variable)`, deren Text mit `N_()` markiert sein
+muss. `--where de "Clear" "Code"` sagt, aus welcher Quelle das Deutsch
+jedes Wortes kommt und wie es lautet; das solltest du prüfen, bevor du
+eine Beschriftung auf einer übersetzten Wiki-Seite zitierst. Für
 jede Sprache in `COMPLETE_LANGUAGES` schlägt
 `app/src/i18n/__tests__/appCatalogs.test.ts` fehl, wenn ein Text keine
 Übersetzung hat, wenn der Katalog eine enthält, die die App nicht mehr
 verwendet, oder wenn die `{Platzhalter}` einer Übersetzung nicht zum
 Englischen passen. Ein neuer Text braucht also sein Deutsch, bevor er
 gemergt werden kann.
+
+Übersetzter Text darf für die Anzeige nicht kleingeschrieben werden
+(`t(label).toLowerCase()` mitten in einem Satz): Im Deutschen werden
+Substantive großgeschrieben. Verwende `lowerFirst()` aus `i18n.ts`, das
+Deutsch in Ruhe lässt. `--lowercased` listet die Stellen, die es tun, und
+`app/src/i18n/__tests__/lowercased.test.ts` schlägt bei jeder fehl; nur
+zum Vergleichen oder als Schlüssel einer Map oder eines Sets
+kleinzuschreiben ist in Ordnung.
+
+### Deutscher Stil und Glossar <a id="german-style-and-glossary"></a>
+
+[`docs/Translating-German.md`](https://github.com/dsblank/gramps-connect/blob/main/docs/Translating-German.md)
+enthält die Regeln, denen das Deutsch folgt (es sagt „du“ und verwendet
+die eigenen Begriffe von Gramps, wo Gramps welche hat), und ein Glossar.
+Lies es, bevor du Deutsch schreibst oder prüfst, und ergänze es, wenn eine
+Durchsicht einen neuen Begriff festlegt.
+
+### Übersetzte Wiki-Seiten <a id="translated-wiki-pages"></a>
+
+`python3 scripts/sync-wiki-translations.py report` listet jede übersetzte
+Wiki-Seite, die gegenüber ihrer englischen Seite veraltet ist, nie
+gestempelt wurde oder eine andere Gliederung der Überschriften hat, und
+endet mit Status 1, wenn es eine gibt. Nach dem Aktualisieren einer
+Übersetzung hält `stamp PAGE LANG` das fest. `--wiki DIR` richtet beide
+Befehle auf einen anderen Wiki-Checkout als `../gramps-connect.wiki`, etwa
+einen Worktree auf einem Feature-Branch.
 
 ## Mitwirken <a id="contributing"></a>
 
