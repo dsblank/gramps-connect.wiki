@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 08620ed879bc -->
+<!-- translated-from-sha: 1ae5bfb662c5 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -111,7 +111,9 @@ allen hilft; das Fenster verlinkt dorthin, und du kannst trotzdem eine
 andere Formulierung für diese App vorschlagen.
 
 Deine Vorschläge bleiben in diesem Browser, und in deinem Stammbaum wird
-nichts geändert. **Meine Vorschläge herunterladen** unter **Sprache** in
+nichts geändert. Unter **Sprache** in den Einstellungen listet eine Tabelle
+jeden Vorschlag mit dem englischen Text, der bisherigen Übersetzung und
+deiner Formulierung auf, jeweils mit **Zurücksetzen**. **Meine Vorschläge herunterladen** unter **Sprache** in
 den Einstellungen speichert sie als kleine Datei, die du an ein
 GitHub-Issue oder einen Beitrag im Gramps-Forum anhängst; dort wird jeder
 Vorschlag geprüft, bevor er übernommen wird. Wenn du **Beim Übersetzen
