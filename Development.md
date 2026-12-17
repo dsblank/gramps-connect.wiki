@@ -229,8 +229,8 @@ app no longer uses, or when a translation's `{placeholders}` don't match
 the English, so a new string needs its German before it can be merged.
 
 Suggestions from the app's **Help translate** panel (see "Helping with a
-translation" in Administration and Settings) arrive as a file of English
-text and better wording. `node scripts/i18n-extract.mjs --merge FILE... de`
+translation" in Administration and Settings) arrive as pasted text (save it as a
+`.json` file) of English text and better wording. `node scripts/i18n-extract.mjs --merge FILE... de`
 (one or several files) shows each change next to the wording it replaces (and the screen it was
 made on, when the file says) and skips what can't go
 in. Where two files word the same text differently, neither is taken: it

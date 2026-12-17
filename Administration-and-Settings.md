@@ -100,10 +100,10 @@ Your suggestions stay in this browser, and nothing is added to your tree.
 Under **Language** in the settings, a table lists every suggestion with
 the English text, the translation before, your wording, the screen you
 were on when you saved it, and a **Reset** for each. The screen's name goes
-into the downloaded file too, as a hint for whoever reads it when one
+into the copied text too, as a hint for whoever reads it when one
 English word needs different wording in different places.
-**Download my suggestions**, under **Language** in the settings, saves
-them as a small file to attach to an issue on GitHub or a post on the
+**Copy my suggestions**, under **Language** in the settings, puts them on
+the clipboard as text to paste into an issue on GitHub or a post on the
 Gramps forum, where each one is checked before it goes in. Turning **Help
 translate** off hides the **Translate** switch and keeps your suggestions.
 

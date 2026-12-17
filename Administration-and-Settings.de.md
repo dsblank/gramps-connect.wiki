@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 1f1c4ef84477 -->
+<!-- translated-from-sha: f69d42310cf1 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -115,11 +115,11 @@ nichts geändert. Unter **Sprache** in den Einstellungen listet eine Tabelle
 jeden Vorschlag mit dem englischen Text, der bisherigen Übersetzung, deiner
 Formulierung und dem Bildschirm auf, auf dem du ihn gespeichert hast,
 jeweils mit **Zurücksetzen**. Der Name des Bildschirms steht auch in der
-heruntergeladenen Datei, als Hinweis für alle, die sie lesen, wenn ein
+kopierten Text, als Hinweis für alle, die sie lesen, wenn ein
 englisches Wort an verschiedenen Stellen unterschiedlich übersetzt werden
-muss. **Meine Vorschläge herunterladen** unter **Sprache** in
-den Einstellungen speichert sie als kleine Datei, die du an ein
-GitHub-Issue oder einen Beitrag im Gramps-Forum anhängst; dort wird jeder
+muss. **Meine Vorschläge kopieren** unter **Sprache** in
+den Einstellungen legt sie als Text in die Zwischenablage, den du in ein
+GitHub-Issue oder einen Beitrag im Gramps-Forum einfügst; dort wird jeder
 Vorschlag geprüft, bevor er übernommen wird. Wenn du **Beim Übersetzen
 helfen** ausschaltest, verschwindet der Schalter **Übersetzen**, deine
 Vorschläge bleiben erhalten.
