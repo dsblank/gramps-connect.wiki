@@ -317,7 +317,8 @@ GRAMPSWEB_DEFAULT_FROM_EMAIL=you@gmail.com \
 Run from a terminal, `--browser` skips the native window on macOS/Windows
 and always opens in your default browser instead — the way Linux always
 opens it, just chosen rather than automatic. Handy if you'd rather use your own
-browser's devtools/extensions, or want to rule out the native webview when
+browser's devtools/extensions (a password manager such as KeePassXC, say),
+or want to rule out the native webview when
 something looks wrong:
 
 ```bash
