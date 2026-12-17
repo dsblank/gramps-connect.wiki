@@ -118,6 +118,10 @@ use a list comprehension instead.
 - `row()`, `html()` and `print()` can each be called as many times as you
   like, in any order. Everything shows up in the order you added it.
 
+Text your code writes, column titles included, appears exactly as you
+wrote it. Only the titles Gramps Connect makes up for you ("Person",
+"Date", "Column 1") are shown in the reader's language.
+
 ### Sorting a table
 
 People can sort a `row()` table by clicking a column title. Numbers sort
