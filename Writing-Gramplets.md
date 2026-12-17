@@ -515,7 +515,7 @@ one changes what's downloaded, so bump `version` too.
 | `id` | yes | Must match the folder name. |
 | `name` | yes | Shown as the entry's title in the Store. |
 | `description` | yes | Shown under the name in the Store. |
-| `version` | yes | Plain semver, e.g. `"1.0.0"` — bump it whenever `code.py` or the manifest changes, so installed copies can detect an update is available. |
+| `version` | yes | Plain semver, e.g. `"1.0.0"` — bump it whenever `gramplet.py`, a README or the manifest changes, so installed copies can detect an update is available. |
 | `author` | yes | Shown in the Store. |
 | `category` | yes | A short tag (`"example"`, `"detail"`, `"utility"`, `"chart"`, ...) used to group/filter entries. |
 | `views` | no | Which object-type views (`"person"`, `"family"`, ...) this Gramplet can be added to. Omit for "every type". |
@@ -534,5 +534,5 @@ npm --prefix app run build:gramplet-catalog
 ```
 
 This checks every entry (required fields present, `id` matches its folder,
-`version` looks like semver, `code.py` not empty, `kind` valid) and fails
+`version` looks like semver, `gramplet.py` not empty, `kind` valid) and fails
 loudly on the first problem rather than publishing a broken catalog.
