@@ -171,7 +171,7 @@ changed.
 
 ### Presenting a story
 
-**Present** plays a story full screen, one slide at a time. Use the
+**Present**, under the story's title, plays it full screen, one slide at a time. Use the
 arrow keys or swipe to move between slides. When the story has places,
 a map fills the background and moves to each slide's place. A place
 with only a point is shown with its region around it (Le Havre with
@@ -373,6 +373,42 @@ only in that browser.
 
 Escape doesn't close this page, so an Escape meant for a toolbar menu
 can't close the post by accident.
+
+### Downloading a post as a PDF
+
+Select a post in the Blog view and click **Download**, next to **View**, to
+save it as a PDF you can keep, print, or send to relatives who don't use
+Gramps Connect. The PDF has the title, author and date, the lead photo,
+the text with its formatting and pictures, and the other photos two to a
+row with their descriptions.
+
+Choose **A4** or **Letter** paper; the choice starts at whichever is usual
+where you are. The PDF is made in your browser (or the desktop app), so
+nothing is sent anywhere.
+
+### Sources in a downloaded post
+
+Links can't be clicked on paper, so the PDF writes out the sources
+instead. Each link in the text to a citation or a source gets a small
+number after it, and **Sources** at the end lists them in the order the
+post first mentions them, the way Gramps' reports print endnotes: each
+source once, with the citations of it lettered below (so a mark reads
+"1a"). Each one is written in the same format its own Citation panel
+uses. To have a fact's source written out, link the words to the
+citation when you write the post.
+
+A link to a web page stays clickable, with its address printed after it.
+A link to a person, place or other record is just its text.
+
+### Privacy when downloading a post
+
+If you can see data marked private, **Include data marked private** is
+offered, and is off to begin with. Off leaves out photos and citations
+marked private, and citations of a private source, and the dialog says
+how many it leaves out. A post that's itself marked private can only be
+downloaded with the switch on, since its text can't be left out. Text
+written into the post isn't changed, so check it doesn't mention anything
+you'd rather not share.
 
 ## Photos on a record
 

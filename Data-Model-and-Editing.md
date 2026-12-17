@@ -1157,8 +1157,11 @@ to close the viewer. Clicking the photo itself doesn't close it.
 
 Every Media item has a Download button, on the same row as View (and
 Map, for a map overlay). Files the browser can't show at all, such as a
-zip, get it too, as the only way to get the file. Output items keep their own Download button at the top of
-the pane, which then asks whether to keep the generated file.
+zip, get it too, as the only way to get the file. Output items have
+Download in the same place, beside View; after downloading it asks
+whether to keep the generated file. Stories and blog posts put their
+Download in that same row too, so it's always under the record's title,
+next to the button that shows the record.
 
 The full-screen photo viewer and file viewer also have a Download button
 in the top-right corner, beside the close button. It saves the file
