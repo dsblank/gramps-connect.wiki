@@ -79,26 +79,25 @@ keeps their own.
 If a word in your language reads wrong, or is still in English, you can
 fix it from inside the app. On the **General** tab, under **Language**,
 turn on **Help translate** (it needs a language other than English). A
-small bar appears at the bottom left of the window. Everything else keeps
-working as usual. To change a text, press **Pick text** in the bar and
-then click the text once: the pointer turns into a crosshair until you do,
-and **Esc** cancels. A panel opens for that text. No key combination is
-involved, so it works the same on a touch screen and can't clash with your
-browser's own shortcuts.
+**Translate** switch then appears in the status bar at the bottom of the
+window, on every screen.
 
-The panel shows the English original, where the current translation comes
-from (the app's own, Gramps', Gramps Web's, or none yet) and a box for
-your wording. **Save** uses it right away, so you can see it in place;
-**Reset** goes back to the earlier wording. Words that come from Gramps
-itself are fixed best in Gramps' own translations, which helps everyone;
-the panel links there, and you can still suggest a different wording for
-this app.
+While **Translate** is on, clicking any text opens a panel instead of
+doing what the text normally does; the pointer turns into a crosshair as a
+reminder, and **Esc** turns it off. Turn it off to use the app as usual,
+and on again for the next text. The panel shows the English original,
+where the current translation comes from (the app's own, Gramps', Gramps
+Web's, or none yet) and a box for your wording. **Save** uses it right
+away, so you can see it in place; **Reset** goes back to the earlier
+wording. Words that come from Gramps itself are fixed best in Gramps' own
+translations, which helps everyone; the panel links there, and you can
+still suggest a different wording for this app.
 
 Your suggestions stay in this browser, and nothing is added to your tree.
-**Download my suggestions** in the bar saves them as a small file to
-attach to an issue on GitHub or a post on the Gramps forum, where each one
-is checked before it goes in. **Turn off** in the bar, or the switch,
-hides the bar.
+**Download my suggestions**, under **Language** in the settings, saves
+them as a small file to attach to an issue on GitHub or a post on the
+Gramps forum, where each one is checked before it goes in. Turning **Help
+translate** off hides the **Translate** switch and keeps your suggestions.
 
 ### Colors and text
 

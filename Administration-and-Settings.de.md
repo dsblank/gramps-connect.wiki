@@ -1,4 +1,4 @@
-<!-- translated-from-sha: dd4b91d339e9 -->
+<!-- translated-from-sha: 40929f448a29 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -90,29 +90,30 @@ benutzt, behält seine eigenen Einstellungen.
 Wenn ein Wort in deiner Sprache falsch klingt oder noch auf Englisch
 dasteht, kannst du es direkt in der App verbessern. Schalte auf dem Tab
 **Allgemein** unter **Sprache** die Option **Beim Übersetzen helfen** ein
-(dafür ist eine andere Sprache als Englisch nötig). Unten links im Fenster
-erscheint eine kleine Leiste. Alles andere funktioniert wie gewohnt. Um
-einen Text zu ändern, drücke in der Leiste auf **Text auswählen** und
-klicke dann einmal auf den Text: Bis dahin ist der Zeiger ein Fadenkreuz,
-und **Esc** bricht ab. Für diesen Text öffnet sich ein Fenster. Es ist
-keine Tastenkombination beteiligt, daher geht es auf einem Touchscreen
-genauso und kollidiert nicht mit den Tastenkürzeln deines Browsers.
+(dafür ist eine andere Sprache als Englisch nötig). Danach erscheint auf
+jeder Seite in der Statusleiste unten im Fenster ein Schalter
+**Übersetzen**.
 
-Das Fenster zeigt das englische Original, woher die aktuelle Übersetzung
-stammt (aus der App, aus Gramps, aus Gramps Web oder noch keine) und ein
-Feld für deine Formulierung. **Speichern** verwendet sie sofort, sodass du
-sie an Ort und Stelle siehst; **Zurücksetzen** stellt die frühere
-Formulierung wieder her. Wörter, die aus Gramps selbst stammen, verbesserst
-du am besten in den Übersetzungen von Gramps, was allen hilft; das Fenster
-verlinkt dorthin, und du kannst trotzdem eine andere Formulierung für diese
-App vorschlagen.
+Solange **Übersetzen** eingeschaltet ist, öffnet ein Klick auf einen
+beliebigen Text ein Fenster, statt das zu tun, was der Text sonst tut; der
+Zeiger wird zur Erinnerung ein Fadenkreuz, und **Esc** schaltet es aus.
+Schalte es aus, um die App wie gewohnt zu benutzen, und für den nächsten
+Text wieder ein. Das Fenster zeigt das englische Original, woher die
+aktuelle Übersetzung stammt (aus der App, aus Gramps, aus Gramps Web oder
+noch keine) und ein Feld für deine Formulierung. **Speichern** verwendet
+sie sofort, sodass du sie an Ort und Stelle siehst; **Zurücksetzen**
+stellt die frühere Formulierung wieder her. Wörter, die aus Gramps selbst
+stammen, verbesserst du am besten in den Übersetzungen von Gramps, was
+allen hilft; das Fenster verlinkt dorthin, und du kannst trotzdem eine
+andere Formulierung für diese App vorschlagen.
 
 Deine Vorschläge bleiben in diesem Browser, und in deinem Stammbaum wird
-nichts geändert. **Meine Vorschläge herunterladen** in der Leiste speichert
-sie als kleine Datei, die du an ein GitHub-Issue oder einen Beitrag im
-Gramps-Forum anhängst; dort wird jeder Vorschlag geprüft, bevor er
-übernommen wird. **Ausschalten** in der Leiste oder der Schalter blendet die Leiste
-aus.
+nichts geändert. **Meine Vorschläge herunterladen** unter **Sprache** in
+den Einstellungen speichert sie als kleine Datei, die du an ein
+GitHub-Issue oder einen Beitrag im Gramps-Forum anhängst; dort wird jeder
+Vorschlag geprüft, bevor er übernommen wird. Wenn du **Beim Übersetzen
+helfen** ausschaltest, verschwindet der Schalter **Übersetzen**, deine
+Vorschläge bleiben erhalten.
 
 ### Farben und Text <a id="colors-and-text"></a>
 
