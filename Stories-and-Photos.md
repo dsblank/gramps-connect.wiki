@@ -39,7 +39,9 @@ Generating a story offers a couple of options first:
 
 ### What a generated story says
 
-Each slide starts with one sentence, which you can then rewrite. People
+Each slide starts with one sentence, which you can then rewrite. The
+sentences are written in English, whatever language the app is in, so
+rewrite them in your own words if you write in another. People
 are named the way you'd say them, given names first ("George V
 Windsor"), with no ID. A suffix such as "Jr" or "III" is kept, but a
 title that a GEDCOM import stored as a suffix ("King of England") is
