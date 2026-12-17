@@ -248,23 +248,6 @@ People with no dates at all are named under the title instead.
 The design follows José Luís Borges'
 [nuclear family timeline](https://revealinginformation.blogspot.com/p/nuclear-familys-timeline.html).
 
-### Partners in a family timeline bar
-
-Inside each child's bar (and each person's, when you compare people) a
-solid line marks each marriage, with the partner's name and their age at
-the wedding in parentheses, for example **Loma (20)**. A divorce is a dotted
-line labelled **div. Carl (40)**, and a partner's death a thin grey line
-labelled **† Loma (40)**, with the partner's age then. Divorces and deaths
-are shown only if they happened during that person's own life, and they
-count as events for the ages under the bar. When labels would run into
-each other, the later one moves up a row.
-
-Each child is drawn once, under the partner they were born to. A child
-who is also listed in a parent's later family, say with a step-parent,
-isn't repeated there. Gramps Connect picks the family where the child is
-a birth child of both partners, and if that doesn't settle it, the one
-that had begun by the time they were born.
-
 ### The relationship chart
 
 **Relationship to Home Person** says how the selected person is related to
