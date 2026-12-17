@@ -80,9 +80,11 @@ If a word in your language reads wrong, or is still in English, you can
 fix it from inside the app. On the **General** tab, under **Language**,
 turn on **Help translate** (it needs a language other than English). A
 small bar appears at the bottom left of the window. Everything else keeps
-working as usual. To change a text, hold **Alt** (**Option** on a Mac) and
-click it, or press **Pick text** in the bar and then click it once (the
-way on a touch screen). A panel opens for that text.
+working as usual. To change a text, press **Pick text** in the bar and
+then click the text once: the pointer turns into a crosshair until you do,
+and **Esc** cancels. A panel opens for that text. No key combination is
+involved, so it works the same on a touch screen and can't clash with your
+browser's own shortcuts.
 
 The panel shows the English original, where the current translation comes
 from (the app's own, Gramps', Gramps Web's, or none yet) and a box for
