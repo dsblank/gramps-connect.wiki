@@ -294,6 +294,49 @@ every run, the tree's Preferences are handed to Gramps as its own settings:
 Desktop Gramps reads the same settings from its own Preferences, so
 Gramplet code written this way behaves the same in both.
 
+## The Gramplet editor
+
+New Gramplet… on the Gramplets menu, **Create new View Gramplet** in a
+list's panel, and the pencil (✎) on an existing Gramplet all open the
+Gramplet editor.
+
+### Settings and Code
+
+The editor has two tabs. **Settings** holds the name, the kind (a
+Gramplet in its own window, or a View Gramplet under a list) and the
+description. A Gramplet also has its category and **Allow data
+changes** there. A View Gramplet has its **Views** and whether it
+re-runs when the selection or filter changes.
+
+**Code** holds the code itself, **Execute** and the result. A new
+Gramplet opens on Settings, so you can name it first, and an existing
+one opens on Code. If the name is already taken by another Gramplet,
+the Settings tab turns red and Save waits until you change it.
+
+### Trying it on records
+
+Above the code, three choices stand in for the list a Gramplet would
+normally run on, so you can try one that works on a selected record
+without saving it first:
+
+- **Run on list** picks the list, for example People or Families. A View
+  Gramplet offers only its own Views. A Gramplet in its own window can
+  also run with **No list**.
+- **Selected** picks the records selected on that list. Type to search
+  for more. The first one is what `get_selected()` gives the code, and
+  all of them are `get_selection()`.
+- **Filter** picks the filter applied to the list, from its saved
+  filters, built-in filters and Custom Rules. It's what `get_filter()`
+  gives the code.
+
+The editor starts on the list you opened it from when something is
+selected or filtered there. Otherwise it starts on People, with the
+person selected on the People list, your Home person, or else the first
+person. Every other list starts with its own selected record, or else
+its first one. Each list keeps what you picked on it while the editor
+is open. Once you've pressed **Execute**, changing any of the three
+runs the code again.
+
 ## Result tables
 
 Many Gramplets show their result as a table. These work the same in a
