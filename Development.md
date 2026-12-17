@@ -228,6 +228,14 @@ fails when a string has no translation, when the catalog holds one the
 app no longer uses, or when a translation's `{placeholders}` don't match
 the English, so a new string needs its German before it can be merged.
 
+Suggestions from the app's **Help translate** panel (see "Helping with a
+translation" in Administration and Settings) arrive as a file of English
+text and better wording. `node scripts/i18n-extract.mjs --merge FILE de`
+shows each change next to the wording it replaces and skips what can't go
+in: text the app no longer has, Gramps' own words, wording whose
+`{placeholders}` differ, and what is already current. Nothing is written
+until `--write` is added.
+
 Translated text mustn't be lowercased for display (`t(label).toLowerCase()`
 inside a sentence): German capitalises nouns. Use `lowerFirst()` from
 `i18n.ts`, which leaves German alone. `--lowercased` lists the places

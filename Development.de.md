@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 06942773d9ec -->
+<!-- translated-from-sha: 421cf13e8bd9 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Development) · [Español](Development.es) · [Français](Development.fr) · [Nederlands](Development.nl) · [简体中文](Development.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -247,6 +247,15 @@ jede Sprache in `COMPLETE_LANGUAGES` schlägt
 verwendet, oder wenn die `{Platzhalter}` einer Übersetzung nicht zum
 Englischen passen. Ein neuer Text braucht also sein Deutsch, bevor er
 gemergt werden kann.
+
+Vorschläge aus dem Bereich **Beim Übersetzen helfen** der App (siehe „Bei
+einer Übersetzung helfen“ in Verwaltung und Einstellungen) kommen als Datei
+mit englischem Text und besserer Formulierung. `node scripts/i18n-extract.mjs
+--merge DATEI de` zeigt jede Änderung neben der Formulierung, die sie
+ersetzt, und überspringt, was nicht übernommen werden kann: Text, den die
+App nicht mehr hat, Gramps' eigene Wörter, Formulierungen mit abweichenden
+`{Platzhaltern}` und was schon aktuell ist. Geschrieben wird erst mit
+`--write`.
 
 Übersetzter Text darf für die Anzeige nicht kleingeschrieben werden
 (`t(label).toLowerCase()` mitten in einem Satz): Im Deutschen werden

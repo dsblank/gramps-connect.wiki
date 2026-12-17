@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 0015f82c64da -->
+<!-- translated-from-sha: 840a8603996e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -84,6 +84,31 @@ Speichern.
 
 Das gilt nur für dich, in diesem Browser: Wer denselben Stammbaum
 benutzt, behält seine eigenen Einstellungen.
+
+### Bei einer Übersetzung helfen <a id="helping-with-a-translation"></a>
+
+Wenn ein Wort in deiner Sprache falsch klingt oder noch auf Englisch
+dasteht, kannst du es direkt in der App verbessern. Schalte auf dem Tab
+**Allgemein** unter **Sprache** die Option **Beim Übersetzen helfen** ein
+(dafür ist eine andere Sprache als Englisch nötig). Unten links im Fenster
+erscheint eine kleine Leiste, und ab dann öffnet ein Klick auf einen
+beliebigen Text ein Fenster, statt das zu tun, was der Text sonst tut.
+
+Das Fenster zeigt das englische Original, woher die aktuelle Übersetzung
+stammt (aus der App, aus Gramps, aus Gramps Web oder noch keine) und ein
+Feld für deine Formulierung. **Speichern** verwendet sie sofort, sodass du
+sie an Ort und Stelle siehst; **Zurücksetzen** stellt die frühere
+Formulierung wieder her. Wörter, die aus Gramps selbst stammen, verbesserst
+du am besten in den Übersetzungen von Gramps, was allen hilft; das Fenster
+verlinkt dorthin, und du kannst trotzdem eine andere Formulierung für diese
+App vorschlagen.
+
+Deine Vorschläge bleiben in diesem Browser, und in deinem Stammbaum wird
+nichts geändert. **Meine Vorschläge herunterladen** in der Leiste speichert
+sie als kleine Datei, die du an ein GitHub-Issue oder einen Beitrag im
+Gramps-Forum anhängst; dort wird jeder Vorschlag geprüft, bevor er
+übernommen wird. **Ausschalten** in der Leiste oder der Schalter stellt das
+Klicken wieder auf normal.
 
 ### Farben und Text <a id="colors-and-text"></a>
 

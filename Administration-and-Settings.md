@@ -74,6 +74,29 @@ away, with no Save.
 These are just for you, in this browser: someone else using the same tree
 keeps their own.
 
+### Helping with a translation
+
+If a word in your language reads wrong, or is still in English, you can
+fix it from inside the app. On the **General** tab, under **Language**,
+turn on **Help translate** (it needs a language other than English). A
+small bar appears at the bottom left of the window, and from then on
+clicking any text opens a panel instead of doing what the text normally
+does.
+
+The panel shows the English original, where the current translation comes
+from (the app's own, Gramps', Gramps Web's, or none yet) and a box for
+your wording. **Save** uses it right away, so you can see it in place;
+**Reset** goes back to the earlier wording. Words that come from Gramps
+itself are fixed best in Gramps' own translations, which helps everyone;
+the panel links there, and you can still suggest a different wording for
+this app.
+
+Your suggestions stay in this browser, and nothing is added to your tree.
+**Download my suggestions** in the bar saves them as a small file to
+attach to an issue on GitHub or a post on the Gramps forum, where each one
+is checked before it goes in. **Turn off** in the bar, or the switch,
+puts clicking back to normal.
+
 ### Colors and text
 
 Gramps Connect uses one set of colors, the same in the app, its stories,
