@@ -252,7 +252,7 @@ oder ein Geburtsereignis ohne Datum, ist das Ergebnis leer statt falsch.
 `Date('...')` versteht gewöhnlichen Datumstext, also findet
 `birth.date.sortval >= Date('Jan 1, 1968')` alle, die an diesem Tag oder
 später geboren sind. Gut zu wissen: `sortval` ist immer ein einzelner
-Zeitpunkt, ohne Zusatz wie „etwa“, „vor“ oder „geschätzt“. Ein als „vor
+Zeitpunkt, ohne Zusatz wie „um“, „vor“ oder „geschätzt“. Ein als „vor
 1968“ eingegebenes Geburtsdatum hat *dasselbe* `sortval` wie einfach „1.
 Januar 1968“, ein Vergleich mit `>=` würde diese Person also als am
 Stichtag oder später geboren zählen, obwohl „vor“ das Gegenteil bedeutet.

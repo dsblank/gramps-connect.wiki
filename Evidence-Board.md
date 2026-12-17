@@ -348,7 +348,7 @@ sees them. They never go into the tree, and yarn can't be tied to them.
 A note can point to the cards it's about, such as "Signatures don't seem
 to match?" next to two signed documents. Drag from the tape at the top of
 the note to a card, and a pencilled dashed line joins them. Do it again
-for each card. Or pick the cards in the note's **About** list in the
+for each card. Or pick the cards in the note's **About these cards** list in the
 sidebar, which is also where you take one off.
 
 The lines are only marks on the board, not connections in the tree, so

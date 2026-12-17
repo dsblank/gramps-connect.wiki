@@ -324,7 +324,7 @@ eigene Einstellungen an Gramps übergeben:
 - **Orte**: ob Orte aus ihrer Hierarchie geschrieben werden und welches
   Ortsformat, sodass die Ortsanzeige von Gramps
   (`gramps.gen.display.place.displayer`) zu den Ortstiteln der App passt.
-- **Daten**: wie weit ein „etwa“-Datum reicht
+- **Daten**: wie weit ein „um“-Datum reicht
   (`config.get("behavior.date-about-range")`). Das gewählte Datumsformat
   lässt sich als `config.get("preferences.date-format")` lesen, aber die
   eigene Datumsanzeige von Gramps gibt es in Gramplets noch nicht.
