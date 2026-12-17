@@ -107,6 +107,13 @@ them as a small file to attach to an issue on GitHub or a post on the
 Gramps forum, where each one is checked before it goes in. Turning **Help
 translate** off hides the **Translate** switch and keeps your suggestions.
 
+A new version of Gramps Connect looks after your list. A suggestion that
+the official translation now says exactly is removed, since it has been
+taken in. One whose official wording has changed since you saved it stays,
+with a note in the table giving the new wording, so you can decide whether
+to keep yours or press **Reset**. The same goes for a text that has lost its
+translation, which usually means the English was reworded.
+
 ### Colors and text
 
 Gramps Connect uses one set of colors, the same in the app, its stories,

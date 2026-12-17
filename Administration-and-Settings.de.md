@@ -1,4 +1,4 @@
-<!-- translated-from-sha: e3a9475b75be -->
+<!-- translated-from-sha: 1f1c4ef84477 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -123,6 +123,15 @@ GitHub-Issue oder einen Beitrag im Gramps-Forum anhängst; dort wird jeder
 Vorschlag geprüft, bevor er übernommen wird. Wenn du **Beim Übersetzen
 helfen** ausschaltest, verschwindet der Schalter **Übersetzen**, deine
 Vorschläge bleiben erhalten.
+
+Eine neue Version von Gramps Connect kümmert sich um deine Liste. Ein
+Vorschlag, den die offizielle Übersetzung jetzt genau so sagt, wird
+entfernt, da er übernommen wurde. Einer, dessen offizielle Formulierung
+sich seit dem Speichern geändert hat, bleibt mit einem Hinweis in der
+Tabelle stehen, der die neue Formulierung nennt, sodass du entscheiden
+kannst, ob du deine behältst oder **Zurücksetzen** drückst. Dasselbe gilt
+für einen Text, der seine Übersetzung verloren hat, was meist bedeutet,
+dass der englische Text umformuliert wurde.
 
 ### Farben und Text <a id="colors-and-text"></a>
 
