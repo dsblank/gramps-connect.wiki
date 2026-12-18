@@ -107,6 +107,14 @@ the clipboard as text to paste into an issue on GitHub or a post on the
 Gramps forum, where each one is checked before it goes in. Turning **Help
 translate** off hides the **Translate** switch and keeps your suggestions.
 
+A Gramplet's name and description can be translated the same way: click
+them while **Translate** is on. They aren't part of the app's own text
+(they belong to the Gramplet Store entry), so your wording shows in the
+Store and on the Gramplet, and when your suggestions are checked, it goes
+into that entry, where every user gets it. A translation the entry already
+has wins over a suggestion, and a Gramplet you renamed yourself keeps your
+name.
+
 A new version of Gramps Connect looks after your list. A suggestion that
 the official translation now says exactly is removed, since it has been
 taken in. One whose official wording has changed since you saved it stays,
