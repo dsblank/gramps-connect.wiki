@@ -346,14 +346,14 @@ The photo itself is never changed.
 ### Putting a map in a post
 
 To show where something happened, click **Map** in the editor's toolbar
-and pick a place. A picture of the map around that place, with its pin
+and pick a place; only places with coordinates are listed. A picture of the map around that place, with its pin
 and name, is added to the text. It shows in the post, where clicking it
 opens the place in Maps, and in the PDF.
 
 The post only remembers which place, so if the place's coordinates are
 corrected, every post with that map follows. The map is zoomed for the
-kind of place it is, closer for a house than for a country. A place with
-no coordinates, or one that has been deleted, shows no map. In the PDF, a
+kind of place it is, closer for a house than for a country. A place that has
+been deleted, or whose coordinates were removed later, shows no map. In the PDF, a
 place marked private is left out unless you choose to include private data.
 
 Overlays aren't drawn on these maps yet.
