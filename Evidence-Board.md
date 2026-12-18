@@ -91,7 +91,7 @@ closed tab or a crash doesn't lose it.
 
 **Add…** searches the whole tree. Pick a person, event, place, source or
 any other record to pin its card on the board. The same dialog can create
-a new record (**New person**, **New event**, ...), which goes on the board
+a new record (**New Person**, **New Event**, ...), which goes on the board
 as a draft until you save.
 
 **Add…** uses the tree's search index. If the index hasn't been built yet,

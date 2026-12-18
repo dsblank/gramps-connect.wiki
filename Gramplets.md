@@ -283,7 +283,7 @@ A Gramplet that uses Gramps' own code shows names and places, and
 decides who may still be living, the way the rest of the app does. Before
 every run, the tree's Preferences are handed to Gramps as its own settings:
 
-- **Living people**: the living age limit, which Gramps code reads as
+- **Living People**: the living age limit, which Gramps code reads as
   `config.get("behavior.max-age-prob-alive")`.
 - **Names**: the name format, so Gramps' name displayer
   (`gramps.gen.display.name.displayer`) writes names the same way. The

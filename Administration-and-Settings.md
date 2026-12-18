@@ -206,7 +206,7 @@ read-only, and each tab says so.
 ### One tab per part
 
 Down the left side of the tree's tab is a tab for each part: **Dates**,
-**Names**, **Places**, **Citations**, **Living people** and **New
+**Names**, **Places**, **Citations**, **Living People** and **New
 records**, then **Import** for those who can change the settings. Naming
 the tab after the tree makes it clear which tree you're changing, and
 keeps these settings apart from your own on **General**, which has no
@@ -431,7 +431,7 @@ and only an ID that's already taken is renumbered.
 
 ### Living age limit
 
-Under **Living people**, the **Living age limit** (110 by default, as in
+Under **Living People**, the **Living age limit** (110 by default, as in
 Gramps) is how long after their birth someone with no death recorded
 still counts as living. The Home page's anniversaries use it for **Only
 living**. It's the same setting as Gramps desktop's "Maximum age probably

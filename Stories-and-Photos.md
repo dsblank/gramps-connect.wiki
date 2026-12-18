@@ -449,7 +449,7 @@ there for anyone who can change the tree.
 With it on, the button turns yellow and dragging draws a box instead of
 moving the photo. You can still zoom in first to reach a small face. Draw a
 box around someone's face, and **Who is this?** opens under it. Type a name
-to find them in the tree, or choose **New person** to add someone who isn't
+to find them in the tree, or choose **New Person** to add someone who isn't
 in it yet; their first name and surname are filled in from what you typed,
 and you can change them before adding.
 

@@ -820,7 +820,7 @@ edit and remove. Each one has a name, a language (such as `en`, `fr` or
 older name and the era it was used. Each name sits in its own box with
 its language and date, so it's clear which date goes with which name. The
 detail pane lists them under
-**Also known as**, and they're kept for search.
+**Also Known As**, and they're kept for search.
 
 Merging places and Wikidata's **Replace the name** add alternate names
 for you: a merge keeps the merged-away place's names, and a replaced name

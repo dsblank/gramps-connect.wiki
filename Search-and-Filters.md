@@ -927,7 +927,7 @@ name is cut short; hold the pointer over it to read it all.
 When the People list is filtered by a single rule that says who it shows,
 **Filter by relatives ▾** has a second section that starts from those
 people instead of the ones selected. That rule can be **Bookmarked**,
-**Home person** or one of the relationship rules. With the list filtered
+**Home Person** or one of the relationship rules. With the list filtered
 by Bookmarked, the section is "Relatives of bookmarked people:"; with it
 filtered by Ancestors of the home person, "Relatives of ancestors of the
 home person:".
@@ -1153,7 +1153,7 @@ type:
 - **Bookmarked**, on every list, matches the records starred as
   [bookmarks](#bookmarks). The bookmarks are the tree's shared ones, so it
   finds the same records for everyone.
-- **Home person**, on People, matches your [home person](#the-home-person).
+- **Home Person**, on People, matches your [home person](#the-home-person).
   It's greyed out until you've set one. The desktop app's version of this
   rule uses the database's default person instead, which can be someone
   else.
@@ -1336,7 +1336,7 @@ specific person already chosen.
 ### Changing or clearing the home person
 
 On the Home page, the pencil next to your home person's name picks someone
-else. The same dialog has **No home person**, which clears it, leaving the
+else. The same dialog has **No Home Person**, which clears it, leaving the
 Home page, the charts and the People list as they are for someone who
 never set one.
 
@@ -1351,7 +1351,7 @@ tree (see [Linking a user to a person](Administration-and-Settings#linking-a-use
 That person is then your home person on every computer and browser you
 sign in from, without your setting anything.
 
-You can still pick someone else, or choose **No home person**; that choice
+You can still pick someone else, or choose **No Home Person**; that choice
 applies in that browser only. When it differs from the person linked to
 your account, the same dialog has **Back to me**, which goes back to that
 person.
