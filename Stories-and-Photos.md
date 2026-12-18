@@ -282,38 +282,39 @@ yourself. Write the credit the way the photo's licence asks: for example
 "Jane Smith · CC BY-SA 4.0 · Wikimedia Commons" for a freely licensed
 photo, or "© Jane Smith" for one you have permission to use.
 
-## Reports and the family blog
+## Articles and the family blog
 
-Write your own reports, with a title, author, a formatted body and photos,
-and download them as PDFs. A report you want the family to see can also be
+Write your own articles, with a title, author, a formatted body and photos,
+and download them as PDFs. An article you want the family to see can also be
 shown in the blog.
 
-The **Reports** view in the sidebar lists every report, newest first. Click
+The **Articles** view in the sidebar lists every article, newest first. Click
 View to see one full-screen. A checkmark in the **In the blog** column
 marks the ones shown in the blog, and only those show up in the Blog
 section on Home.
 
-Under the hood, a report is an ordinary Source tagged "Report" with its
+Under the hood, an article is an ordinary Source tagged "Article" with its
 body as an attached Note, so it's searchable and editable like any other
 record. One shown in the blog is also tagged "Blog". Posts written before
-there were reports have only that tag, and show up in the same list.
+there were articles have only that tag, and show up in the same list, as do
+any tagged "Report" while articles were called reports.
 
-### Showing a report in the blog
+### Showing an article in the blog
 
 At the top of the writing page is a **Show in the blog** box. Tick it to
-make the report a blog post, and clear it to take it back out of the blog
+make the article a blog post, and clear it to take it back out of the blog
 without deleting anything. The same box is there when you edit.
 
-### Reports in the Sources list
+### Articles in the Sources list
 
-A source tagged "Report" or "Blog" is a report wherever you meet it, not
-only in the Reports list. In the Sources list, or after following a link
+A source tagged "Article" or "Blog" is an article wherever you meet it, not
+only in the Articles list. In the Sources list, or after following a link
 to it, its details have the same **View**, **Download** and **Edit**
-buttons, and **Edit** opens the report editor.
+buttons, and **Edit** opens the article editor.
 
 The standard Source editor is still there as **Edit as a source** at the
-top, for the fields a report doesn't use, like publication details and
-repositories. Reports has it too.
+top, for the fields an article doesn't use, like publication details and
+repositories. Articles has it too.
 
 ### A post's details
 
@@ -323,7 +324,7 @@ notes. Click the note's ID to open it in the Notes list.
 
 ### Writing a post
 
-**New report** in the Reports view opens a full-screen page made for
+**New article** in the Articles view opens a full-screen page made for
 writing a whole story: a large title, the author, the post's photos, and
 a wide writing area. The text is written with the same editor as any
 note, so it can have bold, italics, highlights, colored text, links to
@@ -392,7 +393,7 @@ switch at the top shows one at a time instead.
 
 ### Editing a post
 
-Select a report in the Reports view and click **Edit**, next to **View**. The
+Select an article in the Articles view and click **Edit**, next to **View**. The
 post opens in the same full-screen page used for writing it, with its
 title, author, photos and text as they are now. **Save** puts your
 changes back into the same post; a photo you keep stays as it was,
@@ -405,7 +406,7 @@ to someone who's allowed to edit the tree.
 ### Drafts of a post
 
 What you write is kept in your browser as you go, so **Close**, a reload
-or a closed tab doesn't lose it: the next **New report** picks up
+or a closed tab doesn't lose it: the next **New article** picks up
 where you left off. The draft is cleared when you **Save**, or when
 you choose **Discard**. It's kept separately for each tree and user, and
 only in that browser.
@@ -415,7 +416,7 @@ can't close the post by accident.
 
 ### Downloading a post as a PDF
 
-Select a report in the Reports view and click **Download**, next to **View**, to
+Select an article in the Articles view and click **Download**, next to **View**, to
 save it as a PDF you can keep, print, or send to relatives who don't use
 Gramps Connect. While reading a post full screen, the download arrow at
 the top right, beside the close button, does the same. The PDF has the title, author and date, the lead photo,

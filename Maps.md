@@ -189,7 +189,7 @@ sits well off to one side of it makes the picture zoom out a little more.
 
 This applies to the same small maps wherever they appear: the side panel,
 the Places hierarchy's tiles, Places in time, the Evidence Board, and the
-map in a blog post or report. A picture is drawn once per visit, so after
+map in a blog post or article. A picture is drawn once per visit, so after
 changing an overlay, reload to see the new picture.
 
 ## A map of the places inside a place
