@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 5134fdf1335f -->
+<!-- translated-from-sha: 15c46cda18b8 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Development) · [Español](Development.es) · [Français](Development.fr) · [Nederlands](Development.nl) · [简体中文](Development.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -185,33 +185,44 @@ Sprachwechsel im Arbeitsspeicher gehalten. Spätere Quellen haben Vorrang:
 
 - **Die eigenen Texte von gramps-web und die Texte von Gramps-Add-ons**:
   als statische Dateien `app/public/lang/{locale}.json` angelegt (in Git
-  versioniert, damit die App ohne Weblate-Anbindung funktioniert) von
-  `scripts/bootstrap-translations.py`, das `../gramps-web/lang/` und
-  `../addons-source/*/po/*-local.po` liest, also Checkouts neben diesem
-  Repository, keinen Netzwerkaufruf. Führe es aus
-  (`python3 scripts/bootstrap-translations.py`, braucht
-  `pip install polib`), wenn diese Checkouts aktualisiert wurden und du den
-  statischen Bestand auffrischen willst. Es hängt an keinem Build-Schritt,
-  läuft also nie von selbst. Es kann gefahrlos erneut laufen: Ohne
-  `--force` überspringt es jede vorhandene `.json` einer Sprache, und auch
-  mit `--force` überschreibt es nur diese Dateien der obersten Ebene. Keine
-  Netzwerkaufrufe, keine Git-Operationen, und jedes schlechte Ergebnis ist
-  mit einem `git checkout` rückgängig gemacht.
+  versioniert, damit die App ohne Netzwerkverbindung funktioniert) von
+  `scripts/bootstrap-translations.py`. Es lädt die Komponente Gramps Web von
+  [Weblate](https://hosted.weblate.org/projects/gramps-project/) herunter
+  (die schreibgeschützte API ist öffentlich; ein Zip pro Komponente, ein
+  Lauf kostet also zwei der 100 Anfragen pro Tag, die ein anonymer Client
+  hat) und ergänzt die Texte jedes Add-ons aus
+  `../addons-source/*/po/*-local.po`, wenn dieser Checkout vorhanden ist.
+  Führe es aus (`python3 scripts/bootstrap-translations.py --force`, braucht
+  `pip install polib`), wann immer du den statischen Bestand auffrischen
+  willst; es hängt an keinem Build-Schritt. Mit `--cache DIR` bleiben die
+  Downloads erhalten, ein zweiter Lauf fragt Weblate also nicht erneut. Es
+  überschreibt nur Dateien unter `app/public/lang/`, und jedes schlechte
+  Ergebnis ist mit einem `git checkout` rückgängig gemacht.
 - **Die eigenen Texte von Gramps Connect**:
   `app/public/lang/app/{locale}.json`, für diese App geschrieben. Alles,
   was sie sagt und kein Gramps-Vokabular ist (Sätze, Schaltflächen,
   Hilfetexte, die Begriffe der Beweistafel). Bisher ist nur Deutsch
   (`de.json`) vollständig.
-- **Das Vokabular von Gramps Desktop**: *live* übersetzt, pro Anfrage,
-  indem die tatsächlich verwendeten Texte per POST an den vorhandenen
-  Endpunkt `GET/POST /api/translations/<lang>` von `gramps-web-api`
-  geschickt werden, der sie durch den gettext-Katalog des installierten
-  `gramps`-Pakets laufen lässt. Keine statische Kopie, die aktuell gehalten
-  werden müsste; immer so frisch wie die `gramps`-Version auf dem Server.
-  Welche Texte angefragt werden, steht in `desktopStrings` in `i18n.ts`:
-  eine von Hand gepflegte Liste plus alle Namen von Gramps-Typen
-  (Ereignistypen, Rollen, …). Trage dort einen Text ein, wenn er echtes
-  Gramps-Vokabular ist und nichts Eigenes von gramps-connect.
+- **Das Vokabular von Gramps Desktop**: die Wörter, die die App mit Gramps
+  gemeinsam hat (`desktopStrings` in `i18n.ts`: eine von Hand gepflegte
+  Liste plus alle Namen von Gramps-Typen). Trage dort einen Text ein, wenn
+  er echtes Gramps-Vokabular ist und nichts Eigenes von gramps-connect,
+  geschrieben genau wie Gramps ihn schreibt
+  (`node scripts/i18n-extract.mjs --where de "Home Person"` zeigt die
+  Übereinstimmung). Zwei Quellen, die neuere gewinnt:
+  - `app/public/lang/gramps/{locale}.json`, vom selben Bootstrap-Skript aus
+    dem neuesten Gramps-Katalog auf Weblate geschrieben (nur die Wörter der
+    Liste, jede Datei ist also klein); und
+  - *live*, indem die Liste per POST an den Endpunkt
+    `GET/POST /api/translations/<lang>` von `gramps-web-api` geschickt wird,
+    der sie durch den Katalog des installierten `gramps`-Pakets laufen
+    lässt. So kommt auch ein Wort, das der neueste Katalog noch nicht hat,
+    von dem `gramps`, das der Server hat.
+
+  Gramps führt einige Wörter (die Kalendernamen, „Bookmarks“) nur unter
+  einem gettext-Kontext, den ein einfaches Nachschlagen verfehlt. Trage sie
+  in `desktopContexts` ein, dann fragt die App nach `Kontext␄Text` (das
+  Trennzeichen ist `\x04`), was der Endpunkt unverändert findet.
 
 ### Übersetzbaren Text schreiben <a id="writing-translatable-text"></a>
 
@@ -230,6 +241,37 @@ markiert. Das gibt sein Argument unverändert zurück, wie `N_()` bei
 gettext. Beschreibungen, die im Änderungsverlauf des Stammbaums gespeichert
 werden, bleiben Englisch, da alle, die den Verlauf lesen, denselben Text
 sehen.
+
+### Wenn ein Wort zwei Bedeutungen hat <a id="when-one-word-means-two-things"></a>
+
+Die Kataloge sind nach dem englischen Text geordnet, derselbe englische Text
+kann also nicht zwei Übersetzungen haben. Hat ein Wort anderswo eine andere
+Bedeutung, gib der anderen Bedeutung einen Kontext, wie Gramps es mit
+`msgctxt` von gettext tut: `tx("source code", "Code")` statt `t("Code")`.
+Sein Katalogeintrag ist `Kontext<EOT>Text` (das Zeichen `\u0004` dazwischen,
+so speichert ein kompilierter gettext-Katalog es, weshalb es in den
+JSON-Dateien als `\u0004` erscheint). Ohne Übersetzung für diese Bedeutung
+nimmt `tx()` die des einfachen Textes, aber nie die eines Gramps-Wortes,
+denn Gramps' Übersetzung gilt für Gramps' Bedeutung.
+
+Zwei Regeln halten das einfach:
+
+- **Das einfache Wort behält Gramps' Bedeutung.** Steht das Wort in
+  `desktopStrings`, bekommt die andere Bedeutung der App den Kontext, nicht
+  umgekehrt. `Code` ist Gramps' Ortscode im Orts-Editor, und
+  `tx("source code", "Code")` ist der Code eines Gramplets.
+- **Hat Gramps für die Bedeutung einen Kontext, nimm seinen.** Das
+  Papierformat „Letter“ ist `tx("paper size", "Letter")`, in
+  `desktopStrings` als `"paper size\u0004Letter"` aufgeführt, damit Gramps'
+  eigene Übersetzung mitkommt. Ein einfaches Wort, das Gramps nur unter
+  einem Kontext führt (`Bookmarks`, die Kalendernamen, `To Do`), steht
+  stattdessen in `desktopContexts`.
+
+`scripts/i18n-extract.mjs` findet `tx()`-Aufrufe mit Literalen als
+Argumenten, der Katalogtest deckt sie also ebenfalls ab. **Übersetzen
+helfen** listet jede Bedeutung einzeln auf, mit ihrem Kontext unter dem
+Englischen, und die kopierte Datei hat einen Eintrag pro Text mit einem
+optionalen `context`.
 
 ### Prüfen, ob eine Sprache vollständig ist <a id="checking-a-language-is-complete"></a>
 
