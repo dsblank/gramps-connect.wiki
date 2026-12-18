@@ -172,29 +172,40 @@ cached in-memory until the next language switch. Later sources win:
 
 - **gramps-web's own UI strings, and Gramps addons' strings** — bootstrapped
   as static `app/public/lang/{locale}.json` files (tracked in git, so the
-  app works without anyone needing a Weblate connection) by
-  `scripts/bootstrap-translations.py`, which reads `../gramps-web/lang/`
-  and `../addons-source/*/po/*-local.po` — sibling checkouts of this repo,
-  not a network call. Run it (`python3 scripts/bootstrap-translations.py`,
-  needs `pip install polib`) whenever those sibling checkouts get updated
-  and you want the static corpus refreshed; it's not wired into any build
-  step, so nothing runs it automatically. Safe to re-run: without `--force`
-  it skips any locale `.json` that already exists, and even with `--force`
-  it only ever overwrites those top-level files — no network calls, no git
-  operations, and any bad result is a `git checkout` away from undone.
+  app works without a network connection) by
+  `scripts/bootstrap-translations.py`. It downloads the Gramps Web
+  component from [Weblate](https://hosted.weblate.org/projects/gramps-project/)
+  (its read-only API is public; one zip per component, so a run costs two
+  requests of the 100 a day an anonymous client gets) and adds each addon's
+  strings from `../addons-source/*/po/*-local.po` when that checkout is
+  there. Run it (`python3 scripts/bootstrap-translations.py --force`, needs
+  `pip install polib`) whenever you want the static corpus refreshed; it's
+  not wired into any build step. `--cache DIR` keeps the downloads so a
+  second run doesn't ask Weblate again. It only ever overwrites files under
+  `app/public/lang/`, and any bad result is a `git checkout` away from
+  undone.
 - **Gramps Connect's own strings** — `app/public/lang/app/{locale}.json`,
   written for this app: everything it says that isn't Gramps vocabulary
   (sentences, buttons, help text, Evidence Board words). Only German
   (`de.json`) is complete so far.
-- **The Gramps desktop vocabulary** — translated *live*, per request, by
-  POSTing the strings actually in use to `gramps-web-api`'s existing
-  `GET/POST /api/translations/<lang>` endpoint, which runs them through
-  the installed `gramps` package's own gettext catalog. No static copy to
-  keep in sync; always as fresh as whatever `gramps` version the server
-  has installed. Which strings to request is `i18n.ts`'s `desktopStrings`:
-  a hand-kept list plus every Gramps type name (event types, roles, ...).
-  Add a string there when it's real Gramps vocabulary rather than
-  something gramps-connect-specific.
+- **The Gramps desktop vocabulary** — the words the app shares with Gramps
+  (`i18n.ts`'s `desktopStrings`: a hand-kept list plus every Gramps type
+  name). Add a string there when it's real Gramps vocabulary rather than
+  something gramps-connect-specific, spelled exactly as Gramps spells it
+  (`node scripts/i18n-extract.mjs --where de "Home Person"` shows the
+  match). Two sources, the newer winning:
+  - `app/public/lang/gramps/{locale}.json`, written by the same bootstrap
+    script from Gramps' latest catalog on Weblate (only the words in the
+    list, so each file is small); and
+  - *live*, by POSTing the list to `gramps-web-api`'s
+    `GET/POST /api/translations/<lang>` endpoint, which runs it through the
+    installed `gramps` package's catalog, so a word the latest catalog
+    doesn't have yet still comes from whatever `gramps` the server has.
+
+  Gramps keeps a few words (the calendar names, "Bookmarks") only under a
+  gettext context, which a plain lookup misses. List them in
+  `desktopContexts` and the app asks for `context␄text` (the separator is
+  `\x04`), which the endpoint finds as it is.
 
 ### Writing translatable text
 
