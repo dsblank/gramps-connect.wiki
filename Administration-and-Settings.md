@@ -80,7 +80,8 @@ If a word in your language reads wrong, or is still in English, you can
 fix it from inside the app. On the **General** tab, under **Language**,
 turn on **Help translate** (it needs a language other than English). A
 **Translate** switch then appears in the status bar at the bottom of the
-window, on every screen.
+window, on every screen. While a dialog is open, the same switch floats above
+it, so you can translate the dialog's own texts too.
 
 While **Translate** is on, clicking any text opens a panel instead of
 doing what the text normally does; the pointer turns into a crosshair as a
