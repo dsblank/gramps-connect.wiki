@@ -107,6 +107,11 @@ the clipboard as text to paste into an issue on GitHub or a post on the
 Gramps forum, where each one is checked before it goes in. Turning **Help
 translate** off hides the **Translate** switch and keeps your suggestions.
 
+When one English word means different things in different places, the
+panel lists each meaning separately, with a short label under the English
+saying which, so each can have its own wording. **Copy my suggestions**
+includes the language, the label and the screen you were on with each one.
+
 A Gramplet's name and description can be translated the same way: click
 them while **Translate** is on. They aren't part of the app's own text
 (they belong to the Gramplet Store entry), so your wording shows in the

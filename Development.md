@@ -224,6 +224,35 @@ unchanged, as gettext's `N_()` does. Descriptions stored in the tree's
 change history stay English, since everyone who reads the history sees
 the same text.
 
+### When one word means two things
+
+The catalogs are keyed by the English text, so the same English can't have
+two translations. Where a word means something else somewhere else, give
+the other meaning a context, as Gramps does with gettext's `msgctxt`:
+`tx("source code", "Code")` instead of `t("Code")`. Its catalog entry is
+`context<EOT>text` (the character `\u0004` between them, which is how a
+compiled gettext catalog stores it, so it shows as `\u0004` in the JSON
+files). With no wording for that meaning, `tx()` uses the plain text's, but
+never a Gramps word's, since Gramps' wording is for Gramps' meaning.
+
+Two rules keep this simple:
+
+- **The plain word keeps Gramps' meaning.** If the word is in
+  `desktopStrings`, the app's other meaning gets the context, not the other
+  way round. `Code` is Gramps' place code in the Place editor, and
+  `tx("source code", "Code")` is a Gramplet's code.
+- **Where Gramps has a context for the meaning, use its context.** The
+  paper size "Letter" is `tx("paper size", "Letter")`, listed in
+  `desktopStrings` as `"paper size\u0004Letter"`, so Gramps' own wording
+  comes with it. A plain word Gramps keeps only under a context
+  (`Bookmarks`, the calendar names, `To Do`) goes in `desktopContexts`
+  instead.
+
+`scripts/i18n-extract.mjs` finds `tx()` calls with literal arguments, so the
+catalog test covers them too. **Help translate** lists each meaning
+separately, with its context under the English, and its copied file has one
+entry per text with an optional `context`.
+
 ### Checking a language is complete
 
 `node scripts/i18n-extract.mjs` lists every string the app shows, found
