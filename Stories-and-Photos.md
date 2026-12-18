@@ -364,13 +364,21 @@ zoomed to fit them (see [Maps](Maps#pictures-of-a-place-with-overlays)).
 When a post links to citations or sources, its PDF numbers them in the
 text (1a, 2b…) and lists them under a **Sources** heading at the end.
 To put that list somewhere else, such as before a closing paragraph or
-ahead of the photos, click the **[1]** button in the editor's toolbar.
+ahead of the photos, click the **Bibliography** button in the editor's toolbar.
 It adds a line reading `{{bibliography}}`, and the list is written there
 instead of at the end. Move or delete the line like any other.
 
 While reading the post on screen, that line shows as a note that the
 sources are listed in the PDF. A post with no such line keeps its list
 at the end.
+
+### Writing with a live preview
+
+On a wide window, the writing page is split in two: the writing on the
+left and the post as it will read on the right, updating as you type. It
+shows the lead photo, pictures and their crops, the map, and where the
+sources will go. On a narrower window, the **Write** and **Preview**
+switch at the top shows one at a time instead.
 
 ### Editing a post
 
@@ -388,7 +396,7 @@ to someone who's allowed to edit the tree.
 
 What you write is kept in your browser as you go, so **Close**, a reload
 or a closed tab doesn't lose it: the next **New blog post** picks up
-where you left off. The draft is cleared when you **Publish**, or when
+where you left off. The draft is cleared when you **Save**, or when
 you choose **Discard**. It's kept separately for each tree and user, and
 only in that browser.
 
