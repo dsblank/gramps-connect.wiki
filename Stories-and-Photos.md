@@ -329,13 +329,19 @@ the editor's image button instead.
 
 A picture placed in the text doesn't have to be the whole photo. To show
 just a detail, such as one line of a census page or one face in a group,
-click the picture in the editor and choose **Crop**. Drag on the photo to
-choose the part you want, then save. That part is shown enlarged in the
-text, in the post, and in its PDF. **Change crop** adjusts it later, and
-clearing the box shows the whole picture again.
+click the picture in the editor and choose **Crop**. The list shows the
+boxes already drawn on that photo, on the people, citations and other
+records that use it, each with a small preview. Choose one and the text
+shows that part, enlarged, in the post and in its PDF.
 
-The photo itself is never changed, and the same photo can be placed more
-than once with a different part each time.
+The note doesn't keep a copy of the box, only which record it comes from.
+Change the box where it's drawn, in that record's Media section, and every
+post using it shows the new part. If that box or record is later removed,
+the whole picture is shown instead. To make a new box, draw it in the
+Media section of the record it belongs to, then choose it here. **Show the
+whole picture** in the same list undoes the crop.
+
+The photo itself is never changed.
 
 ### Editing a post
 
