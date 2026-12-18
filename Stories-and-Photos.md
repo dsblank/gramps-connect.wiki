@@ -343,6 +343,19 @@ whole picture** in the same list undoes the crop.
 
 The photo itself is never changed.
 
+### Choosing where the sources go
+
+When a post links to citations or sources, its PDF numbers them in the
+text (1a, 2b…) and lists them under a **Sources** heading at the end.
+To put that list somewhere else, such as before a closing paragraph or
+ahead of the photos, click the **[1]** button in the editor's toolbar.
+It adds a line reading `{{bibliography}}`, and the list is written there
+instead of at the end. Move or delete the line like any other.
+
+While reading the post on screen, that line shows as a note that the
+sources are listed in the PDF. A post with no such line keeps its list
+at the end.
+
 ### Editing a post
 
 Select a post in the Blog view and click **Edit**, next to **View**. The
