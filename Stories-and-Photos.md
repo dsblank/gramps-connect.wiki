@@ -325,6 +325,18 @@ the others as a row of thumbnails under the text; drag a photo by the
 grip (⋮⋮) at its left to change the order. For a picture in the middle of the story, use
 the editor's image button instead.
 
+### Showing part of a picture
+
+A picture placed in the text doesn't have to be the whole photo. To show
+just a detail, such as one line of a census page or one face in a group,
+click the picture in the editor and choose **Crop**. Drag on the photo to
+choose the part you want, then save. That part is shown enlarged in the
+text, in the post, and in its PDF. **Change crop** adjusts it later, and
+clearing the box shows the whole picture again.
+
+The photo itself is never changed, and the same photo can be placed more
+than once with a different part each time.
+
 ### Editing a post
 
 Select a post in the Blog view and click **Edit**, next to **View**. The
