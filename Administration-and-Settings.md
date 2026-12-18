@@ -179,11 +179,15 @@ switch starts off too.
 
 The list under **General → Sidebar** sets the order of the icons
 down the left side of the window. Drag an icon by its handle to move it,
-for example to put Stories, Blog and Case Files near the top if those are
+for example to put Stories, Reports and Case Files near the top if those are
 what you open most.
 
 Untick an icon you don't use to hide it from the sidebar. A hidden part of
 the app still works: links, menus and the Home page still take you there.
+Every view in the sidebar is also in the **View** menu, so one you've
+hidden is still a click away: the ordinary Gramps lists (People, Families,
+Events and the rest) are under **View → Lists**, and Output, Stories,
+Reports and the app's other lists follow below it.
 **Reset sidebar** puts every icon back, in the usual order.
 
 The choice is yours, in this browser, and it's the same for every tree you
