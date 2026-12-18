@@ -356,7 +356,8 @@ kind of place it is, closer for a house than for a country. A place that has
 been deleted, or whose coordinates were removed later, shows no map. In the PDF, a
 place marked private is left out unless you choose to include private data.
 
-Overlays aren't drawn on these maps yet.
+If the place has map overlays, they are drawn on the map, and the map is
+zoomed to fit them (see [Maps](Maps#pictures-of-a-place-with-overlays)).
 
 ### Choosing where the sources go
 

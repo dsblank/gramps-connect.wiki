@@ -179,6 +179,19 @@ Evidence Board: a country shows the whole country, a town its streets. A
 place with no type, or a custom one, is shown at about a town's scale.
 Places without coordinates don't show a picture.
 
+### Pictures of a place with overlays
+
+When the place has map overlays (an old map laid over it, or an outline
+drawn around it), the picture shows them and is framed around them, zoomed
+in or out as far as it takes to fit them, instead of using the place's type.
+The pin stays at the place's own spot, in the middle, so an overlay that
+sits well off to one side of it makes the picture zoom out a little more.
+
+This applies to the same small maps wherever they appear: the side panel,
+the Places hierarchy's tiles, Places in time, the Evidence Board, and the
+map in a blog post or report. A picture is drawn once per visit, so after
+changing an overlay, reload to see the new picture.
+
 ## A map of the places inside a place
 
 A place with other places inside it shows a map of those places
