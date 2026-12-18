@@ -304,6 +304,17 @@ At the top of the writing page is a **Show in the blog** box. Tick it to
 make the report a blog post, and clear it to take it back out of the blog
 without deleting anything. The same box is there when you edit.
 
+### Reports in the Sources list
+
+A source tagged "Report" or "Blog" is a report wherever you meet it, not
+only in the Reports list. In the Sources list, or after following a link
+to it, its details have the same **View**, **Download** and **Edit**
+buttons, and **Edit** opens the report editor.
+
+The standard Source editor is still there as **Edit as a source** at the
+top, for the fields a report doesn't use, like publication details and
+repositories. Reports has it too.
+
 ### A post's details
 
 Selecting a post shows its text, written out in full with the note's
