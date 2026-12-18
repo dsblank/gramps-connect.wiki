@@ -138,7 +138,7 @@ The list has up to three groups:
   when there is one that fits (see below). It's chosen first, before any
   template.
 - **Recognised**: the template it was recognised as (at most one), and
-  **Plain text**. Plain text is chosen when no template is recognised: you
+  **Plain Text**. Plain text is chosen when no template is recognised: you
   mark the pieces by hand. Choosing it and clicking Split into elements
   removes a template's marks.
 - **Also fits**: every other template the text fits, to choose by hand

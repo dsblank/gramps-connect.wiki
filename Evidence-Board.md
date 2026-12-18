@@ -222,7 +222,7 @@ format.
 ### What's next?
 
 Like Gramps' What's Next gramplet, the board points out gaps, but only
-for the records in this case. A card's sidebar shows **What's next?**
+for the records in this case. A card's sidebar shows **What's Next?**
 when something is missing, and a card at the Dossier size lists the same
 at the bottom:
 
@@ -237,7 +237,7 @@ parents on the board takes "parents" off at once.
 
 ### Acting on what's next
 
-The gaps are buttons, both on a card's sidebar and under **What's next?**
+The gaps are buttons, both on a card's sidebar and under **What's Next?**
 in Case notes. Clicking one adds what's missing, already tied to the card,
 and selects it so you can fill it in:
 
