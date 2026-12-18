@@ -293,6 +293,24 @@ also shows up on Home.
 Under the hood, a post is an ordinary Source tagged "Blog" with its body as
 an attached Note, so it's searchable and editable like any other record.
 
+### Reports
+
+A **report** is the same thing as a blog post: it's written, viewed,
+edited and downloaded as a PDF in exactly the same way. The only
+difference is the tag, "Report" instead of "Blog". The **Reports** view
+in the sidebar lists the posts tagged "Report", with its own **New
+report** button, and the Blog view lists those tagged "Blog".
+
+A post can carry either tag or both. To move a post between the lists, or
+show it in both, add or remove its tags in the Tags section of its
+details.
+
+### A post's details
+
+Selecting a post shows its text, written out in full with the note's
+Gramps ID, type and when it last changed, above its tags, photos and
+notes. Click the note's ID to open it in the Notes list.
+
 ### Writing a post
 
 **New blog post** in the Blog view opens a full-screen page made for
