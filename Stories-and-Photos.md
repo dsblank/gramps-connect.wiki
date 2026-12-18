@@ -282,28 +282,27 @@ yourself. Write the credit the way the photo's licence asks: for example
 "Jane Smith · CC BY-SA 4.0 · Wikimedia Commons" for a freely licensed
 photo, or "© Jane Smith" for one you have permission to use.
 
-## A family blog
+## Reports and the family blog
 
-Write your own posts, with a title, author, a formatted body and photos.
+Write your own reports, with a title, author, a formatted body and photos,
+and download them as PDFs. A report you want the family to see can also be
+shown in the blog.
 
-The **Blog** view in the sidebar lists every post as a browsable,
-magazine-style feed. Click View to see one full-screen. The newest post
-also shows up on Home.
+The **Reports** view in the sidebar lists every report, newest first. Click
+View to see one full-screen. A checkmark in the **In the blog** column
+marks the ones shown in the blog, and only those show up in the Blog
+section on Home.
 
-Under the hood, a post is an ordinary Source tagged "Blog" with its body as
-an attached Note, so it's searchable and editable like any other record.
+Under the hood, a report is an ordinary Source tagged "Report" with its
+body as an attached Note, so it's searchable and editable like any other
+record. One shown in the blog is also tagged "Blog". Posts written before
+there were reports have only that tag, and show up in the same list.
 
-### Reports
+### Showing a report in the blog
 
-A **report** is the same thing as a blog post: it's written, viewed,
-edited and downloaded as a PDF in exactly the same way. The only
-difference is the tag, "Report" instead of "Blog". The **Reports** view
-in the sidebar lists the posts tagged "Report", with its own **New
-report** button, and the Blog view lists those tagged "Blog".
-
-A post can carry either tag or both. To move a post between the lists, or
-show it in both, add or remove its tags in the Tags section of its
-details.
+At the top of the writing page is a **Show in the blog** box. Tick it to
+make the report a blog post, and clear it to take it back out of the blog
+without deleting anything. The same box is there when you edit.
 
 ### A post's details
 
@@ -313,7 +312,7 @@ notes. Click the note's ID to open it in the Notes list.
 
 ### Writing a post
 
-**New blog post** in the Blog view opens a full-screen page made for
+**New report** in the Reports view opens a full-screen page made for
 writing a whole story: a large title, the author, the post's photos, and
 a wide writing area. The text is written with the same editor as any
 note, so it can have bold, italics, highlights, colored text, links to
@@ -382,7 +381,7 @@ switch at the top shows one at a time instead.
 
 ### Editing a post
 
-Select a post in the Blog view and click **Edit**, next to **View**. The
+Select a report in the Reports view and click **Edit**, next to **View**. The
 post opens in the same full-screen page used for writing it, with its
 title, author, photos and text as they are now. **Save** puts your
 changes back into the same post; a photo you keep stays as it was,
@@ -395,7 +394,7 @@ to someone who's allowed to edit the tree.
 ### Drafts of a post
 
 What you write is kept in your browser as you go, so **Close**, a reload
-or a closed tab doesn't lose it: the next **New blog post** picks up
+or a closed tab doesn't lose it: the next **New report** picks up
 where you left off. The draft is cleared when you **Save**, or when
 you choose **Discard**. It's kept separately for each tree and user, and
 only in that browser.
@@ -405,7 +404,7 @@ can't close the post by accident.
 
 ### Downloading a post as a PDF
 
-Select a post in the Blog view and click **Download**, next to **View**, to
+Select a report in the Reports view and click **Download**, next to **View**, to
 save it as a PDF you can keep, print, or send to relatives who don't use
 Gramps Connect. While reading a post full screen, the download arrow at
 the top right, beside the close button, does the same. The PDF has the title, author and date, the lead photo,
