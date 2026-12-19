@@ -177,6 +177,20 @@ it. The placeholders are the same as Gramps Web's, so a custom URL from
 there works here unchanged. These choices are saved in your browser only,
 not shared with other users or other devices.
 
+### Searching by a married name or other name
+
+Records list people under the name they had at the time, so a woman's
+records from after her marriage are usually under her married name. When a
+person has more than one name recorded (a birth name and a married name,
+say, or an alias), the External Search window shows each one as a chip
+above what will be searched for, labeled with the name's type. Click a
+chip to search under that name; every link changes to use it, and the
+years and place stay the same.
+
+Only names recorded on the person are offered. To search under a married
+name, add it to the person as another name with the type Married Name.
+Without that, **Edit** still lets you type any surname for one search.
+
 ### The External Search window
 
 External Search opens in a floating window, like Conversations and
