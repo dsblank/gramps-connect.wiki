@@ -136,10 +136,12 @@ button that goes straight to the Store. A dot also appears on the
 Store clears them.
 
 What you've already seen is remembered by each computer (and by each
-browser on it). So the first check on a computer can't tell what you've
-seen elsewhere. It counts the Gramplets added to the Store in the last 30
-days as new, and treats everything older as already known, so you aren't
-told about every Gramplet at once.
+browser on it), for each tree. So the first check on a computer, or in a
+tree you haven't opened there before, can't tell what you've seen
+elsewhere. It treats everything already in the Store as known, so a new
+install isn't told about every Gramplet at once, and only reports updates
+to Gramplets installed in that tree. Gramplets added to the Store after
+that first check are news as usual.
 
 To turn the check off, switch off **Check for Gramps Connect news** in
 **Preferences → General**. It also turns off the blog check on the Help

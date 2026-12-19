@@ -27,9 +27,8 @@ from your browser.
 
 Every current download lives on the
 **[latest release](https://github.com/dsblank/gramps-connect/releases/latest)**.
-All of them start with an empty tree — import your own Gramps XML
-(`.gramps`) or GEDCOM (`.ged`) file via the app's own Family Trees →
-Import... screen once it's running.
+All of them start with an empty tree called "Family Tree" (see
+[Getting started](#getting-started) below for the ways to fill it).
 
 First run creates a small data directory in your home folder
 (`.gramps-connect-desktop`) holding that tree; later runs reuse it. Delete
@@ -140,12 +139,29 @@ Firefox on a computer doesn't install sites as apps.
 
 ## Your account
 
-There's no built-in login. The first time the app starts, it shows
-**Create the administrator account**: pick a username and password, and
-give your name and email (the email is for resetting a forgotten
-password). That account is the site administrator of the desktop's tree,
-and you're signed in straight away. After that, the app shows the normal
-sign-in form.
+There's no built-in login. The first time the app starts, it asks you
+to make up a username and password, and optionally your name. It doesn't
+ask for an email address: nothing on your own computer sends mail. That
+account is the site administrator of the desktop's tree, and you're
+signed in straight away. After that, the app shows the normal sign-in
+form.
+
+## Getting started
+
+While a tree has no people in it, the Home page starts with a
+**Get started** card offering the ways to begin:
+
+- **Use my family tree from Gramps…** opens a tree you already keep in
+  Gramps on this computer, as it is (see
+  [Using a family tree from desktop Gramps](#using-a-family-tree-from-desktop-gramps)).
+- **Import a file…** brings in a GEDCOM file from another program or
+  website, or a Gramps backup (`.gramps`), the same as **Family Trees →
+  Import… → Family Tree…**.
+- **Add the first person…** starts from scratch.
+
+Each choice only shows for someone allowed to do it, and the card goes
+away once the tree has a person. It shows on a hosted server's empty
+trees too, without the Gramps choice, which is for the desktop app only.
 
 If you started the app with `--host` so other computers can reach it,
 create your account before anyone else opens it: until an account exists,
@@ -184,8 +200,9 @@ can use it as it is: the same database and the same media folder, with
 nothing exported, imported or copied. Changes you make in either program
 are in the other one too.
 
-Sign in as the site administrator, open **Family Trees → Manage Family Trees…** and click
-**From Gramps…**. The list shows the trees Gramps keeps in its usual place.
+Sign in as the site administrator and click **Use my family tree from
+Gramps…** on the Home page's [Get started](#getting-started) card, or open
+**Family Trees → Manage Family Trees…** and click **From Gramps…**. The list shows the trees Gramps keeps in its usual place.
 For a tree kept somewhere else, click **Choose…** beside **Family tree
 folder** and pick the folder Gramps keeps it in (the one holding
 `sqlite.db`), or type its path. The media folder starts as the tree's own "Base path
@@ -196,8 +213,13 @@ appears on the computer Gramps Connect Desktop runs on. On Linux it needs
 the path. Before anything is done, the dialog says how many of the tree's
 media files can be shown. If the media folder can't be found, or the tree
 has none, you can still use the tree; its photos and documents just show as
-missing. Click **Use this tree**, then select it like any other tree. In
-the list, a **Gramps** label marks the trees used this way.
+missing. Click **Use this tree** and Gramps Connect switches to it. In
+**Manage Family Trees**, a **Gramps** label marks the trees used this way,
+and the People column shows how many people each has.
+
+If you set a Home Person in Gramps (**Edit → Set Home Person**), it's your
+[home person](Search-and-Filters#the-home-person) here too, until you
+pick another.
 
 **Use this tree** also builds the tree's search index, which search and the
 Evidence Board's **Add…** need to find anything. On a large tree this takes

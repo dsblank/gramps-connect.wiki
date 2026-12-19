@@ -1367,14 +1367,24 @@ person.
 Only the owner can set or change the link, so if it's wrong, ask them. It
 needs Gramps Web API server 3.27 or later.
 
+### The tree's own Home Person
+
+A tree can also have a Home Person of its own: the one set in Gramps with
+**Edit → Set Home Person**, which comes along when you open a tree from
+Gramps or import a Gramps backup. When you haven't picked anyone in this
+browser and your account isn't linked to a person, that person is your
+home person. Picking someone else doesn't change the tree's own Home
+Person, which Gramps still shows.
+
 ### Going to the home person
 
 The house button at the far right of the People list's header, across from
 **Filters**, jumps straight to your home person: it selects them in the list
 and shows their details, wherever you are in the list.
 
-If you haven't set a home person yet, the button is greyed out; hovering it
-reminds you to set one on the Home page.
+If you haven't set a home person yet, the button makes the selected person
+your home person instead, like **Edit → Set Home Person** in Gramps. With
+no one selected, it's greyed out.
 
 ### Relationship to your home person
 
