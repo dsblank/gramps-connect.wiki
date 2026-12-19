@@ -158,7 +158,9 @@ While a tree has no people in it, the Home page starts with a
   website, or a Gramps backup (`.gramps`), the same as **Family Trees →
   Import… → Family Tree…**.
 - **Add the first person…** starts from scratch, and opens that person
-  once saved.
+  once saved. They also become the Home Person, the one the Home Person
+  card and the People list's house button go to, unless you've already
+  chosen one.
 
 Until then it's the only thing on the Home page, since the other cards
 would all be empty. Each choice only shows for someone allowed to do it
