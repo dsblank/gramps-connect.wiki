@@ -160,7 +160,9 @@ While a tree has no people in it, the Home page starts with a
 - **Add the first person…** starts from scratch, and opens that person
   once saved.
 
-Each choice only shows for someone allowed to do it, and the card goes
+Until then it's the only thing on the Home page, since the other cards
+would all be empty. Each choice only shows for someone allowed to do it
+(someone who can do none of them sees the usual cards), and the card goes
 away once the tree has a person. It shows on a hosted server's empty
 trees too, without the Gramps choice, which is for the desktop app only.
 
