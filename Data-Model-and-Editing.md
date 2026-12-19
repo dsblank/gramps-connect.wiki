@@ -303,6 +303,34 @@ almost every time. Change it on that row, for example to **Witness** or
 **Informant** when linking someone to another person's event. The role
 can be changed the same way on events added earlier.
 
+### Typing a date
+
+Every date box has a text field where you can type the date as you'd
+write it. Click the **(i)** beside it for a short reminder of what it
+understands.
+
+- **A day, month or year:** `1850`, `Jan 1850`, `12 Jan 1850`,
+  `January 12, 1850`. The form `1850-01-12` always works.
+- **Numbers only,** like `12/1/1850`, are read in your tree's date format
+  (set in Preferences), so check that the day and month came out the way
+  you meant.
+- **Unsure:** `about 1850`, `estimated 1850`, `calculated 1850`.
+- **One side only:** `before 1850`, `after 1850`.
+- **A range:** `between 1840 and 1850` means sometime in that span;
+  `from 1840 to 1850` means the whole time, such as a residence.
+- **A double date:** `1745/6` is for a date that was counted as 1745 then
+  and as 1746 now.
+- **Another calendar:** add it in brackets, as in `12 Jan 1850 (Julian)`.
+  Hebrew, French Republican, Islamic and Persian dates work the same way.
+- **Before year 1:** `44 BC`.
+
+The words are those of the language you're using the app in, so with the
+app in German you'd type `um 1850` for "about 1850". Text that can't be
+read as a date, such as `Spring 1850` or `1850 or 1851`, isn't rejected:
+it's kept exactly as you typed it, as a text-only date.
+The **»** button beside the box opens every detail of the date, including the
+calendar, quality and a separate text.
+
 ### Events listed by date
 
 Under **Events** in the pane beside a person or family, events are
