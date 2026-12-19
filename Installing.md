@@ -157,7 +157,8 @@ While a tree has no people in it, the Home page starts with a
 - **Import a file…** brings in a GEDCOM file from another program or
   website, or a Gramps backup (`.gramps`), the same as **Family Trees →
   Import… → Family Tree…**.
-- **Add the first person…** starts from scratch.
+- **Add the first person…** starts from scratch, and opens that person
+  once saved.
 
 Each choice only shows for someone allowed to do it, and the card goes
 away once the tree has a person. It shows on a hosted server's empty
