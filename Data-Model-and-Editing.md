@@ -368,6 +368,40 @@ Each association then has its own **Relationship** box on its row.
 Type how the two are connected, for example "Godfather". It's free
 text, and you can change it later the same way.
 
+### Adding parents, partners and children from a person
+
+A person's page lets you add their family directly, without building a
+family record first.
+
+Under **Parents**, someone with no parents yet shows **Add a father**
+and **Add a mother**. Each one lets you pick someone already in the tree
+or create a new person (a new father starts as male, a new mother as
+female). The family that joins them is made for you, with this person as
+its child. When one parent is already there, the slot for the other
+shows beside them, and fills in that same family. The **−** beside a
+parent takes this person out of that family's children; the family and
+the parents stay in the tree. A person who is a child in more than one
+family (adopted, step, foster) shows each family's parents, each with
+the same choices.
+
+The **+** beside **Families** offers:
+
+- **Add a partner…**: someone in the tree or a new person. They become a
+  new family together, as father and mother by their genders; the
+  family's **Edit** dialog can swap them.
+- **Add a child…**: someone in the tree or a new person. **With** picks
+  which partner's family the child joins, or **No one else yet** for a
+  new family with this person as the only parent so far.
+- **Add to an existing family…**: picks a family record that's already
+  in the tree, or creates one in the full family editor, the way Gramps
+  does.
+
+Each family's children are listed under it.
+
+Each of these is one change you can undo from the record's
+**History**. Creating a new person first saves that person, then adds
+them, so it's two changes.
+
 ### Adding children to a family
 
 In a family's **Edit** dialog, the **Children** list sits below the
