@@ -56,6 +56,14 @@ One search box looks through every kind of record (people, families,
 events, places, sources) together. Results are laid out like a search
 engine's, ranked by how well each one matches, with a snippet of context.
 
+### The search box at the top
+
+A **Search all** box sits at the top right of every page. Type what you're looking for and press Enter to see what matches
+across the whole tree. It's the same search as **View > Search all**, and
+is hidden on that page, which has its own box.
+
+On a narrow window the box isn't shown; use **View > Search all** there.
+
 ### The View menu
 
 **View > Search all** is the first item in the View menu. Below it are the
