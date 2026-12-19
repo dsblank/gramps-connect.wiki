@@ -168,6 +168,10 @@ would all be empty. Each choice only shows for someone allowed to do it
 away once the tree has a person. It shows on a hosted server's empty
 trees too, without the Gramps choice, which is for the desktop app only.
 
+The [Getting started tour](https://dsblank.github.io/gramps-connect/tour/?tour=getting-started)
+plays through both paths, a tree from Gramps and a new one from nothing,
+with the words read aloud.
+
 If you started the app with `--host` so other computers can reach it,
 create your account before anyone else opens it: until an account exists,
 whoever opens the app first creates it.
