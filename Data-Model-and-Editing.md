@@ -101,8 +101,11 @@ a library and now own a copy of can be listed under your own repository,
 with **Also at:** naming the library. Click a name to open that
 repository.
 
-To choose which repository a source is listed under, put that one first in
-the source's list of repositories.
+To choose which repository a source is listed under, open the source and
+drag that repository to the top of its **Repositories** list. The first
+one is also the repository a formatted citation names, so a good habit is
+to put the archive holding the original first and any publisher (an
+online service that copied it) after.
 
 Each event under **Events** shows a count such as "2 citations, 1 note"
 for what's on the event itself. Citations and notes on the person's or
@@ -478,7 +481,7 @@ their **Father** and **Mother** relationships when moved.
 ### Dragging to reorder
 
 Lists whose order matters (a record's photos and notes, a family's children, a
-place's enclosing places, the same lists in the edit dialogs, a
+place's enclosing places, a source's repositories, the same lists in the edit dialogs, a
 record's notes and citations in its edit dialog, and a story's slides
 and each slide's photos) show a
 grip (⋮⋮) at the left of each row when you can edit and there is more
