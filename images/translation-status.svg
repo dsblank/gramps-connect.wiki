@@ -244,8 +244,8 @@
 <rect x="736" y="500" width="96" height="22" rx="3" fill="#f1f3f5"/>
 <text x="784.0" y="515" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
 <text x="16" y="539" font-size="12" fill="#1f2328">French <tspan fill="#59636e">fr</tspan></text>
-<rect x="246" y="524" width="96" height="22" rx="3" fill="#84b9f3"/>
-<text x="294.0" y="539" font-size="12" fill="#000000" text-anchor="middle">3%</text>
+<rect x="246" y="524" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="294.0" y="539" font-size="12" fill="#ffffff" text-anchor="middle">100%</text>
 <rect x="344" y="524" width="96" height="22" rx="3" fill="#0e3d7e"/>
 <text x="392.0" y="539" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
 <rect x="442" y="524" width="96" height="22" rx="3" fill="#0e3d7e"/>

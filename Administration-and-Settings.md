@@ -154,7 +154,7 @@ Anything not yet translated is shown in English. A language with only a
 little of the app's own text done is a good place to start with **Help
 translate**.
 
-![A chart with a row for each language and a column for each part: German is complete almost everywhere; French, Spanish and Dutch also have the story editor and about a third of the wiki; nearly every language has most Gramps words and dates; the app's own text is under 5% for every language but German](images/translation-status.svg)
+![A chart with a row for each language and a column for each part: German is complete almost everywhere; French, Spanish and Dutch also have the story editor and about a third of the wiki; nearly every language has most Gramps words and dates; the app's own text is complete in German and French and under 5% in every other language](images/translation-status.svg)
 
 ### Colors and text
 
