@@ -531,6 +531,18 @@ on the source, so all its citations use it. For a page of a source that's
 already in the tree, the guide uses that source's format and asks only
 about this citation; the source itself isn't changed.
 
+### Starting from a file already in the tree
+
+If the photo or document is already in the tree's Media, you can start
+from the file instead of from the board. Select it in the Media list (in
+either the list or the folders view) and click **Got a lead?** above its
+details.
+
+This opens a new, unsaved Evidence Board with the file already pinned and
+the guide on **What is it?**, so you skip finding it again. From there,
+everything works as above, and nothing is saved until you **Save…** the
+board. The button is only there for people who can change the tree.
+
 ### Going back, and picking up later
 
 **← Back**, next to the progress bar, goes to the step before. You can also

@@ -627,6 +627,9 @@ to the top, **Media**, instead.
 On the Evidence Board, **Got a lead?** asks which folder a new scan or
 photo goes in, under **Put it in folder**, and remembers it for the next
 one.
+A file that's already here can start one too: select it and click **Got
+a lead?** above its details (see
+[Starting from a file already in the tree](Evidence-Board#starting-from-a-file-already-in-the-tree)).
 
 Every file you add keeps its own name, such as *grandma 1923.jpg*, as its
 title and as an attribute called **File name**, even though the server
