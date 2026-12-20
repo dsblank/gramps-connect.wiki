@@ -268,6 +268,15 @@ fails when a string has no translation, when the catalog holds one the
 app no longer uses, or when a translation's `{placeholders}` don't match
 the English, so a new string needs its German before it can be merged.
 
+`app/public/lang/app/en.json` is the English template: every key a
+language's catalog may hold (the app's own text, plus the Gramps words in
+`desktopOverrides`), each with the English it shows. Translation tools
+such as Weblate translate from it (as a "monolingual base language file",
+with the catalogs as `app/public/lang/app/*.json`). The app never loads
+it. `node scripts/i18n-extract.mjs --template` rewrites it, and the
+catalog test fails when it no longer matches the app, so a change that
+adds or removes text includes the rewritten template.
+
 Suggestions from the app's **Help translate** panel (see "Helping with a
 translation" in Administration and Settings) arrive as pasted text (save it as a
 `.json` file) of English text and better wording. `node scripts/i18n-extract.mjs --merge FILE... de`
