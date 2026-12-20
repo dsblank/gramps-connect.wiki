@@ -166,7 +166,7 @@ default. Once a day, Gramps Connect looks at the project's own sites and
 lets you know what's new:
 
 - New posts on the Gramps Connect blog, shown as a dot on the **Help**
-  menu (see [The Gramps Connect blog](#the-gramps-connect-blog)).
+  menu (see [The Gramps Connect blog and tours](#the-gramps-connect-blog-and-tours)).
 - For Owners and Admins, who can install Gramplets: new Gramplets in the
   Store and updates to installed ones (see
   [Hearing about new Gramplets](Gramplets#hearing-about-new-gramplets)).
@@ -618,16 +618,22 @@ section listing any deprecated server settings and what to use instead.
 in a new browser tab. That's the place to ask questions, share tips, or
 talk over a problem before filing a bug report.
 
-### The Gramps Connect blog
+### The Gramps Connect blog and tours
 
-**Help → Gramps Connect Blog** opens the
+**Help → Gramps Connect Blog & Tours** opens the
 [Gramps Connect blog](https://dsblank.github.io/gramps-connect/blog/) in a
 new browser tab. Release news and write-ups of new features are posted
 there. This is the project's own blog, not your tree's Blog in the View
 menu.
 
+The blog's **Tours** link leads to the
+[tours](https://dsblank.github.io/gramps-connect/tour/): narrated
+walkthroughs that play by themselves, such as an overview of what Gramps
+Connect can do and a tour of your first ten minutes with the desktop app.
+Each tour has an **All tours** link back to the list.
+
 When a new post comes out, a small dot appears on the **Help** menu and
-**Gramps Connect Blog** shows how many posts you haven't seen. Opening the blog from
+**Gramps Connect Blog & Tours** shows how many posts you haven't seen. Opening the blog from
 there clears it. Gramps Connect looks for new posts once a day. The first
 time it looks, it only notes the posts already there, so you aren't told
 about old ones. What you've seen is remembered in this browser.
