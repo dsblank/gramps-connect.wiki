@@ -180,6 +180,16 @@ them, so a Gramplet that follows the selection redraws around them.
 Double-clicking a person makes them the root straight away. A click
 anywhere else, or Escape, closes the popup.
 
+### Zooming a drawing
+
+A Gramplet's drawing has zoom out (−), zoom in (+) and fit (⤢) buttons in
+its corner. To zoom with the mouse, hold Ctrl (or ⌘ on a Mac) and turn the
+wheel, or pinch on a trackpad. Drag the drawing to move it around.
+
+The wheel on its own scrolls the Gramplet, as it does anywhere else, and
+the up and down arrow keys scroll it too after you click in the Gramplet.
+They go back to moving through the list once you click the list again.
+
 ### Saving a drawing as an image
 
 A Gramplet's drawing has an **Export image** button (⭳) next to its zoom
