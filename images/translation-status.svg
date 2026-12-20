@@ -1,0 +1,746 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="946" height="1308" viewBox="0 0 946 1308" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>How much of Gramps Connect each language covers, 2026-12-20</title>
+<rect width="946" height="1308" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#1f2328">How much of Gramps Connect each language covers</text>
+<text x="16" y="48" font-size="12" fill="#59636e">Share of each part that is translated, as of 2026-12-20. – means none yet.</text>
+<text x="294.0" y="82" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">App&#x27;s own text</text>
+<text x="392.0" y="82" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">Gramps words</text>
+<text x="490.0" y="82" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">Dates</text>
+<text x="588.0" y="82" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">Story editor</text>
+<text x="686.0" y="82" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">Gramplet Store</text>
+<text x="784.0" y="82" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">Wiki pages</text>
+<text x="882.0" y="82" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">Wiki up to date</text>
+<text x="16" y="107" font-size="12" fill="#1f2328">Albanian <tspan fill="#59636e">sq</tspan></text>
+<rect x="246" y="92" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="294.0" y="107" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="344" y="92" width="96" height="22" rx="3" fill="#257de0"/>
+<text x="392.0" y="107" font-size="12" fill="#000000" text-anchor="middle">64%</text>
+<rect x="442" y="92" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="107" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="92" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="107" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="92" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="107" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="92" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="107" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="92" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="107" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="131" font-size="12" fill="#1f2328">Arabic <tspan fill="#59636e">ar</tspan></text>
+<rect x="246" y="116" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="131" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="116" width="96" height="22" rx="3" fill="#1b64be"/>
+<text x="392.0" y="131" font-size="12" fill="#ffffff" text-anchor="middle">78%</text>
+<rect x="442" y="116" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="131" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="116" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="131" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="116" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="131" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="116" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="131" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="116" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="131" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="155" font-size="12" fill="#1f2328">Austrian German <tspan fill="#59636e">de_AT</tspan></text>
+<rect x="246" y="140" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="155" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="140" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="155" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="140" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="155" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="140" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="155" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="140" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="155" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="140" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="155" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="140" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="155" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="179" font-size="12" fill="#1f2328">Bashkir <tspan fill="#59636e">ba</tspan></text>
+<rect x="246" y="164" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="179" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="164" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="179" font-size="12" fill="#ffffff" text-anchor="middle">97%</text>
+<rect x="442" y="164" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="179" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="164" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="179" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="164" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="179" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="164" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="179" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="164" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="179" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="203" font-size="12" fill="#1f2328">Brazilian Portuguese <tspan fill="#59636e">pt_BR</tspan></text>
+<rect x="246" y="188" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="203" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="188" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="203" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="188" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="203" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="188" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="203" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="188" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="203" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="188" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="203" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="188" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="203" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="227" font-size="12" fill="#1f2328">Breton <tspan fill="#59636e">br</tspan></text>
+<rect x="246" y="212" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="227" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="212" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="392.0" y="227" font-size="12" fill="#000000" text-anchor="middle">19%</text>
+<rect x="442" y="212" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="490.0" y="227" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="540" y="212" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="227" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="212" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="227" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="212" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="227" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="212" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="227" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="251" font-size="12" fill="#1f2328">Bulgarian <tspan fill="#59636e">bg</tspan></text>
+<rect x="246" y="236" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="251" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="236" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="251" font-size="12" fill="#ffffff" text-anchor="middle">99%</text>
+<rect x="442" y="236" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="251" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="236" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="251" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="236" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="251" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="236" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="251" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="236" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="251" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="275" font-size="12" fill="#1f2328">Catalan <tspan fill="#59636e">ca</tspan></text>
+<rect x="246" y="260" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="275" font-size="12" fill="#000000" text-anchor="middle">1%</text>
+<rect x="344" y="260" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="275" font-size="12" fill="#ffffff" text-anchor="middle">97%</text>
+<rect x="442" y="260" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="275" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="260" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="275" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="260" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="275" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="260" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="275" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="260" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="275" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="299" font-size="12" fill="#1f2328">Chinese, Simplified <tspan fill="#59636e">zh_CN</tspan></text>
+<rect x="246" y="284" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="299" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="284" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="299" font-size="12" fill="#ffffff" text-anchor="middle">98%</text>
+<rect x="442" y="284" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="299" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="284" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="299" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="284" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="299" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="284" width="96" height="22" rx="3" fill="#1b64be"/>
+<text x="784.0" y="299" font-size="12" fill="#ffffff" text-anchor="middle">91%</text>
+<rect x="834" y="284" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="882.0" y="299" font-size="12" fill="#000000" text-anchor="middle">5%</text>
+<text x="16" y="323" font-size="12" fill="#1f2328">Chinese, Traditional (Hong Kong) <tspan fill="#59636e">zh_HK</tspan></text>
+<rect x="246" y="308" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="294.0" y="323" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="344" y="308" width="96" height="22" rx="3" fill="#1b64be"/>
+<text x="392.0" y="323" font-size="12" fill="#ffffff" text-anchor="middle">84%</text>
+<rect x="442" y="308" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="323" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="308" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="323" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="308" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="323" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="308" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="323" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="308" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="323" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="347" font-size="12" fill="#1f2328">Chinese, Traditional (Taiwan) <tspan fill="#59636e">zh_TW</tspan></text>
+<rect x="246" y="332" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="347" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="332" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="347" font-size="12" fill="#ffffff" text-anchor="middle">99%</text>
+<rect x="442" y="332" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="347" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="332" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="347" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="332" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="347" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="332" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="347" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="332" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="347" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="371" font-size="12" fill="#1f2328">Croatian <tspan fill="#59636e">hr</tspan></text>
+<rect x="246" y="356" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="371" font-size="12" fill="#000000" text-anchor="middle">3%</text>
+<rect x="344" y="356" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="371" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="356" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="371" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="356" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="371" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="356" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="371" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="356" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="371" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="356" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="371" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="395" font-size="12" fill="#1f2328">Czech <tspan fill="#59636e">cs</tspan></text>
+<rect x="246" y="380" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="395" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="380" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="395" font-size="12" fill="#ffffff" text-anchor="middle">99%</text>
+<rect x="442" y="380" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="395" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="380" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="395" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="380" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="395" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="380" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="395" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="380" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="395" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="419" font-size="12" fill="#1f2328">Danish <tspan fill="#59636e">da</tspan></text>
+<rect x="246" y="404" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="419" font-size="12" fill="#000000" text-anchor="middle">3%</text>
+<rect x="344" y="404" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="419" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="404" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="419" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="404" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="419" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="404" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="419" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="404" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="419" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="404" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="419" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="443" font-size="12" fill="#1f2328">Dutch <tspan fill="#59636e">nl</tspan></text>
+<rect x="246" y="428" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="443" font-size="12" fill="#000000" text-anchor="middle">3%</text>
+<rect x="344" y="428" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="443" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="428" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="443" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="428" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="588.0" y="443" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="638" y="428" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="443" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="428" width="96" height="22" rx="3" fill="#1b64be"/>
+<text x="784.0" y="443" font-size="12" fill="#ffffff" text-anchor="middle">91%</text>
+<rect x="834" y="428" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="882.0" y="443" font-size="12" fill="#000000" text-anchor="middle">5%</text>
+<text x="16" y="467" font-size="12" fill="#1f2328">Esperanto <tspan fill="#59636e">eo</tspan></text>
+<rect x="246" y="452" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="467" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="452" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="467" font-size="12" fill="#ffffff" text-anchor="middle">97%</text>
+<rect x="442" y="452" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="467" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="452" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="467" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="452" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="467" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="452" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="467" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="452" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="467" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="491" font-size="12" fill="#1f2328">European Portuguese <tspan fill="#59636e">pt_PT</tspan></text>
+<rect x="246" y="476" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="491" font-size="12" fill="#000000" text-anchor="middle">3%</text>
+<rect x="344" y="476" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="491" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="476" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="491" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="476" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="491" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="476" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="491" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="476" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="491" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="476" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="491" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="515" font-size="12" fill="#1f2328">Finnish <tspan fill="#59636e">fi</tspan></text>
+<rect x="246" y="500" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="515" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="500" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="515" font-size="12" fill="#ffffff" text-anchor="middle">97%</text>
+<rect x="442" y="500" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="515" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="500" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="515" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="500" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="515" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="500" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="515" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="500" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="515" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="539" font-size="12" fill="#1f2328">French <tspan fill="#59636e">fr</tspan></text>
+<rect x="246" y="524" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="539" font-size="12" fill="#000000" text-anchor="middle">3%</text>
+<rect x="344" y="524" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="539" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="524" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="539" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="524" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="588.0" y="539" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="638" y="524" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="539" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="524" width="96" height="22" rx="3" fill="#1b64be"/>
+<text x="784.0" y="539" font-size="12" fill="#ffffff" text-anchor="middle">91%</text>
+<rect x="834" y="524" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="882.0" y="539" font-size="12" fill="#000000" text-anchor="middle">5%</text>
+<text x="16" y="563" font-size="12" fill="#1f2328">Georgian <tspan fill="#59636e">ka</tspan></text>
+<rect x="246" y="548" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="294.0" y="563" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="344" y="548" width="96" height="22" rx="3" fill="#519ced"/>
+<text x="392.0" y="563" font-size="12" fill="#000000" text-anchor="middle">48%</text>
+<rect x="442" y="548" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="490.0" y="563" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="540" y="548" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="563" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="548" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="563" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="548" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="563" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="548" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="563" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="587" font-size="12" fill="#1f2328">German <tspan fill="#59636e">de</tspan></text>
+<rect x="246" y="572" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="294.0" y="587" font-size="12" fill="#ffffff" text-anchor="middle">100%</text>
+<rect x="344" y="572" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="587" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="572" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="587" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="572" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="588.0" y="587" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="638" y="572" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="686.0" y="587" font-size="12" fill="#ffffff" text-anchor="middle">100%</text>
+<rect x="736" y="572" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="784.0" y="587" font-size="12" fill="#ffffff" text-anchor="middle">100%</text>
+<rect x="834" y="572" width="96" height="22" rx="3" fill="#257de0"/>
+<text x="882.0" y="587" font-size="12" fill="#000000" text-anchor="middle">59%</text>
+<text x="16" y="611" font-size="12" fill="#1f2328">Greek <tspan fill="#59636e">el</tspan></text>
+<rect x="246" y="596" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="611" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="596" width="96" height="22" rx="3" fill="#1b64be"/>
+<text x="392.0" y="611" font-size="12" fill="#ffffff" text-anchor="middle">83%</text>
+<rect x="442" y="596" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="611" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="596" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="611" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="596" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="611" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="596" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="611" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="596" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="611" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="635" font-size="12" fill="#1f2328">Hebrew <tspan fill="#59636e">he</tspan></text>
+<rect x="246" y="620" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="635" font-size="12" fill="#000000" text-anchor="middle">3%</text>
+<rect x="344" y="620" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="635" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="620" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="635" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="620" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="635" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="620" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="635" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="620" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="635" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="620" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="635" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="659" font-size="12" fill="#1f2328">Hungarian <tspan fill="#59636e">hu</tspan></text>
+<rect x="246" y="644" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="659" font-size="12" fill="#000000" text-anchor="middle">1%</text>
+<rect x="344" y="644" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="659" font-size="12" fill="#ffffff" text-anchor="middle">97%</text>
+<rect x="442" y="644" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="659" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="644" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="659" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="644" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="659" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="644" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="659" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="644" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="659" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="683" font-size="12" fill="#1f2328">Icelandic <tspan fill="#59636e">is</tspan></text>
+<rect x="246" y="668" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="683" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="668" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="683" font-size="12" fill="#ffffff" text-anchor="middle">97%</text>
+<rect x="442" y="668" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="683" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="668" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="683" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="668" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="683" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="668" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="683" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="668" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="683" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="707" font-size="12" fill="#1f2328">Indonesian <tspan fill="#59636e">id</tspan></text>
+<rect x="246" y="692" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="707" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="692" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="392.0" y="707" font-size="12" fill="#000000" text-anchor="middle">5%</text>
+<rect x="442" y="692" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="490.0" y="707" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="540" y="692" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="707" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="692" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="707" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="692" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="707" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="692" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="707" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="731" font-size="12" fill="#1f2328">Irish <tspan fill="#59636e">ga</tspan></text>
+<rect x="246" y="716" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="731" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="716" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="731" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="716" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="731" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="716" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="731" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="716" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="731" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="716" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="731" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="716" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="731" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="755" font-size="12" fill="#1f2328">Italian <tspan fill="#59636e">it</tspan></text>
+<rect x="246" y="740" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="755" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="740" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="755" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="740" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="755" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="740" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="755" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="740" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="755" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="740" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="755" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="740" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="755" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="779" font-size="12" fill="#1f2328">Japanese <tspan fill="#59636e">ja</tspan></text>
+<rect x="246" y="764" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="779" font-size="12" fill="#000000" text-anchor="middle">3%</text>
+<rect x="344" y="764" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="779" font-size="12" fill="#ffffff" text-anchor="middle">99%</text>
+<rect x="442" y="764" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="779" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="764" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="779" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="764" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="779" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="764" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="779" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="764" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="779" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="803" font-size="12" fill="#1f2328">Korean <tspan fill="#59636e">ko</tspan></text>
+<rect x="246" y="788" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="803" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="788" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="392.0" y="803" font-size="12" fill="#000000" text-anchor="middle">7%</text>
+<rect x="442" y="788" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="803" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="788" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="803" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="788" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="803" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="788" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="803" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="788" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="803" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="827" font-size="12" fill="#1f2328">Latvian <tspan fill="#59636e">lv</tspan></text>
+<rect x="246" y="812" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="827" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="812" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="392.0" y="827" font-size="12" fill="#000000" text-anchor="middle">1%</text>
+<rect x="442" y="812" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="490.0" y="827" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="540" y="812" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="827" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="812" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="827" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="812" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="827" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="812" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="827" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="851" font-size="12" fill="#1f2328">Lithuanian <tspan fill="#59636e">lt</tspan></text>
+<rect x="246" y="836" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="851" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="836" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="851" font-size="12" fill="#ffffff" text-anchor="middle">95%</text>
+<rect x="442" y="836" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="851" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="836" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="851" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="836" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="851" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="836" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="851" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="836" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="851" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="875" font-size="12" fill="#1f2328">Macedonian <tspan fill="#59636e">mk</tspan></text>
+<rect x="246" y="860" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="294.0" y="875" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="344" y="860" width="96" height="22" rx="3" fill="#257de0"/>
+<text x="392.0" y="875" font-size="12" fill="#000000" text-anchor="middle">52%</text>
+<rect x="442" y="860" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="490.0" y="875" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="540" y="860" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="875" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="860" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="875" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="860" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="875" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="860" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="875" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="899" font-size="12" fill="#1f2328">Mongolian <tspan fill="#59636e">mn</tspan></text>
+<rect x="246" y="884" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="899" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="884" width="96" height="22" rx="3" fill="#519ced"/>
+<text x="392.0" y="899" font-size="12" fill="#000000" text-anchor="middle">47%</text>
+<rect x="442" y="884" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="490.0" y="899" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="540" y="884" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="899" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="884" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="899" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="884" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="899" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="884" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="899" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="923" font-size="12" fill="#1f2328">Norwegian Bokmål <tspan fill="#59636e">nb</tspan></text>
+<rect x="246" y="908" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="923" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="908" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="923" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="908" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="923" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="908" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="923" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="908" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="923" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="908" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="923" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="908" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="923" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="947" font-size="12" fill="#1f2328">Norwegian Nynorsk <tspan fill="#59636e">nn</tspan></text>
+<rect x="246" y="932" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="947" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="932" width="96" height="22" rx="3" fill="#1b64be"/>
+<text x="392.0" y="947" font-size="12" fill="#ffffff" text-anchor="middle">91%</text>
+<rect x="442" y="932" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="947" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="932" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="947" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="932" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="947" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="932" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="947" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="932" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="947" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="971" font-size="12" fill="#1f2328">Polish <tspan fill="#59636e">pl</tspan></text>
+<rect x="246" y="956" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="971" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="956" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="971" font-size="12" fill="#ffffff" text-anchor="middle">97%</text>
+<rect x="442" y="956" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="971" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="956" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="971" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="956" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="686.0" y="971" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="736" y="956" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="971" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="956" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="971" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="995" font-size="12" fill="#1f2328">Romanian <tspan fill="#59636e">ro</tspan></text>
+<rect x="246" y="980" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="995" font-size="12" fill="#000000" text-anchor="middle">2%</text>
+<rect x="344" y="980" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="392.0" y="995" font-size="12" fill="#000000" text-anchor="middle">23%</text>
+<rect x="442" y="980" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="490.0" y="995" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="540" y="980" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="995" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="980" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="995" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="980" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="995" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="980" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="995" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="1019" font-size="12" fill="#1f2328">Russian <tspan fill="#59636e">ru</tspan></text>
+<rect x="246" y="1004" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="1019" font-size="12" fill="#000000" text-anchor="middle">3%</text>
+<rect x="344" y="1004" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="1019" font-size="12" fill="#ffffff" text-anchor="middle">98%</text>
+<rect x="442" y="1004" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="1019" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="1004" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="1019" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="1004" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="1019" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="1004" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="1019" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="1004" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="1019" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="1043" font-size="12" fill="#1f2328">Serbian <tspan fill="#59636e">sr</tspan></text>
+<rect x="246" y="1028" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="1043" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="1028" width="96" height="22" rx="3" fill="#1b64be"/>
+<text x="392.0" y="1043" font-size="12" fill="#ffffff" text-anchor="middle">87%</text>
+<rect x="442" y="1028" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="1043" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="1028" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="1043" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="1028" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="1043" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="1028" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="1043" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="1028" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="1043" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="1067" font-size="12" fill="#1f2328">Slovak <tspan fill="#59636e">sk</tspan></text>
+<rect x="246" y="1052" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="1067" font-size="12" fill="#000000" text-anchor="middle">4%</text>
+<rect x="344" y="1052" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="1067" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="1052" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="1067" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="1052" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="1067" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="1052" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="1067" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="1052" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="1067" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="1052" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="1067" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="1091" font-size="12" fill="#1f2328">Slovenian <tspan fill="#59636e">sl</tspan></text>
+<rect x="246" y="1076" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="1091" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="1076" width="96" height="22" rx="3" fill="#1b64be"/>
+<text x="392.0" y="1091" font-size="12" fill="#ffffff" text-anchor="middle">93%</text>
+<rect x="442" y="1076" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="1091" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="1076" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="1091" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="1076" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="1091" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="1076" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="1091" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="1076" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="1091" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="1115" font-size="12" fill="#1f2328">Spanish <tspan fill="#59636e">es</tspan></text>
+<rect x="246" y="1100" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="1115" font-size="12" fill="#000000" text-anchor="middle">3%</text>
+<rect x="344" y="1100" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="1115" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="1100" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="1115" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="1100" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="588.0" y="1115" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="638" y="1100" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="1115" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="1100" width="96" height="22" rx="3" fill="#1b64be"/>
+<text x="784.0" y="1115" font-size="12" fill="#ffffff" text-anchor="middle">91%</text>
+<rect x="834" y="1100" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="882.0" y="1115" font-size="12" fill="#000000" text-anchor="middle">5%</text>
+<text x="16" y="1139" font-size="12" fill="#1f2328">Swedish <tspan fill="#59636e">sv</tspan></text>
+<rect x="246" y="1124" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="1139" font-size="12" fill="#000000" text-anchor="middle">3%</text>
+<rect x="344" y="1124" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="1139" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="1124" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="1139" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="1124" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="1139" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="1124" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="1139" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="1124" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="1139" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="1124" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="1139" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="1163" font-size="12" fill="#1f2328">Tamil <tspan fill="#59636e">ta</tspan></text>
+<rect x="246" y="1148" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="1163" font-size="12" fill="#000000" text-anchor="middle">1%</text>
+<rect x="344" y="1148" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="1163" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="1148" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="1163" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="1148" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="1163" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="1148" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="1163" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="1148" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="1163" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="1148" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="1163" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="1187" font-size="12" fill="#1f2328">Turkish <tspan fill="#59636e">tr</tspan></text>
+<rect x="246" y="1172" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="1187" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="1172" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="1187" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
+<rect x="442" y="1172" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="1187" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="1172" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="1187" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="1172" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="1187" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="1172" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="1187" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="1172" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="1187" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="1211" font-size="12" fill="#1f2328">Ukrainian <tspan fill="#59636e">uk</tspan></text>
+<rect x="246" y="1196" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="1211" font-size="12" fill="#000000" text-anchor="middle">3%</text>
+<rect x="344" y="1196" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="392.0" y="1211" font-size="12" fill="#ffffff" text-anchor="middle">97%</text>
+<rect x="442" y="1196" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="1211" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="1196" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="1211" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="1196" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="1211" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="1196" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="1211" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="1196" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="1211" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<text x="16" y="1235" font-size="12" fill="#1f2328">Vietnamese <tspan fill="#59636e">vi</tspan></text>
+<rect x="246" y="1220" width="96" height="22" rx="3" fill="#84b9f3"/>
+<text x="294.0" y="1235" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
+<rect x="344" y="1220" width="96" height="22" rx="3" fill="#1b64be"/>
+<text x="392.0" y="1235" font-size="12" fill="#ffffff" text-anchor="middle">91%</text>
+<rect x="442" y="1220" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="490.0" y="1235" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
+<rect x="540" y="1220" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="588.0" y="1235" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="638" y="1220" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="686.0" y="1235" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="736" y="1220" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="784.0" y="1235" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="834" y="1220" width="96" height="22" rx="3" fill="#f1f3f5"/>
+<text x="882.0" y="1235" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
+<rect x="16" y="1266" width="14" height="14" rx="3" fill="#f1f3f5"/>
+<text x="36" y="1277.5" font-size="12" fill="#59636e">none</text>
+<rect x="82" y="1266" width="14" height="14" rx="3" fill="#84b9f3"/>
+<text x="102" y="1277.5" font-size="12" fill="#59636e">under 25%</text>
+<rect x="183" y="1266" width="14" height="14" rx="3" fill="#519ced"/>
+<text x="203" y="1277.5" font-size="12" fill="#59636e">25–49%</text>
+<rect x="263" y="1266" width="14" height="14" rx="3" fill="#257de0"/>
+<text x="283" y="1277.5" font-size="12" fill="#59636e">50–74%</text>
+<rect x="343" y="1266" width="14" height="14" rx="3" fill="#1b64be"/>
+<text x="363" y="1277.5" font-size="12" fill="#59636e">75–94%</text>
+<rect x="423" y="1266" width="14" height="14" rx="3" fill="#0e3d7e"/>
+<text x="443" y="1277.5" font-size="12" fill="#59636e">95–100%</text>
+<text x="16" y="1302" font-size="11" fill="#59636e">Made by scripts/translation-status.py in the gramps-connect repository.</text>
+</svg>

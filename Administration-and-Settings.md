@@ -128,6 +128,31 @@ with a note in the table giving the new wording, so you can decide whether
 to keep yours or press **Reset**. The same goes for a text that has lost its
 translation, which usually means the English was reworded.
 
+### How complete each language is
+
+Gramps Connect can be shown in every language Gramps has, but how much of
+it is translated differs a lot. The chart below shows, for each language,
+how much of each part is done:
+
+- **App's own text**: everything Gramps Connect says itself, from buttons
+  to help text.
+- **Gramps words**: the words shared with Gramps, such as Person, Birth
+  and Cancel. These come from Gramps' own translation, which is why most
+  languages already have them.
+- **Dates**: whether dates can be typed and shown in the language, as
+  Gramps does.
+- **Story editor**: the words of the editor for stories.
+- **Gramplet Store**: each Gramplet's name and description in the Store,
+  and its help page.
+- **Wiki pages**: how many pages of this documentation have a translation,
+  and how many of those are up to date with the English page.
+
+Anything not yet translated is shown in English. A language with only a
+little of the app's own text done is a good place to start with **Help
+translate**.
+
+![A chart with a row for each language and a column for each part: German is complete almost everywhere; French, Spanish and Dutch also have the story editor and most wiki pages; nearly every language has most Gramps words and dates; the app's own text is under 5% for every language but German](images/translation-status.svg)
+
 ### Colors and text
 
 Gramps Connect uses one set of colors, the same in the app, its stories,

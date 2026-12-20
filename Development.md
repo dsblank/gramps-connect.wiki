@@ -284,6 +284,19 @@ inside a sentence): German capitalises nouns. Use `lowerFirst()` from
 that do it, and `app/src/i18n/__tests__/lowercased.test.ts` fails on any;
 lowercasing only to compare text, or as a Map or Set key, is fine.
 
+### Translation status chart
+
+`python3 scripts/translation-status.py` counts how much of each part every
+language covers (the app's own text, Gramps' words, dates, the story
+editor, the Gramplet Store and the wiki) and writes the chart in
+Administration and Settings, `images/translation-status.svg` in the wiki,
+printing the same numbers as a table. The app's figures come from
+`node scripts/i18n-extract.mjs --status`; Gramps' words are counted from
+its latest catalog plus a sibling `../gramps` checkout's po files, since
+the catalog leaves out words a language spells as English does. Run it
+again after a translation lands, with `--wiki DIR` for a wiki checkout
+other than `../gramps-connect.wiki`.
+
 ### German style and glossary
 
 [`docs/Translating-German.md`](https://github.com/dsblank/gramps-connect/blob/main/docs/Translating-German.md)
