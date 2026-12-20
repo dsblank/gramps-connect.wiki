@@ -138,7 +138,9 @@ how much of each part is done:
   to help text.
 - **Gramps words**: the words shared with Gramps, such as Person, Birth
   and Cancel. These come from Gramps' own translation, which is why most
-  languages already have them.
+  languages already have them. To fill the gaps, help translate Gramps on
+  [Weblate](https://hosted.weblate.org/projects/gramps-project/): the
+  words then improve in Gramps itself as well as here.
 - **Dates**: whether dates can be typed and shown in the language, as
   Gramps does.
 - **Story editor**: the words of the editor for stories.
