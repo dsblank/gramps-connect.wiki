@@ -236,6 +236,29 @@ year). When a value is missing, such as a death that isn't recorded or
 a birth event entered without a date, the result is empty rather than
 wrong.
 
+### Joining text
+
+`+` also joins text: `primary_name.first_name + ' ' +
+primary_name.surname_list[0].surname` gives "John Smith", which makes a
+useful column (see below). Text and a number can't be joined, and if any
+part is missing the result is empty.
+
+### Picking the first value that isn't empty
+
+`or` between two values gives the first one that isn't empty, so
+`primary_name.call or primary_name.first_name` is a person's call name,
+or their given name if they have no call name. It works with numbers
+too: `birth.date.dateval[2] or death.date.dateval[2]` is the birth year,
+or the death year when the birth has no date. Put it in parentheses to
+combine it with something else: `(primary_name.call or
+primary_name.first_name) + ' ' + primary_name.surname_list[0].surname`.
+In a filter, compare it with something, such as `(primary_name.call or
+primary_name.first_name) == 'Will'`; `or` between conditions works as
+before.
+
+Joining text and picking a value with `or` need GOQL 0.5.28 or newer on
+the server.
+
 ## Dates
 
 `Date('...')` understands ordinary date text, so `birth.date.sortval >=
