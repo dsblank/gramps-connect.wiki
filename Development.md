@@ -293,7 +293,11 @@ Administration and Settings, `images/translation-status.svg` in the wiki,
 printing the same numbers as a table. The app's figures come from
 `node scripts/i18n-extract.mjs --status`; Gramps' words are counted from
 its latest catalog plus a sibling `../gramps` checkout's po files, since
-the catalog leaves out words a language spells as English does. Run it
+the catalog leaves out words a language spells as English does. The wiki
+figure is words, not pages: each translation's `translated-from-sha` names
+the English version it was made from, which the script finds in the wiki's
+git history, and the paragraphs of today's English page unchanged since
+that version count as translated. Run it
 again after a translation lands, with `--wiki DIR` for a wiki checkout
 other than `../gramps-connect.wiki`.
 

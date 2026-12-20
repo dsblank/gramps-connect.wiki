@@ -144,14 +144,17 @@ how much of each part is done:
 - **Story editor**: the words of the editor for stories.
 - **Gramplet Store**: each Gramplet's name and description in the Store,
   and its help page.
-- **Wiki pages**: how many pages of this documentation have a translation,
-  and how many of those are up to date with the English page.
+- **Wiki**: how much of this documentation can be read in the language
+  as it stands today. A translated paragraph counts once the English
+  paragraph hasn't changed since it was translated; a new or reworded one
+  doesn't yet, and neither does a page with no translation. Long pages
+  count for more than short ones.
 
 Anything not yet translated is shown in English. A language with only a
 little of the app's own text done is a good place to start with **Help
 translate**.
 
-![A chart with a row for each language and a column for each part: German is complete almost everywhere; French, Spanish and Dutch also have the story editor and most wiki pages; nearly every language has most Gramps words and dates; the app's own text is under 5% for every language but German](images/translation-status.svg)
+![A chart with a row for each language and a column for each part: German is complete almost everywhere; French, Spanish and Dutch also have the story editor and about a third of the wiki; nearly every language has most Gramps words and dates; the app's own text is under 5% for every language but German](images/translation-status.svg)
 
 ### Colors and text
 
