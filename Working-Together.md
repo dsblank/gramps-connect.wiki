@@ -106,6 +106,29 @@ what's missing. Choosing Don't Save, or deleting the item later, removes that no
 This needs gramps-web-api v3.23.0 or later. For a file that goes straight to someone's
 downloads (see above), the notice lists what was left out instead.
 
+### Exporting part of the tree
+
+**Family Trees → Export…** exports everyone in the tree unless you choose
+otherwise under **People**:
+
+- **Descendants**: a person and everyone descended from them.
+- **Descendants and their spouses**: the same, plus each descendant's
+  spouses.
+- **Ancestors**: a person and all their ancestors.
+- **People who share an ancestor**: everyone related to a person through
+  a common ancestor.
+
+Each choice starts from one person, shown under **Starting from**, and
+includes that person. It starts as your home person; **Change…** picks
+someone else. These are the same choices desktop Gramps' export offers for
+the active person.
+
+Choosing one of these also turns on **Exclude records nothing links to**
+under **Options**, so the file holds the chosen people with their families,
+and only the events, places, sources, notes and media they link to.
+Without it, every one of those in the tree would still be exported. Turn
+it off under Options if you want them all.
+
 ## Knowing where you are
 
 ### Links made for Gramps Web
