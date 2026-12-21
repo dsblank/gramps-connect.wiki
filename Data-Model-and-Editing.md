@@ -1319,6 +1319,26 @@ If someone else changes one of the places while you're looking at the
 list, nothing is saved and you can try again. Titles needs Editor rights
 or above.
 
+### Choosing a template for many sources
+
+**Template**, beside Privacy in the Sources list, chooses the citation
+template for every selected source, so all their citations are written
+the same way. It's the **Template** on a source's Formatted citation, for
+many sources at once: filter or search the Sources list (for example for
+"Gazette"), press Ctrl/Cmd+A to select them all, then **Template**.
+
+Pick a template and press **Apply**. It replaces any template those
+sources chose before; a citation that chose its own keeps it. **No
+template of their own** takes their choice away, so they use the template
+for their kind of source, or else the tree's default (see
+[A template for each kind of source](Citations#a-template-for-each-kind-of-source)).
+
+All the sources are changed as one change, with an **Undo** right after
+it, and Undo from the **History** of any of those sources puts every
+template back. Sources that already have the template are left alone. If
+someone else changes one of the sources meanwhile, nothing is saved and
+you can try again. Template needs Editor rights or above.
+
 ## Merging duplicate records
 
 Every record type except Tag can be merged: select two records of the same

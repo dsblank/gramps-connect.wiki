@@ -49,7 +49,10 @@ The first of these that applies decides which:
 2. A template chosen for **this source**, and so for all its citations.
 3. A citation that has pasted text and nothing chosen is shown **as
    pasted**.
-4. The tree's **Default display template**, in Preferences.
+4. The template set for the source's **kind**, its repository's media
+   type, in Preferences (see
+   [A template for each kind of source](#a-template-for-each-kind-of-source)).
+5. The tree's **Default display template**, in Preferences.
 
 A short grey line under the text always says which it is:
 
@@ -58,8 +61,9 @@ A short grey line under the text always says which it is:
 | As pasted: shown exactly as entered, for this citation only. | the citation is shown as its pasted text |
 | Written with the tree's template (Legacy). | nothing was chosen for it or its source |
 | Written with the Find a Grave template, set for this source. | its source chose a template |
+| Written with the Newspaper template, set for Newspaper sources. | nothing was chosen, and the tree sets a template for its source's kind |
 | Written with the Find a Grave template, set for this citation only. | this citation chose its own |
-| Set to "…" for this source, which this tree doesn't have, … | the template named there was renamed or deleted, so the tree's is used |
+| Set to "…" for this source, which this tree doesn't have, … | the template named there was renamed or deleted, so the one for its kind, or else the tree's, is used |
 
 ### Citation dates in lists
 
@@ -87,7 +91,8 @@ this (i). **Template**, **Paste its text** and pasting a new citation
 change records, so they only appear for people who may edit them
 (Editors, Owners and Admins). The default display template, the tree's
 own templates, the citation elements and how pasted citations are
-recognised are tree settings, on the **Citations** tab of Preferences:
+recognised, and the templates for kinds of source, are tree settings,
+on the **Citations** tab of Preferences:
 everyone can see them, and a tree Owner or Admin can change them.
 
 ## Pasting a citation from a website
@@ -315,6 +320,39 @@ you can see it among the record's attributes. Names match whatever their
 capitals. If the tree has no template by that name any more, the tree's
 default is used and the grey line says which name it couldn't find.
 
+To choose a template for many sources at once, select them in the
+Sources list and use **Template** in the pane beside it (see
+[Choosing a template for many sources](Data-Model-and-Editing#choosing-a-template-for-many-sources)).
+
+### A template for each kind of source
+
+Most of a tree's newspapers are cited the same way, and so are its books
+and its gravestones. Rather than choosing a template for each source,
+Preferences > **Citations** > **Templates for kinds of source** sets one
+for each kind, and every source of that kind uses it unless it, or one of
+its citations, chose another.
+
+A source's kind is its **media type**: Book, Newspaper, Tombstone,
+Electronic, Film, Manuscript and so on, the list Gramps desktop offers.
+It's set on the source's repository: in the source's **Repositories**
+list, open the repository's reference and choose **Media type**. Gramps
+desktop shows the same field, so a tree that already records it needs no
+other change. When a source has more than one repository, the first one
+counts, the same one a formatted citation names. A source with no
+repository has no media type, and uses the tree's default.
+
+Choose **Add a media type** to add a kind, then its template. A kind
+that suits one of the [starter templates](#starter-templates) starts with
+it (a Newspaper with Newspaper, a Tombstone with Gravestone, a Book with
+Book, Electronic with Online record, Film and Manuscript with Archive
+record), and you can change it right away. **✕** takes a kind out of the
+list, and deleting a template takes out the kinds that used it, so
+their sources go back to the tree's default.
+
+In a source's **Template** list, the first choice then names the
+template for its kind, for example **The template for Newspaper sources
+(Newspaper)**, instead of the tree's template.
+
 ### As pasted
 
 A citation's pasted text is kept as its **Citation text** attribute, so
@@ -331,8 +369,9 @@ citation, so it can be split again or shown as pasted later.
 
 Pasting a citation, editing its pasted text and choosing a template each
 change records in a single step, so each shows up in **History** and can
-be undone there like any other edit. Templates, citation elements and the
-default display template are Preferences: they change when you press
+be undone there like any other edit, and so does choosing a template for
+many sources at once. Templates, citation elements, the templates for
+kinds of source and the default display template are Preferences: they change when you press
 **Save**, and **Revert** before that drops your changes, but saved
 Preferences have no history of their own.
 
