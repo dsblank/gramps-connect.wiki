@@ -481,11 +481,15 @@ not to the record or the photo.
 
 Click a photo under **Media** on a record's page, or a record under
 **Referenced by** on a photo's page. The lower pane starts with
-"**Mary Smith** in **Wedding photo 1920**" and a small picture of the
-selected region. **Change region** picks a different part of the image,
-as the ✂ button on the row does. Below that are **Citations for this
-relationship**, **Notes on this relationship** and **Attributes for this
-relationship**, each with **+** to add.
+"**Mary Smith** in **Wedding photo 1920**", a small picture of the
+selected region and **Edit relationship**, followed by any citations,
+notes and attributes the link has.
+
+**Edit relationship** opens one dialog for the link: **Change region**
+picks a different part of the image (as the ✂ button on the row does),
+and below it are the link's citations, notes and attributes, each with
+**+** to add. **Save** keeps everything at once (see [Editing a
+relationship](Data-Model-and-Editing#editing-a-relationship)).
 
 Changes are saved to the record that holds the photo, and can be undone
 from its History.

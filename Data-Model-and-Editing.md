@@ -425,23 +425,45 @@ belongs to the relationship, not to the child or the family.
 Click a child under **Children** on a family's page, or a family under
 **Parents** on a person's page. The lower pane then starts with the
 relationship itself, for example "**Mary Smith** as a child of **John
-Smith & Anne Jones**", and below it **Citations for this relationship**
-and **Notes on this relationship**. Use **+** to add an existing
-citation or note, create a new one, or paste a citation, and **−** to
-take one off. **Change**, next to the relationship's type, sets it to
-Birth, Adopted and so on, as the 🔗 button on the row does.
+Smith & Anne Jones**", its type (Birth, Adopted, ...) and **Edit
+relationship**. Any citations and notes the relationship already has are
+listed below that; a relationship with none takes a single line.
 
-Each change is saved right away as a change to the family, so it can be
-undone from the family's History.
+**Edit relationship**, or the 🔗 button on the row, opens the dialog
+described in [Editing a relationship](#editing-a-relationship), where
+you set the type and add or remove its citations and notes. Saving
+changes the family, so it can be undone from the family's History.
+
+### Editing a relationship
+
+A relationship (a child in a family, a person's part in an event, an
+association, a person in a photo) is edited in one dialog: open it with
+**Edit relationship** in the lower pane or the 🔗 button on the row.
+
+At the top are the relationship's own fields: Birth or Adopted for each
+parent, the role in an event, an association's description, or a
+photo's region. Below them are **Citations for this relationship** and
+**Notes on this relationship**, and for events and photos the
+relationship's **Attributes**. Use **+** to add an existing citation or
+note, create a new one, or paste a citation, and **−** to take one off.
+
+Nothing is saved until you click **Save**, and then everything you
+changed is saved together, as one change that can be undone from the
+record's History. A citation or note you create from the dialog is
+saved as its own record when you save it; only adding it to the
+relationship waits for **Save**. **Cancel** asks before throwing changes
+away.
 
 ### Citing an association
 
 Associations work the same way. Click a person under **Associations**,
 or, on the other person's page, the person under **Referenced by**. The
 lower pane starts with "**Jane Doe**'s association with **John Doe**",
-the association's description, and its own citations and notes.
-**Change** edits the description. Changes are saved to the person who
-holds the association, and can be undone from their History.
+the association's description, and any citations and notes it has.
+**Edit relationship** changes the description and its citations and
+notes (see [Editing a relationship](#editing-a-relationship)). Changes
+are saved to the person who holds the association, and can be undone
+from their History.
 
 ### A person's part in an event
 
@@ -455,12 +477,13 @@ the person or the event.
 
 Click an event under **Events** on a person's or family's page, or a
 person or family under **Participants** on an event's page. The lower
-pane starts with "**Mary Smith**'s part in **Baptism: 1890**", then
-**Citations for this relationship**, **Notes on this relationship** and
-**Attributes for this relationship**.
-Use **+** or **✎** next to the attributes to add or change them, and
-**Save** keeps them all at once. **Change** sets the role, as the 🔗
-button on the row does; the 🔗 button is now on the **Events** rows too.
+pane starts with "**Mary Smith**'s part in **Baptism: 1890**" and the
+role. Any citations, notes and attributes on that part are listed below;
+most have none, so the event itself follows straight after.
+
+**Edit relationship**, or the 🔗 button on the row, opens the role
+together with its citations, notes and attributes (see [Editing a
+relationship](#editing-a-relationship)).
 
 Changes are saved to the person or family, and can be undone from its
 History.
