@@ -380,7 +380,8 @@ when something else already uses 5050:
 network, for example to run it on your main PC and use it from a laptop in
 another room. The terminal then prints the address to open on the other
 machine, such as `http://192.168.1.20:5050`. Your firewall may need to
-allow that port.
+allow that port. Nothing needs to be installed on the other machine: it
+only needs a web browser, so a tablet or phone works too.
 
 The other machine can use that IP address or this computer's own name
 (such as `http://mypc.local:5050`). Any other name is refused, so a web

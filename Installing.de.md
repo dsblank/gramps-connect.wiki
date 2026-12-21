@@ -397,7 +397,8 @@ Netzwerk an, etwa um die App auf deinem Haupt-PC laufen zu lassen und sie
 von einem Laptop in einem anderen Zimmer aus zu nutzen. Das Terminal gibt
 dann die Adresse aus, die auf dem anderen Rechner zu öffnen ist, etwa
 `http://192.168.1.20:5050`. Deine Firewall muss diesen Port eventuell
-freigeben.
+freigeben. Auf dem anderen Gerät muss nichts installiert werden: Ein
+Webbrowser genügt, also geht es auch mit einem Tablet oder Telefon.
 
 Der andere Rechner kann diese IP-Adresse oder den eigenen Namen dieses
 Rechners verwenden (etwa `http://mypc.local:5050`). Jeder andere Name wird

@@ -340,7 +340,8 @@ réseau, par exemple pour la faire tourner sur votre PC principal et
 l'utiliser depuis un portable dans une autre pièce. Le terminal affiche
 alors l'adresse à ouvrir sur l'autre machine, comme
 `http://192.168.1.20:5050`. Votre pare-feu devra peut-être autoriser ce
-port.
+port. Il n'y a rien à installer sur l'autre appareil : un navigateur web
+suffit, donc une tablette ou un téléphone convient aussi.
 
 Créez votre compte avant de faire cela : tant qu'aucun compte n'existe,
 c'est la première personne à ouvrir l'application qui le crée. Si vous
