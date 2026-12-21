@@ -333,15 +333,18 @@ for each kind, and every source of that kind uses it unless it, or one of
 its citations, chose another.
 
 A source's kind is its **media type**: Book, Newspaper, Tombstone,
-Electronic, Film, Manuscript and so on, the list Gramps desktop offers.
-It's set on the source's repository: in the source's **Repositories**
-list, open the repository's reference and choose **Media type**. Gramps
-desktop shows the same field, so a tree that already records it needs no
-other change. When a source has more than one repository, the first one
+Electronic, Film, Manuscript and so on, the list Gramps desktop offers,
+or a name of your own, such as "Probate file". It's set on the source's
+repository: in the source's **Repositories** list, open the repository's
+reference and choose or type a **Media type**. Gramps desktop shows the
+same field, so a tree that already records it needs no other change. When a source has more than one repository, the first one
 counts, the same one a formatted citation names. A source with no
 repository has no media type, and uses the tree's default.
 
-Choose **Add a media type** to add a kind, then its template. A kind
+In **Add a media type**, choose a kind or type its name, press **Add**,
+then choose its template. The list offers Gramps' own media types and
+the ones your tree already uses, and a name typed in other capitals
+takes the existing spelling. A kind
 that suits one of the [starter templates](#starter-templates) starts with
 it (a Newspaper with Newspaper, a Tombstone with Gravestone, a Book with
 Book, Electronic with Online record, Film and Manuscript with Archive
