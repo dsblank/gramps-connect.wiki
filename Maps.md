@@ -96,6 +96,39 @@ shows it in that colour too.
 A shape the editor can't change, such as a region with a hole in it or one
 whose outline crosses itself, is shown dashed and saved exactly as it was.
 
+### US county outlines over time
+
+Counties in the United States were split, merged and renamed, some of them
+dozens of times. You can put a county's real boundary on the map and have it
+change with the historical map's year, without looking for a map file.
+
+Open the county's place, and in its Map overlays section choose
+**+ → US county outline over time**. The county with the place's name is
+suggested, using the state it's in or its coordinates to tell the many
+Washingtons and Jeffersons apart. If it's not the one you want, type a name;
+a former name works too, so "Cass, Georgia" finds Bartow County.
+
+The preview shows how the boundary changed. Move the slider to step through
+its versions, each with its dates and what happened ("CASS renamed BARTOW").
+**Add outline** then adds all of them to the place as one overlay. The
+message that follows has an **Undo**, and a county already on the place is
+marked **Already added**.
+
+To see it, open the place on the map, switch the map to Historical and move
+the year. A map that isn't showing a particular year has the latest version.
+
+Good to know:
+
+- The outlines come from the Newberry Library's
+  [Atlas of Historical County Boundaries](https://publications.newberry.org/ahcb/).
+  It ends in 2000, so newer changes and counties aren't included.
+- They're simplified, and usually within about 80 meters of the Atlas's own
+  detailed ones. That's fine for seeing which county a town was in, but not
+  for deciding which side of a line a house stood on.
+- They're downloaded from
+  [a website on GitHub](https://github.com/dsblank/historical-county-outlines),
+  which is only told which county you're looking at.
+
 ### Drawing and editing
 
 The drawing editor places lines, shapes and images. A description is
@@ -165,7 +198,9 @@ Images from different eras at the same spot need their own place records
 date lives on the place's name.
 
 The Overlays panel gives the years beside each item, and says "hidden now"
-for one that's off the map because of them.
+for one that's off the map because of them. All the versions of
+[a boundary that changed](#a-boundary-that-changed-over-time) share one row,
+which gives the years, and any former name, of the version on the map.
 
 #### A boundary that changed over time
 
@@ -177,7 +212,8 @@ particular year has the latest version.
 Map files that already have dates on their shapes, such as those from the
 [Atlas of Historical County Boundaries](https://publications.newberry.org/ahcb/),
 work this way as soon as you upload them. A whole state is a very large
-overlay, so start with a small one.
+overlay, so for US counties it's easier to
+[add them one at a time](#us-county-outlines-over-time).
 
 ### Coordinates filled in for you
 
