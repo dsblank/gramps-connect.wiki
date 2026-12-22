@@ -65,7 +65,7 @@ twice.
 You can also start from a map file, such as a GPS track of a walk to a
 family grave, or a parish boundary downloaded from a mapping site. In the
 place's Map overlays section, **+ → Upload map file** picks one or more
-`.kml`, `.geojson` or `.gpx` files.
+`.kml`, `.kmz`, `.geojson` or `.gpx` files.
 
 Each file is kept exactly as you uploaded it, in the place's ordinary Media
 list, and a map overlay is made from it alongside. The overlay is what
@@ -83,6 +83,10 @@ adds the new overlay to every place the file is attached to.
 Overlays keep everything the file had: names, descriptions, a GPS track's
 times, multi-part shapes, and the file's own colours where it sets any.
 Elevations aren't kept.
+
+Pictures inside a `.kmz` file, such as a scanned map laid over the ground,
+are left out, and a message tells you so. To show one on the map, add the
+picture to your media and place it as an [image overlay](#image-overlays).
 
 A shape the file gave no colour stays without one when you save in the
 map overlay editor, so it's always drawn in the map's own colour (which
