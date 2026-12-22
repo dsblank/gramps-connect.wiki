@@ -356,10 +356,12 @@ A name that matches no column stops the search and says which one. Tab
 completion offers the list's column names wherever a field could go, and
 after a backtick it offers only column names.
 
-### The home person and bookmarks in GOQL
+### The home person, home family and bookmarks in GOQL
 
-A search can name the home person and your bookmarks instead of listing
-handles: `handle == Env.HOME_PERSON` finds the home person, and
+A search can name the home person, the [home family](#the-home-family) and
+your bookmarks instead of listing handles: `handle == Env.HOME_PERSON`
+finds the home person, on Families `handle == Env.HOME_FAMILY` finds the
+home family, and
 `handle in Env.BOOKMARKED_PEOPLE` finds the people you've bookmarked.
 There's one name for each kind of bookmark: `Env.BOOKMARKED_FAMILIES`,
 `Env.BOOKMARKED_EVENTS`, `Env.BOOKMARKED_PLACES`, `Env.BOOKMARKED_SOURCES`,
@@ -371,7 +373,8 @@ column that uses them follows your bookmarks as they change. They work
 inside the family functions too: `handle in
 ancestors(handle=Env.BOOKMARKED_PEOPLE)` finds the ancestors of everyone
 you've bookmarked. With no home person set, a search using
-`Env.HOME_PERSON` stops and says so.
+`Env.HOME_PERSON` stops and says so, and the same goes for
+`Env.HOME_FAMILY` with no home family.
 
 Tab completion offers these names after `Env.`, and offers `Env` after
 `handle in` and wherever a value should be a record.
@@ -1343,7 +1346,7 @@ specific person already chosen.
 
 ### Changing or clearing the home person
 
-On the Home page, the pencil next to your home person's name picks someone
+In the Home page's **Home Person & Family** card, the pencil next to your home person's name picks someone
 else. The same dialog has **No Home Person**, which clears it, leaving the
 Home page, the charts and the People list as they are for someone who
 never set one.
@@ -1385,6 +1388,28 @@ and shows their details, wherever you are in the list.
 If you haven't set a home person yet, the button makes the selected person
 your home person instead, like **Edit → Set Home Person** in Gramps. With
 no one selected, it's greyed out.
+
+### The home family
+
+A home family is a bookmark with a name: one family you come back to
+often, such as the couple a project's cousins all descend from. It's on
+the Home page, in the **Home Person & Family** card.
+
+It starts out as your home person's own family (the first, if they have
+several), or their parents' family if they have none of their own. After
+that it stays as it is, even if you change your home person.
+
+The pencil next to it picks another family, or choose **Use the home
+person's family** in the same dialog to set it from your home person as
+they are now. Like the home person, it's kept in this browser, separately
+for each tree, and nobody else sees a difference.
+
+The house button at the far right of the Families list's header jumps to
+it, as the one on People does for the home person. If there's no home
+family, the button makes the selected family the home family instead.
+
+Searches, filters and Gramplets can use it by name (see
+[The home person, home family and bookmarks in GOQL](#the-home-person-home-family-and-bookmarks-in-goql)).
 
 ### Relationship to your home person
 
