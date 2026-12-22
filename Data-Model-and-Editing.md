@@ -1160,6 +1160,21 @@ it. It stops at the photo's edges, so you can't lose it off screen.
 Click the dark area around the photo, the close button, or press Escape
 to close the viewer. Clicking the photo itself doesn't close it.
 
+#### Going through a record's photos
+
+When you open a photo from a person, a citation or any other record that
+has several, the full-screen viewer has arrow buttons at the left and
+right for the previous and next photo. The left and right arrow keys do
+the same. After the last photo comes the first again, and the top-left
+corner shows where you are, such as "2 / 5".
+
+Only photos are included. PDFs, videos and other files still open with
+their own View button. A blog post's pictures work the same way.
+
+While you're zoomed in, the arrow keys move around the photo instead;
+press 0 to fit it to the screen again, or use the buttons. The buttons
+are hidden while you're identifying someone in a photo.
+
 #### Downloading a file
 
 Every Media item has a Download button, on the same row as View (and
