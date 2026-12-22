@@ -219,6 +219,43 @@ fields (a GOQL function such as `len()`) is filled in by the server
 instead: until you save, a citation using one is shown in the standard
 format.
 
+### What a citation says
+
+One document can say several things, and some are better evidence than
+others: a death certificate knows the death first-hand, but the birth only
+from what the family remembered. A citation's sidebar has a **What it
+says** section to keep track of that, fact by fact.
+
+**Add a fact** offers the dates and places of the events the citation is
+tied to, then other common facts such as "Name" or "Parents". You can type
+anything else. For each fact you can then click:
+
+- **Primary**, **Secondary** or **Undetermined**: whether the information
+  came from someone who was there, from someone who wasn't, or there's no
+  telling;
+- **Direct**, **Indirect** or **Negative**: whether the document says it
+  outright, only suggests it, or says something by leaving it out.
+
+Both are optional, and clicking one again clears it. The **⋯** menu beside
+a fact has a **Confidence** for just that fact (for example Low, when a
+good source seems to have a typo), and **Who is it about?**, for when that
+isn't clear: pick one person, or two for a relationship.
+
+Each fact is kept as an attribute of the citation named "Fact", such as
+"Birth date; Secondary; Direct". It shows in the citation's attributes
+here and in Gramps, and can be edited there. The words are always kept in
+English, and a person is kept by Gramps ID ("Parents (I0012, I0013)"), so
+if you change someone's ID, change it in the fact too.
+
+### Source type
+
+A source's sidebar has a **Source type**: **Original** (the record
+itself), **Derivative** (a copy, a transcript or an index) or **Authored**
+(someone's own account, such as a family history). Its citations use the
+same type. If one citation differs from the rest of its source, set
+**Source type** on that citation. It's kept as an attribute named "Source
+type".
+
 ### What's next?
 
 Like Gramps' What's Next gramplet, the board points out gaps, but only
@@ -366,7 +403,8 @@ Files list, each note shows what it's about under its text.
 
 A card's sidebar can change a record's main facts: a person's name and sex,
 an event's type, date, place and description, a place's name, a source's
-title and author, a note's text. Each edit becomes a loose end. The
+title, author and [type](#source-type), [what a citation
+says](#what-a-citation-says), a note's text. Each edit becomes a loose end. The
 editors elsewhere in the app are still where everything else is changed.
 
 ### Opening a record in its list
