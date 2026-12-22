@@ -108,6 +108,12 @@ the clipboard as text to paste into an issue on GitHub or a post on the
 Gramps forum, where each one is checked before it goes in. Turning **Help
 translate** off hides the **Translate** switch and keeps your suggestions.
 
+Your suggestions are shown in place of the app's own wording until you
+reset them. **Reset all my suggestions**, beside the copy button, clears
+every one in the current language at once, for example after a new version
+brings a full translation. If you change your mind, **Undo** beside the
+message puts them back; it is there until you close the settings.
+
 When one English word means different things in different places, the
 panel lists each meaning separately, with a short label under the English
 saying which, so each can have its own wording. **Copy my suggestions**
