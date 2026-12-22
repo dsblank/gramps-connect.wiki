@@ -1395,14 +1395,14 @@ A home family is a bookmark with a name: one family you come back to
 often, such as the couple a project's cousins all descend from. It's on
 the Home page, in the **Home Person & Family** card.
 
-Until you pick one, it's your home person's own family (the first, if they
-have several), or their parents' family if they have none of their own. It
-changes when your home person does.
+It starts out as your home person's own family (the first, if they have
+several), or their parents' family if they have none of their own. After
+that it stays as it is, even if you change your home person.
 
-The pencil next to it picks another family. That one stays, whoever your
-home person is, until you choose **Use the home person's family** in the
-same dialog. Like the home person, your choice is kept in this browser,
-separately for each tree, and nobody else sees a difference.
+The pencil next to it picks another family, or choose **Use the home
+person's family** in the same dialog to set it from your home person as
+they are now. Like the home person, it's kept in this browser, separately
+for each tree, and nobody else sees a difference.
 
 The house button at the far right of the Families list's header jumps to
 it, as the one on People does for the home person. If there's no home
