@@ -235,7 +235,7 @@ everything back to how it was when you first opened Gramps Connect.
 The file covers light/dark mode, language, notifications, column widths
 and pane sizes, where the map and floating windows were, your External
 Search sites, chart export choices, the sidebar's order, which views show each Gramplet, your
-home person and any unsent blog post draft. It doesn't include your
+home person, home family and any unsent blog post draft. It doesn't include your
 sign-in, your Visited history, or the family tree's own preferences on the
 other tabs, which are kept on the server.
 

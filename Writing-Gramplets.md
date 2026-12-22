@@ -242,6 +242,8 @@ people("handle in descendants(handle=Env.SELECTED, generations=1)")
 - `Env.SELECTION`: the records ticked in the list, as a list of handles.
 - `Env.HOME_PERSON`: the home person. A query using it stops with an
   error when none is set.
+- `Env.HOME_FAMILY`: the [home family](Search-and-Filters#the-home-family).
+  It also stops with an error when there is none.
 - `Env.BOOKMARKED_PEOPLE`, `Env.BOOKMARKED_FAMILIES` and so on, one per
   kind of bookmark: lists of handles.
 
