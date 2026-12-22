@@ -642,6 +642,9 @@ back that original name. A file added before names were kept downloads
 under its title instead, such as *Grandma 1923.jpg*, rather than the
 string of letters and numbers the server stored it as.
 
+In a family tree [used straight from desktop Gramps](Installing#adding-photos-to-a-tree-from-gramps),
+the file on your computer keeps its own name too, in a matching folder.
+
 ### New folders
 
 **New folder** makes a folder inside the open one. **Move to folder…**
