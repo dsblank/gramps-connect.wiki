@@ -267,7 +267,12 @@ at the bottom:
   and a death for someone born more than 110 years ago;
 - for a family: the other partner, and a marriage (unless the family is
   marked Unmarried);
-- for an event: a date and a place.
+- for an event: a date and a place;
+- for an event whose citations [say what they show](#what-a-citation-says):
+  first-hand information, when everything on its date or place is
+  secondary; and direct evidence, when it's all indirect or negative. One
+  better citation is enough, and a fact with that left open is never
+  counted against it.
 
 It counts the board's unsaved changes, so connecting someone to their
 parents on the board takes "parents" off at once.
