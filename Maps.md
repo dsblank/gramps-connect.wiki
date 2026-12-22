@@ -39,10 +39,27 @@ and so on. Because the same letter can mean different things in different
 languages, these are read in the language Gramps Connect is currently set
 to. The English N, S, E and W always work, in every language.
 
+### Show only the places from certain years
+
+Turn on **Places with events in** above the map and drag both ends of its
+slider to choose a range of years. Only places where something happened in
+those years stay on the map. The map underneath doesn't change.
+
 ## Historical maps
 
 Switch the map's appearance to look the way the area did during a
 historical period, rather than a modern map.
+
+Choose **Historical** above the map, then set the **Map year** with its
+slider or by typing a year. The borders and roads become those of that
+year, and so do any [overlays that have dates](#when-an-overlay-appears).
+No places are hidden.
+
+This is separate from **Places with events in**, so you can use both: the
+places from 1850 to 1900, say, on a map of 1840.
+
+The map year covers the years of the events on the map. When you select a
+place whose overlays have earlier or later dates, it reaches those too.
 
 ## Map overlays
 
