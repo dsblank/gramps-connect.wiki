@@ -151,14 +151,33 @@ overlay never disappears under a larger one that encloses it.
 
 ### When an overlay appears
 
-An overlay's visible date range comes from the date on whichever place
-you're viewing it from. A farm outline with no date shows all the time,
-while an old map only appears when the historical mode's year falls inside
-the era its place's name applied.
+Shapes and images follow the historical map's year in different ways:
 
-Overlays with different eras at the same physical spot need their own
-place records (one for the county-era name, one for the township-era one,
-say), since a place's date lives on its name, not on the overlay.
+- **A shape** (a region, line or point) can have years of its own. Select
+  it in the drawing editor and fill in **Years it shows**: a year, or a
+  range such as "from 1850 to 1880". Left empty, the shape always shows.
+- **An image** follows the date on the name of the place it belongs to. An
+  old map on a place whose name is dated 1850 to 1880 shows only in those
+  years, and one on a place with no date always shows.
+
+Images from different eras at the same spot need their own place records
+(one for the county-era name, one for the township-era one, say), since the
+date lives on the place's name.
+
+The Overlays panel gives the years beside each item, and says "hidden now"
+for one that's off the map because of them.
+
+#### A boundary that changed over time
+
+One overlay can hold every version of a boundary. Give each version the
+same name and its own years, and the map shows the one for its year. In the
+year a boundary changed, that's the new one. A map that isn't showing a
+particular year has the latest version.
+
+Map files that already have dates on their shapes, such as those from the
+[Atlas of Historical County Boundaries](https://publications.newberry.org/ahcb/),
+work this way as soon as you upload them. A whole state is a very large
+overlay, so start with a small one.
 
 ### Coordinates filled in for you
 
