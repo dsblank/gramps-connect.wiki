@@ -679,11 +679,34 @@ it, and the numbered endnotes at the end write those citations out in the
 tree's citation format. Only citations pinned on the board get endnotes,
 unless you tick **Endnotes for every citation on these records**.
 
+Once a pinned citation or source has facts or a source type (see
+[What a citation says](#what-a-citation-says)), the write-up tells those
+as well. See [Weighing the evidence](#weighing-the-evidence) below.
+
 The write-up shows the board as it is now, including loose ends not saved
 yet. **Copy** puts it on the clipboard with its headings and italics, ready
 to paste into a word processor or an e-mail. **Save as a note** adds it to
 the tree as a note pinned on the board; like any loose end, it goes into
 the tree when you save, and you can take it back until then.
+
+### Weighing the evidence
+
+When the citations in a case say what they show, its write-up uses that
+in three places:
+
+- **Evidence** is grouped into original, derivative and authored sources,
+  with each citation's facts listed under it. Photos, documents and notes
+  come last, in a group of their own.
+- **Facts and their evidence** is a table with a row for each fact and
+  citation. The rows for one fact stand together, so you can see at a
+  glance that a birth date, say, rests only on secondary information.
+- Each numbered endnote adds what its citation shows, such as "Original
+  source. Death date: primary information, direct evidence."
+
+The table covers the same citations as the endnotes. Notes can't hold a
+table, so with **Save as a note** it becomes a list under each fact.
+Pasting into a word processor keeps the table. A case where nothing has
+been filled in is written up without any of this.
 
 ### Downloading a case
 
