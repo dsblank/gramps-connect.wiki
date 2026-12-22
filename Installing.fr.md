@@ -161,8 +161,8 @@ changez dans l'un des deux programmes se retrouve aussi dans l'autre.
 Connectez-vous en tant qu'administrateur du site, ouvrez **Arbres familiaux → Gestion des
 arbres familiaux…** et cliquez sur **Depuis Gramps…**. La liste montre
 les arbres que Gramps garde à son emplacement habituel. Pour un arbre
-gardé ailleurs, cliquez sur **Choisir…** à côté de **Dossier de l'arbre
-familial** et choisissez le dossier où Gramps le garde (celui qui contient
+gardé ailleurs, cliquez sur **Choisir…** à côté de **Répertoire de
+l'arbre familial** et choisissez le dossier où Gramps le garde (celui qui contient
 `sqlite.db`), ou tapez son chemin. Le dossier de médias est d'abord le
 propre « chemin de base pour les chemins relatifs des médias » de l'arbre
 dans Gramps, et son propre bouton **Choisir…** le change. **Choisir…**
