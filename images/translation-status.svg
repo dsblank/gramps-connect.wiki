@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="848" height="1308" viewBox="0 0 848 1308" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-<title>How much of Gramps Connect each language covers, 2026-12-20</title>
+<title>How much of Gramps Connect each language covers, 2026-12-22</title>
 <rect width="848" height="1308" fill="#ffffff"/>
 <text x="16" y="28" font-size="17" font-weight="600" fill="#1f2328">How much of Gramps Connect each language covers</text>
-<text x="16" y="48" font-size="12" fill="#59636e">Share of each part that is translated, as of 2026-12-20. – means none yet.</text>
+<text x="16" y="48" font-size="12" fill="#59636e">Share of each part that is translated, as of 2026-12-22. – means none yet.</text>
 <text x="294.0" y="82" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">App&#x27;s own text</text>
 <text x="392.0" y="82" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">Gramps words</text>
 <text x="490.0" y="82" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">Dates</text>
@@ -13,7 +13,7 @@
 <rect x="246" y="92" width="96" height="22" rx="3" fill="#f1f3f5"/>
 <text x="294.0" y="107" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
 <rect x="344" y="92" width="96" height="22" rx="3" fill="#257de0"/>
-<text x="392.0" y="107" font-size="12" fill="#000000" text-anchor="middle">64%</text>
+<text x="392.0" y="107" font-size="12" fill="#000000" text-anchor="middle">65%</text>
 <rect x="442" y="92" width="96" height="22" rx="3" fill="#0e3d7e"/>
 <text x="490.0" y="107" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
 <rect x="540" y="92" width="96" height="22" rx="3" fill="#f1f3f5"/>
@@ -26,7 +26,7 @@
 <rect x="246" y="116" width="96" height="22" rx="3" fill="#84b9f3"/>
 <text x="294.0" y="131" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
 <rect x="344" y="116" width="96" height="22" rx="3" fill="#1b64be"/>
-<text x="392.0" y="131" font-size="12" fill="#ffffff" text-anchor="middle">78%</text>
+<text x="392.0" y="131" font-size="12" fill="#ffffff" text-anchor="middle">79%</text>
 <rect x="442" y="116" width="96" height="22" rx="3" fill="#0e3d7e"/>
 <text x="490.0" y="131" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
 <rect x="540" y="116" width="96" height="22" rx="3" fill="#f1f3f5"/>
@@ -125,7 +125,7 @@
 <rect x="638" y="284" width="96" height="22" rx="3" fill="#f1f3f5"/>
 <text x="686.0" y="299" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
 <rect x="736" y="284" width="96" height="22" rx="3" fill="#519ced"/>
-<text x="784.0" y="299" font-size="12" fill="#000000" text-anchor="middle">32%</text>
+<text x="784.0" y="299" font-size="12" fill="#000000" text-anchor="middle">31%</text>
 <text x="16" y="323" font-size="12" fill="#1f2328">Chinese, Traditional (Hong Kong) <tspan fill="#59636e">zh_HK</tspan></text>
 <rect x="246" y="308" width="96" height="22" rx="3" fill="#f1f3f5"/>
 <text x="294.0" y="323" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
@@ -203,7 +203,7 @@
 <rect x="638" y="428" width="96" height="22" rx="3" fill="#f1f3f5"/>
 <text x="686.0" y="443" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
 <rect x="736" y="428" width="96" height="22" rx="3" fill="#519ced"/>
-<text x="784.0" y="443" font-size="12" fill="#000000" text-anchor="middle">32%</text>
+<text x="784.0" y="443" font-size="12" fill="#000000" text-anchor="middle">31%</text>
 <text x="16" y="467" font-size="12" fill="#1f2328">Esperanto <tspan fill="#59636e">eo</tspan></text>
 <rect x="246" y="452" width="96" height="22" rx="3" fill="#84b9f3"/>
 <text x="294.0" y="467" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
@@ -255,12 +255,12 @@
 <rect x="638" y="524" width="96" height="22" rx="3" fill="#f1f3f5"/>
 <text x="686.0" y="539" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
 <rect x="736" y="524" width="96" height="22" rx="3" fill="#519ced"/>
-<text x="784.0" y="539" font-size="12" fill="#000000" text-anchor="middle">32%</text>
+<text x="784.0" y="539" font-size="12" fill="#000000" text-anchor="middle">31%</text>
 <text x="16" y="563" font-size="12" fill="#1f2328">Georgian <tspan fill="#59636e">ka</tspan></text>
 <rect x="246" y="548" width="96" height="22" rx="3" fill="#f1f3f5"/>
 <text x="294.0" y="563" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
 <rect x="344" y="548" width="96" height="22" rx="3" fill="#519ced"/>
-<text x="392.0" y="563" font-size="12" fill="#000000" text-anchor="middle">48%</text>
+<text x="392.0" y="563" font-size="12" fill="#000000" text-anchor="middle">49%</text>
 <rect x="442" y="548" width="96" height="22" rx="3" fill="#f1f3f5"/>
 <text x="490.0" y="563" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
 <rect x="540" y="548" width="96" height="22" rx="3" fill="#f1f3f5"/>
@@ -281,7 +281,7 @@
 <rect x="638" y="572" width="96" height="22" rx="3" fill="#0e3d7e"/>
 <text x="686.0" y="587" font-size="12" fill="#ffffff" text-anchor="middle">100%</text>
 <rect x="736" y="572" width="96" height="22" rx="3" fill="#1b64be"/>
-<text x="784.0" y="587" font-size="12" fill="#ffffff" text-anchor="middle">94%</text>
+<text x="784.0" y="587" font-size="12" fill="#ffffff" text-anchor="middle">90%</text>
 <text x="16" y="611" font-size="12" fill="#1f2328">Greek <tspan fill="#59636e">el</tspan></text>
 <rect x="246" y="596" width="96" height="22" rx="3" fill="#84b9f3"/>
 <text x="294.0" y="611" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
@@ -390,7 +390,7 @@
 <rect x="246" y="788" width="96" height="22" rx="3" fill="#84b9f3"/>
 <text x="294.0" y="803" font-size="12" fill="#000000" text-anchor="middle">&lt;1%</text>
 <rect x="344" y="788" width="96" height="22" rx="3" fill="#84b9f3"/>
-<text x="392.0" y="803" font-size="12" fill="#000000" text-anchor="middle">7%</text>
+<text x="392.0" y="803" font-size="12" fill="#000000" text-anchor="middle">8%</text>
 <rect x="442" y="788" width="96" height="22" rx="3" fill="#0e3d7e"/>
 <text x="490.0" y="803" font-size="12" fill="#ffffff" text-anchor="middle">yes</text>
 <rect x="540" y="788" width="96" height="22" rx="3" fill="#f1f3f5"/>
@@ -531,7 +531,7 @@
 <text x="784.0" y="1043" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
 <text x="16" y="1067" font-size="12" fill="#1f2328">Slovak <tspan fill="#59636e">sk</tspan></text>
 <rect x="246" y="1052" width="96" height="22" rx="3" fill="#84b9f3"/>
-<text x="294.0" y="1067" font-size="12" fill="#000000" text-anchor="middle">4%</text>
+<text x="294.0" y="1067" font-size="12" fill="#000000" text-anchor="middle">3%</text>
 <rect x="344" y="1052" width="96" height="22" rx="3" fill="#0e3d7e"/>
 <text x="392.0" y="1067" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
 <rect x="442" y="1052" width="96" height="22" rx="3" fill="#0e3d7e"/>
@@ -556,8 +556,8 @@
 <rect x="736" y="1076" width="96" height="22" rx="3" fill="#f1f3f5"/>
 <text x="784.0" y="1091" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
 <text x="16" y="1115" font-size="12" fill="#1f2328">Spanish <tspan fill="#59636e">es</tspan></text>
-<rect x="246" y="1100" width="96" height="22" rx="3" fill="#84b9f3"/>
-<text x="294.0" y="1115" font-size="12" fill="#000000" text-anchor="middle">3%</text>
+<rect x="246" y="1100" width="96" height="22" rx="3" fill="#0e3d7e"/>
+<text x="294.0" y="1115" font-size="12" fill="#ffffff" text-anchor="middle">100%</text>
 <rect x="344" y="1100" width="96" height="22" rx="3" fill="#0e3d7e"/>
 <text x="392.0" y="1115" font-size="12" fill="#ffffff" text-anchor="middle">&gt;99%</text>
 <rect x="442" y="1100" width="96" height="22" rx="3" fill="#0e3d7e"/>
@@ -567,7 +567,7 @@
 <rect x="638" y="1100" width="96" height="22" rx="3" fill="#f1f3f5"/>
 <text x="686.0" y="1115" font-size="12" fill="#6b7280" text-anchor="middle">–</text>
 <rect x="736" y="1100" width="96" height="22" rx="3" fill="#519ced"/>
-<text x="784.0" y="1115" font-size="12" fill="#000000" text-anchor="middle">32%</text>
+<text x="784.0" y="1115" font-size="12" fill="#000000" text-anchor="middle">31%</text>
 <text x="16" y="1139" font-size="12" fill="#1f2328">Swedish <tspan fill="#59636e">sv</tspan></text>
 <rect x="246" y="1124" width="96" height="22" rx="3" fill="#84b9f3"/>
 <text x="294.0" y="1139" font-size="12" fill="#000000" text-anchor="middle">3%</text>
