@@ -113,29 +113,38 @@ shows it in that colour too.
 A shape the editor can't change, such as a region with a hole in it or one
 whose outline crosses itself, is shown dashed and saved exactly as it was.
 
-### US county outlines over time
+### US county and state outlines over time
 
 Counties in the United States were split, merged and renamed, some of them
-dozens of times. You can put a county's real boundary on the map and have it
+dozens of times, and states grew out of much larger territories. You can put
+the real boundary of a county, state or territory on the map and have it
 change with the historical map's year, without looking for a map file.
 
-Open the county's place, and in its Map overlays section choose
-**+ → US county outline over time**. The county with the place's name is
-suggested, using the state it's in or its coordinates to tell the many
-Washingtons and Jeffersons apart. If it's not the one you want, type a name;
-a former name works too, so "Cass, Georgia" finds Bartow County.
+Open the county's or state's place, and in its Map overlays section choose
+**+ → US county or state outline over time**. The one with the place's name is
+suggested, using the place's type, the state it's in or its coordinates to
+tell the many Washingtons and Jeffersons apart. If it's not the one you want,
+type a name; a former name works too, so "Cass, Georgia" finds Bartow County.
 
 The preview shows how the boundary changed. Move the slider to step through
 its versions, each with its dates and what happened ("CASS renamed BARTOW").
 **Add outline** then adds all of them to the place as one overlay. The
-message that follows has an **Undo**, and a county already on the place is
+message that follows has an **Undo**, and an outline already on the place is
 marked **Already added**.
 
 To see it, open the place on the map, switch the map to Historical and move
 the year. A map that isn't showing a particular year has the latest version.
 
+A state's outline starts with the territory or republic it was before, so
+Iowa begins as Iowa Territory, which reached to Canada. Territories that were
+split up or renamed have outlines of their own: try "Dakota Territory",
+"Northwest Territory", "Orleans Territory" or "Louisiana Purchase".
+
 Good to know:
 
+- States and territories start in 1783, at the end of the Revolutionary War.
+  There are no outlines of the British colonies as a whole, but many colonial
+  counties are included, some from the 1630s.
 - The outlines come from the Newberry Library's
   [Atlas of Historical County Boundaries](https://publications.newberry.org/ahcb/).
   It ends in 2000, so newer changes and counties aren't included.
@@ -144,7 +153,7 @@ Good to know:
   for deciding which side of a line a house stood on.
 - They're downloaded from
   [a website on GitHub](https://github.com/dsblank/historical-county-outlines),
-  which is only told which county you're looking at.
+  which is only told which outline you're looking at.
 
 ### Drawing and editing
 
@@ -230,7 +239,7 @@ Map files that already have dates on their shapes, such as those from the
 [Atlas of Historical County Boundaries](https://publications.newberry.org/ahcb/),
 work this way as soon as you upload them. A whole state is a very large
 overlay, so for US counties it's easier to
-[add them one at a time](#us-county-outlines-over-time).
+[add them one at a time](#us-county-and-state-outlines-over-time).
 
 ### Coordinates filled in for you
 
