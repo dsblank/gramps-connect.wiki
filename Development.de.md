@@ -201,8 +201,8 @@ Sprachwechsel im Arbeitsspeicher gehalten. Spätere Quellen haben Vorrang:
 - **Die eigenen Texte von Gramps Connect**:
   `app/public/lang/app/{locale}.json`, für diese App geschrieben. Alles,
   was sie sagt und kein Gramps-Vokabular ist (Sätze, Schaltflächen,
-  Hilfetexte, die Begriffe der Beweistafel). Bisher ist nur Deutsch
-  (`de.json`) vollständig.
+  Hilfetexte, die Begriffe der Beweistafel). Die vollständigen
+  Sprachen stehen in `COMPLETE_LANGUAGES`.
 - **Das Vokabular von Gramps Desktop**: die Wörter, die die App mit Gramps
   gemeinsam hat (`desktopStrings` in `i18n.ts`: eine von Hand gepflegte
   Liste plus alle Namen von Gramps-Typen). Trage dort einen Text ein, wenn
