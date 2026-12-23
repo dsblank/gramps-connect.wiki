@@ -359,6 +359,16 @@ ones around it. Equal dates keep the order they were added. This only
 changes how the list is shown: the order saved in the tree, which
 Gramps shows in its own Events tab, isn't changed.
 
+Under each event are its description and its place, if it has them, so
+you can tell several censuses or jobs apart without opening each one.
+The place is written in the
+[place format](Administration-and-Settings) the tree uses, with the name it had
+at the time of the event.
+
+Click the **Events** heading to close the list, and again to open it. The
+number beside the heading is how many events there are. The app remembers
+whether you left it open or closed, for every person and family.
+
 ### Adding associations
 
 **Associations** link a person to someone who isn't family but mattered
