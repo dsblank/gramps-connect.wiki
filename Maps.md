@@ -243,10 +243,15 @@ overlay, so for US counties it's easier to
 
 ### Coordinates filled in for you
 
-Saving an overlay fills in coordinates for any of its places that don't
-have any yet, using the center of whatever was drawn. A place created just
-to hold a farm boundary or a route ends up on the map without you looking
-up its latitude and longitude.
+A place doesn't need a latitude and longitude before you give it an overlay.
+Saving a drawing, uploading a map file, attaching an existing overlay or
+adding a US county or state outline fills them in when the place has none,
+using the center of the overlay. A place created just to hold a farm
+boundary or a route ends up on the map without you looking up where it is.
+
+For a boundary that changed over time, it's the center of the latest
+version. Taking an outline back with **Undo** clears the coordinates it
+filled in, too.
 
 When several places share one overlay, each is spread out slightly around
 that center, so they still show as separate markers. Existing coordinates
@@ -262,7 +267,8 @@ picture to open the place in Maps.
 The picture is zoomed to suit the place's type, the same way as on the
 Evidence Board: a country shows the whole country, a town its streets. A
 place with no type, or a custom one, is shown at about a town's scale.
-Places without coordinates don't show a picture.
+A place without coordinates is shown in the middle of its
+[map overlays](#map-overlays). With neither, there's no picture.
 
 ### Pictures of a place with overlays
 
