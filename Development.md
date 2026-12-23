@@ -186,8 +186,8 @@ cached in-memory until the next language switch. Later sources win:
   undone.
 - **Gramps Connect's own strings** — `app/public/lang/app/{locale}.json`,
   written for this app: everything it says that isn't Gramps vocabulary
-  (sentences, buttons, help text, Evidence Board words). Only German
-  (`de.json`) is complete so far.
+  (sentences, buttons, help text, Evidence Board words). The
+  languages that are complete are listed in `COMPLETE_LANGUAGES`.
 - **The Gramps desktop vocabulary** — the words the app shares with Gramps
   (`i18n.ts`'s `desktopStrings`: a hand-kept list plus every Gramps type
   name). Add a string there when it's real Gramps vocabulary rather than
