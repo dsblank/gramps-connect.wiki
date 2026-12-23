@@ -402,6 +402,10 @@ coordinates and creates or links its whole enclosing hierarchy at once
 (city, county, state, country), each with its own coordinates, instead of
 you creating and connecting every level by hand.
 
+Coordinates the place already has are kept. When Wikidata's are different,
+the confirmation screen offers a **Replace the coordinates …** checkbox under
+the place, off by default.
+
 ### Finding the right place in the results
 
 The search first looks for places whose name, or one of their alternate
@@ -517,20 +521,26 @@ Languages…** (see
 
 ### Outlines from Wikidata
 
-This is about looking up a new place. To add an outline to a place you
-already have, use [Find an outline](#finding-a-places-outline).
+When Wikidata has an outline for the place, the confirmation screen has an
+**Add its outline to the map** checkbox under it, on by default. A state or
+country added this way shows its actual boundary on the map instead of just a
+pin, like a hand-drawn overlay. If enclosing places are being created too, and
+have outlines, another checkbox adds theirs.
 
-A checkbox on the confirmation screen (on by default) also fetches an
-outline from Wikidata, when one exists, for each newly created level *and*
-for the place being added. A state or country added this way shows its
-actual boundary on the map instead of just a pin, like a hand-drawn
-overlay.
+A place that already has a map overlay says which, and starts with the box
+off, so you only get a second one if you want it. If it already has this same
+outline, there's no box.
+
+The place's outline is added when you save the place, and a line in the
+editor says so until then, with **Don't add it** if you change your mind.
+Canceling the edit adds nothing to that place. New enclosing places are
+different: **Apply** creates them right away, with their outlines.
+
+You don't have to look a place up again just for its outline: use
+[Find an outline](#finding-a-places-outline).
 
 Each outline is filled with a color: a hue per place type (country, state,
 county, city, ...), so every county reads as the same family next to a
 state's outline, shaded by the place's Wikidata ID so neighbouring places of
 the same type still look distinct. The outline is labeled with the place's
 name, both in the overlay's media description and in the Overlays panel.
-
-Looking up a place that already has its Wikidata outline doesn't attach a
-second one; the existing overlay, and any edits made to it, stay as they are.
