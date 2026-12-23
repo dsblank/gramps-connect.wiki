@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 0b75d015225f -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Evidence-Board) · [Deutsch](Evidence-Board.de) · [Français](Evidence-Board.fr)*
+🌐 *[English](Evidence-Board) · [Deutsch](Evidence-Board.de) · [Français](Evidence-Board.fr) · [Nederlands](Evidence-Board.nl)*
 <!-- wiki-i18n:available-in:end -->
 
 # Tablero de pruebas

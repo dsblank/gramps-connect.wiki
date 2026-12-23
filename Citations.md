@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Citations.de) · [Español](Citations.es) · [Français](Citations.fr)*
+🌐 *Also available in: [Deutsch](Citations.de) · [Español](Citations.es) · [Français](Citations.fr) · [Nederlands](Citations.nl)*
 <!-- wiki-i18n:available-in:end -->
 
 # Citations

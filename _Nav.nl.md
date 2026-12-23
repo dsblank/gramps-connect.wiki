@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2d86c42d0624 -->
+<!-- translated-from-sha: 3247e0e152f9 -->
 **[Startpagina](Home)**
 
 **Aan de slag**
@@ -16,7 +16,9 @@
 - [Kaarten](Maps)
 - [Verhalen & foto's](Stories-and-Photos)
 - [Datamodel & bewerken](Data-Model-and-Editing)
-- [Gramplets & add-onwinkel](Gramplets)
+- [Citaten](Citations)
+- [Bewijsbord](Evidence-Board)
+- [Gramplets & Gramplet-winkel](Gramplets)
 - [Beheer & instellingen](Administration-and-Settings)
 
 **Bouwen & bijdragen**

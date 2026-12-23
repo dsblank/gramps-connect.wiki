@@ -1,4 +1,4 @@
-<!-- translated-from-sha: cfc4aa624cab -->
+<!-- translated-from-sha: 00b3c5b1aa9b -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Deutsch](Working-Together.de) · [Español](Working-Together.es) · [Français](Working-Together.fr) · [简体中文](Working-Together.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -8,7 +8,7 @@
 Gramps Connect is gemaakt om met meerdere mensen tegelijk aan dezelfde
 stamboom te werken. Het meeste op deze pagina geldt voor een gedeelde,
 gehoste installatie (zie [Implementeren](Deploying.nl)), waarop een hele
-familie bij één stamboom inlogt. Bewerkingsgeschiedenis en gedeelde
+familie zich bij één stamboom aanmeldt. Bewerkingsgeschiedenis en gedeelde
 resultaten zijn ook in de losse versie nuttig.
 
 ## Elkaars wijzigingen zien <a id="seeing-each-others-changes"></a>
@@ -48,7 +48,7 @@ venster terwijl u verder bladert. Het neemt nooit de pagina over waarop u
 was.
 
 U kunt ook de weergave Discussies openen en een discussie vanaf nul
-beginnen, gekoppeld aan de Personen, Bronnen, Citaten en Bewaarplaatsen
+beginnen, gekoppeld aan de Personen, Bronnen, Citaten en Opslagplaatsen
 waar een onderzoeksvraag om draait. Zo kan een discussie uitgroeien tot
 een echt verzamelpunt voor één onderzoekslijn, niet alleen een
 reactiedraad.
@@ -56,9 +56,9 @@ reactiedraad.
 Persoonlijke berichten werken net zo, alleen niet gekoppeld aan iets. Zie
 [Berichten](Messaging.nl) voor details.
 
-## Gedeelde rapporten en exports <a id="shared-reports-and-exports"></a>
+## Gedeelde verslagen en exports <a id="shared-reports-and-exports"></a>
 
-Als iemand een rapport maakt of de stamboom exporteert, verschijnt het
+Als iemand een verslag maakt of de stamboom exporteert, verschijnt het
 resultaat waar iedereen het kan vinden en downloaden, niet alleen in de
 map van die persoon.
 
@@ -77,6 +77,10 @@ mediaobject in de stamboom bewaard moet worden (groen **Opslaan**) of niet
 veilige standaardkeuze. Het bestand is hoe dan ook zo opnieuw gemaakt, dus
 de keuze maakt niet veel uit.
 
+### Een item in Uitvoer later verwijderen <a id="deleting-an-output-item-later"></a>
+
+Elk item in Uitvoer kan op elk moment worden verwijderd met de knop **Verwijderen** boven in het paneel, dezelfde als in elke andere weergave. Eerst wordt om bevestiging gevraagd, en de notitie over wat een export heeft weggelaten (zie hieronder) gaat mee weg. Net als bij Niet opslaan kan dit niet ongedaan worden gemaakt, maar het bestand kan altijd opnieuw uit de stamboom worden gemaakt.
+
 ### Bekijken in plaats van downloaden <a id="viewing-instead-of-downloading"></a>
 
 De meeste gemaakte bestanden kunnen, net als elk ander mediaobject, met
@@ -88,9 +92,9 @@ voor welke formaten.
 
 Een voltooid bestand in de stamboom opslaan betekent een record
 toevoegen, en dat kunnen gasten en leden niet. Wanneer een van hen een
-rapport of export uitvoert, gaat het bestand in plaats daarvan direct naar
+verslag of export uitvoert, gaat het bestand in plaats daarvan direct naar
 hun downloads, en het dialoogvenster zegt dat voordat ze beginnen. Het
-rapport van een gast laat privérecords weg, zoals de server doet voor
+verslag van een gast laat privérecords weg, zoals de server doet voor
 iedereen die ze niet mag zien.
 
 Net als een opgeslagen bestand overleeft de download het wisselen naar een
@@ -102,26 +106,30 @@ Gramps Connect opent, binnen een dag.
 
 Sommige exports kunnen niet alles uit de stamboom bevatten. De
 GEDCOM 7-export meldt bijvoorbeeld gegevens waar GEDCOM 7 geen plaats voor
-heeft. Dan zegt een gele melding "Export gereed" dat, en de volledige
+heeft. Dan zegt een gele melding ‘Export klaar’ dat, en de volledige
 lijst wordt als notitie aan het geëxporteerde bestand gekoppeld, zodat
-iedereen die het in de weergave Uitvoer opent ziet wat er ontbreekt. Niet
-opslaan verwijdert die notitie samen met het bestand. Dit vereist
+iedereen die het in de weergave Uitvoer opent ziet wat er ontbreekt. **Niet opslaan**, of het item later verwijderen, verwijdert die notitie samen met het bestand. Dit vereist
 gramps-web-api v3.23.0 of later. Bij een bestand dat direct naar de
 downloads gaat (zie hierboven), somt de melding in plaats daarvan op wat
 er is weggelaten.
 
+### Een deel van de stamboom exporteren <a id="exporting-part-of-the-tree"></a>
+
+**Stambomen → Exporteren…** exporteert iedereen in de stamboom, tenzij u onder **Personen** iets anders kiest:
+
+- **Afstammelingen**: een persoon en iedereen die van hem of haar afstamt.
+- **Afstammelingen en hun partners**: hetzelfde, plus de partners van elke afstammeling.
+- **Voorouders**: een persoon en al diens voorouders.
+- **Personen met een gemeenschappelijke voorouder**: iedereen die via een gemeenschappelijke voorouder verwant is aan een persoon.
+
+Elke keuze gaat uit van één persoon, getoond bij **Vanaf**, en die hoort er zelf ook bij. In het begin is dat uw centrale persoon; met **Wijzigen…** kiest u iemand anders. Het zijn dezelfde keuzes die de export van Gramps op de computer biedt voor de actieve persoon.
+
+Als u een van deze kiest, gaat ook **Records waar niets naar verwijst uitsluiten** onder **Opties** aan. Zo bevat het bestand de gekozen personen met hun gezinnen, en alleen de gebeurtenissen, plaatsen, bronnen, notities en media waarnaar zij verwijzen. Zonder die optie zou alles daarvan in de stamboom toch worden geëxporteerd. Zet haar uit onder Opties als u alles wilt.
+
 ## Weten waar u bent <a id="knowing-where-you-are"></a>
 
-### In welke stamboom u zit <a id="which-tree-youre-in"></a>
+### Links die voor Gramps Web zijn gemaakt <a id="links-made-for-gramps-web"></a>
 
-De kopregel noemt de actieve stamboom naast het Gramps Connect-logo. Als u
-bij meer dan één stamboom bent ingelogd, of een gehoste installatie deelt
-met andere familiestambomen, is altijd duidelijk welke u bekijkt.
+Links die voor Gramps Web zijn geschreven, zoals `https://your-site/media/O0123` of `/person/I0044`, werken hier ook. Gramps Connect opent het record met die Gramps-ID, zo nodig nadat u zich hebt aangemeld. Dat geldt voor links die u uit Gramps Web hebt bewaard en voor links die andere programma's schrijven, zoals de ‘Gramps URL’ die Bifrost op documenten in Paperless zet.
 
-### Wanneer de app is bijgewerkt <a id="when-the-app-has-been-updated"></a>
-
-Op een gehoste installatie kan een tabblad dat al een tijd open staat een
-oudere versie draaien dan de server nu aanbiedt. Gramps Connect merkt dat
-en toont een wegklikbare melding "Update beschikbaar" met een knop
-Herladen. Het herlaadt de pagina nooit zelf, omdat u misschien nog
-niet-opgeslagen bewerkingen open hebt.
+Personen, gezinnen, gebeurtenissen, plaatsen, bronnen, citaten, opslagplaatsen, notities en media werken allemaal zo. Heeft de stamboom geen record met die ID, dan zegt een korte melding dat en blijft u op de Startpagina.

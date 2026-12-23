@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f13b9a633713 -->
+<!-- translated-from-sha: 54717b9cebd7 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Deutsch](Overview.de) · [Español](Overview.es) · [Français](Overview.fr) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -15,14 +15,14 @@ zeer grote stambomen, en het is gemaakt om met meer dan één persoon
 tegelijk aan dezelfde stamboom te werken.
 
 Het bestaat in twee vormen. Een zelfstandige versie draait volledig op
-uw eigen computer — een echt alternatief voor Gramps Desktop voor het
+uw eigen computer: een echt alternatief voor Gramps op de computer voor het
 dagelijkse werk aan uw eigen stamboom, geen beperkte voorproef van iets
 anders, en niets wat u erin doet wordt ergens naartoe gestuurd (zie
 [Installeren](Installing.nl)). Een gedeelde, gehoste versie laat een hele
-familie inloggen en samen aan één stamboom werken, en daar komen de
+familie zich aanmelden en samen aan één stamboom werken, en daar komen de
 hieronder beschreven functies voor live samenwerken pas echt tot hun
 recht (zie [Implementeren](Deploying.nl)). Hoe dan ook is de interface
-dezelfde — het enige verschil is of er nog iemand anders met u in de
+dezelfde: het enige verschil is of er nog iemand anders met u in de
 stamboom werkt.
 
 ## Samenwerken <a id="working-together"></a>
@@ -42,6 +42,12 @@ familieblog bij, vergelijk twee foto's en tag de mensen op een foto zodat
 
 Zie [Verhalen en foto's](Stories-and-Photos.nl).
 
+## Aan een onderzoeksvraag werken <a id="working-on-a-research-question"></a>
+
+Het bewijsbord is het prikbord van een detective voor één vraag, zoals ‘Wie waren de ouders van Ruth Carter?’. Prik de personen en records vast waar het om gaat, verbind ze met draad, maak van een foto of document records die ernaar verwijzen, en sla op wanneer de zaak rond is. Tot dan komt er niets in de stamboom.
+
+Zie [Bewijsbord](Evidence-Board.nl).
+
 ## Uw stamboom verkennen <a id="exploring-your-tree"></a>
 
 - **Bladeren en zoeken.** Zoom vanuit een lijst in op alles wat bij een
@@ -49,7 +55,7 @@ Zie [Verhalen en foto's](Stories-and-Photos.nl).
   één keer en maak filters door regels uit een lijst te kiezen in plaats
   van zoekopdrachten te schrijven. Zie [Zoeken en filters](Search-and-Filters.nl),
   en [GOQL](GOQL.nl) voor de zoektaal erachter.
-- **Grafieken.** Voorouder- en nakomelingengrafieken, een waaiergrafiek die
+- **Grafieken.** Voorouder- en afstammelingengrafieken, een waaiergrafiek die
   u naar levensduur kunt kleuren en kunt draaien, en een
   Generaties-grafiek die hele rijen broers en zussen toont. Exporteer elke
   grafiek als PNG, JPEG, SVG of PDF. Zie [Grafieken](Charts.nl).
@@ -61,7 +67,7 @@ Zie [Verhalen en foto's](Stories-and-Photos.nl).
 
 De eigenaar van een stamboom bepaalt hoe datums, namen en plaatsen voor
 iedereen worden geschreven, beheert gebruikers en kiest Gramps-ID-notaties;
-instellingen kunnen uit Gramps Desktop worden geïmporteerd. U kunt ook
+instellingen kunnen uit Gramps op de computer worden geïmporteerd. U kunt ook
 API-sleutels voor andere programma's maken, en het Help-menu bevat
 systeeminformatie voor foutmeldingen en deze wiki.
 
@@ -95,17 +101,14 @@ U kunt ook bestanden ergens op de app neerzetten. Ze worden gekoppeld aan
 het record dat u open of geselecteerd hebt, of komen in de medialijst als
 er geen is.
 
-### Snelle koppelingen met "+" en "−" <a id="quick-links-with--and-"></a>
+### Snelle koppelingen met ‘+’ en ‘−’ <a id="quick-links-with--and-"></a>
 
-Voor kleinere, alledaagse wijzigingen koppelen de knoppen "+" en "−" een
-bestaand citaat, een foto of persoon zonder een volledig formulier te
-openen, of verwijderen ze een die al gekoppeld is. Ze wijzigen alleen
-waarmee een record verbonden is, niet de eigen gegevens.
+Voor kleinere, alledaagse wijzigingen koppelen de knoppen ‘+’ en ‘−’ een citaat, foto of persoon zonder een volledig formulier te openen, of maken ze los wat al gekoppeld is. ‘+’ kan een bestaand record koppelen of een nieuw maken. In beide gevallen veranderen de eigen gegevens van het record niet, alleen waarmee het verbonden is.
 
-De "+" van elke sectie staat naast de kop (beweeg erover om te zien wat
-die toevoegt, bijvoorbeeld "Een kind toevoegen"), zodat een record met
+De ‘+’ van elke sectie staat naast de kop (beweeg erover om te zien wat
+die toevoegt, bijvoorbeeld ‘Een kind toevoegen’), zodat een record met
 vooral lege secties compact blijft. Labels staan ook op de regel van hun
-kop, naast hun eigen "+".
+kop, naast hun eigen ‘+’.
 
 ### Dubbele records samenvoegen <a id="merging-duplicates"></a>
 
