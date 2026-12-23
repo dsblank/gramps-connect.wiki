@@ -256,7 +256,10 @@ entry per text with an optional `context`.
 ### Checking a language is complete
 
 `node scripts/i18n-extract.mjs` lists every string the app shows, found
-by parsing `app/src` (`t("...")`, `N_("...")`, `tNodes("...")`);
+by parsing `app/src` (`t("...")`, `N_("...")`, `tNodes("...")`) and the
+story editor's word lists in `packages/story`. The story package brings its
+own German, Spanish, French and Dutch, so a catalog doesn't have to have
+the story editor's words, but in any other language they are used from it;
 `--missing de` lists those with no German (Gramps' own words are left
 out, since the server translates them), and `--calls` lists the
 `t(variable)` calls whose text must be marked with `N_()`.
@@ -272,8 +275,9 @@ the English, so a new string needs its German before it can be merged.
 language's catalog may hold (the app's own text, plus the Gramps words in
 `desktopOverrides`), each with the English it shows. Translation tools
 such as Weblate translate from it (as a "monolingual base language file",
-with the catalogs as `app/public/lang/app/*.json`). The app never loads
-it. `node scripts/i18n-extract.mjs --template` rewrites it, and the
+with the catalogs as `app/public/lang/app/*.json`). The app loads
+it only while **Help translate** is in use, to recognise text that has no
+translation yet. `node scripts/i18n-extract.mjs --template` rewrites it, and the
 catalog test fails when it no longer matches the app, so a change that
 adds or removes text includes the rewritten template.
 

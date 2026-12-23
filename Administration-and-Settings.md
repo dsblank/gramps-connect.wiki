@@ -97,6 +97,11 @@ wording. Words that come from Gramps itself are fixed best in Gramps' own
 translations, which helps everyone; the panel links there, and you can
 still suggest a different wording for this app.
 
+Some texts have a gap the app fills in, such as a name or a number. The
+panel shows these with the gap in braces: "Written with the tree's
+template ({name})." Keep `{name}` in your wording, wherever it belongs in
+the sentence, and it works for every name. **Save** waits until it's there.
+
 Your suggestions stay in this browser, and nothing is added to your tree.
 Under **Language** in the settings, a table lists every suggestion with
 the English text, the translation before, your wording, the screen you
