@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3bcc63d758e6 -->
+<!-- translated-from-sha: 4484f6c4de7c -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Français](Deploying.fr) · [Nederlands](Deploying.nl) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -24,7 +24,7 @@ Así este despliegue sigue siendo una instancia estándar y normal de
 solo el frontend de Gramps Connect. Los complementos
 `SharedPostgreSQL`/PostgreSQL/FilterRules/JSON, el soporte de varios
 árboles y las traducciones compiladas ya vienen en esa imagen; lo único
-que añade `deploy/Dockerfile` es el frontend de `app/`, colocado encima
+que agrega `deploy/Dockerfile` es el frontend de `app/`, colocado encima
 como archivos estáticos. La contrapartida: esa imagen original ocupa unos 1,9 GB (opencv,
 clientes de chat con IA, reconocimiento de texto (OCR) con sus paquetes
 de idioma, ffmpeg), con esos extras instalados incondicionalmente, ya que
@@ -32,7 +32,7 @@ no hay ninguna variante ligera oficial que usar en su lugar. Para algo
 mucho más pequeño, véase
 [Un solo contenedor para un servidor pequeño](#one-container-for-a-small-server-tiny-host).
 
-El frontend y el backend comparten por defecto un contenedor/origen
+El frontend y el backend comparten de forma predeterminada un contenedor/origen
 (`gramps_webapi` sirve la SPA compilada mediante `STATIC_PATH` y atiende
 `/api/*` en el mismo proceso), así que Gramps Connect no necesita ninguna
 configuración de CORS; eso solo importa para un frontend *distinto*,
@@ -100,7 +100,18 @@ cinco servicios descrita arriba es mejor opción.
 
 ```sh
 cd deploy
-docker compose -f docker-compose.tiny-host.yml up -d --build
+docker compose -f docker-compose.tiny-host.yml up -d
+```
+
+Eso descarga la imagen ya preparada, `ghcr.io/dsblank/gramps-connect:tiny-host`,
+que funciona en equipos y servidores corrientes (x86_64) y en ARM de 64 bits,
+como una Raspberry Pi 4 o 5 con un sistema de 64 bits. Sin Compose, lo mismo
+se hace así:
+
+```sh
+docker run -d --name gramps-connect --restart unless-stopped \
+  -p 5000:5000 -v gramps-connect-data:/data \
+  ghcr.io/dsblank/gramps-connect:tiny-host
 ```
 
 Después abra `http://<servidor>:5000` enseguida: la primera visita le
@@ -129,17 +140,24 @@ modo WAL de SQLite, para que las páginas sigan cargando mientras una
 importación escribe. Mientras el contenedor está en marcha, los cambios
 recientes pueden estar en un archivo aparte, `sqlite.db-wal`, junto al
 árbol; por eso, detenga el contenedor antes de copiar la carpeta de un
-árbol, por ejemplo para abrirlo en Gramps en su propio ordenador. Gramps
+árbol, por ejemplo para abrirlo en Gramps en su propio equipo. Gramps
 abre los árboles WAL con normalidad. No guarde un árbol así en una
 carpeta sincronizada con la nube; antes, devuélvalo al modo normal con
 `PRAGMA journal_mode=DELETE`, o expórtelo a un archivo `.gramps`.
 
 ### Actualizar <a id="updating"></a>
 
-Reconstruya o descargue la nueva imagen y vuelva a iniciar el
-contenedor. La base de datos de usuarios se actualiza sola al arrancar.
-Las tareas que esperaban en la cola se conservan y se ejecutan cuando
-vuelve a estar en marcha.
+Descargue la imagen nueva y vuelva a iniciar el contenedor:
+
+```sh
+docker compose -f docker-compose.tiny-host.yml pull
+docker compose -f docker-compose.tiny-host.yml up -d
+```
+
+`tiny-host` es siempre la compilación más reciente. Para quedarse en una
+versión, use su propia etiqueta, como `tiny-host-1.17.0`. La base de datos de
+usuarios se actualiza automáticamente al iniciar. Los trabajos que esperaban
+en la cola se conservan y se ejecutan cuando vuelve a estar en marcha.
 
 ### Límites <a id="limits"></a>
 
@@ -157,6 +175,79 @@ SQLite propuestos para Gramps 6.1 en
 [gramps-project/gramps#2613](https://github.com/gramps-project/gramps/pull/2613),
 que le permiten activar WAL en todos los árboles. Sin esos ajustes se
 comporta como Gramps sin modificar.
+
+### En Umbrel <a id="on-umbrel"></a>
+
+[Umbrel](https://umbrel.com) es un sistema de servidor doméstico con una
+tienda de aplicaciones, que se ejecuta en un equipo que tenga libre, una
+Raspberry Pi 4 o 5 o el propio hardware de Umbrel. Gramps Connect todavía no
+está en la App Store de Umbrel, pero puede instalarlo desde su propia tienda
+pequeña, que usa la imagen tiny-host de arriba:
+
+1. En umbrelOS, abra la **App Store**, abra su menú **⋯** y elija
+   **Community App Stores**.
+2. Pegue `https://github.com/dsblank/gramps-connect-umbrel` y haga clic en
+   **Add**.
+3. Abra **Gramps Connect** en la tienda nueva y haga clic en **Install**.
+
+La primera vez que lo abra, cree la cuenta de administrador y luego su
+primer árbol, como se describe en [La primera cuenta](#the-first-account).
+Cuando sale una versión nueva, Umbrel ofrece un botón **Update**.
+
+De forma predeterminada, Umbrel pide su propia contraseña antes de mostrar
+cualquier aplicación, así que solo quienes pueden iniciar sesión en su Umbrel
+llegan a Gramps Connect. Para que los familiares entren solo con su cuenta
+de Gramps Connect, desactive **Require Umbrel login** en los ajustes de la
+aplicación en umbrelOS. También tienen que poder llegar a su Umbrel: está en
+su red doméstica, salvo que configure el acceso remoto, por ejemplo con
+Tailscale.
+
+Umbrel abre las aplicaciones con `http://` a secas, y algunas funciones del
+navegador normalmente exigen HTTPS. Gramps Connect lo resuelve por su cuenta,
+así que allí funciona todo, incluido copiar texto e instalar grampletes desde
+la Tienda de Grampletes.
+
+### En YunoHost <a id="on-yunohost"></a>
+
+[YunoHost](https://yunohost.org) es un sistema basado en Debian para tener su
+propio servidor, con página web de administración, cuentas de usuario,
+certificados HTTPS y copias de seguridad incorporados. Gramps Connect todavía
+no está en el catálogo de aplicaciones de YunoHost, pero puede instalarlo
+desde su paquete en GitHub, que ejecuta en Docker la imagen tiny-host de
+arriba:
+
+1. Dele un dominio o subdominio propio, como `family.example.com`. Gramps
+   Connect no se puede instalar bajo una ruta como `example.com/gramps`. En
+   la página de administración, abra **Dominios** y agréguelo si todavía no
+   está.
+2. Abra **Aplicaciones → Instalar**, desplácese hasta el final, pegue
+   `https://github.com/dsblank/gramps_connect_ynh` en el cuadro para instalar
+   una aplicación personalizada y confirme la advertencia de que no procede
+   del catálogo.
+3. Elija el dominio y deje la aplicación abierta a **Visitantes** para que
+   los familiares puedan llegar a ella. Ellos inician sesión con sus propias
+   cuentas de Gramps Connect, no con cuentas de YunoHost.
+
+Desde una terminal, la misma instalación es
+`sudo yunohost app install https://github.com/dsblank/gramps_connect_ynh`.
+
+Abra enseguida la dirección de la aplicación y cree la cuenta de
+administrador, y luego su primer árbol, como se describe en
+[La primera cuenta](#the-first-account). Hasta que lo haga, quien abra antes
+la página puede quedarse con ese papel.
+
+El servidor necesita alrededor de 1 GB de memoria libre. Si Docker no está
+instalado, el paquete lo instala, y al quitar la aplicación lo quita también;
+un Docker que ya tuviera se usa y se deja como estaba.
+
+Las copias de seguridad del propio YunoHost incluyen todos los árboles,
+cuentas y fotos de Gramps Connect, y restaurar una los devuelve tal como
+estaban. Para actualizar a un paquete más nuevo, ejecute
+`sudo yunohost app upgrade gramps_connect -u https://github.com/dsblank/gramps_connect_ynh`.
+
+Los restablecimientos de contraseña y las invitaciones por correo salen por
+el propio servidor de correo de YunoHost, desde una dirección como
+`gramps_connect@family.example.com`, sin configurar nada.
 
 ## Ejemplo: alojamiento en un droplet de DigitalOcean <a id="example-hosting-on-a-digitalocean-droplet"></a>
 
@@ -179,10 +270,10 @@ En la consola de DigitalOcean, **Create → Droplets**:
 Después, **Networking → Firewalls → Create Firewall**: permita solo el
 tráfico entrante por los puertos **22, 80 y 443**, y aplíquelo al droplet.
 
-### 2. Añadir swap <a id="2-add-swap"></a>
+### 2. Agregar swap <a id="2-add-swap"></a>
 
 2 GB de RAM se quedan cortos durante las importaciones y el arranque, así
-que añada un archivo de swap de 2 GB (conéctese por SSH como `root`):
+que agregue un archivo de swap de 2 GB (conéctese por SSH como `root`):
 
 ```sh
 fallocate -l 2G /swapfile && chmod 600 /swapfile && mkswap /swapfile && swapon /swapfile
@@ -296,7 +387,7 @@ ninguna tarea en segundo plano se ejecuta contra la estructura antigua de
 la base de datos mientras una actualización la migra. `up -d` puede
 quedarse en «Waiting» un minuto o así mientras tanto. Caddy no detecta
 por sí mismo los cambios en sus archivos de configuración, de ahí el
-reinicio. No añada nunca `-v` a `docker compose down` a menos que quiera
+reinicio. No agregue nunca `-v` a `docker compose down` a menos que quiera
 borrarlo todo (véase [Notas](#notes)).
 
 **Si `git pull` se niega** por cambios locales: un servidor con dominio
@@ -428,7 +519,7 @@ Valores de `role`, para quien use la API desde scripts (`gramps_webapi.auth.cons
 | ADMIN       | 5     | Administrador del sitio; único rol que puede no tener árbol |
 | OWNER       | 4     | Control total de su árbol                      |
 | EDITOR      | 3     | Puede editar los datos del árbol               |
-| CONTRIBUTOR | 2     | Puede añadir datos                             |
+| CONTRIBUTOR | 2     | Puede agregar datos                             |
 | MEMBER      | 1     | Acceso de lectura                              |
 | GUEST       | 0     | Acceso de lectura mínimo                       |
 
@@ -466,7 +557,7 @@ curl -sk https://localhost/api/metadata/ -H "Authorization: Bearer $TOKEN" \
 ```
 
 **Trampa conocida**: con `GRAMPSWEB_MEDIA_PREFIX_TREE=True` (definido por
-defecto en este archivo compose), los objetos multimedia se guardan en
+defecto en este archivo compose), los objetos se guardan en
 `MEDIA_BASE_DIR/<tree_id>/`, pero nada crea automáticamente ese
 subdirectorio por árbol: ni `POST /api/trees/` ni la tarea de subida del
 archivo multimedia. Subir multimedia para un árbol falla con
@@ -494,7 +585,7 @@ delante de `app`. Sin ningún dominio configurado, genera y guarda su
 propia CA local y emite automáticamente a partir de ella un certificado
 autofirmado (`tls internal` en `deploy/Caddyfile`); los navegadores
 mostrarán una advertencia de confianza la primera vez; acéptela para
-continuar (o añada la CA generada al almacén de confianza de su
+continuar (o agregue la CA generada al almacén de confianza de su
 sistema/navegador si quiere quitar la advertencia sin un dominio real). El
 puerto 80 redirige al 443.
 
@@ -532,7 +623,7 @@ El uso normal queda muy por debajo. Para cambiarlos, edite
 nube, Traefik delante de Caddy, ...), todas las peticiones llegan a Caddy
 desde las direcciones del propio proxy, así que todos los usuarios
 compartirían un mismo límite y el sitio se limitaría casi de inmediato.
-Indique a Caddy que confíe en ese proxy añadiendo
+Indique a Caddy que confíe en ese proxy agregando
 `servers { trusted_proxies static <sus rangos de direcciones> }` al
 bloque de opciones globales al principio de `deploy/Caddyfile` (hay un
 ejemplo comentado); los límites se aplican entonces por cliente real,
@@ -550,7 +641,7 @@ dejarán de aplicarse sin aviso.
 
 ## Ejecutar gramps-web junto a Gramps Connect <a id="running-gramps-web-alongside-gramps-connect"></a>
 
-No viene configurado por defecto (no hay un servicio `grampsweb` en
+No viene configurado de forma predeterminada (no hay un servicio `grampsweb` en
 `docker-compose.yml`), pero conviene saberlo: como el backend es una
 instancia normal y sin modificar de `gramps-web-api`,
 `gramps-project/gramps-web` (el otro frontend oficial de Gramps) también
@@ -567,7 +658,7 @@ ruta (ese ajuste es para una instancia de gramps-web alojada en otro sitio
 completamente distinto, que llama desde otro origen en lugar de a través
 de este proxy).
 
-Para añadirlo, un servicio de `docker-compose.yml` parecido a este:
+Para agregarlo, un servicio de `docker-compose.yml` parecido a este:
 
 ```yaml
 grampsweb:
@@ -607,7 +698,7 @@ TLS igual que el servicio `app`).
   motivo: el gestor de peticiones del contenedor app escribe allí el
   archivo subido, y luego la tarea de Celery del contenedor worker lo lee.
 - El servicio `worker` se ejecuta con `--pool=solo` (sin fork), por
-  precaución ante el pool prefork por defecto de Celery, que haría fork de
+  precaución ante el pool prefork de forma predeterminada de Celery, que haría fork de
   un proceso que ya ha tocado estado real de PyGObject/GTK (la importación
   de `gi.repository.GLib` de Gramps). Una sola instancia de worker no
   necesita la concurrencia a la que renuncia `--pool=solo`, pero conviene

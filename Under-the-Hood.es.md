@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 3da8f907082a -->
+<!-- translated-from-sha: 6861c1849d85 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Under-the-Hood) · [Deutsch](Under-the-Hood.de) · [Français](Under-the-Hood.fr) · [Nederlands](Under-the-Hood.nl) · [简体中文](Under-the-Hood.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -33,14 +33,28 @@ antes de que caduque, juzgando la caducidad según el reloj del servidor
 (medido a partir de cada token nuevo), para que un navegador con el reloj
 desajustado no envíe tokens caducados. Una petición que aun así sale con
 un token caducado —normalmente una iniciada justo antes de que el
-ordenador entrara en suspensión— se vuelve a enviar una vez con un token
+equipo entrara en suspensión— se vuelve a enviar una vez con un token
 renovado (`apiFetch()`), y una imagen que no carga lo reintenta con el
-token actual, de modo que al despertar el ordenador no quedan partes de la
+token actual, de modo que al despertar el equipo no quedan partes de la
 página con error.
 
 **`localStorage`** guarda las preferencias de la interfaz y, a diferencia
 de los tokens de autenticación, **nada de ello se borra al cerrar
-sesión**:
+sesión**.
+
+Todas las claves, en ambos almacenes, se definen en un solo archivo,
+`app/src/store/storageKeys.ts`, y siguen un mismo patrón:
+`gramps-connect:<camelCaseName>`, con partes separadas por `:` para las
+claves construidas en tiempo de ejecución
+(`gramps-connect:blogDraft:<treeId>:<username>`). Una prueba falla si
+cualquier otro archivo escribe una clave, así que una nueva tiene que
+agregarse allí y marcarse como ajuste (incluido en Exportar / Importar /
+Restablecer los ajustes de Preferencias) o como excluida (inicio de sesión,
+estado de cada pestaña, historial de Visitados y Actividad).
+También se traslada allí la elección claro/oscuro de Mantine, como
+`gramps-connect:colorScheme`.
+
+Algunos ejemplos:
 
 | Clave | Alcance | Archivo |
 |---|---|---|
@@ -50,6 +64,13 @@ sesión**:
 | `gramps-connect:asideWidths` | global | `app/src/App.tsx` |
 | `gramps-connect:mapViewport` | global | `app/src/components/visuals/MapCanvas.tsx` |
 | `gramps-connect:browserNotifications` | global | `app/src/store/browserNotifications.ts` |
+
+Las versiones anteriores usaban nombres mezclados
+(`gramps-connect_column_widths`, `gramps-connect.lang`,
+`mantine-color-scheme-value`, ...). `app/src/store/storageMigration.ts` los
+traslada una vez a los nombres nuevos, al iniciar, antes de que nada los lea,
+incluidas las claves de inicio de sesión, de modo que la actualización no
+cierra la sesión de nadie.
 
 Ninguna de estas claves tiene espacio de nombres por usuario, y solo
 `homePerson` lo tiene por árbol. Efecto práctico: en un equipo

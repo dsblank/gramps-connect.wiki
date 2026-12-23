@@ -1,4 +1,4 @@
-<!-- translated-from-sha: d91343c316e0 -->
+<!-- translated-from-sha: 99d3ca9d5df7 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](GOQL) · [Deutsch](GOQL.de) · [Français](GOQL.fr) · [Nederlands](GOQL.nl) · [简体中文](GOQL.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -10,7 +10,7 @@ etc.) tiene un cuadro de búsqueda. Por defecto, escribir en él hace una
 coincidencia rápida de texto simple sobre unos pocos campos comunes de
 esa vista (para Personas: ID de Gramps y nombre; para Lugar: ID, título
 y nombre del lugar; etc.), suficiente para la mayoría de las búsquedas
-cotidianas, y es el comportamiento por defecto porque es más sencillo que
+cotidianas, y es el comportamiento de forma predeterminada porque es más sencillo que
 un lenguaje de consulta.
 
 Junto al cuadro hay una casilla: **«Usar Gramps Object Query
@@ -24,20 +24,20 @@ atrás («todas las notas a las que ya nada apunta»). Esta página es para
 cualquiera que quiera escribir una de esas condiciones; no hace falta
 experiencia en programación.
 
-![Activar GOQL en el cuadro de búsqueda de la lista de Personas y escribir 'London' in birth.place.title, que llega desde cada persona al lugar de su evento de nacimiento: la lista se reduce a las 18 personas nacidas en Londres](images/goql.gif)
+![Activar GOQL en el cuadro de búsqueda de la lista de personas y escribir 'London' in birth.place.title, que llega desde cada persona al lugar de su evento de nacimiento: la lista se reduce a las 18 personas nacidas en Londres](images/goql.gif)
 
 GOQL es también lo que hay detrás de las llamadas `filter()`/`db.
 get_number_of()` de los [Gramplets](Gramplets.es) y del argumento `where=` de
 `people()`/`families()`/etc.: la misma sintaxis que escribiría en el
 cuadro de búsqueda con la casilla activada también funciona desde el
 código Python de un complemento. (`db.get_number_of()` y el antiguo
-`count()` a secas son funciones de la API de Gramplets para contar
+`count()` a secas son funciones de la API de grampletes para contar
 registros coincidentes, no el `any`/`len` propio de GOQL que se explica
 más abajo: cosas distintas con el mismo nombre.)
 
 ¿No quiere escribirlo a mano en absoluto? El **botón «Filtros»** junto
 al título de cada lista ofrece decenas de reglas comunes como simples
-casillas (combinables con AND/OR, anidables y negables) y construye
+casillas (combinables con Y/O, anidables y negables) y construye
 exactamente el mismo GOQL por debajo, mostrado en solo lectura para que
 vea lo que ha escrito. Consulte la lista de funciones de la página
 Descripción general para más detalles. Su «+ Nueva regla
@@ -98,7 +98,7 @@ entre esas dos fechas, en una línea en lugar de dos unidas con `and`.
 
 Además del `==` simple, unas cuantas formas más flexibles de comparar
 texto cubren la mayoría de las búsquedas cotidianas. `given_name in
-['John', 'Jane']` coincide con cualquier nombre de la lista; añada tantos
+['John', 'Jane']` coincide con cualquier nombre de la lista; agregue tantos
 como quiera. `'an' in given_name` coincide en cualquier parte del nombre
 (Jane, Alexander, Susan, ...) sin necesidad de comodines. `like(field,
 'J%')` coincide con un patrón en el que `%` significa «cualquier cosa»,
@@ -141,7 +141,7 @@ cualquier combinación que permitan las relaciones anteriores.
 ## Colecciones: `any` y `len` <a id="collections-any-and-len"></a>
 
 Una persona tiene exactamente un evento de nacimiento, pero cualquier
-número de hijos, notas, citas u objetos multimedia asociados: eso
+número de hijos, notas, citas u objetos asociados: eso
 necesita otro tipo de comprobación. `any(c.given_name == 'Steve' for c in
 children)` coincide con una familia si *alguno* de los hijos cumple la
 condición; omitir la condición (`any(n for n in notes)`) solo pregunta si
@@ -150,7 +150,6 @@ las personas sin ninguna nota registrada. `len(...)` pregunta «cuántos»
 en lugar de «al menos uno»: `len([c for c in children]) > 2` encuentra
 familias con más de dos hijos, y `len([c for c in children if c.gender ==
 Person.MALE]) > 1` lo restringe a contar solo los hijos varones.
-
 Dos recuentos se pueden comparar entre sí: `len([c for c in
 child_ref_list if c.frel == "Birth" and c.mrel ==
 "Birth"]) == len(children)` encuentra las familias en las que
@@ -178,6 +177,15 @@ father.birth.place.title` encuentra las familias cuyo padre nació donde
 nació su propio padre. Lo mismo funciona con `families[0]`,
 `children[0]`, `citations[0]` y las demás colecciones del registro. Una
 persona sin familia de origen simplemente no tiene valor ahí.
+
+Una vez que ha seguido un enlace así, una colección del otro lado solo se
+puede indexar también: `parent_families[0].children[0].gender` funciona, pero
+`len(parent_families[0].children)` no, así que el autocompletado con Tab la
+ofrece como `children[`. Para contar, use en su lugar la lista de hijos
+propia de la familia: `len(parent_families[0].child_ref_list) - 1` es el
+número de hermanos de una persona en su familia de origen principal. La
+aritmética con un recuento así, después de un enlace, necesita GOQL 0.5.21 o
+posterior en el servidor.
 
 Para elegir por una condición en lugar de por posición, tome una entrada
 de una comprensión de lista: `[a.value for a in attribute_list if
@@ -247,6 +255,29 @@ Una fecha en sí no es un número, así que use su `.sortval` o
 registrada o un evento de nacimiento introducido sin fecha, el resultado
 queda vacío en lugar de ser erróneo.
 
+### Unir texto <a id="joining-text"></a>
+
+`+` también une texto: `primary_name.first_name + ' ' +
+primary_name.surname_list[0].surname` da «John Smith», que es una columna
+útil (véase más abajo). No se puede unir un texto con un número, y si falta
+alguna parte el resultado queda vacío.
+
+### Elegir el primer valor que no esté vacío <a id="picking-the-first-value-that-isnt-empty"></a>
+
+`or` entre dos valores da el primero que no está vacío, así que
+`primary_name.call or primary_name.first_name` es el nombre corto de una
+persona, o su nombre de pila si no tiene nombre corto. También funciona con
+números: `birth.date.dateval[2] or death.date.dateval[2]` es el año de
+nacimiento, o el de defunción cuando el nacimiento no tiene fecha. Póngalo
+entre paréntesis para combinarlo con otra cosa: `(primary_name.call or
+primary_name.first_name) + ' ' + primary_name.surname_list[0].surname`.
+En un filtro, compárelo con algo, como `(primary_name.call or
+primary_name.first_name) == 'Will'`; `or` entre condiciones funciona como
+antes.
+
+Unir texto y elegir un valor con `or` necesitan GOQL 0.5.28 o posterior en
+el servidor.
+
 ## Fechas <a id="dates"></a>
 
 `Date('...')` entiende texto de fecha corriente, así que
@@ -268,10 +299,29 @@ bruto (`gender == Person.MALE` o `confidence >= Citation.CONF_HIGH`),
 tomada directamente del propio Gramps para que nunca se desincronice de
 lo que Gramps realmente guarda.
 
+### Comparar un tipo con su nombre <a id="comparing-a-type-with-its-name"></a>
+
+Un tipo, como el tipo de un evento, el tipo de relación de una familia o el
+parentesco de un hijo con uno de sus padres, se puede comparar con su nombre:
+`type == 'Census'` en Eventos, `type in ['Birth', 'Baptism']`, `birth.type ==
+'Baptism'` en Miembros, o `any(c.frel == 'Adopted' for c in
+child_ref_list)` en Familias. Las mayúsculas no importan. El nombre puede
+ser el inglés de Gramps o el del idioma en que Gramps se ejecuta en el
+servidor.
+
+Un nombre que Gramps no trae incorporado se toma como un tipo personalizado
+creado por usted, así que `type == 'Tax list'` encuentra los eventos cuyo
+tipo se escribió como «Tax list». Es la única forma de pedir un tipo
+personalizado concreto; las constantes con nombre de arriba solo abarcan los
+propios de Gramps.
+
+Comparar un tipo con su nombre necesita GOQL 0.5.20 o posterior en el
+servidor.
+
 ## Mostrar un valor como columna <a id="showing-a-value-as-a-column"></a>
 
 Las mismas rutas que filtran también se pueden mostrar: el diálogo de
-Columnas de una lista (el engranaje junto a su título) añade una columna
+Columnas de una lista (el engranaje junto a su título) agrega una columna
 para cualquier expresión, como `birth.place.title` o `len(citations)`.
 Vea [Las columnas de una lista](Search-and-Filters.es#a-lists-columns).
 

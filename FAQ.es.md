@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 70712d09598f -->
+<!-- translated-from-sha: 347f38c6235e -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](FAQ) · [Deutsch](FAQ.de) · [Français](FAQ.fr) · [Nederlands](FAQ.nl) · [简体中文](FAQ.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -31,7 +31,7 @@ que no hay ediciones de nadie más que ver aparecer.
 Están más cerca de lo que podría sugerir el «despliegue en servidor» de
 arriba: ambas son aplicaciones de un solo usuario, solo locales, sobre la
 misma base de datos de Gramps. Hoy Desktop va muy por delante en
-funcionalidad: décadas de herramientas, gramplets e informes nativos que
+funcionalidad: décadas de herramientas, grampletes e informes nativos que
 la capa REST de `gramps-web-api` (todavía) no cubre, así que no es un
 sustituto directo. Pero una interfaz más rápida, basada en el navegador,
 sobre los mismos datos es una candidata real a rivalizar algún día con
@@ -78,7 +78,9 @@ herramienta que siga en desarrollo activo.
 
 No: `~/.gramps-connect-desktop` está separado del ejecutable de la
 aplicación, así que instalar una versión más nueva reutiliza lo que ya
-haya allí. Borre usted mismo esa carpeta si quiere empezar de cero.
+haya allí. Borre usted mismo esa carpeta si quiere empezar de cero. Volver
+después a una versión *anterior* puede requerir un paso más; véase
+[Volver a una versión anterior](Installing.es#going-back-to-an-older-version).
 
 ## ¿Qué debo copiar como respaldo con gramps-connect-desktop? <a id="what-should-i-back-up-with-gramps-connect-desktop"></a>
 
@@ -86,19 +88,19 @@ Dos cosas, igual que los usuarios de Gramps de escritorio respaldan su
 base de datos más `custom_filters.xml` y los archivos `.ini`:
 
 1. **La carpeta `~/.gramps-connect-desktop`**, copiada con la aplicación
-   cerrada. Contiene sus árboles, medios, cuentas de usuario y las
+   cerrada. Contiene sus árboles, objetos, cuentas de usuario y las
    preferencias propias de cada árbol (formatos de fecha y de lugar,
    plantillas de citas). Sus filtros guardados y reglas personalizadas se
-   guardan con los medios, así que también están en ella.
-2. **Sus preferencias**, desde Preferencias → General → **Descargar
-   preferencias**. El esquema de colores, el idioma, la disposición de
-   las columnas, la posición de las ventanas, los sitios de búsqueda y
+   guardan con los objetos, así que también están en ella.
+2. **Sus ajustes**, desde Preferencias → General → Importar y exportar →
+   **Exportar los ajustes**. El esquema de colores, el idioma, la disposición
+   de las columnas, la posición de las ventanas, los sitios de búsqueda y
    similares los guarda su navegador, que en Linux no forma parte de esa
    carpeta, así que la copia de la carpeta sola puede no incluirlos.
-   **Cargar preferencias…** en el mismo lugar los restaura.
+   **Importar ajustes…** en el mismo lugar los restaura.
 
-Aparte, **Árboles genealógicos → Crear copia de seguridad…** crea un
-archivo `.gramps` del árbol para **Restaurar desde copia de seguridad** o
+Aparte, **Árboles genealógicos → Hacer copia de seguridad…** crea un
+archivo `.gramps` del árbol para **Restaurar desde una copia de seguridad** o
 para Gramps de escritorio. Consulte
 [Copias de seguridad](Administration-and-Settings.es#backups) para saber
 qué cubre cada una.
@@ -124,7 +126,7 @@ Sí: cada pestaña es un cliente independiente del mismo backend
 `gramps-web-api` (véase [Arquitectura](Architecture.es)); las pestañas nunca
 se comunican entre sí ni guardan por sí mismas los datos de su árbol.
 Trabajar en distintas personas, lugares o eventos en distintas pestañas es
-totalmente seguro y añade una carga insignificante: la única actividad en
+totalmente seguro y agrega una carga insignificante: la única actividad en
 segundo plano de cada pestaña es el pequeño sondeo de la sincronización en
 vivo cada pocos segundos (véase
 [Architecture#live-sync](Architecture.es#live-sync)).
@@ -171,3 +173,19 @@ Las conversaciones tienen lugar en el
 incidencias y pull requests en el
 [repositorio de gramps-connect](https://github.com/dsblank/gramps-connect)
 son bienvenidas. Véase [Desarrollo](Development.es#contributing).
+
+## ¿Cómo puedo apoyar a Gramps Connect? <a id="how-can-i-support-gramps-connect"></a>
+
+Gramps Connect es gratuito y de código abierto, y lo seguirá siendo. Si le
+resulta útil a usted o a su familia, puede ayudar a pagar su desarrollo de
+cualquiera de estas dos maneras:
+
+- **[Ko-fi](https://ko-fi.com/dsblank)**: una aportación única o mensual con
+  tarjeta o PayPal. No hace falta ninguna cuenta, así que es la opción fácil
+  para los familiares.
+- **[GitHub Sponsors](https://github.com/sponsors/dsblank)**: una cantidad
+  mensual o una aportación única, para quienes ya tienen una cuenta de
+  GitHub.
+
+También ayuda hablar de él a otras personas, informar de los problemas y
+colaborar en la traducción.

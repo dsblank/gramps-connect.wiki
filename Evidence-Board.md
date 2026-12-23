@@ -1,5 +1,5 @@
 <!-- wiki-i18n:available-in:start -->
-🌐 *Also available in: [Deutsch](Evidence-Board.de)*
+🌐 *Also available in: [Deutsch](Evidence-Board.de) · [Español](Evidence-Board.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # Evidence Board

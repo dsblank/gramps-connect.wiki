@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 8589d70c97b9 -->
+<!-- translated-from-sha: fb0f4861f9b0 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Architecture) · [Deutsch](Architecture.de) · [Français](Architecture.fr) · [Nederlands](Architecture.nl) · [简体中文](Architecture.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -23,7 +23,7 @@ visita posterior puede omitir la red por completo. Los datos se obtienen
 mediante los endpoints rápidos `/api/<type>/query/` de `gramps-web-api`,
 que delegan el trabajo en SQL —los mismos endpoints a los que se compilan
 las condiciones de [GOQL](GOQL.es) y las cláusulas `where=` de los
-[Gramplets](Gramplets.es)—, en lugar de paginar respuestas REST completas
+[grampletes](Gramplets.es)—, en lugar de paginar respuestas REST completas
 objeto por objeto.
 
 La recompensa es lo que describe la [Descripción general](Overview.es#speed):
@@ -59,7 +59,7 @@ descarta la copia de este navegador de cada lista y la vuelve a descargar
 El cliente consulta periódicamente, a intervalos cortos, el endpoint
 existente `GET /api/transactions/history/` de `gramps-web-api` (el
 registro de auditoría/deshacer de ediciones de objetos que ya incluye, no
-algo añadido para esto). Por cada objeto que ese endpoint indica como
+algo agregado para esto). Por cada objeto que ese endpoint indica como
 modificado, Gramps Connect vuelve a obtenerlo y actualiza solo esa fila en
 la caché local.
 
@@ -83,7 +83,7 @@ navegador de historial para el usuario; véase
 
 - **`app/`**: el cliente React de producción: las diez vistas de tipos de
   objeto (persona, familia, evento, lugar, repositorio, fuente, cita,
-  objeto multimedia, nota, etiqueta; véase
+  objeto (archivo multimedia), nota, etiqueta; véase
   [Modelo de datos y edición](Data-Model-and-Editing.es)), el filtrado con
   `where_expr`/GOQL, una caché SQLite WASM guardada en OPFS y la
   sincronización en vivo, detrás de una capa de almacén basada en
@@ -105,7 +105,7 @@ navegador de historial para el usuario; véase
   chino, coreano y vietnamita de Gramps 6.2), la introducción y
   validación estructurada de fechas, y la presentación y el análisis de
   fechas de Gramps en los 43 idiomas de fecha de Gramps (el inglés
-  integrado, el resto cargado bajo demanda), con sus cadenas generadas a
+  incorporado, el resto cargado bajo demanda), con sus cadenas generadas a
   partir de un Gramps real mediante su `scripts/generate_gramps_locales.py`.
   Es una traducción de Python a TypeScript de los propios
   `gramps/gen/lib/date.py`/`gcalendar.py`/`_datedisplay.py`/
@@ -116,20 +116,29 @@ navegador de historial para el usuario; véase
   conocer toda la historia de su procedencia y su licencia (es código
   GPL-2.0-or-later incorporado a este proyecto AGPL-3.0-or-later, igual
   que ya hace la adaptación `gcalendar.js` de gramps-web).
+- **`packages/story/`**: un submódulo git de
+  [gramps-connect-stories](https://github.com/dsblank/gramps-connect-stories):
+  el formato portátil `.story.zip` para relatos (especificación, JSON Schema,
+  ejemplos) y el paquete `@gramps-connect/story`, que lo lee, lo escribe y lo
+  valida. Sus cambios se confirman en ese repositorio y luego se recogen aquí
+  confirmando el puntero actualizado del submódulo. Véase
+  [Relatos y fotos](Stories-and-Photos.es).
 - **`standalone/`**: la compilación de gramps-connect-desktop basada en
   PyInstaller: un lanzador en Python (`launcher.py`) que empaqueta el
   frontend compilado de `app/` con `gramps-web-api` y SQLite en una única
   aplicación con ventana nativa (o, en su defecto, en el navegador).
   Véase [Instalación](Installing.es).
-- **`deploy/`**: el despliegue multiusuario en contenedores (`app/` +
-  `gramps-web-api` + Postgres + Caddy + Redis/Celery). Véase
+- **`deploy/`**: los despliegues en contenedores: el conjunto multiusuario
+  (`app/` + `gramps-web-api` + Postgres + Caddy + Redis/Celery) y tiny-host,
+  todo en un solo contenedor con SQLite. Véase
   [Despliegue](Deploying.es).
-- **`gramplet_examples/`** y **`gramplet-store/`**: Gramplets de ejemplo
-  y el contenido fuente del catálogo de la tienda de Gramplets integrada
-  en la aplicación. Véase [Gramplets](Gramplets.es).
+- **`gramplet_examples/`** y **`gramplet-store/`**: grampletes de ejemplo
+  y el contenido fuente del catálogo de la tienda de grampletes incorporada
+  en la aplicación. Véase [grampletes](Gramplets.es).
 
-Un espacio de trabajo npm en la raíz (`packages/*`, `app`) une `app/` y
-`packages/gramps-date` como dependencias reales del espacio de trabajo.
+Un espacio de trabajo npm en la raíz (`packages/*`, `app`) une `app/`,
+`packages/gramps-date` y `packages/story` como dependencias reales del
+espacio de trabajo.
 Los endpoints rápidos `/query/` de los que depende `app/` están en el
 propio `gramps-web-api` (un repositorio aparte, ampliado en el sitio y
 compatible con versiones anteriores) mediante
@@ -138,13 +147,13 @@ la implementación de GOQL, no en este repositorio.
 
 ## Los complementos ejecutan Python en el navegador <a id="add-ons-run-python-in-the-browser"></a>
 
-Los [Gramplets](Gramplets.es) —los complementos de la aplicación— se ejecutan
+Los [grampletes](Gramplets.es) —los complementos de la aplicación— se ejecutan
 con [Pyodide](https://pyodide.org/) (CPython compilado a WebAssembly)
 directamente en la pestaña del navegador, sobre wheels compiladas
 localmente de `gramps.gen.lib` (el propio modelo de datos de Gramps, de
-modo que el código Python de un Gramplet ve objetos
+modo que el código Python de un gramplete ve objetos
 `Person`/`Family`/... reales, no una reimplementación). Nada se ejecuta en
 el servidor y no se instala nada en su equipo; consulte
 [Desarrollo](Development.es#building-gramplet-wheels) para ver cómo se
-compilan esas wheels, y [Gramplets](Gramplets.es) para ver cómo se compone la
+compilan esas wheels, y [grampletes](Gramplets.es) para ver cómo se compone la
 API aislada (`people()`, `filter()`, `db`, `row()`, `html()`, ...).

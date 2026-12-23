@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 4c5154d9ffa5 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Citations)*
+🌐 *[English](Citations) · [Español](Citations.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # Fundstellen

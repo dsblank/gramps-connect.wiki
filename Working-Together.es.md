@@ -1,4 +1,4 @@
-<!-- translated-from-sha: cfc4aa624cab -->
+<!-- translated-from-sha: 00b3c5b1aa9b -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Deutsch](Working-Together.de) · [Français](Working-Together.fr) · [Nederlands](Working-Together.nl) · [简体中文](Working-Together.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -15,7 +15,7 @@ resultados compartidos también son útiles en la versión independiente.
 
 ### Los cambios aparecen en cuanto ocurren <a id="changes-appear-as-they-happen"></a>
 
-Cuando otra persona corrige una fecha o añade a alguien, su pantalla se
+Cuando otra persona corrige una fecha o agrega a alguien, su pantalla se
 actualiza sola. No hay que recargar, y no hay riesgo de trabajar con una
 copia del árbol que ya ha quedado desfasada. Vea
 [Arquitectura](Architecture.es#live-sync) para saber cómo funciona por dentro.
@@ -31,7 +31,7 @@ activamente en el árbol.
 ## Mirar atrás: historial de ediciones <a id="looking-back-edit-history"></a>
 
 Cada registro tiene un botón Historial. Ábralo para ver un registro de las
-ediciones de ese registro (quién, cuándo, añadido/actualizado/eliminado),
+ediciones de ese registro (quién, cuándo, agregado/actualizado/eliminado),
 de la más reciente a la más antigua. Haga clic en cualquier entrada para
 ver una comparación antes/después campo por campo.
 
@@ -40,14 +40,14 @@ Historial le permite mirar atrás más tarde. Vea
 [Modelo de datos y edición](Data-Model-and-Editing.es#viewing-edit-history)
 para más detalles.
 
-## Discusiones y mensajes <a id="discussions-and-messages"></a>
+## Conversaciones y mensajes <a id="discussions-and-messages"></a>
 
 Discuta un registro concreto con un clic y siga conversando en una ventana
 flotante mientras navega. Nunca ocupa la página en la que estaba.
 
-También puede abrir la vista Discusiones y empezar una discusión desde
+También puede abrir la vista Conversaciones y empezar una conversación desde
 cero, vinculando las Personas, Fuentes, Citas y Repositorios de los que
-depende una pregunta de investigación. Una discusión puede convertirse en
+depende una pregunta de investigación. Una conversación puede convertirse en
 un verdadero punto de encuentro para una línea de investigación, no solo en
 un hilo de comentarios.
 
@@ -70,21 +70,29 @@ desapercibido.
 ### Conservar el archivo en el árbol <a id="keeping-the-file-in-the-tree"></a>
 
 Tras una descarga, Gramps Connect pregunta si conservar el archivo generado
-como objeto multimedia en el árbol (**Guardar**, en verde) o no (**No
+como objeto en el árbol (**Guardar**, en verde) o no (**No
 guardar**, sin color). Guardar, o simplemente cerrar el diálogo, es la
-opción segura por defecto. En cualquier caso, el archivo se puede volver a
+opción segura de forma predeterminada. En cualquier caso, el archivo se puede volver a
 generar en un momento, así que la elección no tiene mucha importancia.
+
+### Eliminar más tarde un elemento de Salida <a id="deleting-an-output-item-later"></a>
+
+Cualquier elemento de Salida se puede eliminar en cualquier momento con el
+botón **Eliminar** de la parte superior de su panel, el mismo que tienen
+todas las demás vistas. Primero pide confirmación, y la nota de «omitidos»
+de una exportación (véase más abajo) se elimina con él. Como con No guardar,
+esto no se puede deshacer, pero el archivo siempre se puede volver a generar
+a partir del árbol.
 
 ### Ver en lugar de descargar <a id="viewing-instead-of-downloading"></a>
 
-La mayoría de los archivos generados, como cualquier otro objeto
-multimedia, pueden verse en el navegador con un botón Ver. Vea
+La mayoría de los archivos generados, como cualquier otro objeto, pueden verse en el navegador con un botón Ver. Vea
 [Modelo de datos y edición](Data-Model-and-Editing.es#whats-partially-editable-by-type)
 para saber qué formatos.
 
 ### Los invitados y los miembros reciben el archivo directamente <a id="guests-and-members-get-the-file-directly"></a>
 
-Guardar un archivo terminado en el árbol significa añadir un registro, y
+Guardar un archivo terminado en el árbol significa agregar un registro, y
 eso no pueden hacerlo los invitados ni los miembros. Cuando uno de ellos
 ejecuta un informe o una exportación, el archivo va directamente a sus
 descargas, y el diálogo lo indica antes de empezar. El informe de un
@@ -103,22 +111,45 @@ exportación GEDCOM 7, por ejemplo, informa de los datos para los que GEDCOM
 7 no tiene sitio. Cuando ocurre, un aviso amarillo «Exportación lista» lo
 indica, y la lista completa se adjunta al archivo exportado como nota, de
 modo que quien lo abra en la vista Salida vea lo que falta. Elegir No
-guardar elimina esa nota junto con el archivo. Esto requiere gramps-web-api
-v3.23.0 o posterior. Para un archivo que va directamente a las descargas
-(véase arriba), es el aviso el que enumera lo que se omitió.
+guardar, o eliminar el elemento más tarde, elimina esa nota junto con el
+archivo. Esto requiere gramps-web-api v3.23.0 o posterior. Para un archivo
+que va directamente a las descargas (véase arriba), es el aviso el que
+enumera lo que se omitió.
+
+### Exportar una parte del árbol <a id="exporting-part-of-the-tree"></a>
+
+**Árboles genealógicos → Exportar…** exporta a todas las personas del árbol,
+salvo que elija otra cosa en **Miembros**:
+
+- **Descendientes**: una persona y todos los que descienden de ella.
+- **Descendientes y sus cónyuges**: lo mismo, más los cónyuges de cada
+  descendiente.
+- **Ascendientes**: una persona y todos sus ascendientes.
+- **Personas que comparten un antepasado**: todos los emparentados con una
+  persona por medio de un antepasado común.
+
+Cada opción parte de una persona, que aparece en **A partir de**, y la
+incluye. Al principio es su persona inicial; **Cambiar…** elige a otra. Son
+las mismas opciones que ofrece la exportación de Gramps de escritorio para
+la persona activa.
+
+Elegir una de ellas activa también **Excluir los registros a los que nada
+enlaza** en **Opciones**, de modo que el archivo contiene a las personas
+elegidas con sus familias y solo los eventos, lugares, fuentes, notas y
+objetos a los que enlazan. Sin ello, se exportarían igualmente todos los del
+árbol. Desactívelo en Opciones si los quiere todos.
 
 ## Saber dónde está <a id="knowing-where-you-are"></a>
 
-### En qué árbol está <a id="which-tree-youre-in"></a>
+### Enlaces hechos para Gramps Web <a id="links-made-for-gramps-web"></a>
 
-La cabecera muestra el nombre del árbol activo junto al logotipo de Gramps
-Connect. Si ha iniciado sesión en más de un árbol, o comparte una instancia
-alojada con otros árboles familiares, siempre está claro cuál está viendo.
+Los enlaces escritos para Gramps Web, como `https://su-sitio/media/O0123` o
+`/person/I0044`, también funcionan aquí. Gramps Connect abre el registro con
+ese ID de Gramps, después de que inicie sesión si hace falta. Esto incluye
+los enlaces que guardó desde Gramps Web y los que escriben otras
+herramientas, como la «Gramps URL» que Bifrost pone en los documentos de
+Paperless.
 
-### Cuándo se ha actualizado la aplicación <a id="when-the-app-has-been-updated"></a>
-
-En una instancia alojada, una pestaña abierta desde hace tiempo puede
-acabar ejecutando una versión más antigua que la que sirve ahora el
-servidor. Gramps Connect lo detecta y muestra una notificación descartable
-«Actualización disponible» con un botón Recargar. Nunca recarga la página
-por usted, ya que podría tener ediciones sin guardar abiertas.
+Funciona con personas, familias, eventos, lugares, fuentes, citas,
+repositorios, notas y objetos. Si el árbol no tiene ningún registro con ese
+ID, un breve aviso lo indica y usted se queda en Inicio.

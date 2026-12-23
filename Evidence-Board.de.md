@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 0b75d015225f -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Evidence-Board)*
+🌐 *[English](Evidence-Board) · [Español](Evidence-Board.es)*
 <!-- wiki-i18n:available-in:end -->
 
 # Beweistafel

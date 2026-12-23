@@ -31,14 +31,14 @@ ejecutarla o desarrollarla.
 - **[Descripción general](Overview.es)**: un recorrido breve por lo que hace
   Gramps Connect, con enlaces a las páginas siguientes.
 - **[Trabajar en equipo](Working-Together.es)**: cambios en vivo, historial de
-  ediciones, discusiones e informes y exportaciones compartidos.
+  ediciones, conversaciones e informes y exportaciones compartidos.
 - **[Búsqueda y filtros](Search-and-Filters.es)**: encontrar registros, buscar
   en todo el árbol y crear filtros sin lenguaje de consulta.
 - **[Diagramas](Charts.es)**: diagramas de ascendientes, descendientes, abanico
   y Generaciones, y cómo exportarlos.
-- **[Mapas](Maps.es)**: eventos en el mapa, mapas históricos, superposiciones y
+- **[Mapas](Maps.es)**: eventos en el mapa, mapas históricos, capas y
   búsqueda de lugares en Wikidata.
-- **[Historias y fotos](Stories-and-Photos.es)**: historias de vida, el blog
+- **[Relatos y fotos](Stories-and-Photos.es)**: relatos de vida, el blog
   familiar, comparación de fotos y etiquetado de fotos.
 - **[Administración y ajustes](Administration-and-Settings.es)**: preferencias
   del árbol para fechas, nombres, lugares e ID, claves de API y el menú
@@ -48,7 +48,7 @@ ejecutarla o desarrollarla.
   macOS o Linux.
 - **[Despliegue](Deploying.es)**: ejecutar la versión multiusuario real,
   alojada en un servidor, para que la comparta una familia.
-- **[Mensajería](Messaging.es)**: Discusiones: hilos con un título,
+- **[Mensajería](Messaging.es)**: Conversaciones: hilos con un título,
   vinculados opcionalmente a cualquier número de registros, para todo,
   desde un comentario rápido sobre un registro hasta un objetivo de
   investigación completo que reúne sus fuentes y citas.
@@ -56,7 +56,7 @@ ejecutarla o desarrollarla.
   y más potente (a una casilla de distancia) del cuadro de búsqueda de
   cada vista de lista, para filtrar el árbol con uniones y
   retroenlaces que una búsqueda de texto simple no puede expresar.
-- **[Gramplets y la tienda de complementos](Gramplets.es)**: pequeños
+- **[Grampletes y la Tienda de Grampletes](Gramplets.es)**: pequeños
   programas de Python editables que se ejecutan en el navegador y
   amplían la aplicación.
 - **[Modelo de datos y edición](Data-Model-and-Editing.es)**: los diez
@@ -76,7 +76,7 @@ ejecutarla o desarrollarla.
   delimita.
 - **[Desarrollo](Development.es)**: poner en marcha un entorno de
   desarrollo, las pruebas y las traducciones.
-- **[Escribir Gramplets](Writing-Gramplets.es)**: la API de Gramplets y la
+- **[Escribir grampletes](Writing-Gramplets.es)**: la API de grampletes y la
   publicación en la tienda.
 - **[Hoja de ruta y limitaciones conocidas](Roadmap.es)**: lo que aún falta
   y en qué se está trabajando activamente.

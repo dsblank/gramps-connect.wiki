@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f13b9a633713 -->
+<!-- translated-from-sha: 54717b9cebd7 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Overview) · [Deutsch](Overview.de) · [Français](Overview.fr) · [Nederlands](Overview.nl) · [简体中文](Overview.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -29,18 +29,28 @@ interfaz es la misma: la única diferencia es si hay alguien más en el
 
 Varias personas pueden trabajar en un árbol a la vez. Ven los cambios de
 los demás en cuanto ocurren, cada registro guarda un historial de quién
-cambió qué, y las discusiones pueden vincularse a los registros de los que
+cambió qué, y las conversaciones pueden vincularse a los registros de los que
 tratan.
 
 Vea [Trabajar en equipo](Working-Together.es) y [Mensajería](Messaging.es).
 
-## Contar la historia <a id="telling-the-story"></a>
+## Contar la historia familiar <a id="telling-the-story"></a>
 
-Genere una historia de vida editable para cualquier persona o familia,
+Genere un relato de vida editable para cualquier persona o familia,
 lleve un blog familiar, compare dos fotos y etiquete a las personas de una
 foto para que un clic le lleve a ellas.
 
-Vea [Historias y fotos](Stories-and-Photos.es).
+Vea [Relatos y fotos](Stories-and-Photos.es).
+
+## Trabajar en una pregunta de investigación <a id="working-on-a-research-question"></a>
+
+El tablero de pruebas es el corcho de un detective para una sola pregunta,
+como «¿Quiénes fueron los padres de Ruth Carter?». Fije en él las personas y
+los registros relacionados, únalos con hilo, convierta una foto o un
+documento en registros que lo citen y guarde cuando el caso se sostenga.
+Hasta entonces, nada entra en el árbol.
+
+Véase [Tablero de pruebas](Evidence-Board.es).
 
 ## Explorar su árbol <a id="exploring-your-tree"></a>
 
@@ -81,30 +91,29 @@ de un hijo con sus padres.
 
 El botón para crear un registro nuevo del tipo que está viendo (una
 persona nueva, un lugar nuevo, etc.) está justo al lado de los botones
-Editar/Eliminar del registro, así que añadir uno y actuar sobre el que está
+Editar/Eliminar del registro, así que agregar uno y actuar sobre el que está
 viendo están en el mismo sitio.
 
-### Añadir multimedia <a id="adding-media"></a>
+### Agregar objetos <a id="adding-media"></a>
 
-Un objeto multimedia nuevo siempre parte de un archivo. El botón **Añadir
-multimedia** de la lista Multimedia, o **Añadir → Añadir multimedia…**
-desde cualquier sitio, abre el selector de archivos de su ordenador, y cada
-archivo que elija (puede elegir varios) se convierte en su propio objeto
-multimedia.
+Un objeto nuevo siempre parte de un archivo. El botón **Agregar objetos** de la lista Objetos, o **Agregar → Agregar objetos…**
+desde cualquier sitio, abre el selector de archivos de su equipo, y cada
+archivo que elija (puede elegir varios) se convierte en su propio objeto.
 
 También puede soltar archivos en cualquier parte de la aplicación. Se
 adjuntan al registro que tiene abierto o seleccionado, o se suman a la
-lista Multimedia si no hay ninguno.
+lista Objetos si no hay ninguno.
 
 ### Vínculos rápidos con «+» y «−» <a id="quick-links-with--and-"></a>
 
 Para cambios más pequeños y cotidianos, los botones «+» y «−» adjuntan una
-cita, foto o persona existente sin abrir un formulario completo, o quitan
-una ya vinculada. Solo cambian aquello con lo que está conectado un
-registro, no sus propios datos.
+cita, una foto o una persona sin abrir un formulario completo, o quitan una
+ya vinculada. «+» puede adjuntar un registro existente o crear uno nuevo. En
+ambos casos no cambian los datos propios del registro, solo aquello con lo
+que está conectado.
 
 El «+» de cada sección está junto a su encabezado (pase el ratón por
-encima para ver qué añade, por ejemplo «Añadir un hijo»), así que un
+encima para ver qué agrega, por ejemplo «Agregar un hijo»), así que un
 registro con secciones casi vacías sigue siendo compacto. Las etiquetas
 también se muestran en la línea de su encabezado, junto a su propio «+».
 
@@ -120,7 +129,7 @@ exactamente qué se cubre hoy.
 
 ## Complementos de la comunidad, escritos y editables en Python <a id="community-add-ons-written-and-editable-in-python"></a>
 
-Junto a las funciones integradas hay un catálogo de pequeñas herramientas
+Junto a las funciones incorporadas hay un catálogo de pequeñas herramientas
 que otras personas han escrito y compartido: calculadoras de parentesco,
 estadísticas, búsquedas personalizadas y más. Explórelo desde la propia
 aplicación e instale, actualice o elimine cualquiera con un clic.
@@ -131,9 +140,9 @@ cualquier complemento en la aplicación y cambiarlo, o escribir uno nuevo
 desde cero.
 
 Algunos están en un panel bajo una lista y siguen lo que selecciona allí;
-otros se ejecutan desde el menú **Gramplets** en su propia ventana, y
+otros se ejecutan desde el menú **Grampletes** en su propia ventana, y
 pueden seguir ejecutándose minimizados mientras trabaja. Vea
-[Gramplets](Gramplets.es), y [Escribir Gramplets](Writing-Gramplets.es) para
+[grampletes](Gramplets.es), y [Escribir grampletes](Writing-Gramplets.es) para
 crear los suyos.
 
 ## Velocidad <a id="speed"></a>

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2d86c42d0624 -->
+<!-- translated-from-sha: 3247e0e152f9 -->
 **[Inicio](Home)**
 
 **Primeros pasos**
@@ -14,16 +14,18 @@
 - [GOQL (búsqueda avanzada)](GOQL)
 - [Diagramas](Charts)
 - [Mapas](Maps)
-- [Historias y fotos](Stories-and-Photos)
+- [Relatos y fotos](Stories-and-Photos)
 - [Modelo de datos y edición](Data-Model-and-Editing)
-- [Gramplets y tienda de complementos](Gramplets)
+- [Citas](Citations)
+- [Tablero de pruebas](Evidence-Board)
+- [Grampletes y Tienda de Grampletes](Gramplets)
 - [Administración y ajustes](Administration-and-Settings)
 
 **Desarrollo y contribuciones**
 - [Arquitectura](Architecture)
 - [Bajo el capó](Under-the-Hood)
 - [Desarrollo](Development)
-- [Escribir Gramplets](Writing-Gramplets)
+- [Escribir grampletes](Writing-Gramplets)
 - [Hoja de ruta y limitaciones](Roadmap)
 
 ---
