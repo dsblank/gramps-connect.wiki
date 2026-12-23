@@ -68,8 +68,8 @@ the **Save these changes** button is disabled.
 ## The Gramplet Store
 
 The Store is a catalog inside the app: open it from
-**Gramplets → Gramplet Store…**. It has two tabs, **Gramplets** and **View
-Gramplets**. Install, update or remove any entry with a click.
+**Gramplets → Gramplet Store…**. Install, update or remove any entry with
+a click.
 
 Each entry has a picture of the Gramplet at work, so you can see what
 it does before you install it. Click the picture to see it full size,
@@ -93,6 +93,22 @@ says so, and can't be installed or updated until you upgrade.
 
 Removing or updating a Gramplet can be undone from History, like any
 other change.
+
+### Finding a Gramplet in the Store
+
+The Store opens on **New or needs update**: Gramplets not installed in this
+tree yet, and installed ones with a newer version, which come first. Choose
+**Installed** or **All** to see the others.
+
+The second row picks what a Gramplet is for. **General** ones open in their
+own window from the Gramplets menu. **People**, **Families** and the rest
+show the View Gramplets you can add below that list, including those that
+work below every list.
+
+The two rows and the search box work together: **New or needs update** with
+**People** shows only what's new for the People list. The number beside each
+choice is how many it would show. **Install these**, **Update these**
+and **Remove these** act on the Gramplets being shown, after asking.
 
 ### After installing
 
