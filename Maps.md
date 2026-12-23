@@ -155,6 +155,53 @@ Good to know:
   [a website on GitHub](https://github.com/dsblank/historical-county-outlines),
   which is only told which outline you're looking at.
 
+### US land survey parcels
+
+Land patents and many deeds in the United States don't give an address. They
+describe a farm by its place in the government's land survey: "the NW¼ of the
+SW¼ of Section 14, Township 5 North, Range 5 East of the 3rd Principal
+Meridian". You can turn that into an outline on the map.
+
+Open the farm's place, and in its Map overlays section choose
+**+ → US land survey parcel**. Paste the description, or fill in the state,
+township, range, section and part yourself. The state is filled in for you
+when the farm's place is inside one. The drawing shows the parcel in its
+section, with a dot where the place's coordinates are, and **Add outline**
+puts it on the place.
+
+- **Part** is a quarter or half, or several, as the deed writes them: "SE¼",
+  "NW¼ SW¼" (the northwest quarter *of* the southwest quarter), "N½ SE¼" or
+  "Lot 3". Leave it empty for the whole section, and leave the section empty
+  too for the whole township.
+- **Meridian** appears when a state has more than one township with the same
+  numbers. If neither the description nor the place's coordinates say which
+  one it is, you choose.
+- **Add another parcel** is for a farm made up of several. They're added
+  together as one overlay. A description that names more than one is read only
+  as far as the first, so add the others one at a time.
+- If the place has no coordinates, they're set to the middle of the first
+  parcel, unless you untick that.
+
+The message that follows has an **Undo**, which takes back the outline and the
+coordinates it set. On the map, the Overlays panel shows each parcel with the
+description you pasted.
+
+Good to know:
+
+- The outlines come from the
+  [Bureau of Land Management](https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer),
+  which is sent the township and section you're looking up, but nothing else
+  from your tree.
+- In many places it only has whole sections. A quarter or half is then worked
+  out by dividing the section evenly, and is marked **Approximate**.
+- A numbered lot is only found where the Bureau has its outline. Where it
+  doesn't, you can add the whole section instead.
+- It's the survey as it's mapped today, which can differ a little from the
+  original one. Don't use it to settle a boundary.
+- 30 states were surveyed this way. The original thirteen colonies, Texas,
+  Kentucky, Tennessee and a few others weren't, and neither was land described
+  by its corners and neighbors ("beginning at a white oak…").
+
 ### Drawing and editing
 
 The drawing editor places lines, shapes and images. A description is
@@ -246,7 +293,9 @@ overlay, so for US counties it's easier to
 A place doesn't need a latitude and longitude before you give it an overlay.
 Saving a drawing, uploading a map file, attaching an existing overlay or
 adding a US county or state outline fills them in when the place has none,
-using the center of the overlay. A place created just to hold a farm
+using the center of the overlay. Adding
+[US land survey parcels](#us-land-survey-parcels) uses the center of the first
+one. A place created just to hold a farm
 boundary or a route ends up on the map without you looking up where it is.
 
 For a boundary that changed over time, it's the center of the latest
