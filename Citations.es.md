@@ -1,6 +1,6 @@
 <!-- translated-from-sha: 4c5154d9ffa5 -->
 <!-- wiki-i18n:available-in:start -->
-🌐 *[English](Citations) · [Deutsch](Citations.de)*
+🌐 *[English](Citations) · [Deutsch](Citations.de) · [Français](Citations.fr)*
 <!-- wiki-i18n:available-in:end -->
 
 # Citas

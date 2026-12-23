@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 075e96a54245 -->
+<!-- translated-from-sha: f156c4becd2d -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Roadmap) · [Deutsch](Roadmap.de) · [Español](Roadmap.es) · [Nederlands](Roadmap.nl) · [简体中文](Roadmap.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -7,7 +7,7 @@
 
 Gramps Connect est en développement actif. Cette page est un état des
 lieux honnête de ce qui n'est pas encore là, tiré de la propre liste
-des points ouverts du projet — utile pour décider si cela couvre déjà
+des points ouverts du projet : utile pour décider si cela couvre déjà
 ce dont vous avez besoin, ou pour choisir où contribuer.
 
 ## Plus grandes lacunes aujourd'hui <a id="biggest-gaps-today"></a>
@@ -18,8 +18,8 @@ ce dont vous avez besoin, ou pour choisir où contribuer.
   [Modèle de données et édition](Data-Model-and-Editing.fr) pour la
   répartition complète, type par type.
 
-La fusion de fiches en double est prise en charge pour tous les types
-sauf Étiquette (qui fusionne côté client à la place) — voir
+La fusion d'enregistrements en double est prise en charge pour tous les types
+sauf Étiquette (qui fusionne côté client à la place) : voir
 [Modèle de données et édition](Data-Model-and-Editing.fr#merging-duplicate-records).
 
 ## Architecture et orientation produit <a id="architecture-and-product-direction"></a>
@@ -31,77 +31,75 @@ sauf Étiquette (qui fusionne côté client à la place) — voir
   [Architecture](Architecture.fr#live-sync).
 - **UX de fusion/conflit** pour des modifications réellement
   concurrentes du même objet est une question de conception ouverte,
-  pas encore résolue — la fixture `dev-fixtures/layer3-sync/` (voir
+  pas encore résolue : la fixture `dev-fixtures/layer3-sync/` (voir
   [Développement](Development.fr#dev-fixtures)) existe spécifiquement
   pour exercer ce scénario. Un enregistrement détecte désormais quand
-  une fiche a changé sur le serveur depuis l'ouverture de son
+  un enregistrement a changé sur le serveur depuis l'ouverture de son
   formulaire d'édition et refuse de l'écraser (voir
   [Modèle de données et édition](Data-Model-and-Editing.fr#cross-cutting-gaps)),
-  mais c'est de la *détection* de conflit, pas une résolution — il n'y
+  mais c'est de la *détection* de conflit, pas une résolution : il n'y
   a toujours aucun moyen de voir les deux versions côte à côte ou de
   les fusionner.
-- **Une lacune de filter-pushdown dans `gramps-web-api`** : l'ancien
+- **Une lacune de filter-pushdown dans `gramps-web-api`** : l'ancien
   endpoint `GrampsObjectsResource.get()` charge encore
   inconditionnellement chaque objet avant d'appliquer
-  `filter`/`rules`/`gql`/`oql` — un problème de performance connu sur
+  `filter`/`rules`/`gql`/`oql` : un problème de performance connu sur
   de très grands arbres. Un endpoint `ObjectQueryResource` plus récent
   (celui dont dépendent les propres endpoints `/query/` de Gramps
   Connect et [GOQL](GOQL.fr)) fait déjà du vrai SQL pushdown via un chemin
-  de code différent ; la question de savoir si cela rend inutile la
+  de code différent ; la question de savoir si cela rend inutile la
   correction de l'ancien endpoint reste ouverte.
 
 ## Idées de fonctionnalités et arriéré <a id="feature-ideas-and-backlog"></a>
 
-- Permettre aux Gramplets de créer des objets. Modifier et supprimer des
-  enregistrements fonctionne déjà (voir [Gramplets](Gramplets.fr#changing-data)).
 - Prendre en charge plus de types d'add-ons Gramps au-delà des
-  Gramplets — outils, rapports.
+  Gramplets : outils, rapports.
 - Générer des formulaires PDF (nécessiterait un importateur PDF).
-- Déplacer le projet sous l'organisation GitHub `gramps-project` —
-  entre autres choses, cela pourrait ouvrir la porte à des traductions
+- Déplacer le projet sous l'organisation GitHub `gramps-project` :   entre autres choses, cela pourrait ouvrir la porte à des traductions
   via l'infrastructure Weblate existante de Gramps.
 - Éléments récemment consultés.
-- **Annulation**, maintenant que l'historique des modifications par
-  objet (voir
-  [Modèle de données et édition](Data-Model-and-Editing.fr#viewing-edit-history))
-  donne à une interface un endroit d'où la proposer — une véritable
-  implémentation aurait encore besoin de sa propre revue de
-  correctitude et de gestion des conflits (ce que « annuler » signifie
-  une fois que quelqu'un d'autre a modifié la fiche depuis), pas
-  seulement un bouton branché sur les données de diff existantes.
+- **Annuler des suppressions plus tard.** La plupart des changements peuvent
+  être annulés depuis l'avis qui les suit ou depuis l'Historique d'un
+  enregistrement (voir
+  [Modèle de données et édition](Data-Model-and-Editing.fr#undoing-a-change-from-history)),
+  mais un enregistrement supprimé n'a plus d'Historique d'où partir ; une
+  suppression groupée, ou une suppression dont l'avis a disparu, ne peut donc
+  pas encore être annulée. Il faudrait pour cela une liste, à l'échelle de
+  l'arbre, des changements à annuler.
 - De vrais liens `<a href>` pour la navigation interne à l'application
-  (le titre d'une fiche, « Ouvrir dans sa page de liste », …) au lieu
+  (le titre d'un enregistrement, « Ouvrir dans sa page de liste », …) au lieu
   des clics actuels stylisés comme des boutons, pour que le clic droit
-  natif « Ouvrir dans un nouvel onglet »/clic central d'un navigateur
-  fonctionne dessus — pratique pour comparer deux fiches côte à côte.
-- Un vrai lien au niveau de Gramps entre une superposition d'image de
-  carte et le lieu auquel elle est attachée. Aujourd'hui, le KML de la
-  superposition intègre le handle de l'image source d'une façon
+  natif « Ouvrir dans un nouvel onglet »/clic central d'un navigateur
+  fonctionne dessus : pratique pour comparer deux enregistrements côte à côte.
+- Un vrai lien au niveau de Gramps entre une surcouche d'image de carte et le lieu auquel elle est attachée. Aujourd'hui, le KML de la
+  surcouche intègre le handle de l'image source d'une façon
   interne à l'application que Gramps lui-même ne peut pas voir, elle
-  n'apparaîtra donc pas dans une recherche « référencé par », et
-  l'outil de suppression des objets non utilisés de Gramps Desktop ne
-  saura pas que les deux sont liés — si l'image est plus tard détachée
-  de tout ce qui la référence par ailleurs, la superposition se
+  n'apparaîtra donc pas dans une recherche « référencé par », et
+  l'outil de suppression des objets non utilisés de Gramps sur ordinateur ne
+  saura pas que les deux sont liés : si l'image est plus tard détachée
+  de tout ce qui la référence par ailleurs, la surcouche se
   casserait silencieusement.
 - L'édition des noms alternatifs pour Place (voir
   [Modèle de données et édition](Data-Model-and-Editing.fr#whats-partially-editable-by-type))
-  permettrait aussi à la visibilité par date d'une superposition de
-  carte de lire depuis un nom alternatif précis plutôt que d'exiger une
-  fiche de lieu séparée par époque — aujourd'hui, deux superpositions
+  permettrait aussi à la visibilité par date d'une surcouche de
+  carte de lire depuis un nom alternatif précis plutôt que d'exiger un
+  enregistrement de lieu séparé par époque : aujourd'hui, deux surcouches
   avec des plages de dates différentes au même endroit physique ont
   chacune besoin de leur propre lieu, puisque la date d'un lieu réside
   sur son nom (principal).
 
+- Sur le [tableau des preuves](Evidence-Board.fr) : une feuille d'indices qui date une photo d'après ce qu'on y voit (le genre de photo, les vêtements, les voitures) ; importer un dossier téléchargé ; discuter d'une seule carte ; déposer un scan directement sur le tableau ; « Comment le savez-vous ? » depuis une carte non prouvée ; et une barre latérale qui fonctionne sur un téléphone.
+
 ## CI et contrôle de build <a id="ci-and-build-gating"></a>
 
-Un workflow `CI` s'exécute désormais à chaque push et pull request :
+Un workflow `CI` s'exécute désormais à chaque push et pull request :
 tests, vérification de type, et un build, pour qu'un commit défectueux
 soit détecté automatiquement plutôt que de compter sur quelqu'un pour
 les exécuter à la main. `build-docker.yml` et `build-standalone.yml`
 restent à déclenchement manuel uniquement (ils nécessitent un push
 vers un registre ou des runners spécifiques à la plateforme, pas la
 peine de les dépenser à chaque commit). Il n'y a toujours aucun linter
-(ESLint/Prettier) configuré nulle part dans le dépôt — la question d'en
+(ESLint/Prettier) configuré nulle part dans le dépôt : la question d'en
 ajouter un est suivie comme travail ouvert. Voir
 [Développement](Development.fr#testing) pour les commandes de test et de
 vérification de type que CI exécute.
@@ -110,6 +108,5 @@ vérification de type que CI exécute.
 
 Cette page est une photographie instantanée. La version faisant
 autorité, mise à jour en continu, est `TODO.md` dans le
-[dépôt gramps-connect](https://github.com/dsblank/gramps-connect) —
-vérifier là-bas (et le suivi des issues du dépôt) pour l'état actuel
+[dépôt gramps-connect](https://github.com/dsblank/gramps-connect) : vérifier là-bas (et le suivi des issues du dépôt) pour l'état actuel
 avant de supposer que quelque chose listé ici est encore en attente.

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 2d86c42d0624 -->
+<!-- translated-from-sha: 3247e0e152f9 -->
 **[Accueil](Home)**
 
 **Pour commencer**
@@ -16,8 +16,10 @@
 - [Cartes](Maps)
 - [Récits et photos](Stories-and-Photos)
 - [Modèle de données et édition](Data-Model-and-Editing)
-- [Gramplets et boutique d'extensions](Gramplets)
-- [Administration et paramètres](Administration-and-Settings)
+- [Citations](Citations)
+- [Tableau des preuves](Evidence-Board)
+- [Gramplets et Gramplet Store](Gramplets)
+- [Administration et réglages](Administration-and-Settings)
 
 **Construire et contribuer**
 - [Architecture](Architecture)
