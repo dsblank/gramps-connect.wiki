@@ -1,4 +1,4 @@
-<!-- translated-from-sha: f69d42310cf1 -->
+<!-- translated-from-sha: df59a48ee375 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Administration-and-Settings) · [Español](Administration-and-Settings.es) · [Français](Administration-and-Settings.fr) · [Nederlands](Administration-and-Settings.nl) · [简体中文](Administration-and-Settings.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -92,7 +92,8 @@ dasteht, kannst du es direkt in der App verbessern. Schalte auf dem Tab
 **Allgemein** unter **Sprache** die Option **Beim Übersetzen helfen** ein
 (dafür ist eine andere Sprache als Englisch nötig). Danach erscheint auf
 jeder Seite in der Statusleiste unten im Fenster ein Schalter
-**Übersetzen**.
+**Übersetzen**. Ist ein Dialog geöffnet, schwebt derselbe Schalter
+darüber, sodass du auch die Texte des Dialogs übersetzen kannst.
 
 Solange **Übersetzen** eingeschaltet ist, öffnet ein Klick auf einen
 beliebigen Text ein Fenster, statt das zu tun, was der Text sonst tut; der
@@ -110,6 +111,12 @@ stammen, verbesserst du am besten in den Übersetzungen von Gramps, was
 allen hilft; das Fenster verlinkt dorthin, und du kannst trotzdem eine
 andere Formulierung für diese App vorschlagen.
 
+Manche Texte haben eine Lücke, die die App füllt, etwa mit einem Namen
+oder einer Zahl. Das Feld zeigt sie mit der Lücke in geschweiften
+Klammern: „Mit der Vorlage des Stammbaums geschrieben ({name}).“ Behalte
+`{name}` in deiner Formulierung, wo immer es im Satz hingehört, dann passt
+sie für jeden Namen. **Speichern** wartet, bis es da ist.
+
 Deine Vorschläge bleiben in diesem Browser, und in deinem Stammbaum wird
 nichts geändert. Unter **Sprache** in den Einstellungen listet eine Tabelle
 jeden Vorschlag mit dem englischen Text, der bisherigen Übersetzung, deiner
@@ -124,6 +131,27 @@ Vorschlag geprüft, bevor er übernommen wird. Wenn du **Beim Übersetzen
 helfen** ausschaltest, verschwindet der Schalter **Übersetzen**, deine
 Vorschläge bleiben erhalten.
 
+Deine Vorschläge werden anstelle des Wortlauts der App gezeigt, bis du sie
+zurücksetzt. **Alle meine Vorschläge zurücksetzen** neben der Schaltfläche
+zum Kopieren entfernt alle in der aktuellen Sprache auf einmal, etwa
+nachdem eine neue Version eine vollständige Übersetzung gebracht hat. Wenn
+du es dir anders überlegst, holt **Rückgängig machen** neben der Meldung
+sie zurück; es ist da, bis du die Einstellungen schließt.
+
+Bedeutet ein englisches Wort an verschiedenen Stellen Verschiedenes, zeigt
+das Feld jede Bedeutung einzeln, mit einem kurzen Hinweis unter dem
+Englischen, welche gemeint ist, sodass jede ihren eigenen Wortlaut haben
+kann. **Meine Vorschläge kopieren** nimmt zu jedem die Sprache, diesen
+Hinweis und die Seite mit, auf der du warst.
+
+Name und Beschreibung eines Gramplets lassen sich genauso übersetzen:
+Klicke darauf, während **Übersetzen** eingeschaltet ist. Diese Texte sind
+nicht Teil der App (sie gehören zum Eintrag im Gramplet-Store). Dein
+Wortlaut erscheint daher im Store und am Gramplet und kommt nach der
+Prüfung deiner Vorschläge in diesen Eintrag, wo ihn alle bekommen. Eine
+Übersetzung, die der Eintrag schon hat, geht einem Vorschlag vor, und ein
+Gramplet, das du selbst umbenannt hast, behält deinen Namen.
+
 Eine neue Version von Gramps Connect kümmert sich um deine Liste. Ein
 Vorschlag, den die offizielle Übersetzung jetzt genau so sagt, wird
 entfernt, da er übernommen wurde. Einer, dessen offizielle Formulierung
@@ -132,6 +160,39 @@ Tabelle stehen, der die neue Formulierung nennt, sodass du entscheiden
 kannst, ob du deine behältst oder **Zurücksetzen** drückst. Dasselbe gilt
 für einen Text, der seine Übersetzung verloren hat, was meist bedeutet,
 dass der englische Text umformuliert wurde.
+
+### Wie vollständig jede Sprache ist <a id="how-complete-each-language-is"></a>
+
+Gramps Connect lässt sich in jeder Sprache anzeigen, die Gramps hat, aber
+wie viel davon übersetzt ist, unterscheidet sich stark. Das Diagramm unten
+zeigt für jede Sprache, wie viel von jedem Teil fertig ist:
+
+- **App's own text** (eigener Text der App): alles, was Gramps Connect
+  selbst sagt, von Schaltflächen bis zu Hilfetexten.
+- **Gramps words** (Wörter von Gramps): die mit Gramps gemeinsamen Wörter,
+  etwa Person, Geburt und Abbrechen. Diese kommen aus der Übersetzung von
+  Gramps selbst, daher haben die meisten Sprachen sie schon. Um die Lücken
+  zu füllen, hilf mit, Gramps auf
+  [Weblate](https://hosted.weblate.org/projects/gramps-project/) zu
+  übersetzen: Dann werden die Wörter in Gramps selbst ebenso besser wie
+  hier.
+- **Dates** (Daten): ob sich Daten in der Sprache eintippen und anzeigen
+  lassen, wie in Gramps.
+- **Story editor** (Geschichten-Editor): die Wörter des Editors für
+  Geschichten.
+- **Gramplet Store**: Name und Beschreibung jedes Gramplets im Store und
+  seine Hilfeseite.
+- **Wiki**: wie viel dieser Dokumentation sich in der Sprache auf dem
+  heutigen Stand lesen lässt. Ein übersetzter Absatz zählt, solange sich
+  der englische seit der Übersetzung nicht geändert hat; ein neuer oder
+  umformulierter zählt noch nicht, eine Seite ohne Übersetzung ebenso
+  wenig. Lange Seiten zählen mehr als kurze.
+
+Was noch nicht übersetzt ist, erscheint auf Englisch. Eine Sprache, in der
+erst wenig vom eigenen Text der App fertig ist, ist ein guter Anfang für
+**Beim Übersetzen helfen**.
+
+![Ein Diagramm mit einer Zeile für jede Sprache und einer Spalte für jeden Teil: Deutsch ist fast überall vollständig; Französisch und Spanisch haben alles außer etwa zwei Dritteln des Wikis; Niederländisch hat den Geschichten-Editor und etwa ein Drittel des Wikis; fast jede Sprache hat die meisten Wörter von Gramps und die Daten; der eigene Text der App ist auf Deutsch, Französisch, Spanisch, Polnisch, Italienisch, Niederländisch und brasilianischem Portugiesisch vollständig und in jeder anderen Sprache unter 5 %](images/translation-status.svg)
 
 ### Farben und Text <a id="colors-and-text"></a>
 
@@ -176,7 +237,7 @@ Gramps Connect auf den eigenen Seiten des Projekts nach und sagt dir, was
 neu ist:
 
 - Neue Beiträge im Blog von Gramps Connect, als Punkt am Menü **Hilfe**
-  (siehe [Der Blog von Gramps Connect](#the-gramps-connect-blog)).
+  (siehe [Der Blog von Gramps Connect und die Touren](#the-gramps-connect-blog-and-tours)).
 - Für Eigentümer und Administratoren, die Gramplets installieren können:
   neue Gramplets im Store und Updates für installierte (siehe
   [Von neuen Gramplets erfahren](Gramplets.de#hearing-about-new-gramplets)).
@@ -189,12 +250,17 @@ ausgeschaltet, ist auch dieser Schalter anfangs aus.
 
 Die Liste unter **Allgemein → Seitenleiste** legt die Reihenfolge der
 Symbole am linken Fensterrand fest. Zieh ein Symbol an seinem Griff, um
-es zu verschieben, etwa um Geschichten, Blog und Fallakten nach oben zu
+es zu verschieben, etwa um Geschichten, Artikel und Fallakten nach oben zu
 holen, wenn du sie am häufigsten öffnest.
 
 Entferne den Haken bei einem Symbol, das du nicht brauchst, um es aus der
 Seitenleiste auszublenden. Ein ausgeblendeter Teil der App funktioniert
 weiter: Links, Menüs und die Startseite führen weiterhin dorthin.
+Jede Ansicht der Seitenleiste steht auch im Menü **Ansicht**, eine
+ausgeblendete ist also nur einen Klick entfernt: Die gewohnten Listen von
+Gramps (Personen, Familien, Ereignisse und die übrigen) stehen unter
+**Ansicht → Listen**, und darunter folgen Ausgabe, Geschichten, Artikel
+und die anderen Listen der App.
 **Seitenleiste zurücksetzen** holt jedes Symbol zurück, in der üblichen
 Reihenfolge.
 
@@ -216,10 +282,10 @@ Die Datei umfasst Hell/Dunkel, Sprache, Benachrichtigungen,
 Spaltenbreiten und Bereichsgrößen, wo die Karte und schwebende Fenster
 waren, deine Seiten für die Externe Suche, Einstellungen für den Export
 von Diagrammen, die Reihenfolge der Seitenleiste, welche Ansichten welches
-Gramplet zeigen, deine Hauptperson und einen nicht abgeschickten Entwurf
-für einen Blogbeitrag. Nicht enthalten sind deine Anmeldung, dein Verlauf
-unter Besucht und die Einstellungen des Stammbaums auf den anderen
-Reitern, die auf dem Server liegen.
+Gramplet zeigen, deine Hauptperson, deine Hauptfamilie und einen nicht
+abgeschickten Entwurf für einen Blogbeitrag. Nicht enthalten sind deine
+Anmeldung, dein Verlauf unter Besucht und die Einstellungen des Stammbaums
+auf den anderen Reitern, die auf dem Server liegen.
 
 Importieren ergänzt, was du hast: Eine Einstellung, die nicht in der
 Datei steht, bleibt, wie sie ist. Importieren und Zurücksetzen fragen
@@ -498,7 +564,8 @@ Unter **Lebende Personen** gibt die **Altersgrenze für Lebende**
 (standardmäßig 110, wie in Gramps) an, wie lange nach ihrer Geburt jemand
 ohne verzeichneten Tod noch als lebend gilt. Die Jahrestage auf der
 Startseite verwenden sie für **Nur Lebende**. Es ist dieselbe
-Einstellung wie „Höchstalter wahrscheinlich lebend“ in Gramps Desktop und wird von dort mit importiert (siehe unten).
+Einstellung wie „Höchstalter wahrscheinlich lebend“ in Gramps Desktop und
+wird von dort mit importiert (siehe unten).
 
 ### Fundstellenvorlagen <a id="citation-templates"></a>
 
@@ -684,20 +751,27 @@ Servereinstellungen und was stattdessen zu verwenden ist.
 in einem neuen Browser-Tab. Dort kannst du Fragen stellen, Tipps teilen
 oder ein Problem besprechen, bevor du einen Fehlerbericht schreibst.
 
-### Der Blog von Gramps Connect <a id="the-gramps-connect-blog"></a>
+### Der Blog von Gramps Connect und die Touren <a id="the-gramps-connect-blog-and-tours"></a>
 
-**Hilfe → Gramps Connect-Blog** öffnet den
+**Hilfe → Gramps Connect-Blog & Touren** öffnet den
 [Blog von Gramps Connect](https://dsblank.github.io/gramps-connect/blog/)
 in einem neuen Browser-Tab. Dort erscheinen Neuigkeiten zu Releases und
 Beschreibungen neuer Funktionen. Das ist der eigene Blog des Projekts,
 nicht der Blog deines Stammbaums im Menü Ansicht.
 
+Der Link **Tours** im Blog führt zu den
+[Touren](https://dsblank.github.io/gramps-connect/tour/): gesprochene
+Rundgänge (auf Englisch), die von selbst ablaufen, etwa ein Überblick
+darüber, was Gramps Connect kann, und eine Tour durch deine ersten zehn
+Minuten mit der Desktop-App. Jede Tour hat einen Link **All tours** zurück
+zur Liste.
+
 Erscheint ein neuer Beitrag, zeigt sich ein kleiner Punkt am Menü
-**Hilfe**, und **Gramps Connect-Blog** zeigt, wie viele Beiträge du noch
-nicht gesehen hast. Den Blog von dort zu öffnen lässt das verschwinden.
-Gramps Connect sucht einmal am Tag nach neuen Beiträgen. Beim ersten Mal
-merkt es sich nur die schon vorhandenen Beiträge, damit du nicht von
-alten erfährst. Was du gesehen hast, merkt sich dieser Browser.
+**Hilfe**, und **Gramps Connect-Blog & Touren** zeigt, wie viele Beiträge
+du noch nicht gesehen hast. Den Blog von dort zu öffnen lässt das
+verschwinden. Gramps Connect sucht einmal am Tag nach neuen Beiträgen.
+Beim ersten Mal merkt es sich nur die schon vorhandenen Beiträge, damit du
+nicht von alten erfährst. Was du gesehen hast, merkt sich dieser Browser.
 
 Um es abzuschalten, schalte **Nach Neuigkeiten zu Gramps Connect suchen**
 unter **Einstellungen → Allgemein → Benachrichtigungen** aus (siehe

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 0b7ce278d44b -->
+<!-- translated-from-sha: 5d7a007e4a57 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Writing-Gramplets) · [Español](Writing-Gramplets.es) · [Français](Writing-Gramplets.fr) · [Nederlands](Writing-Gramplets.nl) · [简体中文](Writing-Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -258,6 +258,9 @@ people("handle in descendants(handle=Env.SELECTED, generations=1)")
   Handles.
 - `Env.HOME_PERSON`: die Hauptperson. Eine Abfrage damit bricht mit einem
   Fehler ab, wenn keine festgelegt ist.
+- `Env.HOME_FAMILY`: die
+  [Hauptfamilie](Search-and-Filters.de#the-home-family). Auch hier bricht die
+  Abfrage mit einem Fehler ab, wenn es keine gibt.
 - `Env.BOOKMARKED_PEOPLE`, `Env.BOOKMARKED_FAMILIES` und so weiter, eines
   pro Art von Lesezeichen: Listen von Handles.
 

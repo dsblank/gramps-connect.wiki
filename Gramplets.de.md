@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 5eff335fab85 -->
+<!-- translated-from-sha: bb32295e5c27 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Gramplets) · [Español](Gramplets.es) · [Français](Gramplets.fr) · [Nederlands](Gramplets.nl) · [简体中文](Gramplets.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -78,19 +78,20 @@ speichern** also deaktiviert.
 
 ## Der Gramplet-Store <a id="the-gramplet-store"></a>
 
-Der Store ist ein Katalog in der App: Öffne ihn über **Gramplets →
-Gramplet-Store …**. Er hat zwei Reiter, **Gramplets** und
-**Ansichts-Gramplets**. Jeden Eintrag installierst, aktualisierst oder
-entfernst du mit einem Klick.
+Der Store ist ein Katalog in der App: Öffne ihn über
+**Gramplets → Gramplet-Store …**. Jeden Eintrag installierst, aktualisierst
+oder entfernst du mit einem Klick.
+
+Jeder Eintrag hat ein Bild des Gramplets bei der Arbeit, sodass du vor dem
+Installieren siehst, was es tut. Klicke auf das Bild, um es in voller Größe
+zu sehen; dort vergrößern das Mausrad oder zwei Finger, und Escape führt
+zurück zum Store.
 
 Der Store zeigt die Beschreibung jedes Eintrags, nicht seinen Code. Ein
 Gramplet wird erst heruntergeladen, wenn du es installierst oder
 aktualisierst, und vorher mit dem Eintrag im Store abgeglichen, sodass
 genau das installiert wird, was veröffentlicht wurde. Um den Code eines
 Gramplets zu lesen, installiere es und öffne es im Gramplet-Editor.
-
-Name und Beschreibung erscheinen in deiner Sprache, wenn der Eintrag eine
-Übersetzung mitbringt, sonst auf Englisch.
 
 Ein aus dem Store installiertes Gramplet behält den Namen der Person, die
 es geschrieben hat; er steht im Gramplet-Editor unter seinem Namen.
@@ -106,6 +107,25 @@ Update installieren oder aktualisieren.
 
 Ein Gramplet zu entfernen oder zu aktualisieren lässt sich wie jede andere
 Änderung über den Verlauf rückgängig machen.
+
+### Ein Gramplet im Store finden <a id="finding-a-gramplet-in-the-store"></a>
+
+Der Store beginnt mit **Neu oder zu aktualisieren**: Gramplets, die in
+diesem Stammbaum noch nicht installiert sind, und installierte mit einer
+neueren Version, die zuerst kommen. Wähle **Installiert** oder **Alles**, um
+die anderen zu sehen.
+
+Die zweite Zeile wählt, wofür ein Gramplet ist. Die unter **Allgemein**
+öffnen sich über das Menü Gramplets in einem eigenen Fenster. **Personen**,
+**Familien** und die übrigen zeigen die Ansichts-Gramplets, die du unter
+dieser Liste hinzufügen kannst, auch die, die unter jeder Liste
+funktionieren.
+
+Die beiden Zeilen und das Suchfeld wirken zusammen: **Neu oder zu
+aktualisieren** mit **Personen** zeigt nur, was für die Personenliste neu
+ist. Die Zahl neben jeder Auswahl sagt, wie viele sie zeigen würde. **Diese
+installieren**, **Diese aktualisieren** und **Diese entfernen** gelten nach
+einer Rückfrage für die gerade gezeigten Gramplets.
 
 ### Nach dem Installieren <a id="after-installing"></a>
 
@@ -154,10 +174,13 @@ Punkt am Menü **Gramplets** und eine Zahl neben **Gramplet-Store …**. Den
 Store zu öffnen lässt beides verschwinden.
 
 Was du schon gesehen hast, merkt sich jeder Rechner (und jeder Browser
-darauf). Die erste Prüfung auf einem Rechner kann daher nicht wissen, was
-du anderswo gesehen hast. Sie zählt die in den letzten 30 Tagen zum Store
-hinzugekommenen Gramplets als neu und behandelt alles Ältere als bekannt,
-damit du nicht über alle Gramplets auf einmal benachrichtigt wirst.
+darauf) für jeden Stammbaum. Die erste Prüfung auf einem Rechner oder in
+einem Stammbaum, den du dort noch nie geöffnet hast, kann daher nicht
+wissen, was du anderswo gesehen hast. Sie behandelt alles, was schon im
+Store ist, als bekannt, damit eine neue Installation nicht über alle
+Gramplets auf einmal benachrichtigt wird, und meldet nur Updates für in
+diesem Stammbaum installierte Gramplets. Gramplets, die nach dieser ersten
+Prüfung in den Store kommen, sind wie gewohnt Neuigkeiten.
 
 Um die Prüfung abzuschalten, schalte **Nach Neuigkeiten zu Gramps Connect
 suchen** unter **Einstellungen → Allgemein** aus. Das schaltet auch die
@@ -200,6 +223,19 @@ der Auswahl folgt, sich um sie herum neu zeichnet.
 
 Ein Doppelklick auf eine Person macht sie sofort zur Wurzel. Ein Klick
 irgendwo anders oder Escape schließt das Fenster.
+
+### Eine Zeichnung vergrößern <a id="zooming-a-drawing"></a>
+
+Die Zeichnung eines Gramplets hat in ihrer Ecke Schaltflächen zum
+Verkleinern (−), Vergrößern (+) und Einpassen (⤢). Um mit der Maus zu
+zoomen, halte Strg (oder ⌘ auf einem Mac) und dreh das Mausrad, oder
+verwende zwei Finger auf einem Trackpad. Zieh die Zeichnung, um sie zu
+verschieben.
+
+Das Mausrad allein scrollt das Gramplet, wie überall sonst, und auch die
+Pfeiltasten nach oben und unten scrollen es, nachdem du in das Gramplet
+geklickt hast. Wieder durch die Liste bewegst du dich mit ihnen, sobald du
+erneut auf die Liste klickst.
 
 ### Eine Zeichnung als Bild speichern <a id="saving-a-drawing-as-an-image"></a>
 

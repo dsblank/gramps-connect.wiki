@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 15c46cda18b8 -->
+<!-- translated-from-sha: 71cc16003fec -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Development) · [Español](Development.es) · [Français](Development.fr) · [Nederlands](Development.nl) · [简体中文](Development.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -277,7 +277,11 @@ optionalen `context`.
 
 `node scripts/i18n-extract.mjs` listet jeden Text, den die App zeigt,
 gefunden durch Parsen von `app/src` (`t("...")`, `N_("...")`,
-`tNodes("...")`). `--missing de` listet die ohne Deutsch (die eigenen
+`tNodes("...")`) und der Wortlisten des Geschichten-Editors in
+`packages/story`. Das Story-Paket bringt sein eigenes Deutsch, Spanisch,
+Französisch und Niederländisch mit, sodass ein Katalog die Wörter des
+Geschichten-Editors nicht haben muss; in jeder anderen Sprache kommen sie
+aber aus dem Katalog. `--missing de` listet die ohne Deutsch (die eigenen
 Wörter von Gramps fehlen dort, da der Server sie übersetzt), und
 `--calls` die Aufrufe `t(variable)`, deren Text mit `N_()` markiert sein
 muss. `--where de "Clear" "Code"` sagt, aus welcher Quelle das Deutsch
@@ -289,6 +293,18 @@ jede Sprache in `COMPLETE_LANGUAGES` schlägt
 verwendet, oder wenn die `{Platzhalter}` einer Übersetzung nicht zum
 Englischen passen. Ein neuer Text braucht also sein Deutsch, bevor er
 gemergt werden kann.
+
+`app/public/lang/app/en.json` ist die englische Vorlage: jeder Schlüssel, den
+der Katalog einer Sprache enthalten kann (der eigene Text der App und die
+Gramps-Wörter in `desktopOverrides`), jeweils mit dem Englisch, das er
+zeigt. Übersetzungswerkzeuge wie Weblate übersetzen daraus (als
+„monolingual base language file“, mit den Katalogen als
+`app/public/lang/app/*.json`). Die App lädt sie nur, während **Beim
+Übersetzen helfen** verwendet wird, um Text ohne Übersetzung zu erkennen.
+`node scripts/i18n-extract.mjs --template` schreibt sie neu, und der
+Katalogtest schlägt fehl, wenn sie nicht mehr zur App passt; zu einer
+Änderung, die Text hinzufügt oder entfernt, gehört also die neu geschriebene
+Vorlage.
 
 Vorschläge aus dem Bereich **Beim Übersetzen helfen** der App (siehe „Bei
 einer Übersetzung helfen“ in Verwaltung und Einstellungen) kommen als eingefügter Text (speichere ihn als
@@ -307,6 +323,24 @@ Deutsch in Ruhe lässt. `--lowercased` listet die Stellen, die es tun, und
 `app/src/i18n/__tests__/lowercased.test.ts` schlägt bei jeder fehl; nur
 zum Vergleichen oder als Schlüssel einer Map oder eines Sets
 kleinzuschreiben ist in Ordnung.
+
+### Diagramm zum Stand der Übersetzungen <a id="translation-status-chart"></a>
+
+`python3 scripts/translation-status.py` zählt, wie viel von jedem Teil jede
+Sprache abdeckt (den eigenen Text der App, die Wörter von Gramps, Daten, den
+Geschichten-Editor, den Gramplet-Store und das Wiki), und schreibt das
+Diagramm auf der Seite Verwaltung und Einstellungen,
+`images/translation-status.svg` im Wiki; dieselben Zahlen gibt es als Tabelle
+aus. Die Zahlen der App kommen aus `node scripts/i18n-extract.mjs --status`;
+die Wörter von Gramps werden aus seinem neuesten Katalog und den po-Dateien
+eines danebenliegenden Checkouts `../gramps` gezählt, da der Katalog Wörter
+auslässt, die eine Sprache wie das Englische schreibt. Die Zahl für das Wiki
+zählt Wörter, nicht Seiten: `translated-from-sha` jeder Übersetzung nennt die
+englische Fassung, aus der sie entstand; das Skript findet sie in der
+Git-Geschichte des Wikis, und die Absätze der heutigen englischen Seite, die
+seitdem unverändert sind, zählen als übersetzt. Führe es nach einer neuen
+Übersetzung noch einmal aus, mit `--wiki DIR` für einen anderen
+Wiki-Checkout als `../gramps-connect.wiki`.
 
 ### Deutscher Stil und Glossar <a id="german-style-and-glossary"></a>
 

@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 410c751f3472 -->
+<!-- translated-from-sha: 3c10fbb38885 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Stories-and-Photos) · [Español](Stories-and-Photos.es) · [Français](Stories-and-Photos.fr) · [Nederlands](Stories-and-Photos.nl) · [简体中文](Stories-and-Photos.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -314,22 +314,54 @@ verlangt: etwa „Jane Smith · CC BY-SA 4.0 · Wikimedia Commons“ für ein
 frei lizenziertes Foto oder „© Jane Smith“ für eines, das du verwenden
 darfst.
 
-## Ein Familienblog <a id="a-family-blog"></a>
+## Artikel und der Familienblog <a id="articles-and-the-family-blog"></a>
 
-Schreib eigene Beiträge, mit Titel, Autor, formatiertem Text und Fotos.
+Schreib eigene Artikel, mit Titel, Autor, formatiertem Text und Fotos, und
+lade sie als PDF herunter. Ein Artikel, den die Familie sehen soll, kann
+auch im Blog gezeigt werden.
 
-Die Ansicht **Blog** in der Seitenleiste listet jeden Beitrag als
-durchblätterbaren Feed im Stil einer Zeitschrift. Klicke auf Anzeigen, um
-einen im Vollbild zu sehen. Der neueste Beitrag erscheint auch auf der
-Startseite.
+Die Ansicht **Artikel** in der Seitenleiste listet jeden Artikel, den
+neuesten zuerst. Klicke auf Anzeigen, um einen im Vollbild zu sehen. Ein
+Häkchen in der Spalte **Im Blog** kennzeichnet die im Blog gezeigten, und
+nur diese erscheinen im Abschnitt Blog auf der Startseite.
 
-Unter der Haube ist ein Beitrag eine gewöhnliche Quelle mit dem Etikett
-„Blog“ und seinem Text als angehängter Notiz, er lässt sich also wie jeder
-andere Datensatz durchsuchen und bearbeiten.
+Unter der Haube ist ein Artikel eine gewöhnliche Quelle mit dem Etikett
+„Article“ und seinem Text als angehängter Notiz, lässt sich also wie jeder
+andere Datensatz suchen und bearbeiten. Ein im Blog gezeigter hat
+zusätzlich das Etikett „Blog“. Beiträge aus der Zeit vor den Artikeln haben
+nur dieses Etikett und erscheinen in derselben Liste, ebenso alle mit dem
+Etikett „Report“ aus der Zeit, als Artikel noch Berichte hießen.
+
+### Einen Artikel im Blog zeigen <a id="showing-an-article-in-the-blog"></a>
+
+Oben auf der Schreibseite steht ein Kästchen **Im Blog anzeigen**. Setze
+den Haken, um den Artikel zu einem Blogbeitrag zu machen, und entferne ihn,
+um den Artikel wieder aus dem Blog zu nehmen, ohne etwas zu löschen.
+Dasselbe Kästchen ist auch beim Bearbeiten da.
+
+### Artikel in der Quellenliste <a id="articles-in-the-sources-list"></a>
+
+Eine Quelle mit dem Etikett „Article“ oder „Blog“ ist überall ein Artikel,
+nicht nur in der Artikelliste. In der Quellenliste, oder wenn du einem Link
+zu ihr folgst, haben ihre Angaben dieselben Schaltflächen **Anzeigen**,
+**Herunterladen** und **Bearbeiten**, und **Bearbeiten** öffnet den
+Artikeleditor.
+
+Den üblichen Quelleneditor gibt es weiterhin, oben als **Als Quelle
+bearbeiten**, für die Felder, die ein Artikel nicht verwendet, etwa
+Veröffentlichungsangaben und Aufbewahrungsorte. Die Ansicht Artikel hat
+ihn auch.
+
+### Die Angaben eines Beitrags <a id="a-posts-details"></a>
+
+Wählst du einen Beitrag aus, zeigt sich sein vollständiger Text, mit der
+Gramps-ID der Notiz, ihrer Art und ihrer letzten Änderung, und darunter
+seine Etiketten, Fotos und Notizen. Klicke auf die ID der Notiz, um sie in
+der Notizenliste zu öffnen.
 
 ### Einen Beitrag schreiben <a id="writing-a-post"></a>
 
-**Neuer Blogbeitrag** in der Ansicht Blog öffnet eine Vollbildseite zum
+**Neuer Artikel** in der Ansicht Artikel öffnet eine Vollbildseite zum
 Schreiben einer ganzen Geschichte: ein großer Titel, der Autor, die Fotos
 des Beitrags und ein breiter Schreibbereich. Der Text wird mit demselben
 Editor wie jede Notiz geschrieben, kann also fett, kursiv, hervorgehoben,
@@ -342,14 +374,76 @@ anderen als Reihe von Vorschaubildern unter dem Text; zieh ein Foto am
 Griff (⋮⋮) links davon, um die Reihenfolge zu ändern. Für ein Bild mitten
 in der Geschichte verwende stattdessen die Bildschaltfläche des Editors.
 
+### Einen Teil eines Bildes zeigen <a id="showing-part-of-a-picture"></a>
+
+Ein in den Text gesetztes Bild muss nicht das ganze Foto sein. Um nur eine
+Einzelheit zu zeigen, etwa eine Zeile einer Volkszählungsseite oder ein
+Gesicht in einer Gruppe, klicke im Editor auf das Bild und wähle
+**Zuschneiden**. Die Liste zeigt die Kästen, die auf diesem Foto schon
+gezeichnet sind, bei den Personen, Fundstellen und anderen Datensätzen, die
+es verwenden, jeden mit einer kleinen Vorschau. Wähle einen, und der Text
+zeigt diesen Teil vergrößert, im Beitrag und in seinem PDF.
+
+Die Notiz speichert keine Kopie des Kastens, nur, von welchem Datensatz er
+stammt. Ändere den Kasten dort, wo er gezeichnet ist, im Abschnitt Medien
+dieses Datensatzes, und jeder Beitrag, der ihn verwendet, zeigt den neuen
+Teil. Wird der Kasten oder der Datensatz später entfernt, wird stattdessen
+das ganze Bild gezeigt. Um einen neuen Kasten zu machen, zeichne ihn im
+Abschnitt Medien des Datensatzes, zu dem er gehört, und wähle ihn dann
+hier. **Ganzes Bild zeigen** in derselben Liste hebt den Zuschnitt auf.
+
+Das Foto selbst wird nie verändert.
+
+### Eine Karte in einen Beitrag setzen <a id="putting-a-map-in-a-post"></a>
+
+Um zu zeigen, wo etwas geschah, klicke in der Werkzeugleiste des Editors
+auf **Landkarte** und wähle einen Ort; aufgeführt sind nur Orte mit
+Koordinaten. Ein Bild der Karte rund um diesen Ort, mit seiner Stecknadel
+und seinem Namen, kommt in den Text. Es erscheint im Beitrag, wo ein Klick
+darauf den Ort auf der Karte öffnet, und im PDF.
+
+Der Beitrag merkt sich nur, welcher Ort es ist; werden dessen Koordinaten
+berichtigt, folgt jeder Beitrag mit dieser Karte. Die Karte ist passend zur
+Art des Ortes vergrößert, näher bei einem Haus als bei einem Land. Ein Ort,
+der gelöscht wurde oder dessen Koordinaten später entfernt wurden, zeigt
+keine Karte. Im PDF fehlt ein als vertraulich markierter Ort, außer du
+wählst, vertrauliche Daten einzuschließen.
+
+Hat der Ort Kartenüberlagerungen, werden sie auf die Karte gezeichnet, und
+der Ausschnitt wird so gewählt, dass sie hineinpassen (siehe
+[Karten](Maps.de#pictures-of-a-place-with-overlays)).
+
+### Wählen, wo die Quellen stehen <a id="choosing-where-the-sources-go"></a>
+
+Verweist ein Beitrag auf Fundstellen oder Quellen, nummeriert sein PDF sie
+im Text (1a, 2b …) und listet sie am Ende unter der Überschrift
+**Quellen**. Um diese Liste an eine andere Stelle zu setzen, etwa vor einen
+Schlussabsatz oder vor die Fotos, klicke in der Werkzeugleiste des Editors
+auf **Quellenverzeichnis**. Das fügt eine Zeile mit `{{bibliography}}` ein,
+und die Liste steht dann dort statt am Ende. Verschiebe oder lösche die
+Zeile wie jede andere.
+
+Beim Lesen des Beitrags am Bildschirm erscheint an dieser Stelle der
+Hinweis, dass die Quellen im PDF aufgeführt sind. Ein Beitrag ohne eine
+solche Zeile behält seine Liste am Ende.
+
+### Mit einer Vorschau schreiben <a id="writing-with-a-live-preview"></a>
+
+In einem breiten Fenster ist die Schreibseite zweigeteilt: links der Text,
+den du schreibst, rechts der Beitrag, wie er sich lesen wird; er ändert
+sich, während du tippst. Zu sehen sind das Hauptfoto, die Bilder mit ihrem
+Zuschnitt, die Karte und wo die Quellen stehen werden. In einem schmaleren
+Fenster zeigt der Schalter **Schreiben** und **Vorschau** oben immer nur
+eines davon.
+
 ### Einen Beitrag bearbeiten <a id="editing-a-post"></a>
 
-Wähle in der Ansicht Blog einen Beitrag aus und klicke auf **Bearbeiten**
-neben **Anzeigen**. Der Beitrag öffnet sich auf derselben Vollbildseite,
-auf der er geschrieben wurde, mit Titel, Autor, Fotos und Text, wie sie
-jetzt sind. **Speichern** schreibt deine Änderungen zurück in denselben
-Beitrag; ein Foto, das du behältst, bleibt, wie es war, einschließlich
-eines Zuschnitts.
+Wähle in der Ansicht Artikel einen Artikel aus und klicke auf
+**Bearbeiten** neben **Anzeigen**. Der Beitrag öffnet sich auf derselben
+Vollbildseite wie beim Schreiben, mit Titel, Autor, Fotos und Text auf dem
+jetzigen Stand. **Speichern** übernimmt deine Änderungen in denselben
+Beitrag; ein Foto, das du behältst, bleibt, wie es war, auch mit seinem
+Zuschnitt.
 
 Eine Bearbeitung wird nicht als Entwurf gehalten wie ein neuer Beitrag.
 **Schließen** mit ungespeicherten Änderungen fragt, bevor sie verworfen
@@ -358,19 +452,19 @@ darf.
 
 ### Entwürfe eines Beitrags <a id="drafts-of-a-post"></a>
 
-Was du schreibst, wird laufend in deinem Browser gehalten, sodass
-**Schließen**, ein Neuladen oder ein geschlossener Tab es nicht verliert:
-Der nächste **Neuer Blogbeitrag** macht da weiter, wo du aufgehört hast.
-Der Entwurf wird gelöscht, wenn du **Veröffentlichen** wählst oder
-**Verwerfen**. Er wird für jeden Stammbaum und Benutzer getrennt gehalten,
-und nur in diesem Browser.
+Was du schreibst, bleibt laufend in deinem Browser gespeichert, sodass
+**Schließen**, ein Neuladen oder ein geschlossener Tab nichts verliert: Der
+nächste **Neue Artikel** macht dort weiter, wo du aufgehört hast. Der
+Entwurf wird entfernt, wenn du **Speichern** oder **Verwerfen** wählst. Er
+wird für jeden Stammbaum und Benutzer getrennt aufbewahrt, und nur in
+diesem Browser.
 
 Escape schließt diese Seite nicht, damit ein Escape, das für ein Menü der
 Werkzeugleiste gedacht war, den Beitrag nicht versehentlich schließt.
 
 ### Einen Beitrag als PDF herunterladen <a id="downloading-a-post-as-a-pdf"></a>
 
-Wähle in der Ansicht Blog einen Beitrag aus und klicke auf
+Wähle in der Ansicht Artikel einen Artikel aus und klicke auf
 **Herunterladen** neben **Anzeigen**, um ihn als PDF zu speichern, das du
 behalten, drucken oder Verwandten schicken kannst, die Gramps Connect
 nicht verwenden. Beim Lesen eines Beitrags im Vollbild tut der
@@ -443,12 +537,17 @@ gehören diese zur Verknüpfung, nicht zum Datensatz oder zum Foto.
 
 Klicke auf der Seite eines Datensatzes auf ein Foto unter **Medien** oder
 auf der Seite eines Fotos auf einen Datensatz unter **Verwiesen von**. Der
-untere Bereich beginnt mit „**Mary Smith** in **Hochzeitsfoto 1920**“ und
-einem kleinen Bild des gewählten Bereichs. **Bereich ändern** wählt einen
-anderen Teil des Bildes, wie die Schaltfläche ✂ in der Zeile. Darunter
-stehen **Fundstellen für diese Beziehung**, **Notizen zu dieser
-Beziehung** und **Attribute dieser Beziehung**, jeweils mit **+** zum
-Hinzufügen.
+untere Bereich beginnt mit „**Mary Smith** in **Hochzeitsfoto 1920**“,
+einem kleinen Bild des gewählten Bereichs und **Beziehung bearbeiten**,
+gefolgt von den Fundstellen, Notizen und Attributen, die die Verknüpfung
+hat.
+
+**Beziehung bearbeiten** öffnet einen einzigen Dialog für die Verknüpfung:
+**Bereich ändern** wählt einen anderen Teil des Bildes (wie die Schaltfläche
+✂ in der Zeile), und darunter stehen die Fundstellen, Notizen und Attribute
+der Verknüpfung, jeweils mit **+** zum Hinzufügen. **Speichern** behält
+alles auf einmal (siehe
+[Eine Beziehung bearbeiten](Data-Model-and-Editing.de#editing-a-relationship)).
 
 Änderungen werden im Datensatz gespeichert, der das Foto hat, und lassen
 sich über dessen Verlauf rückgängig machen.
@@ -607,6 +706,9 @@ oben in **Medien**.
 Auf der Beweistafel fragt **Eine Spur?** unter **In Ordner ablegen**, in
 welchen Ordner ein neuer Scan oder ein neues Foto kommt, und merkt sich
 das für das nächste.
+Auch eine Datei, die schon hier ist, kann der Anfang sein: Wähle sie aus
+und klicke über ihren Angaben auf **Eine Spur?** (siehe
+[Mit einer Datei beginnen, die schon im Stammbaum ist](Evidence-Board.de#starting-from-a-file-already-in-the-tree)).
 
 Jede hinzugefügte Datei behält ihren eigenen Namen, etwa *Oma 1923.jpg*,
 als Titel und als Attribut namens **File name**, auch wenn der Server sie
@@ -615,6 +717,11 @@ die Datei diesen ursprünglichen Namen zurück. Eine Datei, die hinzugefügt
 wurde, bevor Namen erhalten blieben, wird stattdessen unter ihrem Titel
 heruntergeladen, etwa *Oma 1923.jpg*, statt unter der Folge aus Buchstaben
 und Ziffern, unter der der Server sie gespeichert hat.
+
+In einem Stammbaum, der
+[direkt aus Gramps Desktop verwendet wird](Installing.de#adding-photos-to-a-tree-from-gramps),
+behält auch die Datei auf deinem Rechner ihren eigenen Namen, in einem
+passenden Ordner.
 
 ### Neue Ordner <a id="new-folders"></a>
 

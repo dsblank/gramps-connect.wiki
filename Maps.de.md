@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 7f44e5117ea8 -->
+<!-- translated-from-sha: edb952b19de3 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Maps) · [Español](Maps.es) · [Français](Maps.fr) · [Nederlands](Maps.nl) · [简体中文](Maps.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -42,10 +42,30 @@ verschiedenen Sprachen Verschiedenes bedeuten kann, werden sie in der
 Sprache gelesen, auf die Gramps Connect gerade eingestellt ist. Die
 englischen N, S, E und W funktionieren immer, in jeder Sprache.
 
+### Nur die Orte aus bestimmten Jahren zeigen <a id="show-only-the-places-from-certain-years"></a>
+
+Schalte über der Karte **Orte mit Ereignissen in** ein und zieh beide Enden
+des Schiebereglers, um einen Zeitraum zu wählen. Auf der Karte bleiben nur
+Orte, an denen in diesen Jahren etwas geschah. Die Karte darunter ändert
+sich nicht.
+
 ## Historische Karten <a id="historical-maps"></a>
 
 Stelle das Aussehen der Karte so um, dass die Gegend aussieht wie in einer
 historischen Epoche, statt wie auf einer modernen Karte.
+
+Wähle **Historisch** über der Karte und stelle dann das **Kartenjahr** mit
+dem Schieberegler ein oder tippe ein Jahr. Grenzen und Straßen werden zu
+denen dieses Jahres, ebenso alle
+[Überlagerungen mit Daten](#when-an-overlay-appears). Orte werden dabei
+nicht ausgeblendet.
+
+Das ist unabhängig von **Orte mit Ereignissen in**, du kannst also beides
+verwenden: etwa die Orte von 1850 bis 1900 auf einer Karte von 1840.
+
+Das Kartenjahr umfasst die Jahre der Ereignisse auf der Karte. Wählst du
+einen Ort aus, dessen Überlagerungen frühere oder spätere Daten haben,
+reicht es auch bis zu diesen.
 
 ## Kartenüberlagerungen <a id="map-overlays"></a>
 
@@ -70,7 +90,7 @@ Du kannst auch mit einer Kartendatei beginnen, etwa einem GPS-Track eines
 Spaziergangs zu einem Familiengrab oder einer Pfarreigrenze, die von einer
 Kartenseite heruntergeladen wurde. Im Abschnitt **Kartenüberlagerungen**
 des Ortes wählt **+ → Kartendatei hochladen** eine oder mehrere Dateien
-vom Typ `.kml`, `.geojson` oder `.gpx`.
+vom Typ `.kml`, `.kmz`, `.geojson` oder `.gpx`.
 
 Jede Datei wird genau so aufbewahrt, wie du sie hochgeladen hast, in der
 gewöhnlichen Medienliste des Ortes, und daneben wird eine
@@ -91,6 +111,11 @@ Schaltfläche **Kartenüberlagerung erstellen**. Sie fügt die neue
 die Zeiten eines GPS-Tracks, mehrteilige Formen und die eigenen Farben der
 Datei, wo sie welche festlegt. Höhenangaben werden nicht übernommen.
 
+Bilder in einer `.kmz`-Datei, etwa eine gescannte Karte, die über das
+Gelände gelegt ist, werden ausgelassen, und eine Meldung sagt dir das. Um
+ein solches Bild auf der Karte zu zeigen, füge es deinen Medien hinzu und
+platziere es als [Bildüberlagerung](#image-overlays).
+
 Eine Form, der die Datei keine Farbe gab, bleibt beim Speichern im Editor
 für Kartenüberlagerungen ohne Farbe. Sie wird also immer in der eigenen
 Farbe der Karte gezeichnet (die sich mit hellem und dunklem Modus ändert),
@@ -99,6 +124,146 @@ bis du ihr eine gibst. Auch der Editor zeigt sie in dieser Farbe.
 Eine Form, die der Editor nicht ändern kann, etwa eine Fläche mit Loch oder
 eine, deren Umriss sich selbst kreuzt, wird gestrichelt angezeigt und genau
 so gespeichert, wie sie war.
+
+### Den Umriss eines Ortes finden <a id="finding-a-places-outline"></a>
+
+Du kannst die wirkliche Grenze eines Countys, Bundesstaats, Landes oder
+anderen Ortes auf die Karte bringen, ohne nach einer Kartendatei zu
+suchen. Öffne den Ort und wähle in seinem Abschnitt Kartenüberlagerungen
+**+ → Umriss suchen**.
+
+Beim Öffnen ist der Name des Ortes schon gesucht, in zwei Quellen zugleich:
+
+- **Atlas**: Countys, Bundesstaaten und Territorien der Vereinigten
+  Staaten, mit jeder Fassung ihrer Grenzen. Siehe
+  [unten](#us-county-and-state-outlines-over-time).
+- **Wikidata**: Orte in aller Welt. Meist sind es die heutigen Grenzen, und
+  das steht dann auch dabei. Countys, Bundesstaaten und Länder haben oft
+  einen Umriss, die meisten Städte und Gemeinden aber nicht.
+
+Jeder Treffer sagt, aus welcher der beiden Quellen er stammt und wann oder
+wo er ist, und die zu deinem Ort passenden stehen zuerst. Ist der
+gewünschte nicht dabei, tippe einen anderen Namen und ergänze einen
+Bundesstaat oder ein Land, um die Suche einzugrenzen.
+
+Wähle einen Treffer, um ihn gezeichnet zu sehen, mit einem Punkt dort, wo
+die Koordinaten des Ortes liegen. **Umriss hinzufügen** legt ihn auf den
+Ort, und die Meldung danach hat ein **Rückgängig machen**.
+
+Bevor du einen hinzufügst, sagt dir das Fenster:
+
+- welche Überlagerungen der Ort schon hat. Ein Umriss aus derselben Quelle
+  ist mit **Bereits hinzugefügt** markiert und lässt sich nicht zweimal
+  hinzufügen.
+- wenn ein Umriss nach dem eines anderen Ortes aussieht. Decatur Township in
+  Indiana liegt im Marion County; wählst du den Umriss des Decatur County
+  in einem anderen Teil des Bundesstaats, kommt eine Warnung. Hinzufügen
+  kannst du ihn trotzdem. Diese Prüfung kennt nur Countys und
+  Bundesstaaten der Vereinigten Staaten und setzt voraus, dass der Ort in
+  deinem Stammbaum in seinem County oder Bundesstaat liegt.
+- wenn die Koordinaten des Ortes nicht innerhalb des Umrisses liegen.
+
+Hat keine der beiden Quellen einen Umriss, kannst du
+[einen zeichnen](#drawing-and-editing) oder eine Kartendatei hochladen.
+
+### Umrisse von US-Countys und Bundesstaaten im Lauf der Zeit <a id="us-county-and-state-outlines-over-time"></a>
+
+Countys in den Vereinigten Staaten wurden geteilt, zusammengelegt und
+umbenannt, manche davon Dutzende Male, und Bundesstaaten entstanden aus
+viel größeren Territorien. Die Atlas-Umrisse in **Umriss suchen** enthalten
+jede Fassung einer Grenze und ändern sich mit dem Jahr der historischen
+Karte.
+
+Vorgeschlagen wird der mit dem Namen des Ortes; der Typ des Ortes, sein
+Bundesstaat oder seine Koordinaten helfen, die vielen Washingtons und
+Jeffersons zu unterscheiden. Ist es nicht der gewünschte, tippe einen
+Namen. Auch ein früherer Name geht: „Cass, Georgia“ findet Bartow County.
+
+Die Vorschau zeigt, wie sich die Grenze geändert hat. Verschiebe den
+Regler, um ihre Fassungen durchzugehen, jede mit ihren Daten und dem, was
+geschah („CASS renamed BARTOW“). **Umriss hinzufügen** legt dann alle
+zusammen als eine Überlagerung auf den Ort.
+
+Um das zu sehen, öffne den Ort auf der Karte, schalte die Karte auf
+Historisch und verschiebe das Jahr. Eine Karte, die kein bestimmtes Jahr
+zeigt, hat die neueste Fassung.
+
+Der Umriss eines Bundesstaats beginnt mit dem Territorium oder der
+Republik, die er vorher war. Iowa beginnt also als Iowa-Territorium, das
+bis Kanada reichte. Territorien, die aufgeteilt oder umbenannt wurden,
+haben eigene Umrisse: Versuche „Dakota Territory“, „Northwest Territory“,
+„Orleans Territory“ oder „Louisiana Purchase“.
+
+Gut zu wissen:
+
+- Bundesstaaten und Territorien beginnen 1783, am Ende des
+  Unabhängigkeitskriegs. Umrisse der britischen Kolonien als Ganzes gibt es
+  nicht, aber viele Countys der Kolonialzeit sind dabei, manche ab den
+  1630er-Jahren.
+- Die Umrisse stammen aus dem
+  [Atlas of Historical County Boundaries](https://publications.newberry.org/ahcb/)
+  der Newberry Library. Er endet im Jahr 2000, neuere Änderungen und
+  Countys fehlen also.
+- Die Linien sind vereinfacht und weichen meist höchstens etwa 80 Meter von
+  den genauen des Atlas ab. Das reicht, um zu sehen, in welchem County eine
+  Stadt lag, aber nicht, um zu entscheiden, auf welcher Seite einer Grenze
+  ein Haus stand.
+- Heruntergeladen werden sie von
+  [einer Website auf GitHub](https://github.com/dsblank/historical-county-outlines),
+  die nur erfährt, welchen Umriss du dir ansiehst.
+
+### US-Landvermessungsparzellen <a id="us-land-survey-parcels"></a>
+
+Landpatente und viele Grundstücksurkunden in den Vereinigten Staaten nennen
+keine Adresse. Darin steht, wo eine Farm in der staatlichen Landvermessung
+liegt: „the NW¼ of the SW¼ of Section 14, Township 5 North, Range 5 East of
+the 3rd Principal Meridian“. Daraus kannst du einen Umriss auf der Karte
+machen.
+
+Öffne den Ort der Farm und wähle in seinem Abschnitt Kartenüberlagerungen
+**+ → US-Landvermessungsparzelle**. Füge die Beschreibung ein oder fülle
+Bundesstaat, Township, Range, Section und Teil selbst aus. Der Bundesstaat
+ist schon ausgefüllt, wenn der Ort der Farm in einem liegt. Die Zeichnung
+zeigt die Parzelle in ihrer Section, mit einem Punkt dort, wo die
+Koordinaten des Ortes liegen, und **Umriss hinzufügen** legt sie auf den
+Ort.
+
+- **Teil** ist ein Viertel oder eine Hälfte, oder mehrere, so wie die
+  Urkunde sie schreibt: „SE¼“, „NW¼ SW¼“ (das nordwestliche Viertel *des*
+  südwestlichen Viertels), „N½ SE¼“ oder „Lot 3“. Lass das Feld leer für die
+  ganze Section, und lass auch die Section leer für die ganze Township.
+- **Meridian** erscheint, wenn ein Bundesstaat mehr als eine Township mit
+  denselben Nummern hat. Sagen weder die Beschreibung noch die Koordinaten
+  des Ortes, welche es ist, wählst du sie aus.
+- **Weitere Parzelle hinzufügen** ist für eine Farm aus mehreren Parzellen.
+  Alle werden zusammen als eine Überlagerung hinzugefügt. Von einer
+  Beschreibung, die mehrere nennt, wird nur die erste gelesen; füge die
+  anderen also einzeln hinzu.
+- Hat der Ort keine Koordinaten, werden sie auf die Mitte der ersten
+  Parzelle gesetzt, außer du entfernst den Haken dafür.
+
+Die Meldung danach hat ein **Rückgängig machen**, das den Umriss und die
+gesetzten Koordinaten zurücknimmt. Auf der Karte zeigt der Bereich
+Überlagerungen jede Parzelle mit der Beschreibung, die du eingefügt hast.
+
+Gut zu wissen:
+
+- Die Umrisse stammen vom
+  [Bureau of Land Management](https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer).
+  Dorthin werden die gesuchte Township und Section gesendet, sonst nichts
+  aus deinem Stammbaum.
+- Vielerorts gibt es dort nur ganze Sections. Ein Viertel oder eine Hälfte
+  wird dann durch gleichmäßiges Teilen der Section berechnet und ist mit
+  **Ungefähr** markiert.
+- Ein nummeriertes Lot wird nur gefunden, wo das Bureau seinen Umriss hat.
+  Wo nicht, kannst du stattdessen die ganze Section hinzufügen.
+- Es ist die Vermessung nach heutigem Kartenstand, die von der
+  ursprünglichen etwas abweichen kann. Verwende sie nicht, um eine
+  Grundstücksgrenze zu klären.
+- 30 Bundesstaaten wurden so vermessen. Die ursprünglichen dreizehn
+  Kolonien, Texas, Kentucky, Tennessee und einige andere nicht, ebenso wenig
+  Land, das durch seine Ecken und Nachbarn beschrieben ist („beginning at a
+  white oak…“).
 
 ### Zeichnen und bearbeiten <a id="drawing-and-editing"></a>
 
@@ -161,23 +326,55 @@ einer größeren verschwindet, die sie umschließt.
 
 ### Wann eine Überlagerung erscheint <a id="when-an-overlay-appears"></a>
 
-Der Zeitraum, in dem eine Überlagerung sichtbar ist, kommt aus dem Datum
-des Ortes, von dem aus du sie ansiehst. Ein Hofumriss ohne Datum ist immer
-zu sehen, während eine alte Karte nur erscheint, wenn das Jahr des
-historischen Modus in die Zeit fällt, in der der Name ihres Ortes galt.
+Formen und Bilder folgen dem Jahr der historischen Karte auf verschiedene
+Weise:
 
-Überlagerungen aus verschiedenen Epochen an derselben Stelle brauchen
-eigene Ortsdatensätze (einen für den Namen aus der Zeit des Kreises, einen
-für den aus der Zeit der Gemeinde etwa), denn das Datum eines Ortes hängt
-an seinem Namen, nicht an der Überlagerung.
+- **Eine Form** (eine Region, Linie oder ein Punkt) kann eigene Jahre
+  haben. Wähle sie im Zeicheneditor aus und fülle **Jahre, die sie zeigt**
+  aus: ein Jahr oder einen Zeitraum wie „from 1850 to 1880“. Bleibt das
+  Feld leer, wird die Form immer gezeigt.
+- **Ein Bild** folgt dem Datum am Namen des Ortes, zu dem es gehört. Eine
+  alte Karte an einem Ort, dessen Name auf 1850 bis 1880 datiert ist, wird
+  nur in diesen Jahren gezeigt, eine an einem Ort ohne Datum immer.
+
+Bilder aus verschiedenen Epochen an derselben Stelle brauchen eigene
+Ortsdatensätze (einen für den Namen aus der Zeit des Kreises, einen für den
+aus der Zeit der Gemeinde etwa), denn das Datum hängt am Namen des Ortes.
+
+Der Bereich Überlagerungen nennt neben jedem Eintrag die Jahre und sagt
+„gerade ausgeblendet“ bei einem, der deshalb nicht auf der Karte ist. Alle
+Fassungen [einer Grenze, die sich geändert hat](#a-boundary-that-changed-over-time)
+teilen sich eine Zeile, die die Jahre und einen etwaigen früheren Namen der
+Fassung auf der Karte nennt.
+
+#### Eine Grenze, die sich im Lauf der Zeit geändert hat <a id="a-boundary-that-changed-over-time"></a>
+
+Eine Überlagerung kann jede Fassung einer Grenze enthalten. Gib jeder
+Fassung denselben Namen und eigene Jahre, dann zeigt die Karte die für ihr
+Jahr. In dem Jahr, in dem sich eine Grenze änderte, ist das die neue. Eine
+Karte, die kein bestimmtes Jahr zeigt, hat die neueste Fassung.
+
+Kartendateien, deren Formen schon Daten haben, etwa die aus dem
+[Atlas of Historical County Boundaries](https://publications.newberry.org/ahcb/),
+funktionieren gleich nach dem Hochladen so. Ein ganzer Bundesstaat ist eine
+sehr große Überlagerung; US-Countys
+[fügst du besser einzeln hinzu](#us-county-and-state-outlines-over-time).
 
 ### Koordinaten werden für dich ausgefüllt <a id="coordinates-filled-in-for-you"></a>
 
-Beim Speichern einer Überlagerung bekommen alle ihre Orte, die noch keine
-Koordinaten haben, welche, nämlich die Mitte dessen, was gezeichnet wurde.
-Ein Ort, der nur angelegt wurde, um eine Hofgrenze oder einen Weg zu
-halten, landet so auf der Karte, ohne dass du Breite und Länge nachschlagen
-musst.
+Ein Ort braucht keine Breite und Länge, bevor du ihm eine Überlagerung
+gibst. Eine Zeichnung zu speichern, eine Kartendatei hochzuladen, eine
+vorhandene Überlagerung anzuhängen oder einen gefundenen Umriss
+hinzuzufügen trägt sie ein, wenn der Ort keine hat, und zwar die Mitte der
+Überlagerung. Bei
+[US-Landvermessungsparzellen](#us-land-survey-parcels) ist es die Mitte der
+ersten. Ein Ort, den du nur für die Grenze einer Farm oder einen Weg
+angelegt hast, kommt so auf die Karte, ohne dass du nachsehen musst, wo er
+liegt.
+
+Bei einer Grenze, die sich im Lauf der Zeit geändert hat, ist es die Mitte
+der neuesten Fassung. Nimmst du einen Umriss mit **Rückgängig machen**
+zurück, verschwinden auch die Koordinaten, die er eingetragen hat.
 
 Teilen sich mehrere Orte eine Überlagerung, wird jeder ein wenig um diese
 Mitte herum verteilt, damit sie weiter als getrennte Markierungen
@@ -193,7 +390,24 @@ den Karten.
 Das Bild ist dem Typ des Ortes entsprechend vergrößert, genau wie auf der
 Beweistafel: Ein Land zeigt das ganze Land, eine Stadt ihre Straßen. Ein
 Ort ohne Typ oder mit eigenem Typ wird etwa im Maßstab einer Stadt
-gezeigt. Orte ohne Koordinaten zeigen kein Bild.
+gezeigt. Ein Ort ohne Koordinaten wird in der Mitte seiner
+[Kartenüberlagerungen](#map-overlays) gezeigt. Hat er weder das eine noch
+das andere, gibt es kein Bild.
+
+### Bilder eines Ortes mit Überlagerungen <a id="pictures-of-a-place-with-overlays"></a>
+
+Hat der Ort Kartenüberlagerungen (eine alte Karte darüber oder einen
+Umriss darum), zeigt das Bild sie und richtet seinen Ausschnitt nach ihnen,
+so weit vergrößert oder verkleinert, dass sie hineinpassen, statt nach dem
+Typ des Ortes. Die Stecknadel bleibt an der Stelle des Ortes, in der Mitte;
+eine Überlagerung, die weit daneben liegt, lässt das Bild also etwas
+weiter herauszoomen.
+
+Das gilt für dieselben kleinen Karten überall, wo sie erscheinen: in der
+Seitenleiste, auf den Kacheln der Orte-Hierarchie, in Orte im Lauf der
+Zeit, auf der Beweistafel und bei der Karte in einem Blogbeitrag oder
+Artikel. Ein Bild wird einmal pro Besuch gezeichnet; lade nach dem Ändern
+einer Überlagerung also neu, um das neue Bild zu sehen.
 
 ## Eine Karte der Orte in einem Ort <a id="a-map-of-the-places-inside-a-place"></a>
 
@@ -232,6 +446,10 @@ Koordinaten des Ortes aus und legt seine ganze Hierarchie übergeordneter
 Orte auf einmal an oder verknüpft sie (Stadt, Kreis, Bundesland, Land),
 jeden mit eigenen Koordinaten, statt dass du jede Ebene von Hand anlegst
 und verbindest.
+
+Koordinaten, die der Ort schon hat, bleiben erhalten. Weichen die von
+Wikidata ab, bietet der Bestätigungsbildschirm unter dem Ort ein Kästchen
+**Die Koordinaten … durch … ersetzen** an, das zunächst keinen Haken hat.
 
 ### Den richtigen Ort in den Ergebnissen finden <a id="finding-the-right-place-in-the-results"></a>
 
@@ -360,11 +578,26 @@ Orte, die ersetzt wurden, bevor das so funktionierte, lassen sich mit
 
 ### Umrisse aus Wikidata <a id="outlines-from-wikidata"></a>
 
-Ein Kontrollkästchen auf dem Bestätigungsbildschirm (standardmäßig an)
-holt außerdem einen Umriss aus Wikidata, wenn es einen gibt, für jede neu
-angelegte Ebene *und* für den hinzugefügten Ort. Ein so hinzugefügtes
-Bundesland oder Land zeigt auf der Karte seine tatsächliche Grenze statt
-nur einer Nadel, wie eine von Hand gezeichnete Überlagerung.
+Hat Wikidata einen Umriss für den Ort, steht auf dem Bestätigungsbildschirm
+darunter ein Kästchen **Seinen Umriss zur Karte hinzufügen**, zunächst mit
+Haken. Ein so hinzugefügter Bundesstaat oder ein Land zeigt auf der Karte
+seine wirkliche Grenze statt nur einer Stecknadel, wie eine von Hand
+gezeichnete Überlagerung. Werden auch übergeordnete Orte angelegt, die
+Umrisse haben, fügt ein weiteres Kästchen deren Umrisse hinzu.
+
+Bei einem Ort, der schon eine Kartenüberlagerung hat, steht, welche das
+ist, und das Kästchen beginnt ohne Haken, damit du eine zweite nur
+bekommst, wenn du sie willst. Hat er genau diesen Umriss schon, gibt es
+kein Kästchen.
+
+Der Umriss des Ortes wird hinzugefügt, wenn du den Ort speicherst; bis
+dahin sagt eine Zeile im Editor das, mit **Nicht hinzufügen**, falls du es
+dir anders überlegst. Brichst du das Bearbeiten ab, wird diesem Ort nichts
+hinzugefügt. Bei neuen übergeordneten Orten ist das anders: **Anwenden**
+legt sie sofort an, mit ihren Umrissen.
+
+Nur für den Umriss brauchst du einen Ort nicht noch einmal nachzuschlagen:
+Verwende [Umriss suchen](#finding-a-places-outline).
 
 Jeder Umriss wird mit einer Farbe gefüllt: ein Farbton pro Ortstyp (Land,
 Bundesland, Kreis, Stadt, …), sodass alle Kreise neben dem Umriss eines
@@ -373,7 +606,3 @@ Wikidata-ID des Ortes, damit benachbarte Orte desselben Typs trotzdem
 unterscheidbar bleiben. Der Umriss trägt den Namen des Ortes, sowohl in
 der Medienbeschreibung der Überlagerung als auch im Bereich
 **Überlagerungen**.
-
-Wird ein Ort nachgeschlagen, der seinen Wikidata-Umriss schon hat, wird
-kein zweiter angehängt; die vorhandene Überlagerung, samt aller Änderungen
-daran, bleibt, wie sie ist.

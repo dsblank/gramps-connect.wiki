@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 055453a8ef87 -->
+<!-- translated-from-sha: 00b3c5b1aa9b -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Working-Together) · [Español](Working-Together.es) · [Français](Working-Together.fr) · [Nederlands](Working-Together.nl) · [简体中文](Working-Together.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -116,6 +116,29 @@ speichern“ wählt oder das Element später löscht, entfernt die Notiz
 zusammen mit der Datei. Das braucht gramps-web-api v3.23.0 oder neuer. Bei
 einer Datei, die direkt in den Downloads landet (siehe oben), führt
 stattdessen die Meldung auf, was weggelassen wurde.
+
+### Einen Teil des Stammbaums exportieren <a id="exporting-part-of-the-tree"></a>
+
+**Stammbäume → Exportieren …** exportiert alle Personen im Stammbaum, außer
+du wählst unter **Personen** etwas anderes:
+
+- **Nachkommen**: eine Person und alle, die von ihr abstammen.
+- **Nachkommen und ihre Ehepartner**: dasselbe, dazu die Ehepartner jedes
+  Nachkommen.
+- **Vorfahren**: eine Person und alle ihre Vorfahren.
+- **Personen mit gemeinsamem Vorfahren**: alle, die mit einer Person über
+  einen gemeinsamen Vorfahren verwandt sind.
+
+Jede Auswahl geht von einer Person aus, die unter **Ausgehend von** steht,
+und schließt sie mit ein. Zunächst ist das deine Hauptperson; **Ändern …**
+wählt jemand anderen. Es sind dieselben Möglichkeiten, die der Export von
+Gramps Desktop für die aktive Person bietet.
+
+Eine davon zu wählen schaltet unter **Optionen** auch **Datensätze
+ausschließen, auf die nichts verweist** ein, sodass die Datei die gewählten
+Personen mit ihren Familien enthält und nur die Ereignisse, Orte, Quellen,
+Notizen und Medien, auf die diese verweisen. Sonst würden trotzdem alle im
+Stammbaum exportiert. Schalte es unter Optionen aus, wenn du alle willst.
 
 ## Wissen, wo du bist <a id="knowing-where-you-are"></a>
 

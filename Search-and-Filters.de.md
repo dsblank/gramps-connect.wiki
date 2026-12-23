@@ -1,4 +1,4 @@
-<!-- translated-from-sha: b946f0298522 -->
+<!-- translated-from-sha: 023687ce4570 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Search-and-Filters) · [Español](Search-and-Filters.es) · [Français](Search-and-Filters.fr) · [Nederlands](Search-and-Filters.nl) · [简体中文](Search-and-Filters.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -65,6 +65,16 @@ Ein einziges Suchfeld durchsucht alle Arten von Datensätzen (Personen,
 Familien, Ereignisse, Orte, Quellen) zusammen. Die Ergebnisse sind wie bei
 einer Suchmaschine angeordnet, nach Güte der Übereinstimmung sortiert, mit
 einem Textausschnitt als Zusammenhang.
+
+### Das Suchfeld oben <a id="the-search-box-at-the-top"></a>
+
+Oben rechts auf jeder Seite steht ein Feld **Alle durchsuchen**. Tippe,
+wonach du suchst, und drücke die Eingabetaste, um zu sehen, was im ganzen
+Stammbaum passt. Es ist dieselbe Suche wie **Ansicht > Alle durchsuchen** und
+auf dieser Seite ausgeblendet, da sie ein eigenes Feld hat.
+
+In einem schmalen Fenster erscheint das Feld nicht; verwende dort
+**Ansicht > Alle durchsuchen**.
 
 ### Das Menü Ansicht <a id="the-view-menu"></a>
 
@@ -389,10 +399,12 @@ Ein Name, der zu keiner Spalte passt, stoppt die Suche und sagt, welcher.
 Die Tab-Vervollständigung bietet die Spaltennamen der Liste überall an,
 wo ein Feld stehen könnte, und nach einem Backtick nur Spaltennamen.
 
-### Die Hauptperson und Lesezeichen in GOQL <a id="the-home-person-and-bookmarks-in-goql"></a>
+### Hauptperson, Hauptfamilie und Lesezeichen in GOQL <a id="the-home-person-home-family-and-bookmarks-in-goql"></a>
 
-Eine Suche kann die Hauptperson und deine Lesezeichen nennen, statt
-Handles aufzuzählen: `handle == Env.HOME_PERSON` findet die Hauptperson,
+Eine Suche kann die Hauptperson, die [Hauptfamilie](#the-home-family) und
+deine Lesezeichen nennen, statt Handles aufzuzählen:
+`handle == Env.HOME_PERSON` findet die Hauptperson, bei Familien findet
+`handle == Env.HOME_FAMILY` die Hauptfamilie,
 und `handle in Env.BOOKMARKED_PEOPLE` findet die Personen mit
 Lesezeichen. Es gibt einen Namen für jede Art von Lesezeichen:
 `Env.BOOKMARKED_FAMILIES`, `Env.BOOKMARKED_EVENTS`,
@@ -405,7 +417,8 @@ Filter oder eine Listenspalte, die sie verwendet, deinen Lesezeichen
 folgt, wenn sie sich ändern. Die Namen funktionieren auch in den
 Familienfunktionen: `handle in ancestors(handle=Env.BOOKMARKED_PEOPLE)`
 findet die Vorfahren aller mit Lesezeichen. Ist keine Hauptperson
-festgelegt, stoppt eine Suche mit `Env.HOME_PERSON` und sagt das.
+festgelegt, stoppt eine Suche mit `Env.HOME_PERSON` und sagt das; dasselbe
+gilt für `Env.HOME_FAMILY` ohne Hauptfamilie.
 
 Die Tab-Vervollständigung bietet diese Namen nach `Env.` an und bietet
 `Env` nach `handle in` und überall, wo ein Wert ein Datensatz sein soll.
@@ -1463,10 +1476,10 @@ einer schon gewählten Person gekommen.
 
 ### Die Hauptperson ändern oder entfernen <a id="changing-or-clearing-the-home-person"></a>
 
-Auf der Startseite wählt der Stift neben dem Namen deiner Hauptperson
-jemand anderen. Derselbe Dialog hat **Keine Hauptperson**, das sie
-entfernt; Startseite, Diagramme und Personenliste sind dann wie bei
-jemandem, der nie eine festgelegt hat.
+Auf der Startseite wählt in der Karte **Hauptperson & Hauptfamilie** der
+Stift neben dem Namen deiner Hauptperson jemand anderen. Derselbe Dialog hat
+**Keine Hauptperson**, das sie entfernt; Startseite, Diagramme und
+Personenliste sind dann wie bei jemandem, der nie eine festgelegt hat.
 
 Deine Wahl wird in diesem Browser gespeichert, sodass ein anderer Rechner
 oder Browser ohne sie beginnt, außer der Eigentümer des Stammbaums hat
@@ -1488,15 +1501,50 @@ dieser Person zurückführt.
 Nur der Eigentümer kann die Verknüpfung setzen oder ändern; ist sie
 falsch, frag ihn. Sie braucht Gramps Web API Server 3.27 oder neuer.
 
+### Die eigene Hauptperson des Stammbaums <a id="the-trees-own-home-person"></a>
+
+Auch ein Stammbaum kann eine eigene Hauptperson haben: die, die in Gramps mit
+**Bearbeiten → Hauptperson festlegen** gesetzt ist und mitkommt, wenn du
+einen Stammbaum aus Gramps öffnest oder eine Gramps-Sicherung importierst.
+Hast du in diesem Browser niemanden gewählt und ist dein Konto nicht mit
+einer Person verknüpft, ist sie deine Hauptperson. Jemand anderen zu wählen
+ändert die eigene Hauptperson des Stammbaums nicht, die Gramps weiterhin
+zeigt.
+
 ### Zur Hauptperson gehen <a id="going-to-the-home-person"></a>
 
 Die Haus-Schaltfläche ganz rechts in der Kopfzeile der Personenliste,
 gegenüber von **Filter**, springt direkt zu deiner Hauptperson: Sie wählt
 sie in der Liste aus und zeigt ihre Details, egal wo du in der Liste bist.
 
-Hast du noch keine Hauptperson festgelegt, ist die Schaltfläche
-ausgegraut; fährst du mit der Maus darüber, erinnert sie dich daran, eine
-auf der Startseite festzulegen.
+Hast du noch keine Hauptperson festgelegt, macht die Schaltfläche stattdessen
+die ausgewählte Person zu deiner Hauptperson, wie **Bearbeiten →
+Hauptperson festlegen** in Gramps. Ist niemand ausgewählt, ist sie
+ausgegraut.
+
+### Die Hauptfamilie <a id="the-home-family"></a>
+
+Eine Hauptfamilie ist ein Lesezeichen mit einem Namen: eine Familie, zu der
+du oft zurückkehrst, etwa das Paar, von dem alle Cousins und Cousinen eines
+Projekts abstammen. Zu finden ist sie auf der Startseite, in der Karte
+**Hauptperson & Hauptfamilie**.
+
+Zunächst ist es die eigene Familie deiner Hauptperson (die erste, wenn sie
+mehrere hat) oder die Familie ihrer Eltern, wenn sie keine eigene hat. Danach
+bleibt sie, wie sie ist, auch wenn du deine Hauptperson änderst.
+
+Der Stift daneben wählt eine andere Familie, oder du wählst im selben Dialog
+**Familie der Hauptperson verwenden**, um sie nach deiner jetzigen
+Hauptperson festzulegen. Wie die Hauptperson wird sie in diesem Browser
+gespeichert, für jeden Stammbaum getrennt, und für andere ändert sich
+nichts.
+
+Die Haus-Schaltfläche ganz rechts in der Kopfzeile der Familienliste springt
+zu ihr, wie die bei Personen zur Hauptperson. Gibt es keine Hauptfamilie,
+macht die Schaltfläche stattdessen die ausgewählte Familie dazu.
+
+Suchen, Filter und Gramplets können sie beim Namen nennen (siehe
+[Hauptperson, Hauptfamilie und Lesezeichen in GOQL](#the-home-person-home-family-and-bookmarks-in-goql)).
 
 ### Beziehung zu deiner Hauptperson <a id="relationship-to-your-home-person"></a>
 

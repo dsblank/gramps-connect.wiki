@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 83fd102e377c -->
+<!-- translated-from-sha: 99d3ca9d5df7 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](GOQL) · [Español](GOQL.es) · [Français](GOQL.fr) · [Nederlands](GOQL.nl) · [简体中文](GOQL.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -246,6 +246,29 @@ die mehr als zehn Jahre jünger sind als der Vater.
 Ein Datum selbst ist keine Zahl, verwende also sein `.sortval` oder
 `.dateval[2]` (das Jahr). Fehlt ein Wert, etwa ein nicht verzeichneter Tod
 oder ein Geburtsereignis ohne Datum, ist das Ergebnis leer statt falsch.
+
+### Text verbinden <a id="joining-text"></a>
+
+`+` verbindet auch Text: `primary_name.first_name + ' ' +
+primary_name.surname_list[0].surname` ergibt „John Smith“, was eine
+nützliche Spalte ist (siehe unten). Text und eine Zahl lassen sich nicht
+verbinden, und fehlt ein Teil, ist das Ergebnis leer.
+
+### Den ersten Wert wählen, der nicht leer ist <a id="picking-the-first-value-that-isnt-empty"></a>
+
+`or` zwischen zwei Werten ergibt den ersten, der nicht leer ist:
+`primary_name.call or primary_name.first_name` ist also der Rufname einer
+Person oder ihr Vorname, wenn sie keinen Rufnamen hat. Das geht auch mit
+Zahlen: `birth.date.dateval[2] or death.date.dateval[2]` ist das
+Geburtsjahr oder das Todesjahr, wenn die Geburt kein Datum hat. Setze es in
+Klammern, um es mit etwas anderem zu verbinden: `(primary_name.call or
+primary_name.first_name) + ' ' + primary_name.surname_list[0].surname`.
+In einem Filter vergleichst du es mit etwas, etwa `(primary_name.call or
+primary_name.first_name) == 'Will'`; `or` zwischen Bedingungen
+funktioniert wie bisher.
+
+Text zu verbinden und einen Wert mit `or` zu wählen braucht GOQL 0.5.28
+oder neuer auf dem Server.
 
 ## Daten <a id="dates"></a>
 
