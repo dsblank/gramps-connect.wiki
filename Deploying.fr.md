@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4484f6c4de7c -->
+<!-- translated-from-sha: 5ab630338fb6 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [Nederlands](Deploying.nl) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -158,6 +158,30 @@ docker compose -f docker-compose.tiny-host.yml up -d
 ```
 
 `tiny-host` est toujours le dernier build. Pour rester sur une version, utilisez son propre tag, par exemple `tiny-host-1.17.0`. La base des utilisateurs est mise à jour automatiquement au démarrage. Les tâches qui attendaient dans la file sont conservées et s'exécutent dès qu'elle est de retour.
+
+#### Mettre à jour sans Compose <a id="updating-without-compose"></a>
+
+Si vous l'avez démarré avec `docker run`, supprimez l'ancien conteneur et
+créez-en un nouveau à partir de la nouvelle image :
+
+```sh
+docker pull ghcr.io/dsblank/gramps-connect:tiny-host
+docker stop gramps-connect
+docker rm gramps-connect
+docker run -d --name gramps-connect --restart unless-stopped \
+  -p 5000:5000 -v gramps-connect-data:/data \
+  ghcr.io/dsblank/gramps-connect:tiny-host
+```
+
+Si vous aviez ajouté vos propres options, par exemple un autre port,
+reprenez les mêmes. Supprimer le conteneur ne touche pas à vos arbres, à vos
+comptes ni à vos photos : ils sont dans le volume `gramps-connect-data`, qui
+est conservé.
+
+`docker run` crée toujours un nouveau conteneur. S'il indique que le nom
+`/gramps-connect` est déjà utilisé (« is already in use »), vous en avez déjà
+un, peut-être créé lors d'un essai précédent. Démarrez-le avec
+`docker start gramps-connect`, ou remplacez-le avec les commandes ci-dessus.
 
 ### Limites <a id="limits"></a>
 

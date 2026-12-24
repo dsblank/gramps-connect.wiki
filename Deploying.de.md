@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4484f6c4de7c -->
+<!-- translated-from-sha: 5ab630338fb6 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Español](Deploying.es) · [Français](Deploying.fr) · [Nederlands](Deploying.nl) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -162,6 +162,30 @@ verwende stattdessen ihr eigenes Tag, etwa `tiny-host-1.17.0`. Die
 Benutzerdatenbank wird beim Start automatisch aktualisiert.
 Aufträge, die in der Warteschlange warteten, bleiben erhalten und laufen,
 sobald er wieder läuft.
+
+#### Aktualisieren ohne Compose <a id="updating-without-compose"></a>
+
+Wenn du ihn mit `docker run` gestartet hast, entferne den alten Container
+und erstelle aus dem neuen Image einen neuen:
+
+```sh
+docker pull ghcr.io/dsblank/gramps-connect:tiny-host
+docker stop gramps-connect
+docker rm gramps-connect
+docker run -d --name gramps-connect --restart unless-stopped \
+  -p 5000:5000 -v gramps-connect-data:/data \
+  ghcr.io/dsblank/gramps-connect:tiny-host
+```
+
+Wenn du eigene Optionen angegeben hast, etwa einen anderen Port, gib
+dieselben wieder an. Deine Stammbäume, Konten und Fotos bleiben beim
+Entfernen des Containers unberührt: Sie liegen im Volume
+`gramps-connect-data`, das erhalten bleibt.
+
+`docker run` erstellt immer einen neuen Container. Wenn gemeldet wird, dass
+der Name `/gramps-connect` schon verwendet wird („is already in use“), hast
+du bereits einen, vielleicht von einem früheren Versuch. Starte ihn mit
+`docker start gramps-connect`, oder ersetze ihn mit den Befehlen oben.
 
 ### Grenzen <a id="limits"></a>
 

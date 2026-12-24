@@ -1,4 +1,4 @@
-<!-- translated-from-sha: 4484f6c4de7c -->
+<!-- translated-from-sha: 5ab630338fb6 -->
 <!-- wiki-i18n:available-in:start -->
 🌐 *[English](Deploying) · [Deutsch](Deploying.de) · [Español](Deploying.es) · [Français](Deploying.fr) · [简体中文](Deploying.zh_CN)*
 <!-- wiki-i18n:available-in:end -->
@@ -151,6 +151,30 @@ docker compose -f docker-compose.tiny-host.yml up -d
 ```
 
 `tiny-host` is altijd de nieuwste build. Wilt u bij één versie blijven, gebruik dan de eigen tag daarvan, zoals `tiny-host-1.17.0`. De gebruikersdatabase wordt bij het starten vanzelf bijgewerkt. Taken die in de wachtrij stonden blijven bewaard en worden uitgevoerd zodra hij weer draait.
+
+#### Bijwerken zonder Compose <a id="updating-without-compose"></a>
+
+Hebt u hem met `docker run` gestart, verwijder dan de oude container en
+maak een nieuwe van het nieuwe image:
+
+```sh
+docker pull ghcr.io/dsblank/gramps-connect:tiny-host
+docker stop gramps-connect
+docker rm gramps-connect
+docker run -d --name gramps-connect --restart unless-stopped \
+  -p 5000:5000 -v gramps-connect-data:/data \
+  ghcr.io/dsblank/gramps-connect:tiny-host
+```
+
+Hebt u eigen opties toegevoegd, zoals een andere poort, gebruik dan
+dezelfde opnieuw. Het verwijderen van de container laat uw stambomen,
+accounts en foto's ongemoeid: die staan in het volume
+`gramps-connect-data`, dat bewaard blijft.
+
+`docker run` maakt altijd een nieuwe container. Meldt het dat de naam
+`/gramps-connect` al in gebruik is ("is already in use"), dan hebt u er al
+een, misschien van een eerdere poging. Start die met
+`docker start gramps-connect`, of vervang hem met de opdrachten hierboven.
 
 ### Beperkingen <a id="limits"></a>
 
