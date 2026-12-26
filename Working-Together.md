@@ -129,6 +129,24 @@ and only the events, places, sources, notes and media they link to.
 Without it, every one of those in the tree would still be exported. Turn
 it off under Options if you want them all.
 
+### Importing a CSV file
+
+**Family Trees → Import → Family Tree…** also reads CSV files (a
+spreadsheet saved as text), for example to start a new tree with the places
+from another one. In Gramps desktop, make the file with **Family Trees →
+Export…**, choose the CSV format, and tick only what you want, such as
+**Include places**. **Export View…** makes a different kind of file, which
+can't be imported.
+
+The column headings can be in any language Gramps is translated into, and a
+file saved from a spreadsheet with semicolons works too. If nothing in the
+file can be read, the preview says so and there is no **Import** button.
+
+Import into an empty tree when you can. If the tree already has a record
+with the same Gramps ID as one in the file, the file's details are written
+over it, and this can't be undone. For a place, CSV holds the name, type,
+code, coordinates and the places it's in, but not its other names, notes or links.
+
 ## Knowing where you are
 
 ### Links made for Gramps Web
