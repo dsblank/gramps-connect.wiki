@@ -1302,6 +1302,45 @@ in the meantime, the undo doesn't go through and the notice says so.
 Discussions and Outputs don't offer Undo: their messages and report notes
 are deleted separately. Their delete dialog says so.
 
+### Restoring deleted records
+
+**View > Trash** lists the records that have been deleted, newest first,
+with when and by whom. Click **Restore** to bring one back, along with the
+links other records had to it. It's there for everyone who can edit the
+tree, and nothing in it expires.
+
+Records deleted together are one entry, and come back together: a source
+and its citations, or everything in a bulk delete. A record that
+disappeared in a merge, or because someone undid adding it, is listed too,
+with the name of that change. Restoring it undoes the whole change.
+
+The page first looks far enough back to find about twenty deletes. **Look
+further back** at the bottom reads on through the tree's history.
+
+You can restore a record long after deleting it. If the records around it
+have changed since, those changes are kept: a father comes back into his
+family even though a child was added to it later. Before you confirm, the
+dialog names the records this applies to. It also says when it can't be
+done:
+
+- **Something else has taken its place**, for example the family has
+  another father now. Change that first, then restore.
+- **It has links to a record deleted after it**, such as a citation whose
+  source was deleted later. Restore the source first.
+
+If another record has been given the same Gramps ID in the meantime, the
+restored one gets a new ID. A notice afterwards has an **Undo**, which
+puts the record back in the Trash.
+
+A few deletes aren't in the Trash:
+
+- **Tools > Delete items...** with every kind of record selected keeps no
+  history, so only a backup brings those back.
+- Records deleted in Gramps desktop, or before the server kept history.
+- Deleting a place moves the places inside it up to its parent. Restoring
+  the place doesn't move them back; undo that move from one of those
+  places' History.
+
 ### Deleting many records
 
 The dialog says how many records it will delete. For more than 500, it
@@ -1318,8 +1357,8 @@ left.
 Deleting places reattaches any place they enclosed to the nearest place
 that's still there, however many are deleted at once.
 
-Unlike deleting one record, a bulk delete [can't be undone from Gramps
-Connect](#what-cant-be-undone-yet) yet.
+To bring the records back, restore the delete from
+[View > Trash](#restoring-deleted-records).
 
 ### Tagging many records
 
@@ -1517,12 +1556,10 @@ item is marked Private.
 
 Most changes can be undone right after they're made, from the notice
 that follows them, or later from a record's History (see
-[Undoing a change from History](#undoing-a-change-from-history)). A
-record that was deleted has no History button to start from, so a bulk
-delete can't be brought back from Gramps Connect yet, and neither can a
-single delete once its notice has gone. The server still keeps every
-change, deletes included, in the tree's history. See
-[Roadmap and Known Limitations](Roadmap) for where that stands.
+[Undoing a change from History](#undoing-a-change-from-history)). Deleted
+records are in [View > Trash](#restoring-deleted-records). An import, and
+deleting everything with **Tools > Delete items...**, can't be undone:
+make a backup first.
 
 ## Cross-cutting gaps
 

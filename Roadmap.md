@@ -51,12 +51,6 @@ merges client-side instead) — see
   among other things, this could open the door to translations through
   Gramps' existing Weblate infrastructure.
 - Recently-visited items.
-- **Undoing deletes later on.** Most changes can be undone from the notice
-  right after them or from a record's History (see
-  [Data Model and Editing](Data-Model-and-Editing#undoing-a-change-from-history)),
-  but a deleted record has no History to start from, so a bulk delete, or a
-  delete whose notice has gone, can't be undone yet. That needs a tree-wide
-  list of changes to undo from.
 - Real `<a href>` links for in-app navigation (a record's title, "Open in
   its list page", ...) instead of today's button-styled clicks, so a
   browser's native right-click "Open in new tab" / middle-click work on

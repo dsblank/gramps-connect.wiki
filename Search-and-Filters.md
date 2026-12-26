@@ -68,7 +68,8 @@ On a narrow window the box isn't shown; use **View > Search all** there.
 
 **View > Search all** is the first item in the View menu. Below it are the
 ways back to records you already know about: **Bookmarks**, **Visited** and
-**Change Log**.
+**Change Log**. **Trash**, for people who can edit the tree, has the
+[deleted records](Data-Model-and-Editing#restoring-deleted-records).
 
 After a divider come the whole-tree pictures. **Map all** and **Timeline
 all** show every record, unlike the Map and Timeline buttons on a single
