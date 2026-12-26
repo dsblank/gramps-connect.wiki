@@ -165,6 +165,9 @@ To take only some of them, change **Which places**:
   and choose that tag here.
 - **A place and everything in it** takes one place, such as Denmark, and
   every place inside it, at any depth.
+- Your **Saved filters** for Places are listed too. Choose one to take the
+  places it finds when you export. If a filter can't be used, the dialog says
+  why, and nothing is exported.
 
 The dialog shows how many places that finds. The places they're in come
 along too, so a tagged village brings its county and country.
