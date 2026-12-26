@@ -109,7 +109,7 @@ downloads (see above), the notice lists what was left out instead.
 ### Exporting part of the tree
 
 **Family Trees → Export…** exports everyone in the tree unless you choose
-otherwise under **People**:
+otherwise under **What to export**:
 
 - **Descendants**: a person and everyone descended from them.
 - **Descendants and their spouses**: the same, plus each descendant's
@@ -128,6 +128,29 @@ under **Options**, so the file holds the chosen people with their families,
 and only the events, places, sources, notes and media they link to.
 Without it, every one of those in the tree would still be exported. Turn
 it off under Options if you want them all.
+
+### Copying the places to another tree
+
+When you start a new tree, it helps to have the places in it already, for
+example every parish in the country. In the tree that has them, open
+**Family Trees → Export…**, choose the **Gramps XML** format, and choose
+**Places only** under **What to export**. Then open the new tree and import
+the file with **Family Trees → Import → Family Tree…**.
+
+The file holds every place with the places it's in, its other names, notes,
+links, tags, citations and sources, but no people, families or events. If a
+note links to a person or anything else that isn't in the file, the text
+stays and the link goes.
+
+It has the records of the places' photos and other media, but not the files.
+To bring those too, use **Family Trees → Export → Media…** in the old tree and
+**Import → Media…** in the new one, after importing the places.
+
+It works best in a new tree. Importing never changes the places a tree
+already has, but adds the ones in the file as new places, so a place that was
+there already is then there twice. An import can't be undone.
+
+**Places only** is there when the server is new enough to make such a file.
 
 ### Importing a CSV file
 
