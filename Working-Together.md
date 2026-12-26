@@ -180,7 +180,9 @@ To bring those too, use **Family Trees → Export → Media…** in the old tree
 
 It works best in a new tree. Importing never changes the places a tree
 already has, but adds the ones in the file as new places, so a place that was
-there already is then there twice. An import can't be undone.
+there already is then there twice. An import can't be undone, so
+[make a backup first](Administration-and-Settings#a-backup-before-an-import)
+if the tree has anything in it.
 
 **Places only** is there when the server is new enough to make such a file.
 
