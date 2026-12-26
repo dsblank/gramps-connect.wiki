@@ -191,6 +191,34 @@ them, and turn them on or off. Each tree keeps its photos and other media
 in its own folder (`media/<tree ID>/` inside `.gramps-connect-desktop`),
 so trees never see each other's files.
 
+### Deleting a family tree
+
+In **Family Trees → Manage Family Trees…**, select the tree and click
+**Delete…**. Gramps Connect says how many people and media files it has
+and how much space it takes, and asks first. The tree then goes to your
+computer's Trash (the Recycle Bin on Windows) as one folder with the
+tree's name, holding its database and its media.
+
+To get it back, open the Trash, choose **Put Back** or **Restore** on that
+folder, and start Gramps Connect again. The tree returns with its people,
+media and history, and accounts that belong to it can sign in again. If
+your Trash doesn't offer to put it back, move the folder into
+`.gramps-connect-desktop/deleted-trees` in your home folder yourself, then
+start Gramps Connect. Once you empty the Trash, the tree is gone for good.
+
+You can't delete the tree you're using: switch to another one first. A
+tree marked **Gramps** belongs to desktop Gramps, so it has **Stop
+using…** instead, which leaves its files alone. If you
+[keep a tree's media somewhere else](#keeping-a-trees-media-somewhere-else),
+that folder stays where it is too.
+
+Windows erases a folder that is too big for the Recycle Bin instead of
+keeping it. Gramps Connect checks for that and leaves the tree in place.
+**Disable** still takes such a tree out of use.
+
+Only the desktop app can delete a tree, and only on the computer it runs
+on. On a hosted site a tree can be disabled, which erases nothing.
+
 ### Upgrading from an earlier version
 
 Earlier versions ran with exactly one tree, set up differently. The first
