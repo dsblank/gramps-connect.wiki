@@ -129,6 +129,27 @@ and only the events, places, sources, notes and media they link to.
 Without it, every one of those in the tree would still be exported. Turn
 it off under Options if you want them all.
 
+### Exporting the people a filter finds
+
+**What to export** also lists your **Saved filters** for People: the ones
+saved on this tree, and the built-in ones such as **Research gaps**. Choose
+one to export only the people it finds. To export any other group of people,
+make a filter for it on the People list first, and save it: see
+[Search and Filters](Search-and-Filters).
+
+The filter runs when you export, so the file has whoever it finds at that
+moment, using your home person and bookmarks as they are now. As with the
+choices above, **Exclude records nothing links to** is turned on for you.
+
+If you also leave out private records or limit living people under
+**Options**, that happens first, and the filter then looks at what is left.
+A filter on given names, for example, won't find living people whose given
+names are being replaced.
+
+If a filter can't be used, the dialog says why, for example because no home
+person is set. A filter that lists a few hundred people one by one, or uses
+that many bookmarks, is too long to send with an export.
+
 ### Copying the places to another tree
 
 When you start a new tree, it helps to have the places in it already, for
