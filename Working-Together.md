@@ -158,7 +158,18 @@ example every parish in the country. In the tree that has them, open
 **Places only** under **What to export**. Then open the new tree and import
 the file with **Family Trees → Import → Family Tree…**.
 
-The file holds every place with the places it's in, its other names, notes,
+To take only some of them, change **Which places**:
+
+- **Places with a tag** takes the places that have the tag you choose. To
+  pick places one by one, select them on the Places list, give them a tag,
+  and choose that tag here.
+- **A place and everything in it** takes one place, such as Denmark, and
+  every place inside it, at any depth.
+
+The dialog shows how many places that finds. The places they're in come
+along too, so a tagged village brings its county and country.
+
+The file holds each place with the places it's in, its other names, notes,
 links, tags, citations and sources, but no people, families or events. If a
 note links to a person or anything else that isn't in the file, the text
 stays and the link goes.
