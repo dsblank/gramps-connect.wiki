@@ -16,9 +16,11 @@ what a place was part of, and what it contained, over the years.
 
 **View > Graphs, home person** opens the charts on your home person (see
 [The home person](Search-and-Filters#the-home-person)). If you haven't set
-one, it asks you to pick a person first. A person's or family's own Graphs
-button opens the charts on that person, or on the family's father (its
-mother if it has no father). A place's Graphs button opens the
+one, it asks you to pick a person first. A person's own Graphs button opens
+the charts on that person. A family's opens the
+[Generations chart](#generations-chart) with both parents already shown.
+The other charts there start from the father (or the mother, if the family
+has no father). A place's Graphs button opens the
 [Places in time](#places-in-time) chart on that place.
 
 ## Ancestor and descendant charts
