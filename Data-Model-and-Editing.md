@@ -241,6 +241,22 @@ adds, e.g. "Add a child"), so a record with mostly empty sections stays
 compact. Tags are shown on their heading's line too, next to their own
 "+".
 
+### Adding an attribute
+
+An attribute is an extra fact about a record, with a type and a value,
+such as Occupation and Farmer. To add one, click "+" next to
+**Attributes** in the side panel, choose the type, fill in the value and
+click **Save**. People, families, events, sources, citations and media
+all have this. To change or remove an attribute, open the record's
+editing form.
+
+Clicking **Value** lists the values already used for that type on the
+same kind of record, so you can pick one ("Original") or see how earlier
+ones were written, such as the form of a FamilySearch ID. You can always
+type something new. The list comes from the 500 most recently changed
+records with that attribute. The editing form's Attributes list offers
+the same values.
+
 ### Creating a new record from "+"
 
 When what you want to add isn't in the tree yet, the "+" dialog's
@@ -1109,9 +1125,10 @@ stored at the new path, the item shows no picture.
 #### Media attributes
 
 Attributes are extra facts about the file as type/value pairs, such as a
-photographer, a copyright or an archive reference. Add, change or remove
-them in the Edit media dialog with **+ Add attribute**. Saved attributes
-show in the Attributes section of the media item's side panel.
+photographer, a copyright or an archive reference. They show in the
+Attributes section of the media item's side panel, where "+" adds one
+(see [Adding an attribute](#adding-an-attribute)). Change or remove them in
+the Edit media dialog.
 
 #### Shrinking large images
 
