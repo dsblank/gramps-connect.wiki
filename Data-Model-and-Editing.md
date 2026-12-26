@@ -295,6 +295,11 @@ State, County, City, … for a place), then any custom types already used
 in this tree under **Used in this tree**. Typing narrows the list, and
 anything that isn't on it is saved as a new custom type.
 
+Built-in types are shown in the language you use the app in, and everyone
+else sees the same type in theirs. If your language has one word for two
+types, the second has its English name after it, such as "Distrito
+(Borough)" in Spanish.
+
 When you leave the field, a spelling that differs only in capitals or
 spaces snaps to the existing one, so "county" becomes "County" instead of
 a second, near-duplicate custom type. The Type boxes on the Wikidata

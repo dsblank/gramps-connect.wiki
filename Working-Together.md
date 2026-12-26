@@ -138,8 +138,9 @@ Export…**, choose the CSV format, and tick only what you want, such as
 **Include places**. **Export View…** makes a different kind of file, which
 can't be imported.
 
-The column headings can be in any language Gramps is translated into, and a
-file saved from a spreadsheet with semicolons works too. If nothing in the
+The column headings, place types and genders can be in any language Gramps is
+translated into, even when the headings are in English and the types are not.
+A file saved from a spreadsheet with semicolons works too. If nothing in the
 file can be read, the preview says so and there is no **Import** button.
 
 Import into an empty tree when you can. If the tree already has a record
